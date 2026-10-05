@@ -1,0 +1,25 @@
+# Tells the viewer site (shivam6279/altium-viewer) that this repo changed, so it rebuilds its index
+# and new commits show up there within a minute. Needs the VIEWER_DISPATCH_TOKEN secret: a
+# fine-grained token for shivam6279/altium-viewer with Contents: read and write. Without it this does
+# nothing (the site still refreshes every 2 hours on its own).
+name: Refresh the viewer site
+
+on:
+  push:
+    branches: [master]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    env:
+      TOKEN: ${{ secrets.VIEWER_DISPATCH_TOKEN }}
+    steps:
+      - if: env.TOKEN != ''
+        run: >
+          curl -fsS -X POST
+          -H "Authorization: Bearer $TOKEN"
+          -H "Accept: application/vnd.github+json"
+          https://api.github.com/repos/shivam6279/altium-viewer/dispatches
+          -d '{"event_type":"pcb-push"}'
+      - if: env.TOKEN == ''
+        run: echo "VIEWER_DISPATCH_TOKEN is not set; the viewer refreshes on its 2-hourly schedule."
