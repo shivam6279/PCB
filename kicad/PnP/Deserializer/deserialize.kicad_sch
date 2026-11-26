@@ -785,7 +785,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
+			(property "Reference" "J"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1220,7 +1220,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LIB:Blank"
+		(symbol "LIB:RNCP0402FTD10K0"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1243,7 +1243,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "2m"
+			(property "Value" "10k"
 				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1255,7 +1255,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIB:Generic 1206 resistor"
+			(property "Footprint" "LIB:Generic 0402 Resistor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1277,7 +1277,7 @@
 					)
 				)
 			)
-			(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+			(property "Description" "Fixed Resistor, Thin Film, 0.1W, 10000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1288,7 +1288,7 @@
 					)
 				)
 			)
-			(property "Power" "1.5W"
+			(property "Power" "100mW"
 				(at 5.08 -4.318 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1310,7 +1310,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Case/Package" "1206"
+			(property "Case/Package" "0402"
 				(at -7.62 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1332,7 +1332,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "MPN" "Blank"
+			(property "MPN" "RNCP0402FTD10K0"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1350,7 +1350,7 @@
 					(hide yes)
 				)
 			)
-			(property "Max Operating Temperature" "170°C"
+			(property "Max Operating Temperature" "155°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1386,7 +1386,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "Resistors/1206"
+			(property "Voltage Rating" "50V"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1395,7 +1395,16 @@
 					(hide yes)
 				)
 			)
-			(symbol "Blank_1_0"
+			(property "ki_keywords" "Resistors/0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "RNCP0402FTD10K0_1_0"
 				(polyline
 					(pts
 						(xy 5.08 0)
@@ -2739,6 +2748,249 @@
 				)
 				(pin passive line
 					(at 0 5.08 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LIB:RCA04024K02FKEDSR"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -7.62 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 2.1844 2.1844)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "4.02k"
+				(at -7.62 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "LIB:Generic 0402 Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fixed Resistor, Metal Glaze/Thick Film, 0.063W, 4020ohm, 50V, 1% +/-Tol, Surface Mount, 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" "62.5mW"
+				(at 5.08 -4.318 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 5.08 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Case/Package" "0402"
+				(at -7.62 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ALTIUM_VALUE" "xOhm"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 2.1844 2.1844)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "MPN" "RCA04024K02FKEDSR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "AECQ" "Yes"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Max Operating Temperature" "155°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Min Operating Temperature" "-55°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Mounting Technology" "SMD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Pins" "2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Resistors/0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "RCA04024K02FKEDSR_1_0"
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 4.318 0.762)
+						(xy 3.556 0)
+						(xy 2.794 -0.762)
+						(xy 1.27 0.762)
+						(xy -0.254 -0.762)
+						(xy -1.778 0.762)
+						(xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -5517,7 +5769,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
+			(property "Reference" "J"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8510,7 +8762,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:Blank")
+		(lib_id "LIB:RNCP0402FTD10K0")
 		(at 134.62 200.66 90)
 		(unit 1)
 		(body_style 1)
@@ -8543,7 +8795,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "Vault:Generic 0402 Resistor"
+		(property "Footprint" "LIB:Generic 0402 Resistor"
 			(at 134.62 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -8682,11 +8934,11 @@
 		)
 		(property "Voltage Rating" "50V"
 			(at 134.62 200.66 0)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 	)
@@ -9991,7 +10243,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:Blank")
+		(lib_id "LIB:RCA04024K02FKEDSR")
 		(at 157.48 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -10024,7 +10276,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "Vault:Generic 0402 Resistor"
+		(property "Footprint" "LIB:Generic 0402 Resistor"
 			(at 157.48 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10163,11 +10415,11 @@
 		)
 		(property "Voltage Rating" "50V"
 			(at 157.48 73.66 0)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 	)
@@ -11567,7 +11819,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:Blank")
+		(lib_id "LIB:RCA04024K02FKEDSR")
 		(at 332.74 73.66 0)
 		(unit 1)
 		(body_style 1)
@@ -11600,7 +11852,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "Vault:Generic 0402 Resistor"
+		(property "Footprint" "LIB:Generic 0402 Resistor"
 			(at 332.74 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11739,11 +11991,11 @@
 		)
 		(property "Voltage Rating" "50V"
 			(at 332.74 73.66 0)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
 	)
