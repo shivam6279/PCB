@@ -1,0 +1,183 @@
+(version 1)
+
+# Design rules migrated from the Altium PcbDoc.
+# Altium priority 1 is the highest and KiCad gives later rules precedence, so within each kind the
+# rules are listed lowest priority first. Board-wide minimums are in Board Setup > Constraints.
+# Altium Clearance priority 1: All / All
+(rule "Clearance"
+	(constraint clearance (min 0.128mm))
+	(constraint hole_clearance (min 0.128mm)))
+
+# Altium Width priority 1: All
+(rule "Width"
+	(constraint track_width (min 0.127mm) (opt 0.254mm) (max 0.254mm)))
+
+(rule "HoleSize"
+	(constraint hole_size (min 0.0254mm) (max 2.54mm)))
+
+# Altium RoutingVias priority 1: All, style Through Hole
+# min_via_annular_width in Board Setup is (min diameter - min hole) / 2: Altium has no annular ring rule
+(rule "RoutingVias"
+	(condition "A.Type == 'Via'")
+	(constraint via_diameter (min 0.5mm) (opt 0.5mm) (max 1.27mm))
+	(constraint hole_size (min 0.3mm) (opt 0.3mm) (max 0.7mm)))
+
+(rule "HoleToHoleClearance"
+	(constraint hole_to_hole (min 0.254mm)))
+
+(rule "BoardOutlineClearance"
+	(constraint edge_clearance (min 0.254mm)))
+
+# Altium via tenting top no, bottom no: written as the board default via tenting (Board Setup > Solder Mask/Paste)
+(rule "SolderMaskExpansion"
+	(constraint solder_mask_expansion (opt 0.1016mm)))
+
+(rule "PasteMaskExpansion"
+	(constraint solder_paste_abs_margin (opt 0mm)))
+
+(rule "SilkToSolderMaskClearance"
+	(condition "A.Type == 'Pad'")
+	(constraint silk_clearance (min 0.254mm)))
+
+(rule "SilkToSilkClearance"
+	(condition "((A.existsOnLayer('F.SilkS') && B.existsOnLayer('F.SilkS')) || (A.existsOnLayer('B.SilkS') && B.existsOnLayer('B.SilkS')))")
+	(constraint silk_clearance (min 0.254mm)))
+# Altium does not check silkscreen against silkscreen of the same component
+(rule "SilkToSilkClearance [same footprint]"
+	(condition "((A.existsOnLayer('F.SilkS') && B.existsOnLayer('F.SilkS')) || (A.existsOnLayer('B.SilkS') && B.existsOnLayer('B.SilkS'))) && A.Parent == B.Parent")
+	(constraint silk_clearance (min 0mm)))
+
+# Altium checks 10mil between 3D bodies (vertical 10mil); KiCad checks courtyards, which already include the body margin, so only courtyard overlap is checked
+(rule "ComponentClearance"
+	(constraint courtyard_clearance (min 0mm)))
+
+# Altium relief: 4 entries at 90 Angle (spoke count and angle are zone/pad properties in KiCad)
+(rule "PolygonConnect [SMD pads]"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'SMD'")
+	(constraint zone_connection thermal_reliefs)
+	(constraint thermal_relief_gap (min 0.254mm))
+	(constraint thermal_spoke_width (min 0.254mm)))
+# Altium relief: 4 entries at 90 Angle (spoke count and angle are zone/pad properties in KiCad)
+(rule "PolygonConnect [through-hole pads]"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(constraint zone_connection thermal_reliefs)
+	(constraint thermal_relief_gap (min 0.254mm))
+	(constraint thermal_spoke_width (min 0.254mm)))
+# KiCad always connects vias to zones solidly; kept for documentation
+(rule "PolygonConnect [vias]"
+	(condition "A.Type == 'Via'")
+	(constraint zone_connection solid))
+
+# Altium DiffPairsRouting priority 1: All
+# pair track widths per layer (min/pref/max): F.Cu 0.381/0.381/0.381, B.Cu 0.381/0.381/0.381 mm; they go to the diff pair presets, not to DRC (Altium does not check them in DRC either)
+(rule "DiffPairsRouting"
+	(condition "A.inDiffPair('*')")
+	(constraint diff_pair_gap (min 0.254mm) (opt 0.254mm) (max 0.254mm))
+	(constraint diff_pair_uncoupled (max 12.7mm)))
+
+# ---- Altium rules with no KiCad equivalent (kept for reference, not active) ----
+
+# Altium rule "MinimumSolderMaskSliver" (MinimumSolderMaskSliver, priority 1): no DRC-only equivalent: the KiCad minimum web width (Board Setup) would also merge mask openings in the Gerbers, so it is left at 0
+#   scope: All
+#   MINSOLDERMASKWIDTH=10mil
+
+# Altium rule "Fanout_Default" (FanoutControl, priority 5): no KiCad equivalent (autorouter fanout)
+#   scope: All
+#   BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=Alternating VIAGRID=1mil
+
+# Altium rule "Fanout_Small" (FanoutControl, priority 4): no KiCad equivalent (autorouter fanout)
+#   scope: (CompPinCount < 5)
+#   BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=OutThenIn VIAGRID=1mil
+
+# Altium rule "Fanout_SOIC" (FanoutControl, priority 3): no KiCad equivalent (autorouter fanout)
+#   scope: IsSOIC
+#   BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=Alternating VIAGRID=1mil
+
+# Altium rule "Fanout_LCC" (FanoutControl, priority 2): no KiCad equivalent (autorouter fanout)
+#   scope: IsLCC
+#   BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=Alternating VIAGRID=1mil
+
+# Altium rule "Schematic Supply Nets" (SupplyNets, priority 2): no KiCad equivalent (supply net voltage, used by Altium signal integrity)
+#   scope: InNet('VCC')
+#   VOLTAGE= 0.000
+
+# Altium rule "AssemblyTestPointUsage" (AssemblyTestPointUsage, priority 1): no KiCad equivalent (testpoint usage)
+#   scope: All
+
+# Altium rule "AssemblyTestpoint" (AssemblyTestpoint, priority 1): no KiCad equivalent (testpoint style)
+#   scope: All
+#   TESTPOINTUNDERCOMPONENT=TRUE MINSIZE=40mil MAXSIZE=100mil PREFEREDSIZE=60mil MINHOLESIZE=0mil MAXHOLESIZE=40mil
+#   PREFEREDHOLESIZE=32mil TESTPOINTGRID=1mil USEGRID=TRUE GRIDTOLERANCE=0.01mil ALLOWSIDETOP=TRUE ALLOWSIDEBOTTOM=TRUE
+
+# Altium rule "FabricationTestPointUsage" (FabricationTestPointUsage, priority 1): no KiCad equivalent (testpoint usage)
+#   scope: All
+#   VALID=0 ALLOWMULTIPLE=FALSE
+
+# Altium rule "FabricationTestpoint" (FabricationTestpoint, priority 1): no KiCad equivalent (testpoint style)
+#   scope: All
+#   SIDE=3 TESTPOINTUNDERCOMPONENT=TRUE MINSIZE=40mil MAXSIZE=100mil PREFEREDSIZE=60mil MINHOLESIZE=0mil
+#   MAXHOLESIZE=40mil PREFEREDHOLESIZE=32mil TESTPOINTGRID=1mil ALLOWSIDETOP=TRUE ALLOWSIDEBOTTOM=TRUE USEGRID=TRUE
+#   GRIDTOLERANCE=0.01mil
+
+# Altium rule "Fanout_BGA" (FanoutControl, priority 1): no KiCad equivalent (autorouter fanout)
+#   scope: IsBGA
+#   BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=Alternating VIAGRID=1mil
+
+# Altium rule "Height" (Height, priority 1): no KiCad equivalent (component height)
+#   scope: All
+#   MINHEIGHT=0mil MAXHEIGHT=1000mil PREFHEIGHT=500mil
+
+# Altium rule "LayerPairs" (LayerPairs, priority 1): no KiCad equivalent (drill layer pairs are not a DRC rule)
+#   scope: All
+#   ENFORCE=TRUE
+
+# Altium rule "NetAntennae" (NetAntennae, priority 1): KiCad always reports dangling tracks/vias (track_dangling, via_dangling); the severity follows the Altium DRC settings
+#   scope: All
+#   NETANTENNAETOLERANCE=0mil
+
+# Altium rule "PlaneClearance" (PlaneClearance, priority 1): no internal plane layers on this board, so the rule is inert
+#   scope: All
+#   CLEARANCE=20mil
+
+# Altium rule "PlaneConnect" (PlaneConnect, priority 1): no internal plane layers on this board, so the rule is inert
+#   scope: All
+#   PAD.PLANECONNECTSTYLE=Relief PAD.RELIEFEXPANSION=20mil PAD.RELIEFENTRIES=4 PAD.RELIEFCONDUCTORWIDTH=10mil PAD.RELIEFAIRGAP=10mil VIA.PLANECONNECTSTYLE=Direct
+#   VIA.RELIEFEXPANSION=20mil VIA.RELIEFENTRIES=4 VIA.RELIEFCONDUCTORWIDTH=10mil VIA.RELIEFAIRGAP=10mil
+
+# Altium rule "RoutingCorners" (RoutingCorners, priority 1): no KiCad equivalent (KiCad has no corner style rule)
+#   scope: All
+#   CORNERSTYLE=45-Degree MINSETBACK=100mil MAXSETBACK=100mil
+
+# Altium rule "RoutingLayers" (RoutingLayers, priority 1): no KiCad equivalent (allowed routing layers)
+#   scope: All
+#   TOP LAYER_V5=TRUE MID LAYER 1_V5=TRUE MID LAYER 2_V5=TRUE MID LAYER 3_V5=TRUE MID LAYER 4_V5=TRUE MID LAYER 5_V5=TRUE
+#   MID LAYER 6_V5=TRUE MID LAYER 7_V5=TRUE MID LAYER 8_V5=TRUE MID LAYER 9_V5=TRUE MID LAYER 10_V5=TRUE MID LAYER 11_V5=TRUE
+#   MID LAYER 12_V5=TRUE MID LAYER 13_V5=TRUE MID LAYER 14_V5=TRUE MID LAYER 15_V5=TRUE MID LAYER 16_V5=TRUE MID LAYER 17_V5=TRUE
+#   MID LAYER 18_V5=TRUE MID LAYER 19_V5=TRUE MID LAYER 20_V5=TRUE MID LAYER 21_V5=TRUE MID LAYER 22_V5=TRUE MID LAYER 23_V5=TRUE
+#   MID LAYER 24_V5=TRUE MID LAYER 25_V5=TRUE MID LAYER 26_V5=TRUE MID LAYER 27_V5=TRUE MID LAYER 28_V5=TRUE MID LAYER 29_V5=TRUE
+#   MID LAYER 30_V5=TRUE BOTTOM LAYER_V5=TRUE
+
+# Altium rule "RoutingPriority" (RoutingPriority, priority 1): no KiCad equivalent (autorouter priority)
+#   scope: All
+#   ROUTINGPRIORITY=0
+
+# Altium rule "RoutingTopology" (RoutingTopology, priority 1): no KiCad equivalent (autorouter topology)
+#   scope: All
+#   TOPOLOGY=Shortest
+
+# Altium rule "ShortCircuit" (ShortCircuit, priority 1): KiCad never allows shorts; the severity follows the Altium DRC settings
+#   scope: All
+#   ALLOWED=FALSE
+
+# Altium rule "SilkToBoardRegionClearance" (SilkToBoardRegionClearance, priority 1): no gap stored and the Altium check is off; KiCad checks silk against the board edge with the edge clearance rules
+#   scope: All
+
+# Altium rule "Schematic Supply Nets_1" (SupplyNets, priority 1): no KiCad equivalent (supply net voltage, used by Altium signal integrity)
+#   scope: InNet('GND')
+#   VOLTAGE= 0.000
+
+# Altium rule "UnRoutedNet" (UnRoutedNet, priority 1): KiCad always reports unconnected items; the severity follows the Altium DRC settings
+#   scope: All
+
+# Altium rule "UnpouredPolygon" (UnpouredPolygon, priority 1): no KiCad equivalent (KiCad has no unfilled zone check)
+#   scope: All

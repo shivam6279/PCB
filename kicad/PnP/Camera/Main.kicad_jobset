@@ -1,0 +1,777 @@
+{
+  "description": "Migrated from Altium Main.OutJob. Schematic Prints: Altium special-string expansion (ExpandDesignator) has no KiCad option (KiCad PDFs always show resolved references and text variables) | Schematic Prints: Altium paper B fit-to-page -> KiCad uses each sheet's own page size | PCB Prints / Top layer: layers with no KiCad counterpart in this board: MultiLayer (Multi-Layer pads are plotted with the copper layers) | PCB Prints / Bottom: layers with no KiCad counterpart in this board: MultiLayer (Multi-Layer pads are plotted with the copper layers) | PCB Prints: Altium paper B with fit-to-page scaling -> KiCad autoscale (scale 0) on the board's page size; ShowPadNets has no KiCad equivalent | Gerber: Altium Metric 4:4 -> KiCad metric 4.5 (KiCad Gerbers are always mm, 4.5 or 4.6) | Gerber: Altium aperture/film/panelize/relief options have no KiCad equivalent (KiCad always writes RS-274X with embedded apertures); file names follow KiCad (<board>-<layer>.<protel ext>), not Altium (<board>.<ext>) | PCB 3D Print - Top: Altium 3D print page in the PDF -> PNG render (top); camera/zoom/view configuration not transferred | PCB 3D Print - Bottom: Altium 3D print page in the PDF -> PNG render (bottom); camera/zoom/view configuration not transferred | PDF3D: Altium 3D PDF -> KiCad 3D PDF export; Altium view lighting/colour scheme not transferred | BOM \"Altium ActiveBOM BOM\": Altium columns with no KiCad field: Manufacturer Lifecycle 1, Supplier 1, Supplier Unit Price 1, Supplier Subtotal 1 | BOM: Altium file format code 0 (Excel/template export) -> KiCad CSV | \"Schematic_Layout PDF\": Altium publishes one combined PDF; KiCad writes one file per job into Outputs/ | \"Assembly Drawing\": Altium publishes one combined PDF; KiCad writes one file per job into ./ | \"PCB Fab Drawing\": Altium publishes one combined PDF; KiCad writes one file per job into ./ | Altium variant \"Main\" selected: KiCad jobs use the default (no variant)",
+  "jobs": [
+    {
+      "id": "9af7ed23-21d6-5b76-bf7b-d2e91c4a45a4",
+      "type": "sch_export_plot_pdf",
+      "description": "Schematic Prints",
+      "settings": {
+        "output_filename": "${PROJECTNAME}.pdf",
+        "format": "pdf",
+        "drawing_sheet": "",
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "black_and_white": false,
+        "show_hop_over": false,
+        "page_size": "auto",
+        "use_background_color": false,
+        "min_pen_width": 847,
+        "pdf_property_popups": true,
+        "pdf_hierarchical_links": true,
+        "pdf_metadata": true,
+        "color_theme": "",
+        "variant_name": "",
+        "variant_names": [],
+        "description": "Altium: Schematic Prints"
+      }
+    },
+    {
+      "id": "b9d6c1e6-877c-5a45-a049-e3fbba61fa1f",
+      "type": "pcb_export_pdf",
+      "description": "PCB Prints - Top layer",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_PCB_Prints_Top_layer.pdf",
+        "layers": [
+          "F.SilkS",
+          "F.Cu",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": true,
+        "negative": false,
+        "plot_footprint_values": true,
+        "plot_ref_des": true,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "plot_pad_numbers": true,
+        "plot_drawing_sheet": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "drill_shape": "full",
+        "drawing_sheet": "",
+        "check_zones": false,
+        "variant": "",
+        "scale": 0.0,
+        "color_theme": "",
+        "pdf_metadata": true,
+        "single_document": false,
+        "front_fp_property_popups": true,
+        "back_fp_property_popups": true,
+        "pdf_gen_mode": "all-layers-one-file",
+        "background_color": "rgba(0,0,0,0)",
+        "description": "Altium: PCB Prints"
+      }
+    },
+    {
+      "id": "6e4797d8-879a-5bfe-a95e-1a212b3c028a",
+      "type": "pcb_export_pdf",
+      "description": "PCB Prints - Bottom",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_PCB_Prints_Bottom.pdf",
+        "layers": [
+          "B.SilkS",
+          "B.Cu",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": true,
+        "black_and_white": true,
+        "negative": false,
+        "plot_footprint_values": true,
+        "plot_ref_des": true,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "plot_pad_numbers": true,
+        "plot_drawing_sheet": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "drill_shape": "full",
+        "drawing_sheet": "",
+        "check_zones": false,
+        "variant": "",
+        "scale": 0.0,
+        "color_theme": "",
+        "pdf_metadata": true,
+        "single_document": false,
+        "front_fp_property_popups": true,
+        "back_fp_property_popups": true,
+        "pdf_gen_mode": "all-layers-one-file",
+        "background_color": "rgba(0,0,0,0)",
+        "description": "Altium: PCB Prints"
+      }
+    },
+    {
+      "id": "752a4e74-61e0-50cd-8e79-2139df1b4b75",
+      "type": "pcb_export_gerbers",
+      "description": "Gerber Files",
+      "settings": {
+        "output_filename": "",
+        "layers": [
+          "F.Cu",
+          "In1.Cu",
+          "In4.Cu",
+          "In2.Cu",
+          "In5.Cu",
+          "In3.Cu",
+          "In6.Cu",
+          "B.Cu",
+          "F.SilkS",
+          "B.SilkS",
+          "F.Mask",
+          "B.Mask",
+          "F.Paste",
+          "B.Paste",
+          "User.3",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": false,
+        "negative": false,
+        "plot_footprint_values": true,
+        "plot_ref_des": true,
+        "plot_drawing_sheet": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": true,
+        "drill_shape": "none",
+        "check_zones": false,
+        "include_netlist_attributes": false,
+        "use_x2_format": false,
+        "disable_aperture_macros": false,
+        "use_protel_file_extension": true,
+        "precision": 5,
+        "create_gerber_job_file": false,
+        "description": "Altium: Gerber Files"
+      }
+    },
+    {
+      "id": "e2fa0e93-051f-5efd-8033-948173adc175",
+      "type": "pcb_export_drill",
+      "description": "NC Drill Files",
+      "settings": {
+        "output_dir": "",
+        "format": "excellon",
+        "units": "in",
+        "zero_format": "surpress_trailing",
+        "drill_origin": "plot",
+        "excellon.mirror_y": false,
+        "excellon.minimal_header": false,
+        "excellon.combine_pth_npth": true,
+        "excellon.oval_drill_route": true,
+        "generate_map": false,
+        "map_format": "gerberx2",
+        "gerber_precision": 5,
+        "generate_tenting": false,
+        "generate_report": true,
+        "report_filename": "${PROJECTNAME}.DRR",
+        "description": "Altium: NC Drill Files"
+      }
+    },
+    {
+      "id": "9a560450-802c-55b7-b54a-8aba4c26a8f3",
+      "type": "sch_erc",
+      "description": "Electrical Rules Check",
+      "settings": {
+        "output_filename": "Electrical Rules Check - ${PROJECTNAME}.rpt",
+        "units": "mm",
+        "severity": 48,
+        "format": "report",
+        "fail_on_error": false,
+        "description": "Altium: Electrical Rules Check [not assigned to an output container in Altium: kept but not run]"
+      }
+    },
+    {
+      "id": "3bd5c781-0f46-5e90-88f1-518647af0c0d",
+      "type": "pcb_drc",
+      "description": "Design Rules Check",
+      "settings": {
+        "output_filename": "Design Rule Check - ${PROJECTNAME}.rpt",
+        "units": "mm",
+        "severity": 48,
+        "format": "report",
+        "fail_on_error": false,
+        "description": "Altium: Design Rules Check [not assigned to an output container in Altium: kept but not run]"
+      }
+    },
+    {
+      "id": "e4df2c10-05f8-5873-9817-ff0855373bd3",
+      "type": "pcb_export_3d",
+      "description": "Export STEP",
+      "settings": {
+        "output_filename": "${PROJECTNAME}.step",
+        "overwrite": true,
+        "use_grid_origin": false,
+        "use_drill_origin": true,
+        "use_defined_origin": false,
+        "use_pcb_center_origin": false,
+        "board_only": false,
+        "include_unspecified": true,
+        "include_dnp": true,
+        "subst_models": true,
+        "optimize_step": true,
+        "has_user_origin": false,
+        "cut_vias_in_body": false,
+        "export_board_body": true,
+        "export_components": true,
+        "export_tracks": false,
+        "export_pads": false,
+        "export_zones": false,
+        "export_inner_copper": false,
+        "export_silkscreen": false,
+        "export_soldermask": false,
+        "fuse_shapes": false,
+        "fill_all_vias": false,
+        "extra_pad_thickness": true,
+        "net_filter": "",
+        "component_filter": "",
+        "format": "step",
+        "occt_format": 0,
+        "variant": "",
+        "description": "Altium: Export STEP"
+      }
+    },
+    {
+      "id": "6b8fc548-85e6-5086-9da1-2b7fd80ccdc9",
+      "type": "pcb_render",
+      "description": "PCB 3D Print - Top",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_PCB_3D_Print_Top.png",
+        "format": "png",
+        "preset": "",
+        "use_board_stackup_colors": true,
+        "quality": "basic",
+        "bg_style": "default",
+        "side": "top",
+        "zoom": 1.0,
+        "perspective": false,
+        "floor": false,
+        "anti_alias": true,
+        "post_process": true,
+        "procedural_textures": false,
+        "width": 1600,
+        "height": 1200,
+        "rotation_x": 0,
+        "rotation_y": 0,
+        "rotation_z": 0,
+        "variant": "",
+        "description": "Altium: PCB 3D Print - Top"
+      }
+    },
+    {
+      "id": "690f3141-64a0-55c3-8e32-8deaf69ba190",
+      "type": "pcb_render",
+      "description": "PCB 3D Print - Bottom",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_PCB_3D_Print_Bottom.png",
+        "format": "png",
+        "preset": "",
+        "use_board_stackup_colors": true,
+        "quality": "basic",
+        "bg_style": "default",
+        "side": "bottom",
+        "zoom": 1.0,
+        "perspective": false,
+        "floor": false,
+        "anti_alias": true,
+        "post_process": true,
+        "procedural_textures": false,
+        "width": 1600,
+        "height": 1200,
+        "rotation_x": 0,
+        "rotation_y": 0,
+        "rotation_z": 0,
+        "variant": "",
+        "description": "Altium: PCB 3D Print - Bottom"
+      }
+    },
+    {
+      "id": "2f4afd2e-293d-547a-a38e-3f982e8a3805",
+      "type": "pcb_export_3d",
+      "description": "PDF3D",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_3D.pdf",
+        "overwrite": true,
+        "use_grid_origin": false,
+        "use_drill_origin": false,
+        "use_defined_origin": false,
+        "use_pcb_center_origin": false,
+        "board_only": false,
+        "include_unspecified": true,
+        "include_dnp": true,
+        "subst_models": true,
+        "optimize_step": true,
+        "has_user_origin": false,
+        "cut_vias_in_body": false,
+        "export_board_body": true,
+        "export_components": true,
+        "export_tracks": false,
+        "export_pads": false,
+        "export_zones": false,
+        "export_inner_copper": false,
+        "export_silkscreen": false,
+        "export_soldermask": false,
+        "fuse_shapes": false,
+        "fill_all_vias": false,
+        "extra_pad_thickness": true,
+        "net_filter": "",
+        "component_filter": "",
+        "format": "pdf",
+        "occt_format": 8,
+        "variant": "",
+        "description": "Altium: PDF3D"
+      }
+    },
+    {
+      "id": "2ddc0c76-6078-5d32-84b2-2eb8970353a1",
+      "type": "sch_export_bom",
+      "description": "Bill of Materials",
+      "settings": {
+        "output_filename": "BOM_PartType-${PROJECTNAME}.csv",
+        "field_delimiter": ",",
+        "string_delimiter": "\"",
+        "ref_delimiter": ", ",
+        "ref_range_delimiter": "",
+        "keep_tabs": false,
+        "keep_line_breaks": false,
+        "fields_ordered": [
+          "${ITEM_NUMBER}",
+          "Value",
+          "Description",
+          "Reference",
+          "${QUANTITY}",
+          "Manufacturer",
+          "MPN",
+          "DigiKey Part Number"
+        ],
+        "fields_labels": [
+          "Line #",
+          "Name",
+          "Description",
+          "Designator",
+          "Quantity",
+          "Manufacturer 1",
+          "Manufacturer Part Number 1",
+          "Supplier Part Number 1"
+        ],
+        "fields_group_by": [
+          "Value",
+          "MPN",
+          "Footprint"
+        ],
+        "sort_field": "Reference",
+        "sort_asc": true,
+        "filter_string": "",
+        "exclude_dnp": true,
+        "group_symbols": true,
+        "bom_preset_name": "",
+        "bom_format_preset_name": "",
+        "variant_names": [],
+        "description": "Altium: Bill of Materials"
+      }
+    },
+    {
+      "id": "9be14436-60d7-5a98-a57f-8f02b5a92085",
+      "type": "pcb_export_pdf",
+      "description": "Assembly: Assembly view Top",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_Assembly_Assembly_View_Top.pdf",
+        "layers": [
+          "F.Fab",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": false,
+        "negative": false,
+        "plot_footprint_values": true,
+        "plot_ref_des": true,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "plot_pad_numbers": false,
+        "plot_drawing_sheet": true,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "drill_shape": "none",
+        "drawing_sheet": "",
+        "check_zones": false,
+        "variant": "",
+        "scale": 0.0,
+        "color_theme": "",
+        "pdf_metadata": true,
+        "single_document": false,
+        "front_fp_property_popups": true,
+        "back_fp_property_popups": true,
+        "pdf_gen_mode": "all-layers-one-file",
+        "background_color": "rgba(0,0,0,0)",
+        "description": "Altium Draftsman Project_Assembly.PCBDwf"
+      }
+    },
+    {
+      "id": "38b4846a-7c9e-5ea5-8e1a-c005863add0b",
+      "type": "pcb_export_pdf",
+      "description": "Assembly: Assembly view Bottom",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_Assembly_Assembly_View_Bottom.pdf",
+        "layers": [
+          "B.Fab",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": true,
+        "black_and_white": false,
+        "negative": false,
+        "plot_footprint_values": true,
+        "plot_ref_des": true,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "plot_pad_numbers": false,
+        "plot_drawing_sheet": true,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "drill_shape": "none",
+        "drawing_sheet": "",
+        "check_zones": false,
+        "variant": "",
+        "scale": 0.0,
+        "color_theme": "",
+        "pdf_metadata": true,
+        "single_document": false,
+        "front_fp_property_popups": true,
+        "back_fp_property_popups": true,
+        "pdf_gen_mode": "all-layers-one-file",
+        "background_color": "rgba(0,0,0,0)",
+        "description": "Altium Draftsman Project_Assembly.PCBDwf"
+      }
+    },
+    {
+      "id": "d82661b1-5084-576b-9b70-6a4a4f07277e",
+      "type": "pcb_render",
+      "description": "Assembly: Realistic view Top",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_Assembly_Realistic_Top.png",
+        "format": "png",
+        "preset": "",
+        "use_board_stackup_colors": true,
+        "quality": "basic",
+        "bg_style": "default",
+        "side": "top",
+        "zoom": 1.0,
+        "perspective": false,
+        "floor": false,
+        "anti_alias": true,
+        "post_process": true,
+        "procedural_textures": false,
+        "width": 1600,
+        "height": 1200,
+        "rotation_x": 0,
+        "rotation_y": 0,
+        "rotation_z": 0,
+        "variant": "",
+        "description": "Altium Draftsman Project_Assembly.PCBDwf"
+      }
+    },
+    {
+      "id": "43a332bb-297f-5beb-9e9d-b8301783b928",
+      "type": "pcb_render",
+      "description": "Assembly: Realistic view Bottom",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_Assembly_Realistic_Bottom.png",
+        "format": "png",
+        "preset": "",
+        "use_board_stackup_colors": true,
+        "quality": "basic",
+        "bg_style": "default",
+        "side": "bottom",
+        "zoom": 1.0,
+        "perspective": false,
+        "floor": false,
+        "anti_alias": true,
+        "post_process": true,
+        "procedural_textures": false,
+        "width": 1600,
+        "height": 1200,
+        "rotation_x": 0,
+        "rotation_y": 0,
+        "rotation_z": 0,
+        "variant": "",
+        "description": "Altium Draftsman Project_Assembly.PCBDwf"
+      }
+    },
+    {
+      "id": "f1392159-8765-5b2c-bea5-0d54a8e8e251",
+      "type": "pcb_render",
+      "description": "Assembly: Isometric view front",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_Assembly_Isometric_Front.png",
+        "format": "png",
+        "preset": "",
+        "use_board_stackup_colors": true,
+        "quality": "basic",
+        "bg_style": "default",
+        "side": "top",
+        "zoom": 0.7,
+        "perspective": false,
+        "floor": false,
+        "anti_alias": true,
+        "post_process": true,
+        "procedural_textures": false,
+        "width": 1600,
+        "height": 1200,
+        "rotation_x": -45,
+        "rotation_y": 0,
+        "rotation_z": 45,
+        "variant": "",
+        "description": "Altium Draftsman Project_Assembly.PCBDwf"
+      }
+    },
+    {
+      "id": "c01505d7-a474-58a8-aee2-c2abc60fa0cf",
+      "type": "pcb_render",
+      "description": "Assembly: Isometric view back",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_Assembly_Isometric_Back.png",
+        "format": "png",
+        "preset": "",
+        "use_board_stackup_colors": true,
+        "quality": "basic",
+        "bg_style": "default",
+        "side": "bottom",
+        "zoom": 0.7,
+        "perspective": false,
+        "floor": false,
+        "anti_alias": true,
+        "post_process": true,
+        "procedural_textures": false,
+        "width": 1600,
+        "height": 1200,
+        "rotation_x": -45,
+        "rotation_y": 0,
+        "rotation_z": 45,
+        "variant": "",
+        "description": "Altium Draftsman Project_Assembly.PCBDwf"
+      }
+    },
+    {
+      "id": "2877498e-6573-540d-bb85-81c5d5471c76",
+      "type": "sch_export_bom",
+      "description": "Assembly: Bill of materials",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_Assembly_BOM.csv",
+        "field_delimiter": ",",
+        "string_delimiter": "\"",
+        "ref_delimiter": ", ",
+        "ref_range_delimiter": "",
+        "keep_tabs": false,
+        "keep_line_breaks": false,
+        "fields_ordered": [
+          "${ITEM_NUMBER}",
+          "Value",
+          "Description",
+          "Reference",
+          "${QUANTITY}",
+          "Manufacturer",
+          "MPN",
+          "DigiKey Part Number"
+        ],
+        "fields_labels": [
+          "Line #",
+          "Name",
+          "Description",
+          "Designator",
+          "Quantity",
+          "Manufacturer 1",
+          "Manufacturer Part Number 1",
+          "Supplier Part Number 1"
+        ],
+        "fields_group_by": [
+          "Value",
+          "MPN",
+          "Footprint"
+        ],
+        "sort_field": "Reference",
+        "sort_asc": true,
+        "filter_string": "",
+        "exclude_dnp": true,
+        "group_symbols": true,
+        "bom_preset_name": "",
+        "bom_format_preset_name": "",
+        "variant_names": [],
+        "description": "Altium Draftsman Project_Assembly.PCBDwf"
+      }
+    },
+    {
+      "id": "e414f5c4-e956-55cc-ab55-ced9d9a5eb0c",
+      "type": "pcb_export_pdf",
+      "description": "PCB_Fab: Fabrication layer views",
+      "settings": {
+        "output_filename": "${PROJECTNAME}_PCB_Fab_Layers.pdf",
+        "layers": [
+          "Edge.Cuts",
+          "User.1",
+          "B.Cu",
+          "F.Paste",
+          "B.Paste",
+          "B.Mask",
+          "F.Mask",
+          "B.SilkS",
+          "F.SilkS",
+          "In4.Cu",
+          "In3.Cu"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": false,
+        "negative": false,
+        "plot_footprint_values": true,
+        "plot_ref_des": true,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "plot_pad_numbers": false,
+        "plot_drawing_sheet": true,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "drill_shape": "full",
+        "drawing_sheet": "",
+        "check_zones": false,
+        "variant": "",
+        "scale": 0.0,
+        "color_theme": "",
+        "pdf_metadata": true,
+        "single_document": true,
+        "front_fp_property_popups": true,
+        "back_fp_property_popups": true,
+        "pdf_gen_mode": "one-page-per-layer-one-file",
+        "background_color": "rgba(0,0,0,0)",
+        "description": "Altium Draftsman Project_PCBFab.PCBDwf"
+      }
+    },
+    {
+      "id": "350d3ab6-a1d8-54e2-af87-728ce605441c",
+      "type": "pcb_export_drill",
+      "description": "PCB_Fab: Drill drawing + drill table (drill map)",
+      "settings": {
+        "output_dir": "",
+        "format": "excellon",
+        "units": "in",
+        "zero_format": "surpress_trailing",
+        "drill_origin": "plot",
+        "excellon.mirror_y": false,
+        "excellon.minimal_header": false,
+        "excellon.combine_pth_npth": true,
+        "excellon.oval_drill_route": true,
+        "generate_map": true,
+        "map_format": "pdf",
+        "gerber_precision": 5,
+        "generate_tenting": false,
+        "generate_report": true,
+        "report_filename": "${PROJECTNAME}_PCB_Fab_Drill_Table.txt",
+        "description": "Altium Draftsman Project_PCBFab.PCBDwf"
+      }
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "id": "d4015caf-4918-5322-ad37-a77b114b1311",
+      "type": "folder",
+      "description": "Gerbers",
+      "only": [
+        "752a4e74-61e0-50cd-8e79-2139df1b4b75",
+        "e2fa0e93-051f-5efd-8033-948173adc175"
+      ],
+      "settings": {
+        "output_path": "Gerbers"
+      }
+    },
+    {
+      "id": "de30281e-2e16-58ab-9e16-f111cf865c84",
+      "type": "folder",
+      "description": "Schematic_Layout PDF",
+      "only": [
+        "9af7ed23-21d6-5b76-bf7b-d2e91c4a45a4",
+        "b9d6c1e6-877c-5a45-a049-e3fbba61fa1f",
+        "6e4797d8-879a-5bfe-a95e-1a212b3c028a",
+        "6b8fc548-85e6-5086-9da1-2b7fd80ccdc9",
+        "690f3141-64a0-55c3-8e32-8deaf69ba190"
+      ],
+      "settings": {
+        "output_path": "Outputs"
+      }
+    },
+    {
+      "id": "673f25b5-cc25-543d-8448-e8493d2322c6",
+      "type": "folder",
+      "description": "3D PDF",
+      "only": [
+        "2f4afd2e-293d-547a-a38e-3f982e8a3805"
+      ],
+      "settings": {
+        "output_path": "Outputs"
+      }
+    },
+    {
+      "id": "1a19917d-2792-5ba9-bb64-9aa6a4a60d57",
+      "type": "folder",
+      "description": "STEP",
+      "only": [
+        "e4df2c10-05f8-5873-9817-ff0855373bd3"
+      ],
+      "settings": {
+        "output_path": "."
+      }
+    },
+    {
+      "id": "8f63101b-180d-5e4a-bdfa-419ffa807fa2",
+      "type": "folder",
+      "description": "BOM",
+      "only": [
+        "2ddc0c76-6078-5d32-84b2-2eb8970353a1"
+      ],
+      "settings": {
+        "output_path": "."
+      }
+    },
+    {
+      "id": "f19a8649-e2f7-5fec-9512-a4aed775caa1",
+      "type": "folder",
+      "description": "Assembly Drawing",
+      "only": [
+        "9be14436-60d7-5a98-a57f-8f02b5a92085",
+        "38b4846a-7c9e-5ea5-8e1a-c005863add0b",
+        "d82661b1-5084-576b-9b70-6a4a4f07277e",
+        "43a332bb-297f-5beb-9e9d-b8301783b928",
+        "f1392159-8765-5b2c-bea5-0d54a8e8e251",
+        "c01505d7-a474-58a8-aee2-c2abc60fa0cf",
+        "2877498e-6573-540d-bb85-81c5d5471c76"
+      ],
+      "settings": {
+        "output_path": "."
+      }
+    },
+    {
+      "id": "356e19a1-eb0d-5cdb-a3a4-0c1731836e80",
+      "type": "folder",
+      "description": "PCB Fab Drawing",
+      "only": [
+        "e414f5c4-e956-55cc-ab55-ced9d9a5eb0c",
+        "350d3ab6-a1d8-54e2-af87-728ce605441c"
+      ],
+      "settings": {
+        "output_path": "."
+      }
+    }
+  ]
+}

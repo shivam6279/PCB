@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "78b5bc01-b54a-4c7e-8273-682e6b9b7377")
 	(paper "User" 431.8 279.4)
+	(title_block
+		(title "Power")
+		(date "2026-10-19")
+	)
 	(lib_symbols
 		(symbol "Charger-altium-import:3V3_ARROW"
 			(power global)
@@ -5825,54 +5829,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "${VERSIONCONTROL_REVNUMBER}"
-		(exclude_from_sim no)
-		(at 341.63 274.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0caea327-7777-4211-b31b-c45def2ef3a9")
-	)
-	(text "Edited:"
-		(exclude_from_sim no)
-		(at 388.62 262.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "13226d14-d78c-437b-9351-263ffb271a28")
-	)
-	(text "Git Hash:"
-		(exclude_from_sim no)
-		(at 330.2 274.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "2a8527d5-30f1-4fe1-b9f7-dca8f2702b70")
-	)
-	(text "B"
-		(exclude_from_sim no)
-		(at 424.18 267.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3a1ff022-dd26-4e67-9d2b-08be56958d67")
-	)
 	(text "BALANCER"
 		(exclude_from_sim no)
 		(at 124.46 208.28 0)
@@ -5883,19 +5839,6 @@
 			(justify left bottom)
 		)
 		(uuid "44176230-9d4e-47fe-a8a2-7e50daf37dfa")
-	)
-	(text "File:"
-		(exclude_from_sim no)
-		(at 378.46 271.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "5365e464-710f-4f80-a75f-ab28a96cf1f7")
 	)
 	(text "CHARGER"
 		(exclude_from_sim no)
@@ -5908,19 +5851,6 @@
 		)
 		(uuid "5417ffa7-6140-4ebe-bbf3-cabf46a61a25")
 	)
-	(text "Size:"
-		(exclude_from_sim no)
-		(at 416.56 267.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "55a95688-a255-43f9-92e1-a18764e2b7d5")
-	)
 	(text "PD NEGOTIATOR"
 		(exclude_from_sim no)
 		(at 132.08 101.6 0)
@@ -5932,67 +5862,6 @@
 		)
 		(uuid "5a48016f-6de7-4d3f-addb-77924e67fc76")
 	)
-	(text "${MODIFIEDDATE}"
-		(exclude_from_sim no)
-		(at 398.78 262.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5f3fb4b1-c8ce-4c72-b6b2-0aace89eb1f8")
-	)
-	(text "${REV}"
-		(exclude_from_sim no)
-		(at 341.884 270.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "603ead8d-02de-44fc-b302-08fcd74c206e")
-	)
-	(text "Revision:"
-		(exclude_from_sim no)
-		(at 330.2 270.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "69558f49-6903-4388-8289-3523419661cd")
-	)
-	(text "Title:"
-		(exclude_from_sim no)
-		(at 330.2 262.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "6e6752ae-aee5-4e1d-9b67-ec035e2dc024")
-	)
-	(text "Sheet ${#} of ${##}"
-		(exclude_from_sim no)
-		(at 388.62 269.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6ed46407-d63a-4262-8271-a09abb91d3b6")
-	)
 	(text "BATTERY"
 		(exclude_from_sim no)
 		(at 53.34 165.1 0)
@@ -6003,116 +5872,6 @@
 			(justify left bottom)
 		)
 		(uuid "71f3aa5a-5dfd-4894-844f-0c2b828cd7af")
-	)
-	(text "${COPY(PROJECTNAME, 1, LENGTH(PROJECTNAME) - 7)}"
-		(exclude_from_sim no)
-		(at 336.55 266.7 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-				(thickness 0.3048)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "9d6b09ae-0e9b-4f62-ab28-77c2339ae146")
-	)
-	(text "${FILENAME}"
-		(exclude_from_sim no)
-		(at 386.08 270.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a0f3d95f-ad25-4e48-bbd1-0208adf86a38")
-	)
-	(text ""
-		(exclude_from_sim no)
-		(at 397.51 274.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(italic yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "a2644d5c-7b6a-413e-a492-027bd30629c5")
-	)
-	(text "Author:"
-		(exclude_from_sim no)
-		(at 388.62 260.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "a4f7f9bd-f288-4c87-af1d-49d1e7c2d000")
-	)
-	(text "${COPY(DOCUMENTNAME, 1, LENGTH(DOCUMENTNAME) - 7)}"
-		(exclude_from_sim no)
-		(at 340.36 261.62 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-				(thickness 0.4064)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "c9025ba0-95eb-4643-b4ab-3c34c1acfb34")
-	)
-	(text "${VARIANTNAME}"
-		(exclude_from_sim no)
-		(at 398.78 265.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d34ba2b1-1cbc-4161-8937-b84fbdafd361")
-	)
-	(text "Variant:"
-		(exclude_from_sim no)
-		(at 388.62 265.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "d6fb6d9f-d084-4e18-819f-f7e5ad48bdb3")
-	)
-	(text "${AUTHOR}"
-		(exclude_from_sim no)
-		(at 398.78 260.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e5fafb92-c4f0-4a4a-9ec4-1a1ce28850b2")
-	)
-	(text "Prj:"
-		(exclude_from_sim no)
-		(at 330.2 266.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "ff72083a-3e0f-45a2-837a-1505edee55cc")
 	)
 	(junction
 		(at 147.32 218.44)
@@ -7101,18 +6860,6 @@
 		)
 		(uuid "3a9746cb-8e0a-409b-baf9-d2235f4b3583")
 	)
-	(polyline
-		(pts
-			(xy 328.93 269.24)
-			(xy 387.35 269.24)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "3ae30cf0-688b-49d5-8221-c101b1dac047")
-	)
 	(wire
 		(pts
 			(xy 259.08 208.28)
@@ -7222,18 +6969,6 @@
 			(type default)
 		)
 		(uuid "48758faf-e209-4258-9185-ba619fb11e22")
-	)
-	(polyline
-		(pts
-			(xy 426.72 269.24)
-			(xy 387.35 269.24)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "4a908f0c-cc5c-4eca-b516-42d080bd7176")
 	)
 	(wire
 		(pts
@@ -7609,18 +7344,6 @@
 		)
 		(uuid "6fd5984d-446b-4eb8-baa9-12b277dd46fb")
 	)
-	(polyline
-		(pts
-			(xy 387.35 264.16)
-			(xy 426.72 264.16)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "7051a7f3-69cf-4149-9120-35c2ed900b68")
-	)
 	(wire
 		(pts
 			(xy 332.74 106.68)
@@ -7730,18 +7453,6 @@
 			(type default)
 		)
 		(uuid "78383173-9c48-4831-b197-ded03515a77e")
-	)
-	(polyline
-		(pts
-			(xy 377.19 269.24)
-			(xy 377.19 271.78)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "7856c073-ea07-45a6-b8ab-a028a39b157c")
 	)
 	(wire
 		(pts
@@ -8007,30 +7718,6 @@
 		)
 		(uuid "95fa21e5-657e-4d80-b87b-dc1510117627")
 	)
-	(polyline
-		(pts
-			(xy 328.93 271.78)
-			(xy 387.35 271.78)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "965a14ea-a120-442b-869a-47a20cac2156")
-	)
-	(polyline
-		(pts
-			(xy 328.93 259.08)
-			(xy 328.93 274.32)
-		)
-		(stroke
-			(width 0.254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "97ef4b99-0701-4296-be9f-b6a5fc6657c5")
-	)
 	(wire
 		(pts
 			(xy 50.8 182.88)
@@ -8074,18 +7761,6 @@
 			(type default)
 		)
 		(uuid "9bc3ae3b-5c60-4a09-b608-32d6e518b590")
-	)
-	(polyline
-		(pts
-			(xy 426.72 274.32)
-			(xy 320.04 274.32)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "9e414244-bd48-4d4b-b086-1d31e90dfd14")
 	)
 	(wire
 		(pts
@@ -8285,18 +7960,6 @@
 		)
 		(uuid "b1478583-f923-4de1-8256-2b9f19028170")
 	)
-	(polyline
-		(pts
-			(xy 387.35 259.08)
-			(xy 387.35 269.24)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "b59c8011-00dd-4920-bf58-e5a897008fe8")
-	)
 	(wire
 		(pts
 			(xy 96.52 73.66)
@@ -8341,18 +8004,6 @@
 		)
 		(uuid "bfb02ac0-4698-4ad8-8cd5-6bf46d6eb045")
 	)
-	(polyline
-		(pts
-			(xy 426.72 259.08)
-			(xy 328.93 259.08)
-		)
-		(stroke
-			(width 0.254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "c0a646c9-c5a9-4d40-853c-9c76c71dbf5e")
-	)
 	(wire
 		(pts
 			(xy 226.06 93.98)
@@ -8363,18 +8014,6 @@
 			(type default)
 		)
 		(uuid "c1318b9e-8cf7-4cf5-ae1c-5e860cc3a3b4")
-	)
-	(polyline
-		(pts
-			(xy 387.35 261.62)
-			(xy 426.72 261.62)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "c346a1f2-991e-4486-80f4-e16930d87124")
 	)
 	(wire
 		(pts
@@ -8507,18 +8146,6 @@
 			(type default)
 		)
 		(uuid "d18d008c-7a6f-474d-b243-0f3946802478")
-	)
-	(polyline
-		(pts
-			(xy 426.72 259.08)
-			(xy 426.72 274.32)
-		)
-		(stroke
-			(width 0.254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "d22104f6-1708-48b9-8d62-211eff20a28e")
 	)
 	(wire
 		(pts
@@ -8905,18 +8532,6 @@
 		)
 		(uuid "ef2b0afa-1e68-4105-a948-c9542bb8b4ca")
 	)
-	(polyline
-		(pts
-			(xy 426.72 271.78)
-			(xy 387.35 271.78)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "efcd97d1-5e8d-4a72-8a8e-d7d64e001937")
-	)
 	(wire
 		(pts
 			(xy 345.44 88.9)
@@ -8949,30 +8564,6 @@
 			(type default)
 		)
 		(uuid "f3704988-42c3-46e3-b619-e32aa3657911")
-	)
-	(polyline
-		(pts
-			(xy 426.72 266.7)
-			(xy 387.35 266.7)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "f3fff82e-7637-44d1-8677-5245e20a0353")
-	)
-	(polyline
-		(pts
-			(xy 412.75 266.7)
-			(xy 412.75 269.24)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "f4eeb245-765b-4c54-91bf-d115e29d7f9a")
 	)
 	(wire
 		(pts
@@ -9017,18 +8608,6 @@
 			(type default)
 		)
 		(uuid "f800589c-2d5e-4376-9e42-12634c5771ac")
-	)
-	(polyline
-		(pts
-			(xy 328.93 264.16)
-			(xy 387.35 264.16)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "f8548d9d-ab1f-4b95-9bf5-64cbbd0bf5b6")
 	)
 	(wire
 		(pts
@@ -13351,7 +12930,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "2m"
+		(property "Value" "4.7k"
 			(at 327.406 217.932 90)
 			(hide yes)
 			(show_name no)
@@ -13385,7 +12964,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 4700ohm, 50V, 5% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
 			(at 330.2 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -13410,7 +12989,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5W"
+		(property "Power" "62.5mW"
 			(at 330.2 203.2 0)
 			(effects
 				(font
@@ -13419,7 +12998,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "5%"
 			(at 330.2 203.2 0)
 			(effects
 				(font
@@ -13428,7 +13007,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "1206"
+		(property "Case/Package" "0402"
 			(at 330.2 203.2 0)
 			(effects
 				(font
@@ -13446,7 +13025,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Blank"
+		(property "MPN" "WR04X472JTL"
 			(at 330.2 203.2 0)
 			(effects
 				(font
@@ -13455,7 +13034,7 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "Yes"
+		(property "AECQ" "No"
 			(at 330.2 203.2 0)
 			(effects
 				(font
@@ -13464,7 +13043,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "170°C"
+		(property "Max Operating Temperature" "155°C"
 			(at 330.2 203.2 0)
 			(effects
 				(font
@@ -13482,7 +13061,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 330.2 203.2 0)
 			(effects
 				(font
@@ -13498,6 +13077,159 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Package Height" "0.35mm"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1mm"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rated Temperature" "70°C"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Chip"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Working Voltage" "50V"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.5mm"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient (ppm/Cel)" "200"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Additional Feature" "LASER TRIMMABLE"
+			(at 330.2 203.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -13946,7 +13678,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "2m"
+		(property "Value" "1k"
 			(at 97.536 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -13980,7 +13712,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 1000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
 			(at 96.52 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -14005,7 +13737,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5W"
+		(property "Power" "62.5mW"
 			(at 96.52 104.14 0)
 			(effects
 				(font
@@ -14023,7 +13755,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "1206"
+		(property "Case/Package" "0402"
 			(at 96.52 104.14 0)
 			(effects
 				(font
@@ -14041,7 +13773,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Blank"
+		(property "MPN" "WR04X1001FTL"
 			(at 96.52 104.14 0)
 			(effects
 				(font
@@ -14050,7 +13782,7 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "Yes"
+		(property "AECQ" "No"
 			(at 96.52 104.14 0)
 			(effects
 				(font
@@ -14059,7 +13791,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "170°C"
+		(property "Max Operating Temperature" "155°C"
 			(at 96.52 104.14 0)
 			(effects
 				(font
@@ -14077,7 +13809,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 96.52 104.14 0)
 			(effects
 				(font
@@ -14093,6 +13825,159 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Height" "0.35mm"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Additional Feature" "LASER TRIMMABLE"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Working Voltage" "50V"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rated Temperature" "70°C"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1mm"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient (ppm/Cel)" "100"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.5mm"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Chip"
+			(at 96.52 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -14425,7 +14310,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 10K Ohm 5% 1/10W ±200ppm/°C Molded SMD Punched Carrier T/R"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 10000ohm, 50V, 5% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
 			(at 76.2 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -14450,7 +14335,7 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
+		(property "Power" "62.5mW"
 			(at 76.2 231.14 0)
 			(effects
 				(font
@@ -14486,7 +14371,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "ERJ-2GEJ103X"
+		(property "MPN" "WR04X103JTL"
 			(at 76.2 231.14 0)
 			(effects
 				(font
@@ -14547,6 +14432,150 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Rated Temperature" "70°C"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1mm"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.5mm"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient (ppm/Cel)" "200"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Rectangular"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Additional Feature" "LASER TRIMMABLE"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Working Voltage" "50V"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Height" "0.35mm"
+			(at 76.2 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -15067,7 +15096,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 10K Ohm 5% 1/10W ±200ppm/°C Molded SMD Punched Carrier T/R"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 10000ohm, 50V, 5% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
 			(at 124.46 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -15092,7 +15121,7 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
+		(property "Power" "62.5mW"
 			(at 124.46 231.14 0)
 			(effects
 				(font
@@ -15128,7 +15157,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "ERJ-2GEJ103X"
+		(property "MPN" "WR04X103JTL"
 			(at 124.46 231.14 0)
 			(effects
 				(font
@@ -15191,6 +15220,150 @@
 				(hide yes)
 			)
 		)
+		(property "Rated Temperature" "70°C"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1mm"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.5mm"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient (ppm/Cel)" "200"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Rectangular"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Additional Feature" "LASER TRIMMABLE"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Working Voltage" "50V"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Height" "0.35mm"
+			(at 124.46 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Blank")
@@ -15214,7 +15387,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "2m"
+		(property "Value" "0"
 			(at 65.786 233.172 90)
 			(hide yes)
 			(show_name no)
@@ -15248,7 +15421,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.1W, 0ohm, Surface Mount, 0603"
 			(at 68.58 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -15273,7 +15446,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5W"
+		(property "Power" "100mW"
 			(at 68.58 218.44 0)
 			(effects
 				(font
@@ -15282,7 +15455,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0%"
 			(at 68.58 218.44 0)
 			(effects
 				(font
@@ -15291,7 +15464,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "1206"
+		(property "Case/Package" "0603"
 			(at 68.58 218.44 0)
 			(effects
 				(font
@@ -15309,7 +15482,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Blank"
+		(property "MPN" "WR06X000PTL"
 			(at 68.58 218.44 0)
 			(effects
 				(font
@@ -15318,7 +15491,7 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "Yes"
+		(property "AECQ" "No"
 			(at 68.58 218.44 0)
 			(effects
 				(font
@@ -15327,7 +15500,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "170°C"
+		(property "Max Operating Temperature" "155°C"
 			(at 68.58 218.44 0)
 			(effects
 				(font
@@ -15345,7 +15518,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 68.58 218.44 0)
 			(effects
 				(font
@@ -15361,6 +15534,132 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Height" "0.45mm"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rated Temperature" "70°C"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1.6mm"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Chip"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.8mm"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 68.58 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -17119,7 +17418,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 10K Ohm 5% 1/10W ±200ppm/°C Molded SMD Punched Carrier T/R"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 10000ohm, 50V, 5% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
 			(at 172.72 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -17144,7 +17443,7 @@
 				)
 			)
 		)
-		(property "Power" "100mW"
+		(property "Power" "62.5mW"
 			(at 172.72 231.14 0)
 			(effects
 				(font
@@ -17180,7 +17479,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "ERJ-2GEJ103X"
+		(property "MPN" "WR04X103JTL"
 			(at 172.72 231.14 0)
 			(effects
 				(font
@@ -17241,6 +17540,150 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Rated Temperature" "70°C"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1mm"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.5mm"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient (ppm/Cel)" "200"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Rectangular"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Additional Feature" "LASER TRIMMABLE"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Working Voltage" "50V"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Height" "0.35mm"
+			(at 172.72 231.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -17836,7 +18279,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "2m"
+		(property "Value" "4.7k"
 			(at 327.406 225.552 90)
 			(hide yes)
 			(show_name no)
@@ -17870,7 +18313,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 4700ohm, 50V, 5% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
 			(at 330.2 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -17895,7 +18338,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5W"
+		(property "Power" "62.5mW"
 			(at 330.2 210.82 0)
 			(effects
 				(font
@@ -17904,7 +18347,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "5%"
 			(at 330.2 210.82 0)
 			(effects
 				(font
@@ -17913,7 +18356,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "1206"
+		(property "Case/Package" "0402"
 			(at 330.2 210.82 0)
 			(effects
 				(font
@@ -17931,7 +18374,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Blank"
+		(property "MPN" "WR04X472JTL"
 			(at 330.2 210.82 0)
 			(effects
 				(font
@@ -17940,7 +18383,7 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "Yes"
+		(property "AECQ" "No"
 			(at 330.2 210.82 0)
 			(effects
 				(font
@@ -17949,7 +18392,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "170°C"
+		(property "Max Operating Temperature" "155°C"
 			(at 330.2 210.82 0)
 			(effects
 				(font
@@ -17967,7 +18410,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 330.2 210.82 0)
 			(effects
 				(font
@@ -17983,6 +18426,159 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Package Height" "0.35mm"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1mm"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rated Temperature" "70°C"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Chip"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Working Voltage" "50V"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.5mm"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient (ppm/Cel)" "200"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Additional Feature" "LASER TRIMMABLE"
+			(at 330.2 210.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -18344,7 +18940,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "2m"
+		(property "Value" "0"
 			(at 114.046 233.172 90)
 			(hide yes)
 			(show_name no)
@@ -18378,7 +18974,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.1W, 0ohm, Surface Mount, 0603"
 			(at 116.84 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -18403,7 +18999,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5W"
+		(property "Power" "100mW"
 			(at 116.84 218.44 0)
 			(effects
 				(font
@@ -18412,7 +19008,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0%"
 			(at 116.84 218.44 0)
 			(effects
 				(font
@@ -18421,7 +19017,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "1206"
+		(property "Case/Package" "0603"
 			(at 116.84 218.44 0)
 			(effects
 				(font
@@ -18439,7 +19035,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Blank"
+		(property "MPN" "WR06X000PTL"
 			(at 116.84 218.44 0)
 			(effects
 				(font
@@ -18448,7 +19044,7 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "Yes"
+		(property "AECQ" "No"
 			(at 116.84 218.44 0)
 			(effects
 				(font
@@ -18457,7 +19053,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "170°C"
+		(property "Max Operating Temperature" "155°C"
 			(at 116.84 218.44 0)
 			(effects
 				(font
@@ -18475,7 +19071,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 116.84 218.44 0)
 			(effects
 				(font
@@ -18491,6 +19087,132 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Height" "0.45mm"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rated Temperature" "70°C"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1.6mm"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Chip"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.8mm"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -18805,7 +19527,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "2m"
+		(property "Value" "0"
 			(at 162.306 233.172 90)
 			(hide yes)
 			(show_name no)
@@ -18839,7 +19561,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.1W, 0ohm, Surface Mount, 0603"
 			(at 165.1 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -18864,7 +19586,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5W"
+		(property "Power" "100mW"
 			(at 165.1 218.44 0)
 			(effects
 				(font
@@ -18873,7 +19595,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "0%"
 			(at 165.1 218.44 0)
 			(effects
 				(font
@@ -18882,7 +19604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "1206"
+		(property "Case/Package" "0603"
 			(at 165.1 218.44 0)
 			(effects
 				(font
@@ -18900,7 +19622,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "Blank"
+		(property "MPN" "WR06X000PTL"
 			(at 165.1 218.44 0)
 			(effects
 				(font
@@ -18909,7 +19631,7 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "Yes"
+		(property "AECQ" "No"
 			(at 165.1 218.44 0)
 			(effects
 				(font
@@ -18918,7 +19640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "170°C"
+		(property "Max Operating Temperature" "155°C"
 			(at 165.1 218.44 0)
 			(effects
 				(font
@@ -18936,7 +19658,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 165.1 218.44 0)
 			(effects
 				(font
@@ -18952,6 +19674,132 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistor Type" "FIXED RESISTOR"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Height" "0.45mm"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rated Temperature" "70°C"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Length" "1.6mm"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Construction" "Chip"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Technology" "METAL GLAZE/THICK FILM"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Width" "0.8mm"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -20759,7 +21607,7 @@
 		(instances
 			(project "Charger"
 				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377"
-					(page "2")
+					(page "1")
 				)
 			)
 		)

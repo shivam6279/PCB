@@ -1,0 +1,84 @@
+{
+  "description": "No OutJob in the Altium project; reproduces the fabrication files found in Project Outputs for Sensor/ | Gerber: Altium Imperial 2:5 -> KiCad metric 4.5 (KiCad Gerbers are always mm, 4.5 or 4.6) | Gerber: Altium aperture/film/panelize/relief options have no KiCad equivalent (KiCad always writes RS-274X with embedded apertures); file names follow KiCad (<board>-<layer>.<protel ext>), not Altium (<board>.<ext>) | Altium-only report/archive files not reproduced: 4in1_ESC-macro.APR_LIB, 4in1_ESC.DRR, 4in1_ESC.EXTREP, 4in1_ESC.LDP, 4in1_ESC.REP, 4in1_ESC.RUL, 4in1_ESC.apr, 4in1_ESC.zip, Status Report.Txt",
+  "jobs": [
+    {
+      "id": "e0351c27-534b-56e6-9e3f-87de165fb3d2",
+      "type": "pcb_export_gerbers",
+      "description": "Gerber Files",
+      "settings": {
+        "output_filename": "",
+        "layers": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In5.Cu",
+          "In6.Cu",
+          "B.Cu",
+          "F.SilkS",
+          "B.SilkS",
+          "F.Mask",
+          "B.Mask",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": false,
+        "negative": false,
+        "plot_footprint_values": true,
+        "plot_ref_des": true,
+        "plot_drawing_sheet": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": true,
+        "drill_shape": "none",
+        "check_zones": false,
+        "include_netlist_attributes": false,
+        "use_x2_format": false,
+        "disable_aperture_macros": false,
+        "use_protel_file_extension": true,
+        "precision": 5,
+        "create_gerber_job_file": false,
+        "description": "Reproduces the Gerber set found in Project Outputs for Sensor/"
+      }
+    },
+    {
+      "id": "9029fd5e-57bf-5a97-95e7-748183c3d2d4",
+      "type": "pcb_export_drill",
+      "description": "NC Drill Files",
+      "settings": {
+        "output_dir": "",
+        "format": "excellon",
+        "units": "in",
+        "zero_format": "surpress_leading",
+        "drill_origin": "plot",
+        "excellon.mirror_y": false,
+        "excellon.minimal_header": false,
+        "excellon.combine_pth_npth": true,
+        "excellon.oval_drill_route": true,
+        "generate_map": false,
+        "map_format": "gerberx2",
+        "gerber_precision": 5,
+        "generate_tenting": false,
+        "generate_report": true,
+        "report_filename": "${PROJECTNAME}.DRR",
+        "description": "Reproduces the NC drill file found in Project Outputs for Sensor/"
+      }
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "id": "703ce02c-1294-5c97-b474-b1d00216d305",
+      "type": "folder",
+      "description": "Project Outputs for Sensor",
+      "only": [
+        "e0351c27-534b-56e6-9e3f-87de165fb3d2",
+        "9029fd5e-57bf-5a97-95e7-748183c3d2d4"
+      ],
+      "settings": {
+        "output_path": "Project Outputs for Sensor"
+      }
+    }
+  ]
+}
