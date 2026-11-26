@@ -5069,7 +5069,7 @@
 		)
 		(uuid "2f2bad59-1041-43bc-99a8-752820c16b55")
 	)
-	(label "BTN"
+	(label "BTN1"
 		(at 233.68 172.72 0)
 		(effects
 			(font
@@ -5249,7 +5249,7 @@
 		)
 		(uuid "a11f78ad-884b-4ced-bd08-c9958d064dd4")
 	)
-	(label "COIL_PWM"
+	(label "COIL_PWM1"
 		(at 142.24 137.16 0)
 		(effects
 			(font
@@ -11239,7 +11239,7 @@
 			(color 147 196 125 1)
 		)
 		(uuid "caced205-4fd3-4ae4-98b2-b903c844a31e")
-		(property "Sheetname" "REPEAT(COIL, 1, 8)"
+		(property "Sheetname" "COIL1"
 			(at 116.84 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11271,9 +11271,478 @@
 				(justify left)
 			)
 		)
-		(pin "REPEAT(EN)" input
+		(pin "EN" input
 			(at 139.7 137.16 0)
 			(uuid "116baf1b-0484-4d90-b46f-581d627d2197")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 434.34 129.54)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 147 196 125 1)
+		)
+		(uuid "eef98427-f2fb-4a57-a5c1-7dd364259a7c")
+		(property "Sheetname" "COIL2"
+			(at 436.88 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "coil_driver.kicad_sch"
+			(at 436.88 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "VIN" input
+			(at 434.34 132.08 180)
+			(uuid "24bfcc08-0f4e-4772-b541-110116f34e14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" input
+			(at 459.74 137.16 0)
+			(uuid "ce9ba068-2065-4e4a-9601-5fdd07316746")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 434.34 149.86)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 147 196 125 1)
+		)
+		(uuid "a1dda79e-c7c5-44f4-aa79-ea4bdf0b6963")
+		(property "Sheetname" "COIL3"
+			(at 436.88 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "coil_driver.kicad_sch"
+			(at 436.88 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "VIN" input
+			(at 434.34 152.4 180)
+			(uuid "e72163b1-d5d0-4e69-b3f2-ee4625d30e07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" input
+			(at 459.74 157.48 0)
+			(uuid "afa1e3d7-a8ec-4ea2-964f-a8f33d79056d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 434.34 170.18)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 147 196 125 1)
+		)
+		(uuid "3251b0d6-ba9b-4ec2-8015-2c425894ef8c")
+		(property "Sheetname" "COIL4"
+			(at 436.88 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "coil_driver.kicad_sch"
+			(at 436.88 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "VIN" input
+			(at 434.34 172.72 180)
+			(uuid "ce66c04e-98fb-4a12-a7a7-e70c3ecad941")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" input
+			(at 459.74 177.8 0)
+			(uuid "8652a0c1-7ea2-451a-827e-656007044d5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 434.34 190.5)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 147 196 125 1)
+		)
+		(uuid "b933fcfa-f95e-4b61-9c19-e0ce9bfea97c")
+		(property "Sheetname" "COIL5"
+			(at 436.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "coil_driver.kicad_sch"
+			(at 436.88 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "VIN" input
+			(at 434.34 193.04 180)
+			(uuid "777d4b54-e423-4af4-bc2d-2cfa8dcba9c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" input
+			(at 459.74 198.12 0)
+			(uuid "927f6a8d-bbf5-47a9-8614-5378ca8aa76d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 434.34 210.82)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 147 196 125 1)
+		)
+		(uuid "e8b86d18-c11f-4841-8262-ecbf132605b5")
+		(property "Sheetname" "COIL6"
+			(at 436.88 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "coil_driver.kicad_sch"
+			(at 436.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "VIN" input
+			(at 434.34 213.36 180)
+			(uuid "045180a2-4fc1-4d31-8026-31e609db11f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" input
+			(at 459.74 218.44 0)
+			(uuid "f6d421bd-e484-4741-9f8b-9048ff45cc97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 434.34 231.14)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 147 196 125 1)
+		)
+		(uuid "e5a2f399-0a54-4b48-84ab-3cb21576b7c8")
+		(property "Sheetname" "COIL7"
+			(at 436.88 231.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "coil_driver.kicad_sch"
+			(at 436.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "VIN" input
+			(at 434.34 233.68 180)
+			(uuid "5e851c6b-21ab-4448-9a8e-7aba9bd800e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" input
+			(at 459.74 238.76 0)
+			(uuid "75f2b11a-ba7a-4141-a65d-b15dd62a6f68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 434.34 251.46)
+		(size 25.4 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 147 196 125 1)
+		)
+		(uuid "0ede914e-0fe0-4e94-a048-a19d9a3a96b7")
+		(property "Sheetname" "COIL8"
+			(at 436.88 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "coil_driver.kicad_sch"
+			(at 436.88 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "VIN" input
+			(at 434.34 254 180)
+			(uuid "b97ed6f5-24fa-45d5-910a-e81db551378a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" input
+			(at 459.74 259.08 0)
+			(uuid "d42561a5-2ca1-4dbb-a73b-f3d3d6315238")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11500,7 +11969,7 @@
 			(color 182 215 168 1)
 		)
 		(uuid "ef5f4457-3d9a-432e-bce6-a11721ca9086")
-		(property "Sheetname" "REPEAT(BTN, 1, 8)"
+		(property "Sheetname" "BTN1"
 			(at 241.3 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11532,9 +12001,478 @@
 				(justify left)
 			)
 		)
-		(pin "REPEAT(BTN)" input
+		(pin "BTN" input
 			(at 241.3 172.72 180)
 			(uuid "51a2cabe-b85a-4bb4-ae8b-0792d2b37492")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 485.14 167.64)
+		(size 25.4 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 182 215 168 1)
+		)
+		(uuid "baf111a7-0645-4be8-b99b-ab77fbdb7713")
+		(property "Sheetname" "BTN2"
+			(at 485.14 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button_input.kicad_sch"
+			(at 485.14 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "V_PU" input
+			(at 485.14 170.18 180)
+			(uuid "3804e31e-d7cc-4701-9032-4b2248c08299")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN" input
+			(at 485.14 172.72 180)
+			(uuid "bdcc7588-124d-4e47-8260-62dfc44ff2e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 485.14 185.42)
+		(size 25.4 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 182 215 168 1)
+		)
+		(uuid "ccf9532d-640b-4fad-9db5-f8cc4966368a")
+		(property "Sheetname" "BTN3"
+			(at 485.14 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button_input.kicad_sch"
+			(at 485.14 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "V_PU" input
+			(at 485.14 187.96 180)
+			(uuid "f53c0980-15d6-45f3-8325-1278c67d3183")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN" input
+			(at 485.14 190.5 180)
+			(uuid "81d05e2c-a9b3-4186-8a1f-357145b7e07e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 485.14 203.2)
+		(size 25.4 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 182 215 168 1)
+		)
+		(uuid "10837e8d-985a-41c7-9b0f-7b496d4246f0")
+		(property "Sheetname" "BTN4"
+			(at 485.14 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button_input.kicad_sch"
+			(at 485.14 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "V_PU" input
+			(at 485.14 205.74 180)
+			(uuid "d0a3c62e-9a91-43dd-a8c9-460490da5cc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN" input
+			(at 485.14 208.28 180)
+			(uuid "1239104b-5918-42cc-b8ae-84f92e0aa936")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 485.14 220.98)
+		(size 25.4 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 182 215 168 1)
+		)
+		(uuid "b0ba5a3a-70ba-4f85-9af4-a91f64817249")
+		(property "Sheetname" "BTN5"
+			(at 485.14 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button_input.kicad_sch"
+			(at 485.14 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "V_PU" input
+			(at 485.14 223.52 180)
+			(uuid "de262462-24ac-4c8f-ab87-511d9f97f457")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN" input
+			(at 485.14 226.06 180)
+			(uuid "f057a352-377d-4212-92f3-361f1d488028")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 485.14 238.76)
+		(size 25.4 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 182 215 168 1)
+		)
+		(uuid "027786d1-bf32-4c27-9043-bebabe9a12c4")
+		(property "Sheetname" "BTN6"
+			(at 485.14 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button_input.kicad_sch"
+			(at 485.14 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "V_PU" input
+			(at 485.14 241.3 180)
+			(uuid "a12ffc1a-fa4b-4465-9b4d-188bcb7b6cc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN" input
+			(at 485.14 243.84 180)
+			(uuid "0f7290c7-c1b4-4cc3-884a-2e35e5f11fb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 485.14 256.54)
+		(size 25.4 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 182 215 168 1)
+		)
+		(uuid "bdecd2e3-7f52-4b06-b6b8-db6ec740decc")
+		(property "Sheetname" "BTN7"
+			(at 485.14 256.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button_input.kicad_sch"
+			(at 485.14 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "V_PU" input
+			(at 485.14 259.08 180)
+			(uuid "40ee489d-77d3-49d7-91b5-fbe9f99cc2d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN" input
+			(at 485.14 261.62 180)
+			(uuid "ddc7c62d-387e-425b-9453-8121026cb691")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PnP"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 485.14 274.32)
+		(size 25.4 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 182 215 168 1)
+		)
+		(uuid "7273afff-06ea-47cb-ae3a-1b70e503d7ff")
+		(property "Sheetname" "BTN8"
+			(at 485.14 274.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button_input.kicad_sch"
+			(at 485.14 271.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "V_PU" input
+			(at 485.14 276.86 180)
+			(uuid "3af84055-6273-44d2-809b-5ae36eb776a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN" input
+			(at 485.14 279.4 180)
+			(uuid "2a4ee93b-a6dd-4344-a307-8dbebbc153cd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11667,5 +12605,305 @@
 			(justify left)
 		)
 		(uuid "7fafde2e-417f-4d8e-a932-417a687c2950")
+	)
+	(label "24V_MAIN"
+		(at 114.3 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0fc2e0da-0d52-4b92-9181-dba5514e422b")
+	)
+	(label "24V_MAIN"
+		(at 434.34 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7995c2fe-1c0a-42a1-9444-cf277698610c")
+	)
+	(label "24V_MAIN"
+		(at 434.34 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "53e79161-493c-4d80-a892-063560d11210")
+	)
+	(label "24V_MAIN"
+		(at 434.34 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2fda45a2-698f-466b-938d-1ce35b4a9dd9")
+	)
+	(label "24V_MAIN"
+		(at 434.34 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bcbc5556-12a9-46a1-bb2d-c807c54384b9")
+	)
+	(label "24V_MAIN"
+		(at 434.34 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1329ea0b-2cb0-4ed5-911d-b18b4cc2bbaa")
+	)
+	(label "24V_MAIN"
+		(at 434.34 233.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a7cbdadf-5f1e-4474-b712-aa51dec21f9e")
+	)
+	(label "24V_MAIN"
+		(at 434.34 254 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c924fbc1-6979-4680-978e-caa558128830")
+	)
+	(label "COIL_PWM2"
+		(at 459.74 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9c29077-e88c-4811-afd4-79f21f570e54")
+	)
+	(label "COIL_PWM3"
+		(at 459.74 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ceb8dc38-d45c-4ff7-a735-ca1368704b67")
+	)
+	(label "COIL_PWM4"
+		(at 459.74 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2984336-42c9-47ad-b296-1eb2c68ce82d")
+	)
+	(label "COIL_PWM5"
+		(at 459.74 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4be7395d-08c1-41d8-8190-10154fd98dee")
+	)
+	(label "COIL_PWM6"
+		(at 459.74 218.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd72bcfe-0013-463c-b859-221abaccf335")
+	)
+	(label "COIL_PWM7"
+		(at 459.74 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "840ebe4b-4307-4d91-aa88-20ce0d173a7a")
+	)
+	(label "COIL_PWM8"
+		(at 459.74 259.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "deab0881-1479-494c-9825-1fad8476f0dc")
+	)
+	(label "3V3_MCU"
+		(at 241.3 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7b4c0080-98e6-42a7-b0de-bfaf49441136")
+	)
+	(label "3V3_MCU"
+		(at 485.14 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aed4026b-2f98-4471-972e-2d001791b65f")
+	)
+	(label "3V3_MCU"
+		(at 485.14 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b75462bf-d9f9-4fe3-8e70-52842792892b")
+	)
+	(label "3V3_MCU"
+		(at 485.14 205.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "565de5e1-dc2e-44bd-81f1-88005951b55d")
+	)
+	(label "3V3_MCU"
+		(at 485.14 223.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "971ad69a-ce68-4a4d-a731-52f50981d49c")
+	)
+	(label "3V3_MCU"
+		(at 485.14 241.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "83a8fe82-b355-49b5-84a8-2a25d1eef09f")
+	)
+	(label "3V3_MCU"
+		(at 485.14 259.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "826b0532-f78e-4668-918a-d7bed307f4df")
+	)
+	(label "3V3_MCU"
+		(at 485.14 276.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d6dfb876-a7fd-4f3d-a102-f57c7532380d")
+	)
+	(label "BTN2"
+		(at 485.14 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c5bc56d3-74dc-40f1-b7ac-a201d298562a")
+	)
+	(label "BTN3"
+		(at 485.14 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e1717d72-7fbb-4a8a-a531-9a2c43270135")
+	)
+	(label "BTN4"
+		(at 485.14 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a20c77cd-2717-4b46-ace4-d092f7577598")
+	)
+	(label "BTN5"
+		(at 485.14 226.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b662a8d5-f103-46e5-ab37-9d31f5bb7354")
+	)
+	(label "BTN6"
+		(at 485.14 243.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "56aa32e9-0f97-4d83-b67e-5a73ac7d1df9")
+	)
+	(label "BTN7"
+		(at 485.14 261.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6a66a900-ca53-4040-9258-ca8c1646da25")
+	)
+	(label "BTN8"
+		(at 485.14 279.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d53e6daf-4bf3-4b26-a34b-a2b5f1566493")
 	)
 )
