@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "d872395c-d5fd-4187-9bea-c68ffe8b3097")
+	(uuid "6ab12ae8-1357-482a-a96a-cfcfa694898a")
 	(paper "User" 431.8 279.4)
 	(lib_symbols
 		(symbol "Camera_import-altium-import:1V2_BAR"
@@ -770,7 +770,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LIB:BRC2016T100K"
+		(symbol "LIB:RMCA0402FT49R9-HP"
 			(pin_numbers
 				(hide yes)
 			)
@@ -782,8 +782,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at -10.16 0 0)
+			(property "Reference" "R"
+				(at -7.62 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -793,8 +793,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "10µH"
-				(at -1.27 -3.81 0)
+			(property "Value" "49.9"
+				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -805,7 +805,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIB:0805_2.0x1.6x1.6mm_IND"
+			(property "Footprint" "LIB:Generic 0402 Resistor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -827,7 +827,7 @@
 					)
 				)
 			)
-			(property "Description" "IND 10UH 20% 3.1A SHD"
+			(property "Description" "RES, 0402, 49.9 ohm, 1%, 0.1W, AUTO"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -838,32 +838,8 @@
 					)
 				)
 			)
-			(property "ComponentLink1Description" "New link"
-				(at -8.128 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ComponentLink1URL" "*"
-				(at -8.128 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "DCR" "0.52"
-				(at 0 -2.54 0)
+			(property "Power" "62.5mW"
+				(at 5.08 -4.318 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -873,8 +849,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Current Rating" "450mA"
-				(at 2.54 -5.08 0)
+			(property "Tolerance" "1%"
+				(at 5.08 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -884,8 +860,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Case/Package" "0806"
-				(at -10.16 -2.54 0)
+			(property "Case/Package" "0402"
+				(at -7.62 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -895,8 +871,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "ALTIUM_VALUE" "xxuH"
-				(at 6.35 0 0)
+			(property "ALTIUM_VALUE" "xOhm"
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -906,7 +882,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "MPN" "BRC2016T100K"
+			(property "MPN" "RMCA0402FT49R9-HP"
 				(at 0 0 0)
 				(effects
 					(font
@@ -915,7 +891,7 @@
 					(hide yes)
 				)
 			)
-			(property "AECQ" "No"
+			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(effects
 					(font
@@ -924,7 +900,7 @@
 					(hide yes)
 				)
 			)
-			(property "Current - Saturation" "3.3A"
+			(property "Max Operating Temperature" "155°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -933,7 +909,7 @@
 					(hide yes)
 				)
 			)
-			(property "Height" "1.6mm"
+			(property "Min Operating Temperature" "-55°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -942,16 +918,7 @@
 					(hide yes)
 				)
 			)
-			(property "Max Operating Temperature" "105°C"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Min Operating Temperature" "-40°C"
+			(property "Mounting Technology" "SMD"
 				(at 0 0 0)
 				(effects
 					(font
@@ -969,7 +936,7 @@
 					(hide yes)
 				)
 			)
-			(property "Self Resonant Frequency" "35MHz"
+			(property "Voltage Rating" "50V"
 				(at 0 0 0)
 				(effects
 					(font
@@ -978,7 +945,7 @@
 					(hide yes)
 				)
 			)
-			(property "Shielded" "Yes"
+			(property "ki_keywords" "Resistors/0402"
 				(at 0 0 0)
 				(effects
 					(font
@@ -987,113 +954,18 @@
 					(hide yes)
 				)
 			)
-			(property "Tolerance" "10%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "RMCA0402FT49R9-HP_1_0"
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 4.318 0.762)
+						(xy 3.556 0)
+						(xy 2.794 -0.762)
+						(xy 1.27 0.762)
+						(xy -0.254 -0.762)
+						(xy -1.778 0.762)
+						(xy -2.54 0)
 					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "Inductors"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "BRC2016T100K_1_0"
-				(arc
-					(start -3.81 1.27)
-					(mid -2.912 0.898)
-					(end -2.54 0)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -5.08 0)
-					(mid -4.708 0.898)
-					(end -3.81 1.27)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.27 1.27)
-					(mid -0.372 0.898)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -2.54 0)
-					(mid -2.168 0.898)
-					(end -1.27 1.27)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.372 0.898)
-					(end 1.27 1.27)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 1.27 1.27)
-					(mid 2.168 0.898)
-					(end 2.54 0)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.54 0)
-					(mid 2.912 0.898)
-					(end 3.81 1.27)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 3.81 1.27)
-					(mid 4.708 0.898)
-					(end 5.08 0)
 					(stroke
 						(width 0)
 						(type solid)
@@ -1103,7 +975,7 @@
 					)
 				)
 				(pin passive line
-					(at -7.62 0 0)
+					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -1141,7 +1013,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LIB:MMCX-J-P-H-ST-SM1"
+		(symbol "LIB:GRT155R71H104KE01D"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(hide yes)
 			)
@@ -1150,8 +1025,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
+			(property "Reference" "C"
+				(at 2.54 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1161,18 +1036,19 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "MMCX-J-P-H-ST-SM1"
-				(at -2.54 -7.62 0)
+			(property "Value" "100nF"
+				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
-						(size 2.1844 2.1844)
+						(size 1.8288 1.8288)
 					)
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIB:MMCX-J-P-H-ST-SM1"
+			(property "Footprint" "LIB:Generic 0402 capacitor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1194,7 +1070,7 @@
 					)
 				)
 			)
-			(property "Description" "RF / Coaxial Connector, MMCX Coaxial, Straight Jack, Surface Mount Vertical, 50 ohm"
+			(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1205,7 +1081,51 @@
 					)
 				)
 			)
-			(property "MPN" "MMCX-J-P-H-ST-SM1"
+			(property "Temperature Coefficient" "X7R"
+				(at 2.54 -5.588 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 2.54 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Case/Package" "0402"
+				(at 2.54 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ALTIUM_VALUE" "000uF"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 2.1844 2.1844)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "MPN" "GRT155R71H104KE01D"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1214,7 +1134,7 @@
 					(hide yes)
 				)
 			)
-			(property "Case/Package" "MMCX SMD"
+			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1223,7 +1143,7 @@
 					(hide yes)
 				)
 			)
-			(property "Connector Type" "MMCX, Socket"
+			(property "Capacitor Type" "Ceramic"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1232,43 +1152,7 @@
 					(hide yes)
 				)
 			)
-			(property "Gender" "Female"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Length" "3.45mm"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "Samtec"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer Series" "MMCX"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Max Current Rating" "1.5A"
+			(property "Dielectric Material" "Ceramic"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1286,7 +1170,7 @@
 					(hide yes)
 				)
 			)
-			(property "Min Operating Temperature" "-65°C"
+			(property "Min Operating Temperature" "-55°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1304,6 +1188,33 @@
 					(hide yes)
 				)
 			)
+			(property "Multilayer" "Yes"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Package Shape" "Rectangular"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Packaging" "Tape and Reel"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
 			(property "Pins" "2"
 				(at 0 0 0)
 				(effects
@@ -1313,7 +1224,7 @@
 					(hide yes)
 				)
 			)
-			(property "Voltage Rating" "335V"
+			(property "Reach SVHC Compliant" "Yes"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1322,7 +1233,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "Connectors/Samtec"
+			(property "RoHS Compliant" "Yes"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1331,50 +1242,47 @@
 					(hide yes)
 				)
 			)
-			(symbol "MMCX-J-P-H-ST-SM1_1_0"
-				(polyline
-					(pts
-						(xy -0.762 3.302)
-						(xy 0 2.54)
+			(property "Terminal Finish" "Nickel"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
+					(hide yes)
 				)
-				(polyline
-					(pts
-						(xy -0.762 1.778)
-						(xy 0 2.54)
+			)
+			(property "Termination" "Wraparound"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
+					(hide yes)
 				)
-				(polyline
-					(pts
-						(xy -0.762 0.762)
-						(xy 0 0)
+			)
+			(property "Tolerance" "10%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
+					(hide yes)
 				)
+			)
+			(property "ki_keywords" "Capacitors/Ceramic/0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GRT155R71H104KE01D_1_0"
 				(polyline
 					(pts
-						(xy -0.762 -0.762)
-						(xy 0 0)
+						(xy -2.032 0.508)
+						(xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1387,7 +1295,7 @@
 				(polyline
 					(pts
 						(xy 0 2.54)
-						(xy 5.08 2.54)
+						(xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1399,8 +1307,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 2.54 0)
+						(xy 0 -2.54)
+						(xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1412,8 +1320,8 @@
 				)
 				(polyline
 					(pts
-						(xy 1.524 1.524)
-						(xy 2.54 1.524)
+						(xy 2.032 -0.508)
+						(xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1421,171 +1329,10 @@
 					)
 					(fill
 						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.778 -0.762)
-						(xy 1.27 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 2.54)
-					(radius 1.016)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.524)
-						(xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.524)
-						(xy 3.556 1.524)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0)
-						(xy 0.254 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0)
-						(xy 2.54 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.762)
-						(xy 1.778 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.762)
-						(xy 2.032 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.762)
-						(xy 3.302 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 -0.762)
-						(xy 2.794 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 0)
-						(xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "S"
-					(at 5.08 0 0)
-					(effects
-						(font
-							(size 1.8288 1.8288)
-						)
-						(justify left bottom)
 					)
 				)
 				(pin passive line
-					(at 7.62 2.54 180)
+					(at 0 -5.08 90)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -1603,7 +1350,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 0 180)
+					(at 0 5.08 270)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -1612,64 +1359,10 @@
 							)
 						)
 					)
-					(number "S1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "2"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S3"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S4"
-						(effects
-							(font
-								(size 0 0)
 							)
 						)
 					)
@@ -2641,10 +2334,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LIB:RMCA0402FT49R9-HP"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "LIB:MMCX-J-P-H-ST-SM1"
 			(pin_names
 				(hide yes)
 			)
@@ -2653,8 +2343,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at -7.62 0 0)
+			(property "Reference" "J"
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2664,19 +2354,18 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "49.9"
-				(at -7.62 -12.7 0)
+			(property "Value" "MMCX-J-P-H-ST-SM1"
+				(at -2.54 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.8288 1.8288)
+						(size 2.1844 2.1844)
 					)
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIB:Generic 0402 Resistor"
+			(property "Footprint" "LIB:MMCX-J-P-H-ST-SM1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2698,7 +2387,7 @@
 					)
 				)
 			)
-			(property "Description" "RES, 0402, 49.9 ohm, 1%, 0.1W, AUTO"
+			(property "Description" "RF / Coaxial Connector, MMCX Coaxial, Straight Jack, Surface Mount Vertical, 50 ohm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2709,51 +2398,7 @@
 					)
 				)
 			)
-			(property "Power" "62.5mW"
-				(at 5.08 -4.318 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Tolerance" "1%"
-				(at 5.08 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Case/Package" "0402"
-				(at -7.62 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "MPN" "RMCA0402FT49R9-HP"
+			(property "MPN" "MMCX-J-P-H-ST-SM1"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2762,7 +2407,7 @@
 					(hide yes)
 				)
 			)
-			(property "AECQ" "Yes"
+			(property "Case/Package" "MMCX SMD"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2771,7 +2416,7 @@
 					(hide yes)
 				)
 			)
-			(property "Max Operating Temperature" "155°C"
+			(property "Connector Type" "MMCX, Socket"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2780,7 +2425,7 @@
 					(hide yes)
 				)
 			)
-			(property "Min Operating Temperature" "-55°C"
+			(property "Gender" "Female"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2789,7 +2434,61 @@
 					(hide yes)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Length" "3.45mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Samtec"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Series" "MMCX"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Max Current Rating" "1.5A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Max Operating Temperature" "125°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Min Operating Temperature" "-65°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2807,7 +2506,7 @@
 					(hide yes)
 				)
 			)
-			(property "Voltage Rating" "50V"
+			(property "Voltage Rating" "335V"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2816,7 +2515,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "Resistors/0402"
+			(property "ki_keywords" "Connectors/Samtec"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2825,17 +2524,11 @@
 					(hide yes)
 				)
 			)
-			(symbol "RMCA0402FT49R9-HP_1_0"
+			(symbol "MMCX-J-P-H-ST-SM1_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy -0.762 3.302)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2845,8 +2538,247 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy -0.762 1.778)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 0.762)
+						(xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -0.762)
+						(xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 1.524)
+						(xy 2.54 1.524)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 -0.762)
+						(xy 1.27 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 2.54)
+					(radius 1.016)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.524)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.524)
+						(xy 3.556 1.524)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 0.254 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 2.54 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -0.762)
+						(xy 1.778 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -0.762)
+						(xy 2.032 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -0.762)
+						(xy 3.302 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.762)
+						(xy 2.794 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "S"
+					(at 5.08 0 0)
+					(effects
+						(font
+							(size 1.8288 1.8288)
+						)
+						(justify left bottom)
+					)
+				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at 7.62 2.54 180)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -2873,10 +2805,64 @@
 							)
 						)
 					)
-					(number "2"
+					(number "S1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S4"
+						(effects
+							(font
+								(size 0 0)
 							)
 						)
 					)
@@ -3098,7 +3084,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LIB:Blank"
+		(symbol "LIB:BRC2016T100K"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3110,8 +3096,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at -7.62 0 0)
+			(property "Reference" "L"
+				(at -10.16 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3121,8 +3107,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "2m"
-				(at -7.62 -12.7 0)
+			(property "Value" "10µH"
+				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3133,7 +3119,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIB:Generic 1206 resistor"
+			(property "Footprint" "LIB:0805_2.0x1.6x1.6mm_IND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3155,7 +3141,7 @@
 					)
 				)
 			)
-			(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+			(property "Description" "IND 10UH 20% 3.1A SHD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3166,8 +3152,32 @@
 					)
 				)
 			)
-			(property "Power" "1.5W"
-				(at 5.08 -4.318 0)
+			(property "ComponentLink1Description" "New link"
+				(at -8.128 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ComponentLink1URL" "*"
+				(at -8.128 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "DCR" "0.52"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3177,8 +3187,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Tolerance" "1%"
-				(at 5.08 -2.54 0)
+			(property "Current Rating" "450mA"
+				(at 2.54 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3188,8 +3198,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Case/Package" "1206"
-				(at -7.62 -2.54 0)
+			(property "Case/Package" "0806"
+				(at -10.16 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3199,8 +3209,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
+			(property "ALTIUM_VALUE" "xxuH"
+				(at 6.35 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3210,7 +3220,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "MPN" "Blank"
+			(property "MPN" "BRC2016T100K"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3219,7 +3229,7 @@
 					(hide yes)
 				)
 			)
-			(property "AECQ" "Yes"
+			(property "AECQ" "No"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3228,7 +3238,7 @@
 					(hide yes)
 				)
 			)
-			(property "Max Operating Temperature" "170°C"
+			(property "Current - Saturation" "3.3A"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3237,7 +3247,7 @@
 					(hide yes)
 				)
 			)
-			(property "Min Operating Temperature" "-55°C"
+			(property "Height" "1.6mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3246,7 +3256,16 @@
 					(hide yes)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Max Operating Temperature" "105°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Min Operating Temperature" "-40°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3264,7 +3283,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "Resistors/1206"
+			(property "Self Resonant Frequency" "35MHz"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3273,18 +3292,122 @@
 					(hide yes)
 				)
 			)
-			(symbol "Blank_1_0"
-				(polyline
-					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+			(property "Shielded" "Yes"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" "10%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Inductors"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BRC2016T100K_1_0"
+				(arc
+					(start -3.81 1.27)
+					(mid -2.912 0.898)
+					(end -2.54 0)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -5.08 0)
+					(mid -4.708 0.898)
+					(end -3.81 1.27)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.27 1.27)
+					(mid -0.372 0.898)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.54 0)
+					(mid -2.168 0.898)
+					(end -1.27 1.27)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.372 0.898)
+					(end 1.27 1.27)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.27 1.27)
+					(mid 2.168 0.898)
+					(end 2.54 0)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.54 0)
+					(mid 2.912 0.898)
+					(end 3.81 1.27)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 3.81 1.27)
+					(mid 4.708 0.898)
+					(end 5.08 0)
 					(stroke
 						(width 0)
 						(type solid)
@@ -3294,7 +3417,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -7.62 0 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -3754,7 +3877,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LIB:GRT155R71H104KE01D"
+		(symbol "LIB:Blank"
 			(pin_numbers
 				(hide yes)
 			)
@@ -3766,8 +3889,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 2.54 2.54 0)
+			(property "Reference" "R"
+				(at -7.62 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3777,8 +3900,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "100nF"
-				(at -1.27 -3.81 0)
+			(property "Value" "2m"
+				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3789,7 +3912,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIB:Generic 0402 capacitor"
+			(property "Footprint" "LIB:Generic 1206 resistor"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3811,7 +3934,7 @@
 					)
 				)
 			)
-			(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+			(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3822,8 +3945,8 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
-				(at 2.54 -5.588 0)
+			(property "Power" "1.5W"
+				(at 5.08 -4.318 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3833,8 +3956,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Voltage Rating" "50V"
-				(at 2.54 -3.81 0)
+			(property "Tolerance" "1%"
+				(at 5.08 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3844,8 +3967,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Case/Package" "0402"
-				(at 2.54 -2.032 0)
+			(property "Case/Package" "1206"
+				(at -7.62 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3855,8 +3978,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
+			(property "ALTIUM_VALUE" "xOhm"
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3866,7 +3989,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "MPN" "GRT155R71H104KE01D"
+			(property "MPN" "Blank"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3884,25 +4007,7 @@
 					(hide yes)
 				)
 			)
-			(property "Capacitor Type" "Ceramic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Dielectric Material" "Ceramic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Max Operating Temperature" "125°C"
+			(property "Max Operating Temperature" "170°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3920,34 +4025,7 @@
 					(hide yes)
 				)
 			)
-			(property "Mounting Technology" "Surface Mount"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Multilayer" "Yes"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Package Shape" "Rectangular"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Packaging" "Tape and Reel"
+			(property "Mounting Technology" "SMD"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3965,7 +4043,7 @@
 					(hide yes)
 				)
 			)
-			(property "Reach SVHC Compliant" "Yes"
+			(property "ki_keywords" "Resistors/1206"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3974,95 +4052,17 @@
 					(hide yes)
 				)
 			)
-			(property "RoHS Compliant" "Yes"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Terminal Finish" "Nickel"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Termination" "Wraparound"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" "10%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "Capacitors/Ceramic/0402"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "GRT155R71H104KE01D_1_0"
+			(symbol "Blank_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 5.08 0)
+						(xy 4.318 0.762)
+						(xy 3.556 0)
+						(xy 2.794 -0.762)
+						(xy 1.27 0.762)
+						(xy -0.254 -0.762)
+						(xy -1.778 0.762)
+						(xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -4073,7 +4073,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 90)
+					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -4091,7 +4091,7 @@
 					)
 				)
 				(pin passive line
-					(at 0 5.08 270)
+					(at 7.62 0 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -4112,30 +4112,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "CAMERA SERIALIZER"
+	(text "Prj:"
 		(exclude_from_sim no)
-		(at 217.17 22.86 0)
-		(effects
-			(font
-				(size 9.144 9.144)
-			)
-		)
-		(uuid "105d8a4c-518a-4bb6-8126-31370d7869d2")
-	)
-	(text "FPD CONN"
-		(exclude_from_sim no)
-		(at 83.82 139.7 0)
-		(effects
-			(font
-				(size 3.048 3.048)
-			)
-			(justify left bottom)
-		)
-		(uuid "1c2ece8c-1de7-4128-b123-91383d484d87")
-	)
-	(text "Variant:"
-		(exclude_from_sim no)
-		(at 388.62 265.43 0)
+		(at 330.2 266.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4144,7 +4123,7 @@
 			)
 			(justify left)
 		)
-		(uuid "2366258f-b0db-4ff4-9e74-af1f4c63d607")
+		(uuid "0e90d455-127f-4e14-9fea-b2837193fb4c")
 	)
 	(text "${COPY(PROJECTNAME, 1, LENGTH(PROJECTNAME) - 7)}"
 		(exclude_from_sim no)
@@ -4157,44 +4136,40 @@
 			)
 			(justify left)
 		)
-		(uuid "2451e12b-a111-4d67-9733-767737bb0e5d")
+		(uuid "1c2d1fb0-a72f-41ce-ae3b-75d6196fc007")
 	)
-	(text "B"
+	(text "${AUTHOR}"
 		(exclude_from_sim no)
-		(at 424.18 267.97 0)
+		(at 398.78 260.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "27961adb-9504-4654-a910-fbab0432a2af")
+		(uuid "1f3cbd02-4146-4b3f-95ba-964fdb65135b")
 	)
-	(text "Revision:"
+	(text "FPD CONN"
 		(exclude_from_sim no)
-		(at 330.2 270.51 0)
+		(at 83.82 139.7 0)
 		(effects
 			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "3170a0b2-7626-4451-9a13-36ed3e9db828")
-	)
-	(text "Git Hash:"
-		(exclude_from_sim no)
-		(at 330.2 274.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(size 3.048 3.048)
 			)
 			(justify left bottom)
 		)
-		(uuid "324475e5-6453-4c4e-97da-0f32def609d0")
+		(uuid "1f718209-ca92-4e0f-b4ce-b3ff0412ee25")
+	)
+	(text "${VERSIONCONTROL_REVNUMBER}"
+		(exclude_from_sim no)
+		(at 341.63 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22b4a8f9-bf60-472f-97af-b40408627e88")
 	)
 	(text "File:"
 		(exclude_from_sim no)
@@ -4207,46 +4182,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4a2ac3ea-1923-4365-a012-26c1aa7a4ab9")
+		(uuid "25248632-97b6-44a4-963b-ff45e43e992c")
 	)
-	(text "Size:"
+	(text "Git Hash:"
 		(exclude_from_sim no)
-		(at 416.56 267.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "4c85eb46-5536-440e-835f-343cd3004406")
-	)
-	(text "M12 LENS HOLDER"
-		(exclude_from_sim no)
-		(at 167.64 195.58 0)
-		(effects
-			(font
-				(size 3.048 3.048)
-			)
-			(justify left bottom)
-		)
-		(uuid "530e8a1f-3a35-4974-8519-466e17c47916")
-	)
-	(text "PoC POWER NETWORK"
-		(exclude_from_sim no)
-		(at 160.02 73.66 0)
-		(effects
-			(font
-				(size 3.048 3.048)
-			)
-			(justify left bottom)
-		)
-		(uuid "592d9421-1aef-497a-a450-681b1a827d5d")
-	)
-	(text "Title:"
-		(exclude_from_sim no)
-		(at 330.2 262.89 0)
+		(at 330.2 274.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4255,22 +4195,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "669a265a-1179-421c-80a8-9f5bf7225e86")
+		(uuid "267ddbb1-bb6f-433b-967a-9ed963c887be")
 	)
-	(text "${VARIANTNAME}"
+	(text "Revision:"
 		(exclude_from_sim no)
-		(at 398.78 265.43 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6b2cdd12-ca3b-4240-9610-0b42030ac50a")
-	)
-	(text "Edited:"
-		(exclude_from_sim no)
-		(at 388.62 262.89 0)
+		(at 330.2 270.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4279,32 +4208,7 @@
 			)
 			(justify left)
 		)
-		(uuid "7b8c7c99-2413-4c8a-921d-6b5567851022")
-	)
-	(text ""
-		(exclude_from_sim no)
-		(at 397.51 274.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(italic yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "8ae86109-d9c9-4ff4-91b3-2757b40c53a1")
-	)
-	(text "Author:"
-		(exclude_from_sim no)
-		(at 388.62 260.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left)
-		)
-		(uuid "93973fde-57ce-44c1-a6eb-e6d9cdfc7ec3")
+		(uuid "4daed434-eb62-441a-a334-7da5ceca5a83")
 	)
 	(text "${REV}"
 		(exclude_from_sim no)
@@ -4317,18 +4221,53 @@
 			)
 			(justify left)
 		)
-		(uuid "9b28cd69-8ea3-4de0-9172-3f736732eae5")
+		(uuid "53eeffca-6f16-4fe3-a833-580b41379090")
 	)
-	(text "${MODIFIEDDATE}"
+	(text "${VARIANTNAME}"
 		(exclude_from_sim no)
-		(at 398.78 262.89 0)
+		(at 398.78 265.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "cd416b43-dd54-4aa8-ae63-307988b7fcec")
+		(uuid "5722187f-8e8c-4db3-b0ec-747318fa82ce")
+	)
+	(text "Size:"
+		(exclude_from_sim no)
+		(at 416.56 267.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "57704535-ae6c-4503-bb21-17aa3e617b8c")
+	)
+	(text "PoC POWER NETWORK"
+		(exclude_from_sim no)
+		(at 160.02 73.66 0)
+		(effects
+			(font
+				(size 3.048 3.048)
+			)
+			(justify left bottom)
+		)
+		(uuid "6474266d-eb31-43a5-b392-7ff32b4fe032")
+	)
+	(text "M12 LENS HOLDER"
+		(exclude_from_sim no)
+		(at 167.64 195.58 0)
+		(effects
+			(font
+				(size 3.048 3.048)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b744cf0-358f-4d85-bc71-f8e1ecbdd71c")
 	)
 	(text "LED RING CONN"
 		(exclude_from_sim no)
@@ -4339,7 +4278,18 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d5384ebf-67a9-43fa-9126-4c2bc0e58051")
+		(uuid "7db7389c-6298-488a-9c0f-77cedca9f306")
+	)
+	(text "B"
+		(exclude_from_sim no)
+		(at 424.18 267.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "92764be2-6c0a-4cd3-aadc-0a8a988f40b2")
 	)
 	(text "${FILENAME}"
 		(exclude_from_sim no)
@@ -4350,11 +4300,22 @@
 			)
 			(justify left)
 		)
-		(uuid "e569ee5c-04eb-4e1a-b4d4-686e95cc06a2")
+		(uuid "94b64e77-3cca-4906-8367-31e9be0995a2")
 	)
-	(text "Prj:"
+	(text "Sheet ${#} of ${##}"
 		(exclude_from_sim no)
-		(at 330.2 266.7 0)
+		(at 388.62 269.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c1794cc-72a3-420a-ba47-e2b3880f6d7d")
+	)
+	(text "Variant:"
+		(exclude_from_sim no)
+		(at 388.62 265.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4363,29 +4324,20 @@
 			)
 			(justify left)
 		)
-		(uuid "ecd58b37-79b6-4a79-b5cf-3b3564c1c402")
+		(uuid "a76a8c57-7f23-400f-93c3-57f8a58ff593")
 	)
-	(text "${VERSIONCONTROL_REVNUMBER}"
+	(text "Author:"
 		(exclude_from_sim no)
-		(at 341.63 274.32 0)
+		(at 388.62 260.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f110dce0-8d55-424e-9a5e-ba0a2a047204")
-	)
-	(text "${AUTHOR}"
-		(exclude_from_sim no)
-		(at 398.78 260.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left)
 		)
-		(uuid "f2983259-5d9b-4885-9a1f-e5c6b62f9a7b")
+		(uuid "b54ad683-fe4b-4d92-93d8-980f35cc4b7b")
 	)
 	(text "${COPY(DOCUMENTNAME, 1, LENGTH(DOCUMENTNAME) - 7)}"
 		(exclude_from_sim no)
@@ -4398,211 +4350,126 @@
 			)
 			(justify left)
 		)
-		(uuid "f303b02b-2da0-4a3b-9140-c8c2247c4263")
+		(uuid "c7b99c29-6b51-4e43-8835-32826354257f")
 	)
-	(text "Sheet ${#} of ${##}"
+	(text "Title:"
 		(exclude_from_sim no)
-		(at 388.62 269.24 0)
+		(at 330.2 262.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c97cc3a6-2991-4949-818e-a52a0e91e807")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 397.51 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d896b9da-1b73-4bf3-be84-3d7f8f278628")
+	)
+	(text "Edited:"
+		(exclude_from_sim no)
+		(at 388.62 262.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "dd7edb45-890b-45a9-880c-928cd8ab22d4")
+	)
+	(text "${MODIFIEDDATE}"
+		(exclude_from_sim no)
+		(at 398.78 262.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "f30644be-152a-46e6-b7f0-d7d64d8672e8")
+		(uuid "ebe80363-6e77-496a-9d2c-f95340641d5f")
 	)
-	(junction
-		(at 119.38 152.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "24945d60-e8b9-4538-9a0e-080c26356ee0")
+	(text "CAMERA SERIALIZER"
+		(exclude_from_sim no)
+		(at 217.17 22.86 0)
+		(effects
+			(font
+				(size 9.144 9.144)
+			)
+		)
+		(uuid "f0dc462f-fe27-47be-9c53-0e4b4cbfda86")
 	)
 	(junction
 		(at 119.38 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "30ebd75d-c9aa-4083-9de9-528ee0bba57f")
+		(uuid "1c746f48-7caf-45d4-ab2f-14c17e762c71")
 	)
 	(junction
 		(at 241.3 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "424b370f-5411-4ce8-abc7-5d45d93a5ac3")
-	)
-	(junction
-		(at 254 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "44fd1583-198b-420c-a6b9-ab0fae3c483a")
-	)
-	(junction
-		(at 208.28 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9c633020-917e-425f-8525-f347f3443b6e")
+		(uuid "4c3d48f9-0590-46c7-a064-f8bed144dd6a")
 	)
 	(junction
 		(at 266.7 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a52211c0-7998-465f-b803-9b019cee722a")
-	)
-	(junction
-		(at 266.7 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c279c3ec-eda7-4724-b28e-a63a5a0561ce")
-	)
-	(junction
-		(at 233.68 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c41b8125-67da-4193-a384-22524663c2df")
-	)
-	(junction
-		(at 254 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ecaa40fc-37e9-4b19-97e2-685edf1c011b")
+		(uuid "4d8086ee-347b-463b-9046-6ae7ad2c24e7")
 	)
 	(junction
 		(at 271.78 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fed707af-d4e5-4b0c-97a1-97d555c77f64")
+		(uuid "5a468f94-492e-4b29-9f67-31beabb97358")
 	)
-	(wire
-		(pts
-			(xy 312.42 83.82)
-			(xy 320.04 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a68533e-5d9e-46a4-86bc-84c9c73a6ec2")
+	(junction
+		(at 266.7 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "749d9415-ace2-4db4-a612-e011705491c9")
 	)
-	(wire
-		(pts
-			(xy 134.62 83.82)
-			(xy 152.4 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c4993dc-7f0d-46d2-a34e-2358ece4d81c")
+	(junction
+		(at 233.68 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a57e6b4f-2abb-4035-a5f5-5101ef38196d")
 	)
-	(wire
-		(pts
-			(xy 213.36 88.9)
-			(xy 208.28 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0cabe1f9-b2ae-4fc7-aed5-029ec7b7c94c")
+	(junction
+		(at 254 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b54737bc-a561-4c9e-9d1f-92af91664bae")
 	)
-	(polyline
-		(pts
-			(xy 426.72 259.08)
-			(xy 328.93 259.08)
-		)
-		(stroke
-			(width 0.254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "10aa045c-2e8c-4769-9510-a050afd0cd9d")
+	(junction
+		(at 119.38 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3a7949f-de99-4844-aed5-c90555eadde5")
 	)
-	(wire
-		(pts
-			(xy 254 101.6)
-			(xy 266.7 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12d2c5be-56c5-4af2-b511-a812fbed75ee")
+	(junction
+		(at 208.28 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5972a57-8100-4442-a400-41d55a3b3793")
 	)
-	(wire
-		(pts
-			(xy 345.44 137.16)
-			(xy 337.82 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12df9426-6f1b-4d74-9ad4-1f8a7bf36bbe")
-	)
-	(wire
-		(pts
-			(xy 142.24 152.4)
-			(xy 172.72 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13e9d527-f0e9-4578-88be-cdd574001596")
-	)
-	(wire
-		(pts
-			(xy 208.28 78.74)
-			(xy 213.36 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ddabb15-ef5e-497e-bed9-0c31d2815561")
-	)
-	(wire
-		(pts
-			(xy 182.88 152.4)
-			(xy 210.82 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ffedb3a-2d4a-4e5f-a0cb-efc094f4fa48")
-	)
-	(wire
-		(pts
-			(xy 99.06 149.86)
-			(xy 119.38 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "237e9a5b-3366-4f12-a86f-6bf63c66c4dc")
-	)
-	(wire
-		(pts
-			(xy 271.78 157.48)
-			(xy 309.88 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2847bc18-b2d4-4074-9ee1-58c3fbba7840")
-	)
-	(wire
-		(pts
-			(xy 226.06 134.62)
-			(xy 226.06 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29f43778-8b2e-4db0-9672-387cf833260e")
+	(junction
+		(at 254 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f81b37d1-98e6-46c3-b573-9abf43378414")
 	)
 	(wire
 		(pts
@@ -4613,29 +4480,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2bbbc2c3-d096-4cfe-a6bf-f905d97dc77f")
-	)
-	(wire
-		(pts
-			(xy 259.08 210.82)
-			(xy 241.3 210.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2eba67e3-56a9-4321-ade4-0750fcc8f823")
-	)
-	(wire
-		(pts
-			(xy 208.28 83.82)
-			(xy 190.5 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31140f84-f6cf-483d-bcb6-a174121c323e")
+		(uuid "042bb41a-4d1d-463f-8869-a63171264a34")
 	)
 	(wire
 		(pts
@@ -4646,108 +4491,18 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "31657901-8343-4cfa-910d-0c1f3f32dbe2")
+		(uuid "05ed6979-89f4-4f39-81e3-4ee731e3924c")
 	)
 	(wire
 		(pts
-			(xy 233.68 83.82)
-			(xy 241.3 83.82)
+			(xy 266.7 83.82)
+			(xy 271.78 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "37c6beea-441b-47d2-876a-ace25d3e8b2a")
-	)
-	(wire
-		(pts
-			(xy 266.7 101.6)
-			(xy 266.7 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38393af4-1d03-4fd1-9576-a05bc573b8f7")
-	)
-	(polyline
-		(pts
-			(xy 377.19 269.24)
-			(xy 377.19 271.78)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "44aec008-87ca-47da-b938-e92290168e3f")
-	)
-	(wire
-		(pts
-			(xy 254 96.52)
-			(xy 254 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46d66f78-315a-4190-9f86-cfbc00e1bd18")
-	)
-	(wire
-		(pts
-			(xy 208.28 83.82)
-			(xy 208.28 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a5588ec-a5c5-4250-a9d4-50a6e01e726b")
-	)
-	(wire
-		(pts
-			(xy 241.3 83.82)
-			(xy 241.3 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d541e8b-446d-489b-b81c-27e810537790")
-	)
-	(wire
-		(pts
-			(xy 271.78 149.86)
-			(xy 309.88 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "559ae67c-3166-443c-969e-ec1e5b9af2d3")
-	)
-	(polyline
-		(pts
-			(xy 328.93 259.08)
-			(xy 328.93 274.32)
-		)
-		(stroke
-			(width 0.254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "63bea22c-005f-4f4d-8dab-896b647c150f")
-	)
-	(wire
-		(pts
-			(xy 320.04 91.44)
-			(xy 312.42 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "670f5164-a360-47fa-a315-5b4ed1a591c1")
+		(uuid "0737ce6e-3bf7-4f6a-a955-4e1f351d8e76")
 	)
 	(wire
 		(pts
@@ -4758,212 +4513,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "67f2b3c5-2c65-4dbe-b3b1-154c01ca39e7")
-	)
-	(polyline
-		(pts
-			(xy 328.93 264.16)
-			(xy 387.35 264.16)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "6898c3f9-32bd-4181-9037-9f1d4b71cd20")
-	)
-	(wire
-		(pts
-			(xy 266.7 83.82)
-			(xy 271.78 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b34c6f7-ab08-4660-a9d9-938ae0ad3f2b")
-	)
-	(wire
-		(pts
-			(xy 124.46 83.82)
-			(xy 119.38 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f7fb614-bba9-4728-af06-f1a300ef046e")
-	)
-	(wire
-		(pts
-			(xy 119.38 142.24)
-			(xy 172.72 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7500f038-f5a3-45f8-9e02-c061730fc51a")
-	)
-	(wire
-		(pts
-			(xy 241.3 101.6)
-			(xy 254 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75f1b5d4-1ecd-4b55-b7a9-03081398aaa8")
-	)
-	(wire
-		(pts
-			(xy 266.7 83.82)
-			(xy 266.7 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f0f7b68-7415-4a88-bc38-9854c76c45df")
-	)
-	(polyline
-		(pts
-			(xy 426.72 271.78)
-			(xy 387.35 271.78)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "7fe9431f-eba5-4cd0-9d43-8e08222c06b1")
-	)
-	(wire
-		(pts
-			(xy 119.38 147.32)
-			(xy 119.38 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80ed8b64-975d-4a63-8f18-aaed6d8e4160")
-	)
-	(polyline
-		(pts
-			(xy 387.35 259.08)
-			(xy 387.35 269.24)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "81d4cf8d-41d8-4586-90d8-dbbbc198d4b3")
-	)
-	(wire
-		(pts
-			(xy 271.78 154.94)
-			(xy 309.88 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "836e61e8-4676-463c-9859-317496bf253b")
-	)
-	(polyline
-		(pts
-			(xy 412.75 266.7)
-			(xy 412.75 269.24)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "85400482-5ea0-41b8-8548-a30eab30113d")
-	)
-	(wire
-		(pts
-			(xy 254 83.82)
-			(xy 254 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8773f91d-584a-4833-89fc-4cd87054420e")
-	)
-	(polyline
-		(pts
-			(xy 426.72 266.7)
-			(xy 387.35 266.7)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "8b1d63ca-68c6-423a-9c5c-d219b1e1e654")
-	)
-	(polyline
-		(pts
-			(xy 328.93 271.78)
-			(xy 387.35 271.78)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "8ee4c98f-ea52-4655-91e8-07e14c05a21b")
-	)
-	(wire
-		(pts
-			(xy 119.38 83.82)
-			(xy 119.38 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93ac5e94-b961-43bf-a254-f7fa8c11400e")
-	)
-	(polyline
-		(pts
-			(xy 426.72 259.08)
-			(xy 426.72 274.32)
-		)
-		(stroke
-			(width 0.254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "955698db-52a6-42aa-bb81-ad7735ab432a")
-	)
-	(wire
-		(pts
-			(xy 254 83.82)
-			(xy 266.7 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9644d3a8-f401-4a85-8e27-5fa053f25c1a")
-	)
-	(wire
-		(pts
-			(xy 271.78 83.82)
-			(xy 287.02 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "968a7296-d66e-44fc-8f48-6aeb7b2d1f47")
+		(uuid "0758d17f-6133-45f4-acdf-2cb8e4372e83")
 	)
 	(wire
 		(pts
@@ -4974,265 +4524,40 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "975ff3fe-d46d-4bbf-be84-7d98ed452a25")
+		(uuid "0bcb7acc-02c1-4c9f-aeeb-d010c5a6d929")
 	)
 	(wire
 		(pts
-			(xy 309.88 144.78)
-			(xy 271.78 144.78)
+			(xy 210.82 152.4)
+			(xy 210.82 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98821905-720c-4673-973d-41cb0627a688")
+		(uuid "0d26fc33-2f23-40c1-ad56-b490ca7ce1f7")
 	)
 	(wire
 		(pts
-			(xy 287.02 152.4)
-			(xy 271.78 152.4)
+			(xy 312.42 83.82)
+			(xy 320.04 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a381432e-aeea-453e-983f-a124f5ef199f")
+		(uuid "0fdecf67-5e2e-4481-9019-d02590166ab2")
 	)
 	(wire
 		(pts
-			(xy 320.04 86.36)
-			(xy 312.42 86.36)
+			(xy 320.04 91.44)
+			(xy 312.42 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3f7083f-ba53-465a-8d1e-a128330a7aa8")
-	)
-	(wire
-		(pts
-			(xy 119.38 149.86)
-			(xy 119.38 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a40bfa6c-56ee-4342-b23c-656178d621b7")
-	)
-	(bus
-		(pts
-			(xy 271.78 137.16)
-			(xy 309.88 137.16)
-		)
-		(stroke
-			(width 0.508)
-			(type solid)
-			(color 173 188 231 1)
-		)
-		(uuid "a4742995-f37b-4f4b-808e-381980bdaa5b")
-	)
-	(polyline
-		(pts
-			(xy 387.35 264.16)
-			(xy 426.72 264.16)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "ab9772d1-e085-46c6-9e6f-844e4f90cab7")
-	)
-	(wire
-		(pts
-			(xy 241.3 83.82)
-			(xy 254 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad451304-ff65-48c9-935d-e78b27bdc9b6")
-	)
-	(wire
-		(pts
-			(xy 259.08 213.36)
-			(xy 241.3 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3864e79-c9e9-4872-82b6-e8db2b173ca6")
-	)
-	(wire
-		(pts
-			(xy 233.68 88.9)
-			(xy 228.6 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b80012d7-2a9d-437e-a9a0-984e57e127f3")
-	)
-	(wire
-		(pts
-			(xy 99.06 147.32)
-			(xy 119.38 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcade58d-cab6-4661-a35b-fd4447739c04")
-	)
-	(polyline
-		(pts
-			(xy 426.72 269.24)
-			(xy 387.35 269.24)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "bd33e519-b674-4aa1-aa3d-c6ec9d8a8573")
-	)
-	(wire
-		(pts
-			(xy 182.88 142.24)
-			(xy 233.68 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0f00cd6-8ebc-42fc-bebb-5d61abb83e4d")
-	)
-	(wire
-		(pts
-			(xy 256.54 215.9)
-			(xy 256.54 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2298d63-8514-42a5-9785-1d64bc688b59")
-	)
-	(polyline
-		(pts
-			(xy 328.93 269.24)
-			(xy 387.35 269.24)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "c5183f80-4a1f-424c-b759-d531ec670249")
-	)
-	(wire
-		(pts
-			(xy 266.7 104.14)
-			(xy 266.7 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c62acdac-0b20-477c-bb1a-f91704e1b62a")
-	)
-	(wire
-		(pts
-			(xy 312.42 88.9)
-			(xy 320.04 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c82cfb7e-c753-4e1d-bda0-93aa005ddfc0")
-	)
-	(wire
-		(pts
-			(xy 208.28 88.9)
-			(xy 208.28 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb54f425-254e-488c-99db-90f2beee24c3")
-	)
-	(wire
-		(pts
-			(xy 241.3 96.52)
-			(xy 241.3 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc5ed85a-bb55-473b-a9f7-4551cc815edd")
-	)
-	(polyline
-		(pts
-			(xy 426.72 274.32)
-			(xy 320.04 274.32)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "cc7155ef-86d6-4d29-91a6-a8ab07c83f82")
-	)
-	(wire
-		(pts
-			(xy 345.44 142.24)
-			(xy 337.82 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d05d6b91-5501-475b-83f0-145069a67069")
-	)
-	(wire
-		(pts
-			(xy 271.78 78.74)
-			(xy 271.78 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8f5aa95-5814-47c1-a9f5-3554701cb9b1")
-	)
-	(wire
-		(pts
-			(xy 233.68 83.82)
-			(xy 233.68 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc3be39b-9cc8-459c-8f1f-6aa743e14eec")
-	)
-	(wire
-		(pts
-			(xy 256.54 208.28)
-			(xy 259.08 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2184bc7-e0c8-46f3-afb5-75a6c41e467a")
+		(uuid "14766b7b-592d-44ea-817b-c135affc2208")
 	)
 	(wire
 		(pts
@@ -5243,30 +4568,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e299d359-7397-4d98-bc4c-797efb0fe6ff")
-	)
-	(polyline
-		(pts
-			(xy 387.35 261.62)
-			(xy 426.72 261.62)
-		)
-		(stroke
-			(width 0.0254)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "e44c9631-bc2b-4b39-8c32-5a621d27fa12")
-	)
-	(wire
-		(pts
-			(xy 256.54 205.74)
-			(xy 259.08 205.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6cf845e-6a6c-4d68-869d-b31ad2709232")
+		(uuid "1707190c-a2f8-40d5-8831-86d4f5d72675")
 	)
 	(bus
 		(pts
@@ -5278,40 +4580,212 @@
 			(type solid)
 			(color 173 188 231 1)
 		)
-		(uuid "e95f9b26-1fa4-487e-b75b-5f36ca76702c")
+		(uuid "17fd3660-8498-403e-bf4e-3b2863b33330")
 	)
 	(wire
 		(pts
-			(xy 119.38 154.94)
-			(xy 119.38 152.4)
+			(xy 266.7 83.82)
+			(xy 266.7 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f378ec63-a577-4036-8fd5-78d49df0a077")
+		(uuid "18e41835-95f4-4688-8b03-471b09177a6a")
 	)
 	(wire
 		(pts
-			(xy 180.34 83.82)
-			(xy 162.56 83.82)
+			(xy 320.04 86.36)
+			(xy 312.42 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f5a33c43-f577-4a5b-8ff8-1a6305ee8a91")
+		(uuid "195e5c1b-a736-417c-8d31-919168e33ab0")
 	)
 	(wire
 		(pts
-			(xy 210.82 152.4)
-			(xy 210.82 144.78)
+			(xy 233.68 83.82)
+			(xy 241.3 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f7066a6f-7e82-4da4-930f-4a5552a09b66")
+		(uuid "19b20c0c-408d-4545-b41e-252c04ae0539")
+	)
+	(wire
+		(pts
+			(xy 208.28 88.9)
+			(xy 208.28 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "215cc985-7e87-4d0c-9e08-4199b2a197b8")
+	)
+	(polyline
+		(pts
+			(xy 426.72 271.78)
+			(xy 387.35 271.78)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "239fbc43-9525-4ac5-82b1-d1e9353017a4")
+	)
+	(wire
+		(pts
+			(xy 99.06 147.32)
+			(xy 119.38 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23c16424-0a29-4f36-bc9c-5854fe9a71c9")
+	)
+	(wire
+		(pts
+			(xy 309.88 144.78)
+			(xy 271.78 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a97b2cb-b637-4210-962c-0f4a87d3ebf8")
+	)
+	(polyline
+		(pts
+			(xy 426.72 266.7)
+			(xy 387.35 266.7)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "324d2318-9c5b-4572-bc37-b9645fb7c4cf")
+	)
+	(wire
+		(pts
+			(xy 99.06 149.86)
+			(xy 119.38 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3692c19b-6f46-4e41-955b-2922f55480b1")
+	)
+	(polyline
+		(pts
+			(xy 426.72 259.08)
+			(xy 426.72 274.32)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "393152c0-1ac4-4e28-be32-91c45f952ba1")
+	)
+	(polyline
+		(pts
+			(xy 426.72 269.24)
+			(xy 387.35 269.24)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "3bc74a97-b8a4-4e1b-94e5-3534165227b2")
+	)
+	(wire
+		(pts
+			(xy 208.28 83.82)
+			(xy 208.28 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3befb094-4a9f-46df-9f69-45d437d96a13")
+	)
+	(wire
+		(pts
+			(xy 254 101.6)
+			(xy 266.7 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f4ae222-7058-4c37-8417-d7fa9c0207ec")
+	)
+	(polyline
+		(pts
+			(xy 387.35 261.62)
+			(xy 426.72 261.62)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "42cc51f2-94ff-44b5-8af1-bcd0fc1549d6")
+	)
+	(wire
+		(pts
+			(xy 345.44 137.16)
+			(xy 337.82 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d080200-94ea-410f-85bb-6d4ee5374568")
+	)
+	(wire
+		(pts
+			(xy 271.78 149.86)
+			(xy 309.88 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dcc2e55-6bab-4a8c-96b4-c6a46a6d3c88")
+	)
+	(polyline
+		(pts
+			(xy 328.93 269.24)
+			(xy 387.35 269.24)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "5080c225-0382-4f85-8816-09860ed91b84")
+	)
+	(polyline
+		(pts
+			(xy 328.93 259.08)
+			(xy 328.93 274.32)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "578cdb09-b2cd-4d27-a943-26237ffdefab")
 	)
 	(wire
 		(pts
@@ -5322,7 +4796,422 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f93ced97-ad94-4ec9-bcf6-feaa1bc9e0a9")
+		(uuid "59feb7b2-3b54-46a0-af5c-675cae95670a")
+	)
+	(wire
+		(pts
+			(xy 259.08 213.36)
+			(xy 241.3 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5da6f863-ce66-49bd-b00a-ff143b567ad5")
+	)
+	(polyline
+		(pts
+			(xy 412.75 266.7)
+			(xy 412.75 269.24)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "5e77706e-761f-4fb7-a9a1-95a523825b44")
+	)
+	(polyline
+		(pts
+			(xy 387.35 259.08)
+			(xy 387.35 269.24)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "6c330ba7-c0fa-4e3b-8208-da58c9d6def2")
+	)
+	(wire
+		(pts
+			(xy 287.02 152.4)
+			(xy 271.78 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6efba23e-c4ab-4f48-807c-754cfdfcbe06")
+	)
+	(wire
+		(pts
+			(xy 182.88 142.24)
+			(xy 233.68 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "736c9c35-11b6-4bcb-867c-7f01db068cf3")
+	)
+	(bus
+		(pts
+			(xy 271.78 137.16)
+			(xy 309.88 137.16)
+		)
+		(stroke
+			(width 0.508)
+			(type solid)
+			(color 173 188 231 1)
+		)
+		(uuid "758d28de-14de-44e5-a4dc-0d706d8f34fe")
+	)
+	(wire
+		(pts
+			(xy 256.54 215.9)
+			(xy 256.54 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a038507-d57c-452b-8d2f-d0bab1e917a9")
+	)
+	(wire
+		(pts
+			(xy 226.06 134.62)
+			(xy 226.06 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8acb52-0385-45d4-94db-d5cc3a004709")
+	)
+	(wire
+		(pts
+			(xy 119.38 147.32)
+			(xy 119.38 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8039f81a-80c9-4b4f-be0f-1fb573625b85")
+	)
+	(wire
+		(pts
+			(xy 119.38 142.24)
+			(xy 172.72 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a9e12b-66c6-40f9-861d-2ff6de7d0176")
+	)
+	(wire
+		(pts
+			(xy 345.44 142.24)
+			(xy 337.82 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81accc2a-2944-4a87-b1c5-418a837c4dc4")
+	)
+	(wire
+		(pts
+			(xy 180.34 83.82)
+			(xy 162.56 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "823ea135-7aa0-44d0-a066-b4fa0a03a87f")
+	)
+	(wire
+		(pts
+			(xy 254 83.82)
+			(xy 266.7 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "831fe311-a96b-42e5-9927-40e18fe0624f")
+	)
+	(wire
+		(pts
+			(xy 271.78 83.82)
+			(xy 287.02 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a79b26d-e753-4970-86dc-8ba634ae8539")
+	)
+	(wire
+		(pts
+			(xy 271.78 78.74)
+			(xy 271.78 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fe06767-23f6-43b5-b289-ca29b66198b1")
+	)
+	(wire
+		(pts
+			(xy 241.3 83.82)
+			(xy 254 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "919daa93-d46e-4adf-b34c-995d80d05124")
+	)
+	(wire
+		(pts
+			(xy 208.28 78.74)
+			(xy 213.36 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93351b53-95dd-4c0a-899b-b9b880735bba")
+	)
+	(wire
+		(pts
+			(xy 271.78 154.94)
+			(xy 309.88 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93c1d7a5-9600-4457-beb9-698cfe9f7e3b")
+	)
+	(wire
+		(pts
+			(xy 119.38 149.86)
+			(xy 119.38 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9950b0dd-bd59-4af1-9c42-2aabf88b14f3")
+	)
+	(wire
+		(pts
+			(xy 254 96.52)
+			(xy 254 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b0a7eb-3036-4d8b-a4bb-9fea1e9fbbc0")
+	)
+	(wire
+		(pts
+			(xy 142.24 152.4)
+			(xy 172.72 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a646111-1938-4061-b7a0-eb9272bce7fa")
+	)
+	(wire
+		(pts
+			(xy 233.68 83.82)
+			(xy 233.68 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a537e0ce-f47e-4116-9613-44c1761cdf86")
+	)
+	(wire
+		(pts
+			(xy 208.28 83.82)
+			(xy 190.5 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7f364e3-6877-49e1-a764-0819075e87c9")
+	)
+	(wire
+		(pts
+			(xy 256.54 208.28)
+			(xy 259.08 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab0c1eb5-5c2a-4b79-ab44-5f41f54591e7")
+	)
+	(wire
+		(pts
+			(xy 233.68 88.9)
+			(xy 228.6 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab7c7adf-e15d-4ef4-8a45-88cf8f8b07a0")
+	)
+	(wire
+		(pts
+			(xy 312.42 88.9)
+			(xy 320.04 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac2c2cd0-c8f8-45e1-bf2f-6abfd673c3bf")
+	)
+	(polyline
+		(pts
+			(xy 377.19 269.24)
+			(xy 377.19 271.78)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "b69a7039-1061-4054-9be1-ad544b8c81bd")
+	)
+	(wire
+		(pts
+			(xy 259.08 210.82)
+			(xy 241.3 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd60d07f-7023-4b50-a357-9531c47fbc41")
+	)
+	(polyline
+		(pts
+			(xy 328.93 271.78)
+			(xy 387.35 271.78)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "bd6c7337-8f26-44a6-b187-315c2b173b61")
+	)
+	(polyline
+		(pts
+			(xy 426.72 274.32)
+			(xy 320.04 274.32)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "c445492f-8689-48cc-a48a-03734bbca6dd")
+	)
+	(wire
+		(pts
+			(xy 241.3 101.6)
+			(xy 254 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c470383c-d7f3-4772-a146-3ec3592a3805")
+	)
+	(wire
+		(pts
+			(xy 119.38 83.82)
+			(xy 119.38 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9024139-c505-4483-b9c5-a2a7c43047ce")
+	)
+	(wire
+		(pts
+			(xy 271.78 157.48)
+			(xy 309.88 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9dde200-0ca5-4bb2-9e83-3275e3a01fb7")
+	)
+	(wire
+		(pts
+			(xy 124.46 83.82)
+			(xy 119.38 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da921327-c4f8-4f73-a063-bf0083c39b53")
+	)
+	(polyline
+		(pts
+			(xy 426.72 259.08)
+			(xy 328.93 259.08)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "daf4ead5-7a45-4923-9c5a-34ac79884367")
+	)
+	(wire
+		(pts
+			(xy 241.3 96.52)
+			(xy 241.3 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db5892d8-f67b-4e16-bd23-960224f227a8")
+	)
+	(polyline
+		(pts
+			(xy 387.35 264.16)
+			(xy 426.72 264.16)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "dd150bbb-441f-49e4-b89b-351a4d2e4329")
 	)
 	(wire
 		(pts
@@ -5333,147 +5222,118 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fdd763a7-4ff7-4da3-8dc8-3fe094d00def")
+		(uuid "e1f0ee91-de5b-475b-bfd1-073dc1563c7b")
 	)
-	(label "LIGHT"
-		(at 241.3 213.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(polyline
+		(pts
+			(xy 328.93 264.16)
+			(xy 387.35 264.16)
 		)
-		(uuid "13ded31e-b1e2-4781-b735-d78b2518f102")
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "e33818ed-7ec1-4e8d-84ca-36b06a7cce4e")
 	)
-	(label "FPD_N"
-		(at 198.12 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 256.54 205.74)
+			(xy 259.08 205.74)
 		)
-		(uuid "16c4b403-62d1-4c93-ae04-98596b5b562f")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e56fd23f-6bbd-4d8e-a089-26f2ef80f359")
 	)
-	(label "12V_VPOC_L1"
-		(at 137.16 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 266.7 104.14)
+			(xy 266.7 101.6)
 		)
-		(uuid "1a424189-1b17-4588-8f9e-1c669a1e1e3d")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5e5d60f-e498-406b-be04-c30d5657817e")
 	)
-	(label "12V_VPOC_L3"
-		(at 193.04 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 182.88 152.4)
+			(xy 210.82 152.4)
 		)
-		(uuid "221d8244-d614-4c69-a756-58d1b63585d3")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec175bc2-62f9-4401-9495-ebb4a5dad1a8")
 	)
-	(label "CAM_RST_L"
-		(at 287.02 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 213.36 88.9)
+			(xy 208.28 88.9)
 		)
-		(uuid "2862406f-d362-466c-8f5d-021109df8684")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f4ed5d-878c-4a18-94a1-b6e10c7ca58f")
 	)
-	(label "FPD_DATA"
-		(at 137.16 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 119.38 154.94)
+			(xy 119.38 152.4)
 		)
-		(uuid "2aa25aba-61a4-4308-9921-61fd5f7a59d9")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4867f14-69ec-4b78-93db-1523a8f6b669")
 	)
-	(label "12V_VPOC_L2"
-		(at 165.1 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 254 83.82)
+			(xy 254 86.36)
 		)
-		(uuid "444897a0-91e0-4572-9541-0e470e7ff8ea")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5d2538e-1df1-4baa-b7be-4bc577a587a5")
 	)
-	(label "CAM_FLASH"
-		(at 287.02 149.86 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 134.62 83.82)
+			(xy 152.4 83.82)
 		)
-		(uuid "49901c61-04ca-48fd-b86c-dd336c44017f")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8c17b21-4f88-4595-b26e-2ab167db6fda")
 	)
-	(label "CLK"
-		(at 287.02 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 241.3 83.82)
+			(xy 241.3 86.36)
 		)
-		(uuid "5241cb17-7c8c-45c5-82e3-9e0c470a9d5f")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd593474-b908-4ded-a297-19278267cee4")
 	)
-	(label "CAM_TRIGGER"
-		(at 287.02 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(wire
+		(pts
+			(xy 266.7 101.6)
+			(xy 266.7 96.52)
 		)
-		(uuid "7defdb99-653a-43dc-9fd2-1b39bbfab29d")
-	)
-	(label "FPD_P"
-		(at 198.12 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(uuid "a5a08461-383c-47a5-b149-cd51612a42d7")
-	)
-	(label "CAM_FLASH"
-		(at 241.3 210.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c5ab4cad-4c4f-43cb-b924-d67e12708979")
-	)
-	(label "LIGHT"
-		(at 279.4 152.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "caff5642-8281-4cc8-a84a-0760a580f488")
-	)
-	(label "MIPI"
-		(at 287.02 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ea557f76-879d-40cc-9a30-82672301f137")
+		(uuid "fedceba6-3a5e-4092-8ea0-903fd3e3e53c")
 	)
 	(label "FPD_DOUT_C_N"
 		(at 152.4 152.4 0)
@@ -5483,7 +5343,17 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f05d2750-bca8-431f-9dbe-3e2539f3205b")
+		(uuid "284193ea-8e86-4d23-9ffb-11e38623228c")
+	)
+	(label "CAM_FLASH"
+		(at 241.3 210.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "365d154d-2002-4a56-be43-2547e960d54c")
 	)
 	(label "I2C"
 		(at 287.02 139.7 0)
@@ -5493,7 +5363,434 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "fa355290-1cb5-49ee-a18a-b8de78d4422c")
+		(uuid "37548ba1-fd95-4edf-8b5f-64e0c26718de")
+	)
+	(label "CAM_FLASH"
+		(at 287.02 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "49377c7a-d0ad-47ef-87d4-3eaf3d96375e")
+	)
+	(label "12V_VPOC_L2"
+		(at 165.1 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c490458-197a-49dd-9b47-088991e94189")
+	)
+	(label "LIGHT"
+		(at 241.3 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a5f72bc-f112-4e04-adb1-fbc7ef3e9e6d")
+	)
+	(label "CAM_RST_L"
+		(at 287.02 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "61d4501a-7c28-4735-bc04-d5c3d3b50fbf")
+	)
+	(label "FPD_DATA"
+		(at 137.16 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "76ea7f8c-6988-49ce-a374-eeed38d1fbf2")
+	)
+	(label "MIPI"
+		(at 287.02 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7bfa4c01-7fa2-4cd8-a376-ee7f63d2b39c")
+	)
+	(label "12V_VPOC_L3"
+		(at 193.04 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d024ca9-b7cc-4135-b6b4-d3d8c63f270b")
+	)
+	(label "CLK"
+		(at 287.02 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "915dba5d-44e4-4f54-8c24-c64a2b50f1e1")
+	)
+	(label "FPD_N"
+		(at 198.12 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2a7a47f-ce97-421b-b1bc-8774cb819f79")
+	)
+	(label "CAM_TRIGGER"
+		(at 287.02 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aab2983b-86cb-40f5-9353-74212cd15f5d")
+	)
+	(label "12V_VPOC_L1"
+		(at 137.16 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "adccb578-c36c-4285-ab75-376241b9f4d7")
+	)
+	(label "FPD_P"
+		(at 198.12 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de7db1a4-3707-4385-9e8e-2c685625f584")
+	)
+	(label "LIGHT"
+		(at 279.4 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f27ca0fd-271d-4f7c-b8fe-a18cca42a8a2")
+	)
+	(symbol
+		(lib_id "Camera_import-altium-import:24V_VPOC_BAR")
+		(at 256.54 203.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "044a9bbe-cb6a-4cc9-b9a3-3dbfdc4fca8e")
+		(property "Reference" "#PWR?"
+			(at 256.54 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "24V_VPOC"
+			(at 256.54 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "89a5a435-1b06-437d-a20a-582b8af7c320")
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Camera_import-altium-import:1V8_BAR")
+		(at 345.44 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0494b7ef-f4d5-4dc1-ad6d-5aaad4ea31a9")
+		(property "Reference" "#PWR?"
+			(at 345.44 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1V8"
+			(at 349.25 139.7 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 345.44 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 345.44 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "bb36690d-0fb3-4085-9bff-23f7a7ba44e8")
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Camera_import-altium-import:GND_POWER_GROUND")
+		(at 119.38 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09c90d99-c70f-47e0-b572-24852cdfa509")
+		(property "Reference" "#PWR?"
+			(at 119.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "177cea7f-74b1-47b8-bd3e-899f92c8c47b")
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Camera_import-altium-import:GND_POWER_GROUND")
+		(at 266.7 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a7918b3-5c3c-4fb2-816d-a94fdccf22c7")
+		(property "Reference" "#PWR?"
+			(at 266.7 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.7 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 266.7 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "4e3525e7-b319-49a5-a3e7-7faa25ea893c")
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Camera_import-altium-import:2V8_BAR")
@@ -5505,7 +5802,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "022a616b-b3ed-4f2a-b373-45e2f01ea4e0")
+		(uuid "104c5216-de5a-4a4d-bcf0-3f596724e70a")
 		(property "Reference" "#PWR?"
 			(at 345.44 137.16 0)
 			(hide yes)
@@ -5559,11 +5856,11 @@
 			)
 		)
 		(pin ""
-			(uuid "58b99735-9467-4285-ab4b-1030040b135a")
+			(uuid "ee784877-d0a5-4827-8c50-8242f2ad3c97")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -5571,8 +5868,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:BRC2016T100K")
-		(at 220.98 88.9 0)
+		(lib_id "LIB:RMCA0402FT49R9-HP")
+		(at 134.62 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5580,9 +5877,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "03b85d57-a241-43d0-94a0-dba260396a8f")
-		(property "Reference" "L4"
-			(at 210.82 88.9 90)
+		(uuid "1064473b-591b-4da1-b685-b56db042e672")
+		(property "Reference" "R2"
+			(at 127 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5592,8 +5889,9 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "10µH"
-			(at 213.36 96.52 90)
+		(property "Value" "49.9"
+			(at 131.826 167.132 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5603,8 +5901,8 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "LIB:0805_2.0x1.6x1.6mm_IND"
-			(at 220.98 88.9 0)
+		(property "Footprint" "LIB:Generic 0402 Resistor"
+			(at 134.62 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5615,7 +5913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 88.9 0)
+			(at 134.62 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5625,8 +5923,8 @@
 				)
 			)
 		)
-		(property "Description" "IND 10UH 20% 3.1A SHD"
-			(at 220.98 88.9 0)
+		(property "Description" "RES, 0402, 49.9 ohm, 1%, 0.1W, AUTO"
+			(at 134.62 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5637,21 +5935,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "b241cfdb-067d-4c85-8d60-e631e8696746")
+			(uuid "a08b1373-4d8b-439b-b507-6f7ebd4cd7a6")
 		)
 		(pin "2"
-			(uuid "1913a58a-3724-4d0f-952a-a2578dafe77a")
+			(uuid "684da7a1-13b8-4735-bfc0-4964d13f1874")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "L4")
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "R2")
 					(unit 1)
 				)
 			)
 		)
-		(property "ComponentLink1Description" "New link"
-			(at 220.98 88.9 0)
+		(property "Power" "62.5mW"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5659,8 +5957,8 @@
 				(hide yes)
 			)
 		)
-		(property "ComponentLink1URL" "*"
-			(at 220.98 88.9 0)
+		(property "Tolerance" "1%"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5668,8 +5966,8 @@
 				(hide yes)
 			)
 		)
-		(property "DCR" "0.52"
-			(at 220.98 88.9 0)
+		(property "Case/Package" "0402"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5677,8 +5975,8 @@
 				(hide yes)
 			)
 		)
-		(property "Current Rating" "450mA"
-			(at 220.98 88.9 0)
+		(property "ALTIUM_VALUE" "xOhm"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5686,8 +5984,8 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0806"
-			(at 220.98 88.9 0)
+		(property "MPN" "RMCA0402FT49R9-HP"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5695,8 +5993,8 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xxuH"
-			(at 220.98 88.9 0)
+		(property "AECQ" "Yes"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5704,8 +6002,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "BRC2016T100K"
-			(at 220.98 88.9 0)
+		(property "Max Operating Temperature" "155°C"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5713,8 +6011,8 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "No"
-			(at 220.98 88.9 0)
+		(property "Min Operating Temperature" "-55°C"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5722,35 +6020,8 @@
 				(hide yes)
 			)
 		)
-		(property "Current - Saturation" "3.3A"
-			(at 220.98 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "1.6mm"
-			(at 220.98 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "105°C"
-			(at 220.98 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-40°C"
-			(at 220.98 88.9 0)
+		(property "Mounting Technology" "SMD"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5759,7 +6030,7 @@
 			)
 		)
 		(property "Pins" "2"
-			(at 220.98 88.9 0)
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5767,26 +6038,8 @@
 				(hide yes)
 			)
 		)
-		(property "Self Resonant Frequency" "35MHz"
-			(at 220.98 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Shielded" "Yes"
-			(at 220.98 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 220.98 88.9 0)
+		(property "Voltage Rating" "50V"
+			(at 134.62 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5796,8 +6049,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Camera_import-altium-import:GND_POWER_GROUND")
-		(at 266.7 104.14 0)
+		(lib_id "LIB:GRT155R71H104KE01D")
+		(at 241.3 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5805,9 +6058,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0a5505d6-59cb-46af-99ff-86d88ead19ca")
-		(property "Reference" "#PWR?"
-			(at 266.7 104.14 0)
+		(uuid "1b3c8f34-82f4-4826-a1b1-e2f3944647e1")
+		(property "Reference" "C1"
+			(at 243.586 89.154 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "100nF"
+			(at 243.84 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "LIB:Generic 0402 capacitor"
+			(at 241.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5817,8 +6093,9 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 266.7 110.49 0)
+		(property "Datasheet" ""
+			(at 241.3 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5827,8 +6104,247 @@
 				)
 			)
 		)
+		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+			(at 241.3 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b738e5a8-5f73-4f42-9588-f5ccfd9f011d")
+		)
+		(pin "2"
+			(uuid "5c72d2b1-0961-48c6-9019-21d6e1854600")
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Case/Package" "0402"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ALTIUM_VALUE" "000uF"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GRT155R71H104KE01D"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "AECQ" "Yes"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Capacitor Type" "Ceramic"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dielectric Material" "Ceramic"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Multilayer" "Yes"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Pins" "2"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 241.3 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Camera_import-altium-import:3V3_BAR")
+		(at 320.04 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "33417700-544e-4a9f-ad29-dc509b7f092a")
+		(property "Reference" "#PWR?"
+			(at 320.04 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 323.85 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(property "Footprint" ""
-			(at 266.7 104.14 0)
+			(at 320.04 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5838,7 +6354,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 104.14 0)
+			(at 320.04 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5848,7 +6364,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 266.7 104.14 0)
+			(at 320.04 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5858,11 +6374,11 @@
 			)
 		)
 		(pin ""
-			(uuid "3c7a4eaa-f460-4023-8b37-efc663cd277d")
+			(uuid "c3b5405a-d931-4854-b2a8-0735272391a6")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -5879,7 +6395,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0b88ed83-cb0e-47a2-bdf7-7fcb185a2b74")
+		(uuid "3d658ecd-d6ad-4de9-809c-92ec5e4ca203")
 		(property "Reference" "#PWR?"
 			(at 226.06 134.62 0)
 			(hide yes)
@@ -5932,11 +6448,11 @@
 			)
 		)
 		(pin ""
-			(uuid "16c7caad-fa8b-49d0-b261-dac722ce306e")
+			(uuid "2bcdc7f6-4800-473f-939b-7e26fda3b44e")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -5944,8 +6460,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:MMCX-J-P-H-ST-SM1")
-		(at 91.44 149.86 0)
+		(lib_id "Camera_import-altium-import:24V_VPOC_BAR")
+		(at 271.78 78.74 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5953,432 +6469,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0ee98b87-b551-4edd-96cf-1b104112c047")
-		(property "Reference" "J1"
-			(at 90.424 146.304 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "MMCX-J-P-H-ST-SM1"
-			(at 90.424 154.686 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "LIB:MMCX-J-P-H-ST-SM1"
-			(at 91.44 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RF / Coaxial Connector, MMCX Coaxial, Straight Jack, Surface Mount Vertical, 50 ohm"
-			(at 91.44 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "S2"
-			(uuid "125ee2c2-322e-4860-a5c1-d5dab04fcb1d")
-		)
-		(pin "1"
-			(uuid "64869d1c-faa1-4cdf-97e0-b0c4c0ae4bdd")
-		)
-		(pin "S1"
-			(uuid "5a4ee098-2a1f-41d7-9a65-5594ba2cba66")
-		)
-		(pin "S3"
-			(uuid "d822eb96-a122-457a-9c88-af23c73f1497")
-		)
-		(pin "S4"
-			(uuid "fdb4c001-b905-41ae-a5c6-244b8c36e2b3")
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-		(property "MPN" "MMCX-J-P-H-ST-SM1"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Case/Package" "MMCX SMD"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Connector Type" "MMCX, Socket"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Gender" "Female"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Length" "3.45mm"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Samtec"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Series" "MMCX"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Current Rating" "1.5A"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "125°C"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-65°C"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Surface Mount"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "335V"
-			(at 91.44 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LIB:BLM18HE152SN1D")
-		(at 129.54 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30438845-c5a8-4c9f-9fa5-21f56d2c3a79")
-		(property "Reference" "L1"
-			(at 127.508 81.026 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "BLM18HE152SN1D"
-			(at 122.428 89.662 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "LIB:0603_1.6x0.8x0.8mm_IND_2"
-			(at 129.54 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ferrite Beads Multi-Layer 1.5KOhm 25% 100MHz 500mA 500mOhm DCR 0603 T/R"
-			(at 129.54 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a955af86-c74b-48b9-94b1-ccd0011828e7")
-		)
-		(pin "2"
-			(uuid "07619f14-7455-4413-bd7b-03e8070a71ae")
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-		(property "ComponentLink1Description" "New link"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ComponentLink1URL" "*"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DCR" "20.5m"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Current Rating" "400mA"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Case/Package" "0603"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "xxuH"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "BLM18HE152SN1D"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "no"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Current - Saturation" "13.3A"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "800µm"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "125°C"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Shielded" "Yes"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "25%"
-			(at 129.54 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Camera_import-altium-import:1V8_BAR")
-		(at 320.04 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "42025441-7b81-435e-98d9-000a32ba085c")
+		(uuid "3d7f229a-3145-48e0-b143-e97801abf02e")
 		(property "Reference" "#PWR?"
-			(at 320.04 88.9 0)
+			(at 271.78 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6388,19 +6481,18 @@
 				)
 			)
 		)
-		(property "Value" "1V8"
-			(at 323.85 88.9 90)
+		(property "Value" "24V_VPOC"
+			(at 271.78 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 320.04 88.9 0)
+			(at 271.78 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6410,7 +6502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 320.04 88.9 0)
+			(at 271.78 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6420,7 +6512,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 320.04 88.9 0)
+			(at 271.78 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6430,11 +6522,11 @@
 			)
 		)
 		(pin ""
-			(uuid "047996fb-5712-47dd-8de9-6bf941dc6aad")
+			(uuid "0125c2ca-1140-4189-afab-6d47586b29c7")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -6451,7 +6543,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4cd5906c-9eae-4754-9a0d-985d724a3af5")
+		(uuid "52afabb8-8556-4a7f-9a51-836564cf24ea")
 		(property "Reference" "L2"
 			(at 155.448 81.026 90)
 			(show_name no)
@@ -6507,15 +6599,15 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "1a659832-3141-4200-b6b0-51c53ef57fce")
-		)
 		(pin "1"
-			(uuid "f642c02a-6abb-4086-b4c0-94a0b61ac7e1")
+			(uuid "66e0a9a1-f9ee-476a-9ae9-ecf311afed29")
+		)
+		(pin "2"
+			(uuid "b64e807d-3a4f-4c14-90f8-b7a016adfb4c")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "L2")
 					(unit 1)
 				)
@@ -6667,7 +6759,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4d290100-d019-4f7d-9bb3-445a1dcdc844")
+		(uuid "5d3dc2e2-cb1f-471e-b767-ec768a2f8e06")
 		(property "Reference" "C2"
 			(at 256.286 89.154 90)
 			(show_name no)
@@ -6725,14 +6817,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "e7aba72b-39d0-4633-8e01-152cd2894ca9")
+			(uuid "3e6a4625-65c3-4b04-8a98-95193a880461")
 		)
 		(pin "2"
-			(uuid "e5ebe883-1bfa-45f2-978c-7de7e738a167")
+			(uuid "4d0ab596-4594-4b22-a73d-7d9f9e6b7996")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "C2")
 					(unit 1)
 				)
@@ -6938,8 +7030,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Camera_import-altium-import:1V2_BAR")
-		(at 345.44 142.24 90)
+		(lib_id "LIB:BLM18HE152SN1D")
+		(at 129.54 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6947,9 +7039,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5bec5ccc-49f9-49a7-8ae2-b4c5c5ce9e87")
-		(property "Reference" "#PWR?"
-			(at 345.44 142.24 0)
+		(uuid "612ea900-12ff-4acb-a801-f868b05fb57d")
+		(property "Reference" "L1"
+			(at 127.508 81.026 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "BLM18HE152SN1D"
+			(at 122.428 89.662 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "LIB:0603_1.6x0.8x0.8mm_IND_2"
+			(at 129.54 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6959,29 +7073,9 @@
 				)
 			)
 		)
-		(property "Value" "1V2"
-			(at 349.25 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 345.44 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" ""
-			(at 345.44 142.24 0)
+			(at 129.54 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6990,8 +7084,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 345.44 142.24 0)
+		(property "Description" "Ferrite Beads Multi-Layer 1.5KOhm 25% 100MHz 500mA 500mOhm DCR 0603 T/R"
+			(at 129.54 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7000,21 +7095,159 @@
 				)
 			)
 		)
-		(pin ""
-			(uuid "1399c783-c8d0-48a7-a977-9f11c38c942b")
+		(pin "1"
+			(uuid "bd3eacf6-257c-48e2-9b98-a99f6988e2ae")
+		)
+		(pin "2"
+			(uuid "448ffa01-9577-4268-bfd7-aff56ffd2ca4")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "#PWR?")
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "L1")
 					(unit 1)
 				)
+			)
+		)
+		(property "ComponentLink1Description" "New link"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ComponentLink1URL" "*"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DCR" "20.5m"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current Rating" "400mA"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Case/Package" "0603"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ALTIUM_VALUE" "xxuH"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "BLM18HE152SN1D"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "AECQ" "no"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Saturation" "13.3A"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "800µm"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Pins" "2"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Shielded" "Yes"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "25%"
+			(at 129.54 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 	)
 	(symbol
 		(lib_id "LIB:GRM155R71H473KE14D")
-		(at 177.8 142.24 90)
+		(at 177.8 152.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7022,9 +7255,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6265372e-1607-4afc-9802-daf4d4029494")
-		(property "Reference" "C4"
-			(at 170.18 142.24 0)
+		(uuid "65b76f24-a932-4f96-9261-e3b8a2c9c243")
+		(property "Reference" "C5"
+			(at 170.18 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7035,7 +7268,7 @@
 			)
 		)
 		(property "Value" "47nF"
-			(at 175.006 155.702 0)
+			(at 175.006 165.862 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7047,7 +7280,7 @@
 			)
 		)
 		(property "Footprint" "LIB:Generic 0402 capacitor"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7058,7 +7291,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7069,7 +7302,7 @@
 			)
 		)
 		(property "Description" "50V 47nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7080,21 +7313,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "3158d727-111a-4f76-8198-c29c8e5d0baf")
+			(uuid "7af9e24a-dca7-4919-87c8-66b1de31520c")
 		)
 		(pin "2"
-			(uuid "42d02db5-70e5-4228-bf61-f2c98f0960ee")
+			(uuid "98a2a700-aacf-4475-80f9-232e1e11b191")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "C4")
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "C5")
 					(unit 1)
 				)
 			)
 		)
 		(property "Temperature Coefficient" "x00"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7103,7 +7336,7 @@
 			)
 		)
 		(property "Voltage Rating" "50V"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7112,7 +7345,7 @@
 			)
 		)
 		(property "Case/Package" "0402"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7121,7 +7354,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "000uF"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7130,7 +7363,7 @@
 			)
 		)
 		(property "MPN" "GRM155R71H473KE14D"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7139,7 +7372,7 @@
 			)
 		)
 		(property "AECQ" "No"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7148,7 +7381,7 @@
 			)
 		)
 		(property "Capacitor Type" "Ceramic"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7157,7 +7390,7 @@
 			)
 		)
 		(property "Max Operating Temperature" "125°C"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7166,7 +7399,7 @@
 			)
 		)
 		(property "Min Operating Temperature" "-55°C"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7175,7 +7408,7 @@
 			)
 		)
 		(property "Mounting Technology" "SMD"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7184,7 +7417,7 @@
 			)
 		)
 		(property "Pins" "2"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7193,7 +7426,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 177.8 142.24 0)
+			(at 177.8 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7203,8 +7436,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:RMCA0402FT49R9-HP")
-		(at 134.62 152.4 0)
+		(lib_id "LIB:MMCX-J-P-H-ST-SM1")
+		(at 91.44 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7212,9 +7445,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6d13dc75-1a4f-458d-aec1-94f8d18c257e")
-		(property "Reference" "R2"
-			(at 127 152.4 90)
+		(uuid "65c0b473-0ed2-428f-8dcb-a65231dc7f58")
+		(property "Reference" "J1"
+			(at 90.424 146.304 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7224,9 +7457,8 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "49.9"
-			(at 131.826 167.132 90)
-			(hide yes)
+		(property "Value" "MMCX-J-P-H-ST-SM1"
+			(at 90.424 154.686 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7236,8 +7468,8 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "LIB:Generic 0402 Resistor"
-			(at 134.62 152.4 0)
+		(property "Footprint" "Vault:MMCX-J-P-H-ST-SM1"
+			(at 91.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7248,7 +7480,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 152.4 0)
+			(at 91.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7258,8 +7490,8 @@
 				)
 			)
 		)
-		(property "Description" "RES, 0402, 49.9 ohm, 1%, 0.1W, AUTO"
-			(at 134.62 152.4 0)
+		(property "Description" "RF / Coaxial Connector, MMCX Coaxial, Straight Jack, Surface Mount Vertical, 50 ohm"
+			(at 91.44 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7270,21 +7502,30 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6c49b41-3b14-4cf1-9183-9c680e680ca1")
+			(uuid "05a5c3fa-dbd5-4134-8ca9-f8db18a12422")
 		)
-		(pin "2"
-			(uuid "b7b648e1-ee8e-428e-83b3-9bc42c96657d")
+		(pin "S2"
+			(uuid "97f87354-51e9-4bfc-a7af-5782856a8042")
+		)
+		(pin "S1"
+			(uuid "6319ef52-aee8-4765-8cb0-bfab0eb5cd30")
+		)
+		(pin "S4"
+			(uuid "76a95d50-c19f-4196-a9a7-5d30e5e84d4e")
+		)
+		(pin "S3"
+			(uuid "db89cd4c-a6bb-4aa7-ae5d-fcaa371694de")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "R2")
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "J1")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "62.5mW"
-			(at 134.62 152.4 0)
+		(property "MPN" "MMCX-J-P-H-ST-SM1"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7292,8 +7533,8 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "1%"
-			(at 134.62 152.4 0)
+		(property "Case/Package" "MMCX SMD"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7301,8 +7542,8 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402"
-			(at 134.62 152.4 0)
+		(property "Connector Type" "MMCX, Socket"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7310,8 +7551,8 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
-			(at 134.62 152.4 0)
+		(property "Gender" "Female"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7319,8 +7560,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RMCA0402FT49R9-HP"
-			(at 134.62 152.4 0)
+		(property "Length" "3.45mm"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7328,8 +7569,8 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "Yes"
-			(at 134.62 152.4 0)
+		(property "Manufacturer" "Samtec"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7337,8 +7578,8 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "155°C"
-			(at 134.62 152.4 0)
+		(property "Manufacturer Series" "MMCX"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7346,8 +7587,8 @@
 				(hide yes)
 			)
 		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 134.62 152.4 0)
+		(property "Max Current Rating" "1.5A"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7355,8 +7596,26 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
-			(at 134.62 152.4 0)
+		(property "Max Operating Temperature" "125°C"
+			(at 91.44 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-65°C"
+			(at 91.44 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7365,7 +7624,7 @@
 			)
 		)
 		(property "Pins" "2"
-			(at 134.62 152.4 0)
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7373,13 +7632,87 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "50V"
-			(at 134.62 152.4 0)
+		(property "Voltage Rating" "335V"
+			(at 91.44 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Camera_import-altium-import:GND_POWER_GROUND")
+		(at 256.54 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6b74e9e4-eaec-45d8-9146-c6c182d2e4c4")
+		(property "Reference" "#PWR?"
+			(at 256.54 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 256.54 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "44494523-d7e0-45e0-b681-04537970266c")
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "#PWR?")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -7393,7 +7726,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6d1737d5-4ad6-4d53-aa5a-427143288bc0")
+		(uuid "8a29e968-7242-4709-a102-025f966d40ae")
 		(property "Reference" "MP1"
 			(at 184.15 200.406 90)
 			(show_name no)
@@ -7416,7 +7749,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "LIB:M12_lens_holder_20mm"
+		(property "Footprint" "Vault:M12_lens_holder_20mm"
 			(at 187.96 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -7451,7 +7784,7 @@
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "MP1")
 					(unit 1)
 				)
@@ -7468,8 +7801,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:Blank")
-		(at 218.44 78.74 0)
+		(lib_id "Camera_import-altium-import:2V8_BAR")
+		(at 320.04 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7477,20 +7810,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7f7dd341-87ad-4e1f-8962-d0b94d5da7ae")
-		(property "Reference" "R1"
-			(at 215.646 77.724 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "2m"
-			(at 215.646 93.472 90)
+		(uuid "96b45bf8-8997-4bf1-ab06-6db921dd084c")
+		(property "Reference" "#PWR?"
+			(at 320.04 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7498,12 +7820,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
 			)
 		)
-		(property "Footprint" "LIB:Generic 1206 resistor"
-			(at 218.44 78.74 0)
-			(hide yes)
+		(property "Value" "2V8"
+			(at 323.85 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 320.04 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7513,8 +7844,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 78.74 0)
-			(hide yes)
+			(at 320.04 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7523,9 +7853,8 @@
 				)
 			)
 		)
-		(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
-			(at 218.44 78.74 0)
-			(hide yes)
+		(property "Description" ""
+			(at 320.04 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7534,108 +7863,15 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "d2e3d2c8-2707-4275-9c79-cc51822dfa11")
-		)
-		(pin "2"
-			(uuid "acbc00ba-23ee-4512-9bc9-ad17ba9e6e01")
+		(pin ""
+			(uuid "e447d8b4-4d0a-4698-b110-919af93d889a")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "R1")
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "#PWR?")
 					(unit 1)
 				)
-			)
-		)
-		(property "Power" "1.5W"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Case/Package" "1206"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "xOhm"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "Blank"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "170°C"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 218.44 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 	)
@@ -7649,7 +7885,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "87fe3286-4db3-4c0f-98c5-136cf11af014")
+		(uuid "9cf434df-5bb7-4efd-a805-fe7123e2b77f")
 		(property "Reference" "L3"
 			(at 183.388 81.026 90)
 			(show_name no)
@@ -7705,15 +7941,15 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "971b10d5-b0d5-46b5-b17f-fa2fca31df7f")
-		)
 		(pin "1"
-			(uuid "bde549db-5000-4d08-a0a0-cc49bdd4bcc3")
+			(uuid "855bef7f-9dca-4665-b78e-895839a0bcf9")
+		)
+		(pin "2"
+			(uuid "d7170d1c-93b5-4ec8-9b40-318d6f61700b")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "L3")
 					(unit 1)
 				)
@@ -7856,8 +8092,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Camera_import-altium-import:24V_VPOC_BAR")
-		(at 256.54 203.2 180)
+		(lib_id "LIB:CL31A106MBHNNNE")
+		(at 266.7 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7865,9 +8101,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8c0410fc-4b12-4874-a819-3fc2f88f03ad")
-		(property "Reference" "#PWR?"
-			(at 256.54 203.2 0)
+		(uuid "a0263ab0-e208-466b-9039-2a0583fbdbcf")
+		(property "Reference" "C3"
+			(at 268.986 89.154 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "10µF"
+			(at 268.986 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "LIB:Generic 1206 Capacitor"
+			(at 266.7 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7877,28 +8136,9 @@
 				)
 			)
 		)
-		(property "Value" "24V_VPOC"
-			(at 256.54 199.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 256.54 203.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" ""
-			(at 256.54 203.2 0)
+			(at 266.7 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7907,8 +8147,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 256.54 203.2 0)
+		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 20% +Tol, 20% -Tol, X5R, 15% TC, 10uF, Surface Mount, 1206"
+			(at 266.7 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7917,21 +8158,222 @@
 				)
 			)
 		)
-		(pin ""
-			(uuid "e903da03-0d32-4ba4-a5bd-da982adbabb6")
+		(pin "2"
+			(uuid "07b64a50-7ac9-4a80-b6a2-949f40cd1944")
+		)
+		(pin "1"
+			(uuid "6d1b60d3-c2a0-4c71-b76e-ddba18186ec8")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "#PWR?")
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "C3")
 					(unit 1)
 				)
+			)
+		)
+		(property "Temperature Coefficient" "X5R"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Case/Package" "1206"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ALTIUM_VALUE" "000uF"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL31A106MBHNNNE"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "AECQ" "No"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Capacitor Type" "Ceramic"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dielectric Material" "Ceramic"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JESD-609 Code" "e3"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Operating Temperature" "85°C"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Multilayer" "Yes"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Pins" "2"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Temperature Characteristics Code" "X5R"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Terminal Finish" "Nickel"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "20%"
+			(at 266.7 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Camera_import-altium-import:24V_VPOC_BAR")
-		(at 271.78 78.74 180)
+		(lib_id "LIB:BRC2016T100K")
+		(at 220.98 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7939,9 +8381,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9d47f44b-03f6-4683-9667-da96c76aa935")
-		(property "Reference" "#PWR?"
-			(at 271.78 78.74 0)
+		(uuid "abc47ea1-d2ae-4b0c-84ac-7d983a0c4d67")
+		(property "Reference" "L4"
+			(at 210.82 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "10µH"
+			(at 213.36 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "LIB:0805_2.0x1.6x1.6mm_IND"
+			(at 220.98 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7951,28 +8415,9 @@
 				)
 			)
 		)
-		(property "Value" "24V_VPOC"
-			(at 271.78 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 271.78 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Datasheet" ""
-			(at 271.78 78.74 0)
+			(at 220.98 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7981,8 +8426,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 271.78 78.74 0)
+		(property "Description" "IND 10UH 20% 3.1A SHD"
+			(at 220.98 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7991,15 +8437,162 @@
 				)
 			)
 		)
-		(pin ""
-			(uuid "45fc092f-d9a5-4c8a-bab1-1eb32b1c93e2")
+		(pin "1"
+			(uuid "b1d3edda-677d-4c91-a95c-afb972223c06")
+		)
+		(pin "2"
+			(uuid "fb63a99a-0b0e-40a8-ad34-970461982950")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "#PWR?")
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "L4")
 					(unit 1)
 				)
+			)
+		)
+		(property "ComponentLink1Description" "New link"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ComponentLink1URL" "*"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DCR" "0.52"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current Rating" "450mA"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Case/Package" "0806"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ALTIUM_VALUE" "xxuH"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "BRC2016T100K"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "AECQ" "No"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current - Saturation" "3.3A"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.6mm"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Operating Temperature" "105°C"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Pins" "2"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Self Resonant Frequency" "35MHz"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Shielded" "Yes"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 220.98 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 	)
@@ -8014,7 +8607,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9f212a93-ae7c-47bc-a405-e3bebe664f18")
+		(uuid "bb965146-3c56-4671-b3b7-e179118f7a8b")
 		(property "Reference" "J2"
 			(at 266.7 203.2 90)
 			(show_name no)
@@ -8070,21 +8663,21 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "d2b0995b-3755-4683-8ddd-5910b0e47e16")
-		)
 		(pin "1"
-			(uuid "d87146b7-4189-4343-b2db-e3749021becc")
+			(uuid "f1b6965f-e207-4bd0-832b-6ec282a5c863")
 		)
 		(pin "3"
-			(uuid "fc1614ac-1c48-4c3f-86a1-23796ed321af")
+			(uuid "6b460e7c-e51a-4865-bddc-a64508786bbb")
 		)
 		(pin "4"
-			(uuid "e2c3d9cb-28b1-44c4-935b-b20335dc3051")
+			(uuid "22fb946e-9463-4a92-9577-01bcfb995753")
+		)
+		(pin "2"
+			(uuid "ddbd4063-16f7-40c8-ac68-813e3d0032de")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "J2")
 					(unit 1)
 				)
@@ -8353,702 +8946,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:CL31A106MBHNNNE")
-		(at 266.7 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a3780255-6c8f-4617-86d2-d953d37677eb")
-		(property "Reference" "C3"
-			(at 268.986 89.154 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "10µF"
-			(at 268.986 107.95 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "LIB:Generic 1206 Capacitor"
-			(at 266.7 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 20% +Tol, 20% -Tol, X5R, 15% TC, 10uF, Surface Mount, 1206"
-			(at 266.7 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9122741d-21ea-4fd2-bd75-7152babe4cdd")
-		)
-		(pin "1"
-			(uuid "d1d5a199-570c-4b54-acb7-aa55a03fd990")
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "50V"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Case/Package" "1206"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CL31A106MBHNNNE"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "No"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Capacitor Type" "Ceramic"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric Material" "Ceramic"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "JESD-609 Code" "e3"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "85°C"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Surface Mount"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Multilayer" "Yes"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package Shape" "Rectangular"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Packaging" "Tape and Reel"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reach SVHC Compliant" "Yes"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "RoHS Compliant" "Yes"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature Characteristics Code" "X5R"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Terminal Finish" "Nickel"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Termination" "Wraparound"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "20%"
-			(at 266.7 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Camera_import-altium-import:GND_POWER_GROUND")
-		(at 256.54 215.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b53f8e0a-3964-481b-8582-c63b748338fe")
-		(property "Reference" "#PWR?"
-			(at 256.54 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 256.54 222.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 256.54 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 256.54 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "10633b06-0a70-45af-a2f9-9ec3f7999266")
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Camera_import-altium-import:3V3_BAR")
-		(at 320.04 83.82 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c2c55f5d-8a7e-40c5-aedd-b1d0c917423b")
-		(property "Reference" "#PWR?"
-			(at 320.04 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3V3"
-			(at 323.85 83.82 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 320.04 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 320.04 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 320.04 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "12358e11-760e-425e-82f7-607259c8b84b")
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Camera_import-altium-import:2V8_BAR")
-		(at 320.04 86.36 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c2f524c7-d933-49d6-841f-cb742806d0e9")
-		(property "Reference" "#PWR?"
-			(at 320.04 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2V8"
-			(at 323.85 86.36 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 320.04 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 320.04 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 320.04 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "59f2ee91-c0d9-40e3-b5f7-59e5d1fefbf3")
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LIB:GRM155R71H473KE14D")
-		(at 177.8 152.4 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d78ea026-d10c-4177-8828-6bb54c42e725")
-		(property "Reference" "C5"
-			(at 170.18 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "47nF"
-			(at 175.006 165.862 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Footprint" "LIB:Generic 0402 capacitor"
-			(at 177.8 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "50V 47nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 177.8 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1b2f0ae6-8ef4-48ac-9414-0b8aaf6007e0")
-		)
-		(pin "1"
-			(uuid "660e8e41-01d7-49f7-ac31-ee34bb7a3aeb")
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "x00"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "50V"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Case/Package" "0402"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "GRM155R71H473KE14D"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "No"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Capacitor Type" "Ceramic"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "125°C"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "10%"
-			(at 177.8 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Camera_import-altium-import:1V8_BAR")
-		(at 345.44 139.7 90)
+		(at 320.04 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9056,9 +8955,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "ded0a3e2-cf37-4fa8-bb92-6dd8aa2a10c8")
+		(uuid "ce91e009-5529-4407-b357-4cc9d6fc0df4")
 		(property "Reference" "#PWR?"
-			(at 345.44 139.7 0)
+			(at 320.04 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9069,7 +8968,7 @@
 			)
 		)
 		(property "Value" "1V8"
-			(at 349.25 139.7 90)
+			(at 323.85 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9080,7 +8979,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 345.44 139.7 0)
+			(at 320.04 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9090,7 +8989,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 345.44 139.7 0)
+			(at 320.04 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9100,7 +8999,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 345.44 139.7 0)
+			(at 320.04 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9110,11 +9009,11 @@
 			)
 		)
 		(pin ""
-			(uuid "3cd39e92-daad-4bcd-928b-0b6515c5d355")
+			(uuid "b36dd334-3733-43aa-bd16-5beced225f4b")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -9122,8 +9021,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:GRT155R71H104KE01D")
-		(at 241.3 91.44 0)
+		(lib_id "LIB:GRM155R71H473KE14D")
+		(at 177.8 142.24 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9131,9 +9030,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e0cbdf25-503d-4a1f-b572-b0d03baf8ad6")
-		(property "Reference" "C1"
-			(at 243.586 89.154 90)
+		(uuid "cf1cf96c-91c9-43db-b21c-33ed48c1eecb")
+		(property "Reference" "C4"
+			(at 170.18 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9143,8 +9042,8 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "100nF"
-			(at 243.84 104.14 90)
+		(property "Value" "47nF"
+			(at 175.006 155.702 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9156,7 +9055,7 @@
 			)
 		)
 		(property "Footprint" "LIB:Generic 0402 capacitor"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9167,7 +9066,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9177,8 +9076,8 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
-			(at 241.3 91.44 0)
+		(property "Description" "50V 47nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 177.8 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9189,21 +9088,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "f45a8e3c-3292-4c42-be6d-a1c440f51da0")
+			(uuid "baf05aec-5e0e-4def-9e0b-fe7134cb6401")
 		)
 		(pin "2"
-			(uuid "07a043e4-1dde-453d-a9ae-6ba78ecee514")
+			(uuid "5f84be8e-10b8-4e73-aa3d-a1aecfeffa0a")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(reference "C1")
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "C4")
 					(unit 1)
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 241.3 91.44 0)
+		(property "Temperature Coefficient" "x00"
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9212,7 +9111,7 @@
 			)
 		)
 		(property "Voltage Rating" "50V"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9221,7 +9120,7 @@
 			)
 		)
 		(property "Case/Package" "0402"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9230,7 +9129,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "000uF"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9238,8 +9137,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GRT155R71H104KE01D"
-			(at 241.3 91.44 0)
+		(property "MPN" "GRM155R71H473KE14D"
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9247,8 +9146,8 @@
 				(hide yes)
 			)
 		)
-		(property "AECQ" "Yes"
-			(at 241.3 91.44 0)
+		(property "AECQ" "No"
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9257,16 +9156,7 @@
 			)
 		)
 		(property "Capacitor Type" "Ceramic"
-			(at 241.3 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric Material" "Ceramic"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9275,7 +9165,7 @@
 			)
 		)
 		(property "Max Operating Temperature" "125°C"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9284,7 +9174,7 @@
 			)
 		)
 		(property "Min Operating Temperature" "-55°C"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9292,35 +9182,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "Surface Mount"
-			(at 241.3 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Multilayer" "Yes"
-			(at 241.3 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package Shape" "Rectangular"
-			(at 241.3 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Packaging" "Tape and Reel"
-			(at 241.3 91.44 0)
+		(property "Mounting Technology" "SMD"
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9329,43 +9192,7 @@
 			)
 		)
 		(property "Pins" "2"
-			(at 241.3 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reach SVHC Compliant" "Yes"
-			(at 241.3 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "RoHS Compliant" "Yes"
-			(at 241.3 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Terminal Finish" "Nickel"
-			(at 241.3 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Termination" "Wraparound"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9374,7 +9201,7 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 241.3 91.44 0)
+			(at 177.8 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9384,8 +9211,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Camera_import-altium-import:GND_POWER_GROUND")
-		(at 119.38 154.94 0)
+		(lib_id "LIB:Blank")
+		(at 218.44 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9393,9 +9220,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e1b8142e-d4e1-4de9-a9ca-61f70aaf53ce")
-		(property "Reference" "#PWR?"
-			(at 119.38 154.94 0)
+		(uuid "df1785f4-e365-48ef-a9e8-703e10860dee")
+		(property "Reference" "R1"
+			(at 215.646 77.724 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "2m"
+			(at 215.646 93.472 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "Vault:Generic 0402 Resistor"
+			(at 218.44 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9405,8 +9255,9 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 119.38 161.29 0)
+		(property "Datasheet" ""
+			(at 218.44 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9415,8 +9266,157 @@
 				)
 			)
 		)
+		(property "Description" "Res 0.002 Ohm 1% 1.5W 1206"
+			(at 218.44 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1606c13c-89ef-4b3f-8932-4847a8361655")
+		)
+		(pin "1"
+			(uuid "61a064a2-db4b-45e6-b882-5ef42c164e93")
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+		(property "Power" "1.5W"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Case/Package" "1206"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ALTIUM_VALUE" "xOhm"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "Blank"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "AECQ" "Yes"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Operating Temperature" "170°C"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "SMD"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Pins" "2"
+			(at 218.44 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Camera_import-altium-import:1V2_BAR")
+		(at 345.44 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f57400c5-c85d-4aa5-9a5b-71ac47c66f65")
+		(property "Reference" "#PWR?"
+			(at 345.44 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1V2"
+			(at 349.25 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(property "Footprint" ""
-			(at 119.38 154.94 0)
+			(at 345.44 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9426,7 +9426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 154.94 0)
+			(at 345.44 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9436,7 +9436,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 119.38 154.94 0)
+			(at 345.44 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9446,11 +9446,11 @@
 			)
 		)
 		(pin ""
-			(uuid "eae9ada2-8625-4485-b631-61f97bbc3c04")
+			(uuid "433c1129-651a-4ab5-9a6a-f7d7fd5d99e6")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -9467,7 +9467,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f894d72f-1f80-43d4-be89-146318ec8a70")
+		(uuid "fc34f479-7686-491d-b633-1a9a629978f4")
 		(property "Reference" "#PWR?"
 			(at 320.04 91.44 0)
 			(hide yes)
@@ -9521,247 +9521,13 @@
 			)
 		)
 		(pin ""
-			(uuid "43be3027-4a5b-4216-8995-4d694b8c9ff6")
+			(uuid "3a07980e-62e3-46d3-8c47-cb57a010067a")
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(reference "#PWR?")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(sheet
-		(at 309.88 134.62)
-		(size 27.94 27.94)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 128 0 0 1)
-		)
-		(fill
-			(color 159 197 232 1)
-		)
-		(uuid "35efdfee-cb93-4982-a9d5-d8e49f571ed5")
-		(property "Sheetname" "U_camera"
-			(at 309.88 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "camera_sheet.kicad_sch"
-			(at 309.88 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "MIPI{MIPI}" passive
-			(at 309.88 137.16 180)
-			(uuid "c7899c56-9380-4bfa-abba-506f5fe50df2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2V8_VAA" input
-			(at 337.82 137.16 0)
-			(uuid "2e328ba7-763c-44dd-9196-14d178432d38")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "1V8_VDDIO" input
-			(at 337.82 139.7 0)
-			(uuid "7026064c-f202-4370-ab9e-e7cea567db7d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "1V2_VDD" input
-			(at 337.82 142.24 0)
-			(uuid "79caaa17-9ae4-4d37-b93e-8b672d700fae")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "I2C{I2C}" passive
-			(at 309.88 139.7 180)
-			(uuid "4b12e339-6509-467e-86ee-19d42df49155")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "TRIGGER" input
-			(at 309.88 157.48 180)
-			(uuid "f5c3b93d-6a0d-409c-9523-268401360f8c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "RST_L" input
-			(at 309.88 154.94 180)
-			(uuid "7ad9bea6-115d-4986-b12a-998eb5123a22")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CLK" input
-			(at 309.88 144.78 180)
-			(uuid "4214b09a-534d-4b11-93c1-c45d8933b95e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "FLASH" output
-			(at 309.88 149.86 180)
-			(uuid "ea75e369-43d3-47aa-9c92-5675b607090a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 287.02 81.28)
-		(size 25.4 12.7)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 128 0 0 1)
-		)
-		(fill
-			(color 234 153 153 1)
-		)
-		(uuid "c1b2720a-f106-4e23-b1f9-1ac4a7072dc5")
-		(property "Sheetname" "U_Power"
-			(at 287.02 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Power.kicad_sch"
-			(at 287.02 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "VIN" input
-			(at 287.02 83.82 180)
-			(uuid "d8155e77-3ec0-401b-bb67-988e80de7198")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1V2_OUT" input
-			(at 312.42 91.44 0)
-			(uuid "2c3a1570-1720-43e4-83f8-f86792d8384d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "3V3_OUT" input
-			(at 312.42 83.82 0)
-			(uuid "4ccf1a69-2c97-4e9a-bdf1-fb3ad3ebc92c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "2V8_OUT" input
-			(at 312.42 86.36 0)
-			(uuid "1991ee39-a680-4159-8df7-3ee13df1e333")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "1V8_OUT" input
-			(at 312.42 88.9 0)
-			(uuid "b78cddd6-d64d-47f3-a648-60f21de56e18")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
-					(page "3")
 				)
 			)
 		)
@@ -9782,7 +9548,7 @@
 		(fill
 			(color 159 197 232 1)
 		)
-		(uuid "eca9d76c-b342-4ff0-8b3d-cb888b9e073a")
+		(uuid "1bd505e9-ace0-46eb-a8f0-4d9f7964a2f0")
 		(property "Sheetname" "U_serializer"
 			(at 233.68 132.08 0)
 			(show_name no)
@@ -9807,7 +9573,7 @@
 		)
 		(pin "MIPI{MIPI}" passive
 			(at 271.78 137.16 0)
-			(uuid "73b040d8-fef4-4b59-9f09-f8e058773fad")
+			(uuid "3a04f85e-a475-4d2b-b151-fb6094bf54de")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9817,7 +9583,7 @@
 		)
 		(pin "1V8_VDD" input
 			(at 233.68 137.16 180)
-			(uuid "77b61172-3f06-4f5c-9a96-eb0f9b7b85e6")
+			(uuid "78989f63-5061-476f-bc75-30bdc805e598")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9827,7 +9593,7 @@
 		)
 		(pin "FPD_P" bidirectional
 			(at 233.68 142.24 180)
-			(uuid "19341c65-70f0-437f-8550-58a6588c3073")
+			(uuid "d6927631-4e3b-4b45-95b0-7d25fb78be66")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9837,7 +9603,7 @@
 		)
 		(pin "FPD_N" bidirectional
 			(at 233.68 144.78 180)
-			(uuid "3740221b-6c5c-4cb4-9e72-dbbd7ca7b8cf")
+			(uuid "1007eb17-cc8d-4013-acdb-d018d1e1ae3e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9847,7 +9613,7 @@
 		)
 		(pin "I2C{I2C}" passive
 			(at 271.78 139.7 0)
-			(uuid "38caaf97-957b-44dd-a066-eb1a92f62625")
+			(uuid "895c7ea8-8b5b-420f-a368-1a0f6e0b02b9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9857,7 +9623,7 @@
 		)
 		(pin "GPIO3" bidirectional
 			(at 271.78 157.48 0)
-			(uuid "507ce9e9-61a0-4348-9199-c126c6fe553d")
+			(uuid "462987c4-e4d0-4828-b683-8cd85dc98092")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9867,7 +9633,7 @@
 		)
 		(pin "GPIO2" bidirectional
 			(at 271.78 154.94 0)
-			(uuid "7c4ad347-d525-4f0c-bec4-57048620313e")
+			(uuid "7313e070-d003-4d4c-bd73-c70469c425a7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9877,7 +9643,7 @@
 		)
 		(pin "GPIO1" input
 			(at 271.78 152.4 0)
-			(uuid "33c00343-65a0-4340-b753-d7bb19247b70")
+			(uuid "7f0eff7c-19b1-4c84-bdc2-6b7a1a4107ce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9887,7 +9653,7 @@
 		)
 		(pin "GPIO0" input
 			(at 271.78 149.86 0)
-			(uuid "371251d8-fb2a-44ef-afc0-7ed6e569cbe9")
+			(uuid "58b431b9-b6de-47aa-9fb6-3c810d244c62")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9897,7 +9663,7 @@
 		)
 		(pin "CLK_OUT" output
 			(at 271.78 144.78 0)
-			(uuid "dec4513b-3a46-42b1-9eed-c3012f56b23a")
+			(uuid "058e9fc6-d96a-4160-8b7c-cb1352aab961")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9907,8 +9673,242 @@
 		)
 		(instances
 			(project "Camera"
-				(path "/de4d9153-e74d-4200-a00f-9616cdecc59d"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 309.88 134.62)
+		(size 27.94 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 159 197 232 1)
+		)
+		(uuid "1e384567-4474-4c81-86e7-b4a6030dc87e")
+		(property "Sheetname" "U_camera"
+			(at 309.88 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "camera_sheet.kicad_sch"
+			(at 309.88 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "MIPI{MIPI}" passive
+			(at 309.88 137.16 180)
+			(uuid "66ad494b-b895-431a-9a99-ad9a360b235d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2V8_VAA" input
+			(at 337.82 137.16 0)
+			(uuid "b5d5b651-415b-487d-ac25-7b34c2543d2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "1V8_VDDIO" input
+			(at 337.82 139.7 0)
+			(uuid "e286be18-7545-42cc-819b-0df8244af403")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "1V2_VDD" input
+			(at 337.82 142.24 0)
+			(uuid "3c3f9d64-c014-4487-b1de-22a6393ec78b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C{I2C}" passive
+			(at 309.88 139.7 180)
+			(uuid "a661b3bf-da90-47bc-86f0-42764f889cc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TRIGGER" input
+			(at 309.88 157.48 180)
+			(uuid "694096ce-05fd-41a2-b9e0-05eb9cd5d509")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RST_L" input
+			(at 309.88 154.94 180)
+			(uuid "26b74530-69f7-4296-b50a-820a3307b017")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK" input
+			(at 309.88 144.78 180)
+			(uuid "2201c42b-f5af-4c4c-8562-4b86c4ff86c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLASH" output
+			(at 309.88 149.86 180)
+			(uuid "3ac3f1b3-d1fa-4e0b-9ce2-84d63eba8c85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 287.02 81.28)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 128 0 0 1)
+		)
+		(fill
+			(color 234 153 153 1)
+		)
+		(uuid "6d970b81-162d-4a99-a043-0b0f3e58a14b")
+		(property "Sheetname" "U_Power"
+			(at 287.02 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 287.02 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "VIN" input
+			(at 287.02 83.82 180)
+			(uuid "f1d0a920-3e61-4044-8155-3462b8d07d9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V2_OUT" input
+			(at 312.42 91.44 0)
+			(uuid "d9daa593-71d5-40f6-aa58-a940d13bbbf3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "3V3_OUT" input
+			(at 312.42 83.82 0)
+			(uuid "80d567a8-d765-47b6-ad9e-44f14840e0df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "2V8_OUT" input
+			(at 312.42 86.36 0)
+			(uuid "9fbf0e01-d673-4e43-a3b8-3345ed21ceaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "1V8_OUT" input
+			(at 312.42 88.9 0)
+			(uuid "dfa245fd-96eb-43c6-b255-9228cb4a2c38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Camera"
+				(path "/095626f7-6883-454c-92c6-7255d99fb418"
+					(page "3")
 				)
 			)
 		)

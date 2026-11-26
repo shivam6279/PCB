@@ -1,6 +1,6 @@
 # LIB check
 
-525 symbols, 324 footprints
+524 symbols, 326 footprints
 
 - **footprint missing**: 0
 - **symbol pins with no pad**: 1
