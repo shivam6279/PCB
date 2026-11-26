@@ -1,0 +1,2472 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7ba779dc-2b8c-45e8-b6cb-4aa419848f18")
+	(paper "User" 431.8 279.4)
+	(lib_symbols
+		(symbol "LIB:BMP390"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -1.27 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "BMP390"
+				(at -1.27 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "LIB:BMP390L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Barometric pressure sensor, 300-1250hPa, ±3Pa, I2C/SPI, 1.65-3.6V, LGA-10 (2x2)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "BMP390"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "LGA-10 (2x2)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Bosch Sensortec"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Operating Temperature" "85°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Supply Voltage" "3.6V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Operating Temperature" "-40°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Supply Voltage" "1.65V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "SMD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pins" "10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "RoHS Compliant" "Yes"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sensor Type" "Pressure"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ICs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BMP390L*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BMP390_1_0"
+				(rectangle
+					(start 22.86 17.78)
+					(end 0 0)
+					(stroke
+						(width 0.0254)
+						(type solid)
+						(color 128 0 0 1)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 12.7 0)
+					(length 5.08)
+					(name "VDDIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 15.24 180)
+					(length 5.08)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 12.7 180)
+					(length 5.08)
+					(name "SDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 10.16 180)
+					(length 5.08)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 5.08 180)
+					(length 5.08)
+					(name "CSB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 27.94 2.54 180)
+					(length 5.08)
+					(name "INT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name "VSS"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name "VSS"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 15.24 0)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LIB:C0402C104K4RACAUTO"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 2.1844 2.1844)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "0.1 µF"
+				(at -1.27 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "LIB:CAP 0402_1005"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "X7R"
+				(at 2.54 -5.588 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Voltage Rating" "16V"
+				(at 2.54 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Case/Package" "0402 (1005 Metric)"
+				(at 2.54 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "ALTIUM_VALUE" "000uF"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 2.1844 2.1844)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "MPN" "C0402C104K4RACAUTO"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Applications" "Automotive, Bypass, Decoupling"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Capacitance" "0.1 µF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Device Package" "0402 (1005 Metric)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey Part Number" "399-6828-1-ND"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "KEMET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Series" "SMD Auto X7R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Max Operating Temperature" "125°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Min Operating Temperature" "-55°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Mounting Technology" "SMD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Ratings" "AEC-Q200"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Thickness (Max)" "0.022\" (0.55mm)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" "±10%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "packaging" "TapeAndReel"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C0402C104K4RACAUTO_1_0"
+				(polyline
+					(pts
+						(xy -2.032 0.508)
+						(xy 2.032 0.508)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0 0.508)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54)
+						(xy 0 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -0.508)
+						(xy -2.032 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "${AUTHOR}"
+		(exclude_from_sim no)
+		(at 398.78 260.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2b71d5e5-a68f-48b3-8ebf-4ed86c86f899")
+	)
+	(text "${VARIANTNAME}"
+		(exclude_from_sim no)
+		(at 398.78 265.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "35ec1986-607f-4bd6-85f2-6e34bc98f19f")
+	)
+	(text "Revision:"
+		(exclude_from_sim no)
+		(at 330.2 270.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3a1845f2-d52b-4436-baf9-45487ed599ad")
+	)
+	(text "${MODIFIEDDATE}"
+		(exclude_from_sim no)
+		(at 398.78 262.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3df0a2bf-5c51-4772-affe-f413ad19e900")
+	)
+	(text "${COPY(PROJECTNAME, 1, LENGTH(PROJECTNAME) - 7)}"
+		(exclude_from_sim no)
+		(at 336.55 266.7 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4fb47723-f700-4d8f-9fd6-5ed52b84344a")
+	)
+	(text "Git Hash:"
+		(exclude_from_sim no)
+		(at 330.2 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "52874636-8459-4865-abc8-64f784e95b7e")
+	)
+	(text "${FILENAME}"
+		(exclude_from_sim no)
+		(at 386.08 270.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6edd352f-5322-4527-8c7a-df8f8413252e")
+	)
+	(text "${REV}"
+		(exclude_from_sim no)
+		(at 341.884 270.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "847b8251-e08c-4257-bbbf-892ec5ea2b45")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 397.51 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8add55f5-db9d-42c0-9388-2ab35e0e0978")
+	)
+	(text "B"
+		(exclude_from_sim no)
+		(at 424.18 267.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9175ad23-4291-482d-b056-f8f0177857a7")
+	)
+	(text "File:"
+		(exclude_from_sim no)
+		(at 378.46 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "94c3288c-a7cb-47f0-9277-5c3e60b359e1")
+	)
+	(text "Edited:"
+		(exclude_from_sim no)
+		(at 388.62 262.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a15bdf61-631d-401d-9720-898b0c740ecf")
+	)
+	(text "${COPY(DOCUMENTNAME, 1, LENGTH(DOCUMENTNAME) - 7)}"
+		(exclude_from_sim no)
+		(at 340.36 261.62 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+				(thickness 0.4064)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a6d870d2-a2fe-4c05-a2bf-91b13ac59e66")
+	)
+	(text "Prj:"
+		(exclude_from_sim no)
+		(at 330.2 266.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ad44ef01-ed4d-436f-839b-e032c89c680f")
+	)
+	(text "${VERSIONCONTROL_REVNUMBER}"
+		(exclude_from_sim no)
+		(at 341.63 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9b72f96-5982-4e12-a834-c507c3939077")
+	)
+	(text "Size:"
+		(exclude_from_sim no)
+		(at 416.56 267.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b9df0154-bb69-40a4-9392-987c67c3e048")
+	)
+	(text "Author:"
+		(exclude_from_sim no)
+		(at 388.62 260.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "bf9547c9-4590-4e05-8c81-4640211087cb")
+	)
+	(text "Variant:"
+		(exclude_from_sim no)
+		(at 388.62 265.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "caa5c4db-bc17-4cee-ab47-474044bf1288")
+	)
+	(text "Sheet ${#} of ${##}"
+		(exclude_from_sim no)
+		(at 388.62 269.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5d957c3-d3ff-43b1-9244-be03e91a6492")
+	)
+	(text "Title:"
+		(exclude_from_sim no)
+		(at 330.2 262.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8127a04-4fdd-491f-bd85-c89f9725d63b")
+	)
+	(junction
+		(at 205.74 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "317b0d2f-6b4e-4832-a641-15c6bc00877f")
+	)
+	(junction
+		(at 200.66 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "333b6739-793f-46a8-9911-3b7d5f8d5a89")
+	)
+	(junction
+		(at 246.38 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e408f47-d256-4235-8d3b-c598a1efea6b")
+	)
+	(junction
+		(at 205.74 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af89b9bc-fcf9-41ba-a9bd-2e499ad61704")
+	)
+	(junction
+		(at 205.74 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dadaeb21-faed-4616-8bb0-3282bcc9b48a")
+	)
+	(junction
+		(at 200.66 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1565b0c-808f-4e66-ac94-b4513ce4337a")
+	)
+	(bus_entry
+		(at 259.08 132.08)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a0c5a76-7d14-4361-9d5e-65eabf477c01")
+	)
+	(bus_entry
+		(at 259.08 129.54)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f540fbc-74e5-4f10-92db-5774158a1751")
+	)
+	(wire
+		(pts
+			(xy 190.5 142.24)
+			(xy 190.5 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02db38e7-a8a6-4cdf-8141-84ef4e5b288f")
+	)
+	(polyline
+		(pts
+			(xy 387.35 264.16)
+			(xy 426.72 264.16)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "037b2a0d-bf77-4d72-8003-27ecf6f9fba5")
+	)
+	(wire
+		(pts
+			(xy 246.38 134.62)
+			(xy 243.84 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04f9d4d5-9c8c-4c62-a7d3-5eeef338309d")
+	)
+	(wire
+		(pts
+			(xy 243.84 139.7)
+			(xy 248.92 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "056f5229-f04b-4b4f-8e30-c707a75a121d")
+	)
+	(wire
+		(pts
+			(xy 246.38 149.86)
+			(xy 246.38 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09b8048d-ccf9-4348-9e9e-e92e98b83f78")
+	)
+	(bus
+		(pts
+			(xy 264.16 132.08)
+			(xy 276.86 132.08)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 173 188 231 1)
+		)
+		(uuid "0b8ac49b-8500-41f8-8d38-53e4f101b0ac")
+	)
+	(polyline
+		(pts
+			(xy 426.72 269.24)
+			(xy 387.35 269.24)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "0dd16fec-2a1e-4c63-9b9c-e4f591b59843")
+	)
+	(wire
+		(pts
+			(xy 205.74 149.86)
+			(xy 246.38 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eaa18cf-5847-489d-ab43-a100ca79c9f2")
+	)
+	(wire
+		(pts
+			(xy 259.08 132.08)
+			(xy 243.84 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d4cef3b-f978-4248-9010-fde1258f4601")
+	)
+	(polyline
+		(pts
+			(xy 328.93 271.78)
+			(xy 387.35 271.78)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "1e814b59-3ffc-4f93-96e6-afd95c0a0978")
+	)
+	(wire
+		(pts
+			(xy 205.74 144.78)
+			(xy 205.74 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28357a80-70d5-4460-a1da-affd58501ff4")
+	)
+	(polyline
+		(pts
+			(xy 426.72 274.32)
+			(xy 320.04 274.32)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "2ddeaeee-54e4-4ad7-bf2f-79fec240b2ef")
+	)
+	(polyline
+		(pts
+			(xy 387.35 259.08)
+			(xy 387.35 269.24)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "2e67e479-344a-4552-8eb0-f466b5c47c2f")
+	)
+	(wire
+		(pts
+			(xy 259.08 129.54)
+			(xy 243.84 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3292842c-ceb1-40db-b660-0486087ddd79")
+	)
+	(wire
+		(pts
+			(xy 200.66 129.54)
+			(xy 205.74 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "342572a4-b273-4abc-b280-899b99ec197f")
+	)
+	(polyline
+		(pts
+			(xy 328.93 259.08)
+			(xy 328.93 274.32)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "36e5009a-1ccc-4007-8a08-17c4222b1fe6")
+	)
+	(wire
+		(pts
+			(xy 248.92 121.92)
+			(xy 205.74 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3972456f-fc15-4b79-b68d-08f79f80c8c6")
+	)
+	(polyline
+		(pts
+			(xy 426.72 271.78)
+			(xy 387.35 271.78)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "3d3694c3-03e6-4489-9a8c-3955830dfa3f")
+	)
+	(wire
+		(pts
+			(xy 190.5 132.08)
+			(xy 190.5 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a3e552c-bc22-47f0-8013-0b0ec128d5b4")
+	)
+	(wire
+		(pts
+			(xy 205.74 116.84)
+			(xy 190.5 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d05cd69-42f0-4774-aada-98486a31fb40")
+	)
+	(wire
+		(pts
+			(xy 190.5 144.78)
+			(xy 200.66 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57d9a68e-8619-45ca-b7b6-052918ae97d6")
+	)
+	(polyline
+		(pts
+			(xy 426.72 266.7)
+			(xy 387.35 266.7)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "58b6a494-6e82-4e75-bc0d-d1b97a180d26")
+	)
+	(wire
+		(pts
+			(xy 200.66 142.24)
+			(xy 200.66 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68cc2526-851b-4db4-beae-04a44c51416a")
+	)
+	(polyline
+		(pts
+			(xy 426.72 259.08)
+			(xy 426.72 274.32)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "76f2fa22-29e6-45d2-8ad7-206f7efc6f14")
+	)
+	(wire
+		(pts
+			(xy 205.74 121.92)
+			(xy 205.74 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bb581b6-524f-498d-ac6f-c29c6487233b")
+	)
+	(wire
+		(pts
+			(xy 210.82 142.24)
+			(xy 205.74 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e9eede1-0ee6-464d-b560-c2c7bedffc10")
+	)
+	(wire
+		(pts
+			(xy 246.38 149.86)
+			(xy 246.38 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e3e92e0-6081-4c50-a425-d92eab34d00b")
+	)
+	(polyline
+		(pts
+			(xy 377.19 269.24)
+			(xy 377.19 271.78)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "928bf05e-b839-4931-afb9-4f3955ba55ec")
+	)
+	(wire
+		(pts
+			(xy 205.74 121.92)
+			(xy 205.74 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a310dbb-821a-4472-9a69-6c5d33f25562")
+	)
+	(wire
+		(pts
+			(xy 205.74 142.24)
+			(xy 205.74 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc1b557-9de9-42f3-8b56-3121c55c9aba")
+	)
+	(wire
+		(pts
+			(xy 162.56 91.44)
+			(xy 182.88 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae5a2c66-3be8-4911-b622-ae8acdb8d616")
+	)
+	(polyline
+		(pts
+			(xy 328.93 269.24)
+			(xy 387.35 269.24)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "aeab656a-c0a2-4207-86be-9676bdb57714")
+	)
+	(bus
+		(pts
+			(xy 261.62 129.54)
+			(xy 261.62 127)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 173 188 231 1)
+		)
+		(uuid "af70d7f4-cd30-4ae0-b2ca-6c23e823e032")
+	)
+	(wire
+		(pts
+			(xy 162.56 86.36)
+			(xy 182.88 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2ea09d7-99e6-48ec-9794-e5780530ace5")
+	)
+	(wire
+		(pts
+			(xy 205.74 132.08)
+			(xy 205.74 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b71e6288-2e82-47e2-9075-203054aa81a9")
+	)
+	(polyline
+		(pts
+			(xy 328.93 264.16)
+			(xy 387.35 264.16)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "b7b82f8a-a37f-4285-9c45-1a80effefef5")
+	)
+	(wire
+		(pts
+			(xy 200.66 132.08)
+			(xy 200.66 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c420a953-4071-4956-9871-07864b9f301d")
+	)
+	(polyline
+		(pts
+			(xy 426.72 259.08)
+			(xy 328.93 259.08)
+		)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "c838a505-37d2-4c12-8e7d-15e5a87b57d1")
+	)
+	(wire
+		(pts
+			(xy 243.84 142.24)
+			(xy 276.86 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce8606a4-0e4c-44a3-8a00-95cac55051c0")
+	)
+	(bus
+		(pts
+			(xy 264.16 129.54)
+			(xy 264.16 132.08)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 173 188 231 1)
+		)
+		(uuid "d013ad86-aeb8-4a8b-bcd9-aae2368106e3")
+	)
+	(polyline
+		(pts
+			(xy 412.75 266.7)
+			(xy 412.75 269.24)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "d19a3900-edf7-4931-af0b-30ce06b79f96")
+	)
+	(wire
+		(pts
+			(xy 246.38 152.4)
+			(xy 264.16 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d278064b-02d4-4bef-ad25-dd32f0eac12b")
+	)
+	(wire
+		(pts
+			(xy 205.74 129.54)
+			(xy 210.82 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4949da9-63cb-47a3-8571-48408328370a")
+	)
+	(wire
+		(pts
+			(xy 210.82 132.08)
+			(xy 205.74 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6328603-5066-4962-92ac-712f8b20a95a")
+	)
+	(wire
+		(pts
+			(xy 248.92 139.7)
+			(xy 248.92 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0fbc202-4eba-499c-ab60-48bb6bb2b312")
+	)
+	(wire
+		(pts
+			(xy 190.5 129.54)
+			(xy 200.66 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e50fbe19-3d2c-4147-8a7f-43d2dc17e2bd")
+	)
+	(polyline
+		(pts
+			(xy 387.35 261.62)
+			(xy 426.72 261.62)
+		)
+		(stroke
+			(width 0.0254)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "f1e98ac7-6cb2-4e22-bc37-f297d7e9ca9c")
+	)
+	(wire
+		(pts
+			(xy 200.66 144.78)
+			(xy 205.74 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7f569d3-3af8-4a6c-aa87-22ec5f5a5538")
+	)
+	(bus
+		(pts
+			(xy 261.62 129.54)
+			(xy 264.16 129.54)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 173 188 231 1)
+		)
+		(uuid "f929d3ce-0a4e-43aa-b1e1-9189cca21f90")
+	)
+	(label "SDA"
+		(at 254 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2cadccf1-610b-4047-9fc8-489fc4d9509d")
+	)
+	(label "GND_BM390"
+		(at 167.64 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4beab5ff-6d70-48a1-b743-05def7bbc470")
+	)
+	(label "GND_BM390"
+		(at 251.46 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "617b0338-be73-48e0-9a18-0a4186e4df52")
+	)
+	(label "BMP_INT"
+		(at 254 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69c8b1ff-65af-4869-9446-62363a313231")
+	)
+	(label "{I2C}"
+		(at 276.86 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7632ef35-c531-4c2e-9391-fb22268fe858")
+	)
+	(label "3V3_BMP390"
+		(at 190.5 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "94c95290-3f45-4bba-a010-f32462bd7fad")
+	)
+	(label "SCL"
+		(at 254 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "afe56d4b-b3e1-4e3c-9261-6a6302993d20")
+	)
+	(label "3V3_BMP390"
+		(at 167.64 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8e205e5-a739-4031-b5ba-b3f95188865a")
+	)
+	(hierarchical_label "I2C{I2C}"
+		(shape passive)
+		(at 276.86 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54af39b4-d325-4759-94cb-777f093f5834")
+	)
+	(hierarchical_label "INT"
+		(shape output)
+		(at 276.86 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "82d2d08f-d01f-44bd-b2fc-a16a58fd17d8")
+	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 162.56 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8b16401a-18a9-4c39-b104-4d13f9ea74f0")
+	)
+	(hierarchical_label "VDD"
+		(shape passive)
+		(at 162.56 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aab58185-0b32-40e9-ab39-fa756ed1592e")
+	)
+	(symbol
+		(lib_id "LIB:BMP390")
+		(at 215.9 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "096c070d-9c89-4894-b88e-772b8aa28357")
+		(property "Reference" "U6"
+			(at 215.9 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "BMP390"
+			(at 228.6 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "LIB:BMP390L"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Barometric pressure sensor, 300-1250hPa, ±3Pa, I2C/SPI, 1.65-3.6V, LGA-10 (2x2)"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "1dd090fd-d9f1-428d-9b4e-8a3f1518ce69")
+		)
+		(pin "5"
+			(uuid "796d7183-e00f-4e65-938c-7dbe53c069bf")
+		)
+		(pin "7"
+			(uuid "c71457cb-6b14-496a-a884-dab10a7a1696")
+		)
+		(pin "1"
+			(uuid "bfcb0a3d-6752-446e-a06e-8e77728673ec")
+		)
+		(pin "4"
+			(uuid "3905e00d-b4b7-448d-bc26-b2d967308554")
+		)
+		(pin "6"
+			(uuid "65d5a3cb-ae16-4d56-9eff-9b1fafe32610")
+		)
+		(pin "10"
+			(uuid "c37bbfd8-ec0f-400b-9b70-92bb9f9dd4ce")
+		)
+		(pin "8"
+			(uuid "097ccd0b-d6b4-4e8e-8c2c-b3ae92d261b6")
+		)
+		(pin "2"
+			(uuid "1605137b-77b3-4abe-a19f-6dcf8d00c191")
+		)
+		(pin "9"
+			(uuid "d0ed4f61-bd50-427e-b8b9-1a34d8833da5")
+		)
+		(instances
+			(project "FlightController"
+				(path "/80d6bc2b-98b1-442f-a161-a82585254147/0d09d0a9-c92f-454a-8e36-3d9c53e413a5"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+		(property "MPN" "BMP390"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Case/Package" "LGA-10 (2x2)"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Bosch Sensortec"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Operating Temperature" "85°C"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Supply Voltage" "3.6V"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Supply Voltage" "1.65V"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "SMD"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Pins" "10"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sensor Type" "Pressure"
+			(at 215.9 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LIB:C0402C104K4RACAUTO")
+		(at 190.5 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ce3e50d-c59f-4c23-a6a8-f5b2d2831fa3")
+		(property "Reference" "C17"
+			(at 191.008 136.398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "0.1 µF"
+			(at 188.214 131.572 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "LIB:CAP 0402_1005"
+			(at 190.5 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+			(at 190.5 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+			(at 190.5 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e1b3f38d-c004-429b-ada2-cd5fa52fd1e8")
+		)
+		(pin "1"
+			(uuid "72a85d35-a52c-4822-b74d-c0a5e49600dd")
+		)
+		(instances
+			(project "FlightController"
+				(path "/80d6bc2b-98b1-442f-a161-a82585254147/0d09d0a9-c92f-454a-8e36-3d9c53e413a5"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" "16V"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Case/Package" "0402 (1005 Metric)"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ALTIUM_VALUE" "000uF"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "C0402C104K4RACAUTO"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Applications" "Automotive, Bypass, Decoupling"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Capacitance" "0.1 µF"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Device Package" "0402 (1005 Metric)"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey Part Number" "399-6828-1-ND"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Series" "SMD Auto X7R"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "SMD"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ratings" "AEC-Q200"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Thickness (Max)" "0.022\" (0.55mm)"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "packaging" "TapeAndReel"
+			(at 190.5 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LIB:C0402C104K4RACAUTO")
+		(at 200.66 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "db83d106-1658-447b-aa0c-30e1620d6b97")
+		(property "Reference" "C18"
+			(at 201.168 136.398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "0.1 µF"
+			(at 198.374 131.572 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "LIB:CAP 0402_1005"
+			(at 200.66 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+			(at 200.66 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+			(at 200.66 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11c51ff4-ce81-4409-a08a-9c87cdfad2d7")
+		)
+		(pin "2"
+			(uuid "a5366b1e-fa9e-4503-a42f-238a1db4adc1")
+		)
+		(instances
+			(project "FlightController"
+				(path "/80d6bc2b-98b1-442f-a161-a82585254147/0d09d0a9-c92f-454a-8e36-3d9c53e413a5"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "X7R"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating" "16V"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Case/Package" "0402 (1005 Metric)"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ALTIUM_VALUE" "000uF"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "C0402C104K4RACAUTO"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Applications" "Automotive, Bypass, Decoupling"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Capacitance" "0.1 µF"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Device Package" "0402 (1005 Metric)"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey Part Number" "399-6828-1-ND"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Series" "SMD Auto X7R"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "SMD"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Ratings" "AEC-Q200"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Thickness (Max)" "0.022\" (0.55mm)"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "packaging" "TapeAndReel"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C.SDA"
+		(shape passive)
+		(at 243.84 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d4360377-db3f-4b8b-98f0-4dc9afbbfac5")
+	)
+	(global_label "I2C.SCL"
+		(shape passive)
+		(at 243.84 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19491ca3-3559-4155-89ee-83e786eac56a")
+	)
+	(global_label "BMP_INT"
+		(shape passive)
+		(at 243.84 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dabd6446-237c-4926-9a5c-78ac692bb300")
+	)
+)
