@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(general
-		(thickness 1.6196)
+		(thickness 1.6296)
 		(legacy_teardrops no)
 	)
 	(paper "A4")
@@ -42,6 +42,127 @@
 		(59 "User.11" user "Bottom 3D Body")
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.015)
+				(material "SM-001")
+				(epsilon_r 4)
+				(loss_tangent 0.03)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "prepreg")
+				(thickness 0.1164)
+				(material "PP-006")
+				(epsilon_r 4.16)
+				(loss_tangent 0.02)
+			)
+			(layer "In1.Cu"
+				(type "copper")
+				(thickness 0.0152)
+			)
+			(layer "dielectric 2"
+				(type "core")
+				(thickness 0.3)
+				(material "PP-006")
+				(epsilon_r 4.2)
+				(loss_tangent 0.02)
+			)
+			(layer "In2.Cu"
+				(type "copper")
+				(thickness 0.0152)
+			)
+			(layer "dielectric 3"
+				(type "prepreg")
+				(thickness 0.0764)
+				(material "PP-006")
+				(epsilon_r 3.91)
+				(loss_tangent 0.02)
+				addsublayer
+				(thickness 0.0764)
+				(material "PP-006")
+				(epsilon_r 3.91)
+				(loss_tangent 0.02)
+			)
+			(layer "In3.Cu"
+				(type "copper")
+				(thickness 0.0152)
+			)
+			(layer "dielectric 4"
+				(type "core")
+				(thickness 0.3)
+				(material "FR4_TG135_TG150_Dk4.3_Df0.02")
+				(epsilon_r 4.2)
+				(loss_tangent 0.02)
+			)
+			(layer "In4.Cu"
+				(type "copper")
+				(thickness 0.0152)
+			)
+			(layer "dielectric 5"
+				(type "prepreg")
+				(thickness 0.0764)
+				(material "PP-006")
+				(epsilon_r 3.91)
+				(loss_tangent 0.02)
+				addsublayer
+				(thickness 0.0764)
+				(material "PP-006")
+				(epsilon_r 3.91)
+				(loss_tangent 0.02)
+			)
+			(layer "In5.Cu"
+				(type "copper")
+				(thickness 0.0152)
+			)
+			(layer "dielectric 6"
+				(type "core")
+				(thickness 0.3)
+				(material "PP-006")
+				(epsilon_r 4.2)
+				(loss_tangent 0.02)
+			)
+			(layer "In6.Cu"
+				(type "copper")
+				(thickness 0.0152)
+			)
+			(layer "dielectric 7"
+				(type "prepreg")
+				(thickness 0.1164)
+				(material "PP-006")
+				(epsilon_r 4.16)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.015)
+				(material "SM-001")
+				(epsilon_r 4)
+				(loss_tangent 0.03)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0.05)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
