@@ -1,0 +1,49 @@
+# LIB check
+
+525 symbols, 324 footprints
+
+- **footprint missing**: 0
+- **symbol pins with no pad**: 1
+  - BH401: 1, 2
+- **footprint without courtyard**: 0
+- **footprint without assembly outline**: 0
+- **footprint without centre cross**: 0
+- **footprint without reference on F.Fab**: 0
+- **footprint without 3D model**: 36
+  - 0603 Solder Jumper
+  - 0603_1.6x0.8x0.8mm_IND
+  - 0805_2.0x1.2x0.8mm_IND
+  - 10-WDFN3030
+  - 32-QFN_5x5_PIC32
+  - 8-WDFN
+  - AZDC007-1AE-24D
+  - BM03B-SURS
+  - BM04B-SURS
+  - BM05B-SURS
+  - ECLAMP2410PQTCT
+  - EMB1061 -SMT
+  - Harvatek 0603 bi-color
+  - ICM-20649
+  - ICM-20948
+  - LGA12_ST
+  - LM5148PSQRGYRQ1
+  - LT 12-DFN (4x3)
+  - MLF-8 2x2mm
+  - MPL-AL5050-5R6
+  - NPTH-M3-6
+  - NVTFS015N04CTAG
+  - PTH-M3-6
+  - QFN50P300X300X100-16N
+  - QFN50P400X400X60-28N
+  - QFN50P400X400X60-32N - duplicate
+  - TP 0.5mm
+  - TP 0.75mm
+  - TP 1.5mm
+  - TP 1mm
+  - VDFN-8 3x3x0.9
+  - VQFN-16_3x3x1.0mm_P0.5mm
+  - VQFN50P300X300X100-16N
+  - VSON-10
+  - XDFN-4
+  - XW
+- **mentions company name**: 0
