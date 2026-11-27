@@ -91,6 +91,15 @@
 	(constraint diff_pair_gap (min 0.254mm) (opt 0.254mm) (max 0.254mm))
 	(constraint diff_pair_uncoupled (max 12.7mm)))
 
+# ---- Altium waived DRC violations ----
+
+# Altium waived: BoardOutlineClearance "BoardOutlineClearance" between Board #0 and Pad #12, waived by Shivam Sharma 2025-03-10
+# KiCad keeps exclusions by exact marker position, so the waiver is an edge clearance rule with severity ignore on this pad
+(rule "Altium waiver UART3 pad M / board edge"
+	(condition "A.memberOfFootprint('UART3') && A.Pad_Number == 'M'")
+	(constraint edge_clearance (min 0mm))
+	(severity ignore))
+
 # ---- Altium rules with no KiCad equivalent (kept for reference, not active) ----
 
 # Altium rule "MinimumSolderMaskSliver" (MinimumSolderMaskSliver, priority 1): no DRC-only equivalent: the KiCad minimum web width (Board Setup) would also merge mask openings in the Gerbers, so it is left at 0

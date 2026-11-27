@@ -225,7 +225,7 @@
 		(path "/97c89590-64e8-4509-8f21-6f9edce4f20c/0f9a464e-8765-5891-a6b0-23958f54f543")
 		(sheetname "FlightController\\U_ICM-20948")
 		(sheetfile "FlightController\\U_ICM-20948.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0.5)
@@ -529,7 +529,7 @@
 		(path "/e2a06584-62de-495f-a794-8083355c0c3c/b2b1296e-eed3-501f-a1d5-6470d660a74e")
 		(sheetname "FlightController\\U_ICM-20948")
 		(sheetfile "FlightController\\U_ICM-20948.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 -0.3)
@@ -784,7 +784,7 @@
 			)
 		)
 	)
-	(footprint "LIB:FER 0805_2012"
+	(footprint "LIB:CAP 0805_2012"
 		(layer "F.Cu")
 		(uuid "47dbc4b2-035f-4a3a-bb27-faa8a1b24f99")
 		(at 151.5011 91.1036)
@@ -842,7 +842,7 @@
 		(path "/c1c26d98-c376-457c-a8b8-c907a57d04b9/9c2f8b69-1d7a-5613-bc5e-5c91262df3cf")
 		(sheetname "FlightController\\U_5V_BUCK_MCU")
 		(sheetfile "FlightController\\U_5V_BUCK_MCU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.7 -0.9)
@@ -852,7 +852,17 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "12c50d84-bffb-4206-90a0-89d287e40622")
+			(uuid "375c1605-1837-56ec-a12e-832ad79e98a9")
+		)
+		(fp_line
+			(start -1.7 -0.9)
+			(end 1.7 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4fdc5c2d-fcd2-54cf-aa6d-4656ecd5c6a8")
 		)
 		(fp_line
 			(start -1.7 0.5)
@@ -862,7 +872,17 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d70a4176-da80-471f-ab9b-3cf758ee57d3")
+			(uuid "1367e079-e9a1-5a6d-bf34-8350b0679d3a")
+		)
+		(fp_line
+			(start -1.7 0.9)
+			(end 1.7 0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9509489a-e6f4-5ed8-ad46-f76d2e0771ec")
 		)
 		(fp_line
 			(start 0 -0.9)
@@ -872,17 +892,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "c4acd20b-6b11-4e83-8d86-e4c6f4e081e6")
-		)
-		(fp_line
-			(start 1.7 -0.9)
-			(end -1.7 -0.9)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "525a4285-f0dd-4d62-b5b4-50f91ae29b3b")
+			(uuid "7b0f93e6-eab1-50a9-9f9c-e83676bef5af")
 		)
 		(fp_line
 			(start 1.7 -0.9)
@@ -892,7 +902,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "a5b9a21d-b28d-4146-b49c-5b7010f9ac8b")
+			(uuid "11a3e72b-ea72-5ff9-ac02-2d7637059dd5")
 		)
 		(fp_line
 			(start 1.7 0.5)
@@ -902,17 +912,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "d8ca118a-baf8-4add-b91e-1c1275eba151")
-		)
-		(fp_line
-			(start 1.7 0.9)
-			(end -1.7 0.9)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2f13cf98-24c3-48da-a707-9c964ca194c0")
+			(uuid "1bf4239c-42b2-5aac-b391-222dfbfbef1e")
 		)
 		(fp_line
 			(start -1.7 -0.95)
@@ -922,17 +922,27 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "d4b21f19-8828-40e9-a20e-b5cc6002916c")
+			(uuid "c95a6470-47d9-59e1-b307-52fb127fcf82")
 		)
 		(fp_line
-			(start 1.7 -0.95)
-			(end -1.7 -0.95)
+			(start -1.7 -0.95)
+			(end 1.7 -0.95)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "aeeaf71b-7d17-4529-bdc4-65e75ad5b84d")
+			(uuid "ff23da64-cbd5-5855-9312-c8cb72a4fbd1")
+		)
+		(fp_line
+			(start -1.7 0.95)
+			(end 1.7 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8c41b078-47d8-5295-8fb8-79f5d9d9e052")
 		)
 		(fp_line
 			(start 1.7 -0.95)
@@ -942,17 +952,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "b6379155-49a8-4214-bd65-67afbf259d07")
-		)
-		(fp_line
-			(start 1.7 0.95)
-			(end -1.7 0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "0d1dc39f-cd45-4713-baba-69b73c254318")
+			(uuid "d62de9eb-5b8f-5d2d-bce2-c08435b96726")
 		)
 		(fp_line
 			(start -1.1 -0.7)
@@ -962,7 +962,37 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "7217920d-2058-4212-b0f1-76ee0f65e981")
+			(uuid "ed1ca0df-f66d-5039-b8be-2f765f0ca2eb")
+		)
+		(fp_line
+			(start -1.1 -0.7)
+			(end 1.1 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bfd484de-dc85-5780-9f59-bf3dd00979a0")
+		)
+		(fp_line
+			(start -1.1 0.7)
+			(end 1.1 0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "acac3406-03ad-5e95-8403-c1e4f07a2033")
+		)
+		(fp_line
+			(start -0.5 0)
+			(end 0.5 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "31c91972-3762-5a66-9bcd-af7041d18b59")
 		)
 		(fp_line
 			(start 0 -0.5)
@@ -972,27 +1002,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "49d81672-7d64-4939-ae9b-d47f57aa685e")
-		)
-		(fp_line
-			(start 0.5 0)
-			(end -0.5 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "ef5198dd-e55b-43aa-ab1f-45cacb8eb389")
-		)
-		(fp_line
-			(start 1.1 -0.7)
-			(end -1.1 -0.7)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "da76b110-5b2b-4500-9713-b81792d4781b")
+			(uuid "a1c82bcb-340e-5fc6-a687-f54b2da63291")
 		)
 		(fp_line
 			(start 1.1 -0.7)
@@ -1002,22 +1012,12 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "8a1e895a-cbaa-4c0b-a2f3-2bc3421a24dd")
-		)
-		(fp_line
-			(start 1.1 0.7)
-			(end -1.1 0.7)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "5881ddf0-6b69-4418-8989-8a87c2c5eeb5")
+			(uuid "0783eebf-4cb4-548e-9481-2e00f6a7c098")
 		)
 		(fp_text user "${REFERENCE}"
 			(at -1.1 -0.75 0)
 			(layer "F.Fab")
-			(uuid "e247dd17-4858-4e05-866f-8bcd00689c8a")
+			(uuid "344ab6b2-6014-5d64-978c-ea603889b5d0")
 			(effects
 				(font
 					(face "Consolas")
@@ -1026,36 +1026,6 @@
 					(bold yes)
 				)
 				(justify left bottom)
-			)
-			(render_cache "C4" 0
-				(polygon
-					(pts
-						(xy 150.641141 90.280422) (xy 150.62035 90.288388) (xy 150.600857 90.293822) (xy 150.581107 90.297094)
-						(xy 150.560337 90.298203) (xy 150.538016 90.297022) (xy 150.518234 90.293647) (xy 150.500668 90.288265)
-						(xy 150.484125 90.28048) (xy 150.469607 90.27065) (xy 150.4569 90.258709) (xy 150.446201 90.244906)
-						(xy 150.437183 90.228782) (xy 150.429887 90.210025) (xy 150.424943 90.190427) (xy 150.421804 90.168014)
-						(xy 150.420697 90.142406) (xy 150.421892 90.1162) (xy 150.425309 90.092896) (xy 150.430741 90.072159)
-						(xy 150.438601 90.052278) (xy 150.448174 90.035068) (xy 150.459422 90.020227) (xy 150.472723 90.007235)
-						(xy 150.487763 89.996496) (xy 150.504729 89.987914) (xy 150.522823 89.981835) (xy 150.542699 89.978078)
-						(xy 150.564632 89.976779) (xy 150.584828 89.977249) (xy 150.603357 89.979002) (xy 150.621758 89.982357)
-						(xy 150.641141 89.987721) (xy 150.641141 90.046535) (xy 150.620855 90.038148) (xy 150.602395 90.032836)
-						(xy 150.584337 90.029715) (xy 150.568928 90.028754) (xy 150.547763 90.030875) (xy 150.530908 90.036768)
-						(xy 150.516535 90.046376) (xy 150.504964 90.059208) (xy 150.496293 90.074709) (xy 150.490025 90.093594)
-						(xy 150.486497 90.114094) (xy 150.485259 90.137406) (xy 150.48655 90.161981) (xy 150.490153 90.182648)
-						(xy 150.496577 90.201434) (xy 150.505348 90.216436) (xy 150.517028 90.228619) (xy 150.531635 90.237573)
-						(xy 150.548619 90.242934) (xy 150.569655 90.24486) (xy 150.586752 90.243279) (xy 150.605387 90.23909)
-						(xy 150.624044 90.232956) (xy 150.641141 90.225712)
-					)
-				)
-				(polygon
-					(pts
-						(xy 150.881803 90.179208) (xy 150.92914 90.179208) (xy 150.92914 90.231183) (xy 150.881803 90.231183)
-						(xy 150.881803 90.2941) (xy 150.824891 90.2941) (xy 150.824891 90.231183) (xy 150.679524 90.231183)
-						(xy 150.679524 90.18064) (xy 150.680404 90.179208) (xy 150.736671 90.179208) (xy 150.825618 90.179208)
-						(xy 150.825618 90.038692) (xy 150.736671 90.179208) (xy 150.680404 90.179208) (xy 150.801468 89.98225)
-						(xy 150.881803 89.98225)
-					)
-				)
 			)
 		)
 		(pad "1" smd rect
@@ -1072,18 +1042,25 @@
 			(net "12V")
 			(uuid "1cfff0a0-6ebd-4916-924a-72cbd8e3a777")
 		)
+		(embedded_fonts no)
+		(embedded_files
+			(file
+				(name "0805 cap.STEP")
+				(type other)
+				(checksum "CB273C4714DC94BF11BCDF751D2FA3E9")
+			)
+		)
 		(model "kicad-embed://0805 cap.STEP"
 			(offset
-				(xyz -0.000069 -0.637035 0.619999)
+				(xyz -0.00007 -0.63704 0.62)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 0)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(footprint "LIB:CAP 0402_1005"
 		(layer "F.Cu")
@@ -1143,7 +1120,7 @@
 		(path "/b42d28f8-facb-41e8-88a5-3b830fae1a7c/3abd6e12-d8a4-58bb-b074-a0a297a7c5f6")
 		(sheetname "FlightController\\U_5V_BUCK_MCU")
 		(sheetfile "FlightController\\U_5V_BUCK_MCU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 -0.3)
@@ -1420,6 +1397,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0 270)
@@ -1490,7 +1468,7 @@
 		(path "/bd29540a-1ec4-4807-804c-d35c629923d8/7319534e-d281-5151-8563-c5ec8579a52c")
 		(sheetname "FlightController\\U_BMP390")
 		(sheetfile "FlightController\\U_BMP390.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 0.5)
@@ -1773,6 +1751,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0 270)
@@ -1785,7 +1764,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "LIB:FER 0805_2012"
+	(footprint "LIB:CAP 0805_2012"
 		(layer "F.Cu")
 		(uuid "9362b510-0680-4366-8ccc-f5a9347f9d2f")
 		(at 155.5011 93.2036 -90)
@@ -1843,17 +1822,27 @@
 		(path "/1743037c-0c59-4b64-8495-0a5396d75d62/bfa06a41-4045-5106-a682-fd261ff783de")
 		(sheetname "FlightController\\U_5V_BUCK_MCU")
 		(sheetfile "FlightController\\U_5V_BUCK_MCU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 1.7 0.9)
-			(end -1.7 0.9)
+			(start -1.7 -0.9)
+			(end -1.7 -0.5)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "c6ba7860-9e96-4e75-9eef-07f2914c92f3")
+			(uuid "e1f82b61-6b51-5c4b-85a8-bccdb257c63c")
+		)
+		(fp_line
+			(start -1.7 -0.9)
+			(end 1.7 -0.9)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "90fcfcdc-cd84-59ad-97c2-069363d6bc6f")
 		)
 		(fp_line
 			(start -1.7 0.5)
@@ -1863,27 +1852,17 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "7a3aa194-3921-441a-aced-a902ab761089")
+			(uuid "27ea13d7-8a41-5547-8632-eb3b57e11c47")
 		)
 		(fp_line
-			(start 1.7 0.5)
+			(start -1.7 0.9)
 			(end 1.7 0.9)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ea57c2d2-5ae3-4c84-ac83-71863435977d")
-		)
-		(fp_line
-			(start -1.7 -0.9)
-			(end -1.7 -0.5)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "8e0fe2a1-3d32-4f0b-978c-bbe394ee2b8e")
+			(uuid "1c259722-e559-5920-9c3c-a93976eee0ea")
 		)
 		(fp_line
 			(start 0 -0.9)
@@ -1893,7 +1872,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "fbaa257d-1238-4ac9-9ad3-f8913875254e")
+			(uuid "953d903c-0ef8-50c7-84da-560aca375259")
 		)
 		(fp_line
 			(start 1.7 -0.9)
@@ -1903,27 +1882,17 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "b7e5f5d4-5820-4815-a037-c1b738ed4ada")
+			(uuid "fe73ff41-082e-5fbf-bfc9-4d8c1408e3f4")
 		)
 		(fp_line
-			(start 1.7 -0.9)
-			(end -1.7 -0.9)
+			(start 1.7 0.5)
+			(end 1.7 0.9)
 			(stroke
 				(width 0.15)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "8ea7ff0c-3b0c-4c32-8609-b91dd72a33d7")
-		)
-		(fp_line
-			(start 1.7 0.95)
-			(end -1.7 0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "e1853b7c-1e19-484e-b4f4-6a5a54566c55")
+			(uuid "745ec01c-fa26-5b1f-aebc-43074205dc48")
 		)
 		(fp_line
 			(start -1.7 -0.95)
@@ -1933,7 +1902,27 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "abf5c828-3379-4664-ad0a-191f6192ce74")
+			(uuid "4f8bd0e7-2f53-57e8-aa20-d576c3c4ffd8")
+		)
+		(fp_line
+			(start -1.7 -0.95)
+			(end 1.7 -0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7c136985-eb33-5aac-aa6e-ff9194d2d8e9")
+		)
+		(fp_line
+			(start -1.7 0.95)
+			(end 1.7 0.95)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "880895bc-1516-5400-90fd-5c5e73809ec2")
 		)
 		(fp_line
 			(start 1.7 -0.95)
@@ -1943,47 +1932,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "40525e37-dcaa-4f27-93be-e92740a12f3e")
-		)
-		(fp_line
-			(start 1.7 -0.95)
-			(end -1.7 -0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "d4ec8dc5-9454-43dd-b1ad-f4838004a022")
-		)
-		(fp_line
-			(start 1.1 0.7)
-			(end -1.1 0.7)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "fce20e4b-0922-4a9f-a762-b8ec5694d794")
-		)
-		(fp_line
-			(start 0.5 0)
-			(end -0.5 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "6d01e88c-80ab-4e49-9841-e80be1ac442b")
-		)
-		(fp_line
-			(start 0 -0.5)
-			(end 0 0.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "4ea692ca-2be9-463c-8f9f-5d248adf7a57")
+			(uuid "b30d3c29-92cd-575a-8382-121badb60ffc")
 		)
 		(fp_line
 			(start -1.1 -0.7)
@@ -1993,7 +1942,47 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "bb3fcd1c-284d-4628-919c-aac982832b5b")
+			(uuid "93401605-e245-5586-9990-ac0ce0d4992e")
+		)
+		(fp_line
+			(start -1.1 -0.7)
+			(end 1.1 -0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "19376b4c-ad76-5848-8315-04885f7d4c53")
+		)
+		(fp_line
+			(start -1.1 0.7)
+			(end 1.1 0.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "30e947c2-582c-5820-8761-8c7305ecd447")
+		)
+		(fp_line
+			(start -0.5 0)
+			(end 0.5 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b045e205-2920-5403-b89d-d0cd18cd1b59")
+		)
+		(fp_line
+			(start 0 -0.5)
+			(end 0 0.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5d43d68f-bf06-55aa-91e4-51d601b8cd1a")
 		)
 		(fp_line
 			(start 1.1 -0.7)
@@ -2003,22 +1992,12 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "37519edc-5ccb-4cf8-9e3e-1c9a7e4c1f3b")
-		)
-		(fp_line
-			(start 1.1 -0.7)
-			(end -1.1 -0.7)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "4a1f2650-40d2-447c-a5b4-0de39b564b67")
+			(uuid "0b679f5a-e279-5a23-91ac-f94ee5cc5cf0")
 		)
 		(fp_text user "${REFERENCE}"
 			(at -1.1 -0.75 270)
 			(layer "F.Fab")
-			(uuid "91899645-58e1-48d0-93dc-8ee48f1712ca")
+			(uuid "2c4f18f8-848c-5f5b-8208-81f8de69491c")
 			(effects
 				(font
 					(face "Consolas")
@@ -2027,51 +2006,6 @@
 					(bold yes)
 				)
 				(justify left bottom)
-			)
-			(render_cache "C3" 90
-				(polygon
-					(pts
-						(xy 156.177922 91.863558) (xy 156.185888 91.884349) (xy 156.191322 91.903842) (xy 156.194594 91.923592)
-						(xy 156.195703 91.944362) (xy 156.194522 91.966683) (xy 156.191147 91.986465) (xy 156.185765 92.004031)
-						(xy 156.17798 92.020574) (xy 156.16815 92.035092) (xy 156.156209 92.047799) (xy 156.142406 92.058498)
-						(xy 156.126282 92.067516) (xy 156.107525 92.074812) (xy 156.087927 92.079756) (xy 156.065514 92.082895)
-						(xy 156.039906 92.084002) (xy 156.0137 92.082807) (xy 155.990396 92.07939) (xy 155.969659 92.073958)
-						(xy 155.949778 92.066098) (xy 155.932568 92.056525) (xy 155.917727 92.045277) (xy 155.904735 92.031976)
-						(xy 155.893996 92.016936) (xy 155.885414 91.99997) (xy 155.879335 91.981876) (xy 155.875578 91.962)
-						(xy 155.874279 91.940067) (xy 155.874749 91.919871) (xy 155.876502 91.901342) (xy 155.879857 91.882941)
-						(xy 155.885221 91.863558) (xy 155.944035 91.863558) (xy 155.935648 91.883844) (xy 155.930336 91.902304)
-						(xy 155.927215 91.920362) (xy 155.926254 91.935771) (xy 155.928375 91.956936) (xy 155.934268 91.973791)
-						(xy 155.943876 91.988164) (xy 155.956708 91.999735) (xy 155.972209 92.008406) (xy 155.991094 92.014674)
-						(xy 156.011594 92.018202) (xy 156.034906 92.01944) (xy 156.059481 92.018149) (xy 156.080148 92.014546)
-						(xy 156.098934 92.008122) (xy 156.113936 91.999351) (xy 156.126119 91.987671) (xy 156.135073 91.973064)
-						(xy 156.140434 91.95608) (xy 156.14236 91.935044) (xy 156.140779 91.917947) (xy 156.13659 91.899312)
-						(xy 156.130456 91.880655) (xy 156.123212 91.863558)
-					)
-				)
-				(polygon
-					(pts
-						(xy 156.096839 91.590625) (xy 156.11921 91.592846) (xy 156.138599 91.599238) (xy 156.155602 91.61001)
-						(xy 156.170164 91.625653) (xy 156.181376 91.645092) (xy 156.190146 91.67049) (xy 156.195214 91.69876)
-						(xy 156.197071 91.734069) (xy 156.196664 91.751188) (xy 156.195575 91.76899) (xy 156.193929 91.786215)
-						(xy 156.1916 91.80126) (xy 156.140992 91.80126) (xy 156.145929 91.76743) (xy 156.147831 91.728342)
-						(xy 156.146936 91.709191) (xy 156.144519 91.694148) (xy 156.140295 91.680652) (xy 156.134923 91.67049)
-						(xy 156.127811 91.662299) (xy 156.119407 91.656727) (xy 156.109725 91.653443) (xy 156.098549 91.652303)
-						(xy 156.08868 91.653462) (xy 156.079935 91.656855) (xy 156.07234 91.662461) (xy 156.065744 91.670725)
-						(xy 156.060728 91.68087) (xy 156.056683 91.694511) (xy 156.054326 91.709645) (xy 156.053456 91.728812)
-						(xy 156.053456 91.763476) (xy 156.00832 91.763476) (xy 156.00832 91.731676) (xy 156.007302 91.713864)
-						(xy 156.004622 91.70073) (xy 156.000114 91.689282) (xy 155.994749 91.681111) (xy 155.987934 91.674831)
-						(xy 155.98011 91.670725) (xy 155.971471 91.66839) (xy 155.96235 91.667605) (xy 155.950237 91.6691)
-						(xy 155.940806 91.673269) (xy 155.933413 91.680043) (xy 155.928291 91.688905) (xy 155.924831 91.701354)
-						(xy 155.923519 91.718532) (xy 155.924454 91.737064) (xy 155.927259 91.755355) (xy 155.937196 91.792883)
-						(xy 155.887957 91.792883) (xy 155.881738 91.772324) (xy 155.877528 91.752726) (xy 155.875027 91.732872)
-						(xy 155.874279 91.712078) (xy 155.875746 91.687129) (xy 155.879793 91.666771) (xy 155.886645 91.648441)
-						(xy 155.895458 91.634009) (xy 155.906802 91.622335) (xy 155.920249 91.614048) (xy 155.935461 91.609078)
-						(xy 155.952797 91.607359) (xy 155.971387 91.608953) (xy 155.986518 91.613394) (xy 155.998874 91.620396)
-						(xy 156.009477 91.630013) (xy 156.018445 91.642043) (xy 156.025801 91.656855) (xy 156.029122 91.642305)
-						(xy 156.034051 91.629607) (xy 156.040805 91.618192) (xy 156.049117 91.608684) (xy 156.059003 91.600973)
-						(xy 156.070296 91.595284) (xy 156.082693 91.591828)
-					)
-				)
 			)
 		)
 		(pad "1" smd rect
@@ -2088,18 +2022,25 @@
 			(net "5V")
 			(uuid "61d556c3-c5e8-41c0-b742-2e63d3d67739")
 		)
+		(embedded_fonts no)
+		(embedded_files
+			(file
+				(name "0805 cap.STEP")
+				(type other)
+				(checksum "CB273C4714DC94BF11BCDF751D2FA3E9")
+			)
+		)
 		(model "kicad-embed://0805 cap.STEP"
 			(offset
-				(xyz -0.000069 -0.637035 0.619999)
+				(xyz -0.00007 -0.63704 0.62)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 0)
 			)
 		)
-		(embedded_fonts no)
 	)
 	(footprint "LIB:IND 1008_2520_2"
 		(layer "F.Cu")
@@ -2159,7 +2100,7 @@
 		(path "/c2a4656d-3041-4f18-9631-a5e728b4c672/f5e126b1-f568-562e-813a-6fdd2a3c08df")
 		(sheetname "FlightController\\U_5V_BUCK_MCU")
 		(sheetfile "FlightController\\U_5V_BUCK_MCU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.17822 1.225)
@@ -2475,6 +2416,7 @@
 		(path "/870417b8-477c-4d0f-a51e-bf0e86d232f3/2fb91112-74c1-5a5b-a613-f21df94dd9da")
 		(sheetname "FlightController\\U_5V_BUCK_MCU")
 		(sheetfile "FlightController\\U_5V_BUCK_MCU.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 1.6 -1.3)
@@ -2746,6 +2688,7 @@
 		(path "/3c86d0f1-046c-4a19-bb33-c3a91c646731/3ff4433e-289c-5235-8cac-f20f50801af9")
 		(sheetname "FlightController\\U_ICM-20948")
 		(sheetfile "FlightController\\U_ICM-20948.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.5 1.5)
@@ -3114,6 +3057,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0 270)
@@ -3184,7 +3128,7 @@
 		(path "/a451cbc0-6d0f-48fd-9efb-7418e67e63a4/dd0b61d2-e53e-58bd-a448-c57f37e751c3")
 		(sheetname "FlightController\\U_ICM-20948")
 		(sheetfile "FlightController\\U_ICM-20948.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 -0.5)
@@ -3482,6 +3426,7 @@
 		(path "/7d5aefc1-2902-4765-8033-50bf1f13332f/5287b650-33c2-5c42-b974-1d129f8c5929")
 		(sheetname "FlightController\\U_BMP390")
 		(sheetfile "FlightController\\U_BMP390.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 -1)
@@ -3877,7 +3822,7 @@
 		(path "/b5cd39b5-8706-49de-a602-ed41200f20cc/4a9a215a-4dbc-5628-b724-231b861b9054")
 		(sheetname "FlightController\\U_5V_BUCK_MCU")
 		(sheetfile "FlightController\\U_5V_BUCK_MCU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 0.7)
@@ -4185,7 +4130,7 @@
 		(path "/64da550d-0e1e-4ffa-8d11-ae28e119dc8a/7a5649b2-f3b3-59c8-b87d-1df3f91dc813")
 		(sheetname "FlightController\\U_BMP390")
 		(sheetfile "FlightController\\U_BMP390.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 -0.5)
@@ -4507,7 +4452,7 @@
 		(path "/9bae531b-631d-44be-96f0-25fbc6b3b14b/eb2d97ec-f070-5a83-8966-586a4a987a2e")
 		(sheetname "FlightController\\U_5V_BUCK_MCU")
 		(sheetfile "FlightController\\U_5V_BUCK_MCU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 -0.7)
@@ -4802,6 +4747,7 @@
 				)
 			)
 		)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "1" thru_hole circle
 			(at 0 0 270)
@@ -4876,7 +4822,7 @@
 		(path "/92684b9e-14e8-48c7-9c14-d90bdd26c4dd/a1c9b436-b919-5824-a70e-fd5a4a9f6566")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.143 -0.508)
@@ -5178,7 +5124,7 @@
 		(path "/51e1b158-1cdb-49cb-ba56-b3dfb4191884/aae81328-8c5c-59e4-8a82-af439ed31680")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0.3)
@@ -5495,6 +5441,7 @@
 		(path "/3654e7d7-80ab-4ed3-a728-5722175d90db/87743283-9385-5a32-8855-be58c8249073")
 		(sheetname "FlightController")
 		(sheetfile "FlightController.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.55 -0.5)
@@ -5830,6 +5777,7 @@
 		(path "/f31a7b17-b502-4d99-b3d0-1255de9a8eb7/aa15e789-441f-5220-bf3f-29e5814b74e3")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.142996 0.508)
@@ -6097,7 +6045,7 @@
 		(path "/9e6d2b8b-fc37-49a7-a263-ca352b64dd29/7558242e-fbe6-5d76-89b8-0015aa8e1c5b")
 		(sheetname "FlightController\\U_3V3_LDO_MCU")
 		(sheetfile "FlightController\\U_3V3_LDO_MCU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 -0.5)
@@ -6436,7 +6384,7 @@
 		(path "/676d8aef-ccaa-4895-ab59-e142ec47375b/30d24cf1-a0db-5529-b911-fadd79710e5e")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0.3)
@@ -6763,7 +6711,7 @@
 		(path "/d483661e-b97e-4bc3-809e-0aa87023174d/1bf3791c-b1ab-54b0-b22f-4db9662cf667")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 0.3)
@@ -7072,7 +7020,7 @@
 		(path "/95e6133d-709a-4d33-92ac-0f8e2450320a/1b124318-53f0-5c16-99fb-0f768c63119a")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 -0.5)
@@ -7380,7 +7328,7 @@
 		(path "/08bc5446-b386-4938-b981-8cc3293dc577/363e64c4-81d6-525d-ac63-1d10b8644c1f")
 		(sheetname "FlightController\\U_3V3_LDO_IMU")
 		(sheetfile "FlightController\\U_3V3_LDO_IMU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 -0.5)
@@ -7710,7 +7658,7 @@
 		(path "/a4950ef7-a489-46e3-a911-7df2a66867d9/5674fe35-d1f0-54b9-a6e8-8e90f304e49b")
 		(sheetname "FlightController")
 		(sheetfile "FlightController.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 -0.5)
@@ -8045,7 +7993,7 @@
 		(path "/68507f78-69c8-4bcc-a86e-7b109b6289b0/3dd6a7db-11f9-536d-b977-e0ebb83765e0")
 		(sheetname "FlightController\\U_3V3_LDO_MCU")
 		(sheetfile "FlightController\\U_3V3_LDO_MCU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 0.5)
@@ -8377,7 +8325,7 @@
 		(path "/817b5cdf-186d-410f-9da7-c18fde77e859/180db6bc-ee87-5c94-a0db-d3b426d06ef8")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.262 2.54)
@@ -8731,7 +8679,7 @@
 		(path "/3b4c165c-40ae-4b30-ae25-c4f802634d6f/064c7080-9555-5fae-bcfc-551dc44ae1eb")
 		(sheetname "FlightController")
 		(sheetfile "FlightController.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.032 -2.413)
@@ -9036,6 +8984,7 @@
 		(path "/1808e42b-124a-4c89-a255-53c4038ca362/b855e1f6-dcaa-5d6d-ab1c-545c2cbb8d2a")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.142996 -0.508)
@@ -9303,7 +9252,7 @@
 		(path "/3eecec79-d884-4008-a439-1d10b111d7e9/c9ff4233-4818-5a57-8d74-d6b16938ec9f")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.7 0.9)
@@ -9616,6 +9565,7 @@
 		(path "/c1e5ad76-3ef2-41c2-a1d9-e06feafa0f0c/6b31fb46-c58c-5f02-b331-b423d36f2c67")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -4.499999 4.499999)
@@ -10285,7 +10235,7 @@
 		(path "/f95875d9-3a41-434b-8d30-5584c6eb9661/edefc181-2e22-5194-96b3-6f23791ce71f")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 -0.5)
@@ -10609,6 +10559,7 @@
 		(path "/41044d52-a0a5-43b8-8e03-cfb1f770c7ee/d4012aa9-1c15-5bfb-9333-6f9ec7f1b945")
 		(sheetname "FlightController\\U_3V3_LDO_IMU")
 		(sheetfile "FlightController\\U_3V3_LDO_IMU.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.5 0.5)
@@ -10935,7 +10886,7 @@
 		(path "/a7fdc9dd-0a55-4338-82fb-b7b4fc8a93df/73b160cb-28e5-511c-aefa-5b14192b5ed1")
 		(sheetname "FlightController\\U_3V3_LDO_IMU")
 		(sheetfile "FlightController\\U_3V3_LDO_IMU.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 0.5)
@@ -11258,7 +11209,7 @@
 		(path "/b83bb560-1afb-4598-b5a5-cbdadc6c7dac/c40161ca-a0cd-5d0b-b8a2-7942182427ed")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1 -0.5)
@@ -11569,7 +11520,7 @@
 		(path "/c8fd2324-00fd-453b-92f9-ccaa844292a4/53866778-13b6-54ed-b7a5-fde2ccac84fb")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.143 -0.508)
@@ -11868,6 +11819,7 @@
 		(path "/03a9695c-3324-4edf-8f6f-e61c8d177179/cf5388b9-d6a5-5d29-ba25-2987facb3d7e")
 		(sheetname "FlightController\\U_3V3_LDO_MCU")
 		(sheetfile "FlightController\\U_3V3_LDO_MCU.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.5 0.5)
@@ -12194,7 +12146,7 @@
 		(path "/996903a5-91f2-424b-8645-7359d567f0b1/e9a03489-b2d1-580c-b8af-c857dabe1234")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 -0.5)
@@ -12521,7 +12473,7 @@
 		(path "/b3bedd43-9920-4ff7-95ee-5e00967fe4e6/8e5f687c-48b1-5018-a9f2-c6d4cddbaa49")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.143 -0.508)
@@ -12839,7 +12791,7 @@
 		(path "/84e79e04-e617-4d22-83ee-85fadd780bc5/9331f13d-7f75-514f-a18e-bcedd9f065d4")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 -0.5)
@@ -13131,7 +13083,7 @@
 		(path "/743ff4e2-2a90-40ab-b625-15f524e8984d/97e692c4-c2a7-5625-a012-301ab8251179")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 -0.5)
@@ -13447,6 +13399,7 @@
 		(path "/f7bc95ba-e328-4caa-8b88-f47710da5d0a/8074d5c7-3f46-515a-ad24-b6b58ce6ee77")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.599999 1.400001)
@@ -13718,7 +13671,7 @@
 		(path "/e8da1575-6718-473b-9d25-c3c4d598eb6d/0b1aa3b9-ecf5-591a-adde-da0d929116e1")
 		(sheetname "FlightController\\U_PIC32MZ")
 		(sheetfile "FlightController\\U_PIC32MZ.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1 0.5)
