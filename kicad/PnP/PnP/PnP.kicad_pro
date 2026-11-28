@@ -284,7 +284,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "unconnected_wire_endpoint|1397000|711200|ef2b8d52-1774-41fb-b8a3-5a82f0305815|00000000-0000-0000-0000-000000000000|/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e|/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e|",
+        "Altium No-ERC directive"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -614,7 +619,7 @@
       },
       {
         "netclass": "S50",
-        "pattern": "RMII_MAC_TO_PHY_D0_R"
+        "pattern": "/ENET/RMII_MAC_TO_PHY_D0_R"
       },
       {
         "netclass": "S50",
@@ -622,7 +627,7 @@
       },
       {
         "netclass": "S50",
-        "pattern": "RMII_MAC_TO_PHY_D1_R"
+        "pattern": "/ENET/RMII_MAC_TO_PHY_D1_R"
       },
       {
         "netclass": "S50",
@@ -630,7 +635,7 @@
       },
       {
         "netclass": "S50",
-        "pattern": "RMII_MAC_TO_PHY_EN_R"
+        "pattern": "/ENET/RMII_MAC_TO_PHY_EN_R"
       },
       {
         "netclass": "S50",
@@ -638,7 +643,7 @@
       },
       {
         "netclass": "S50",
-        "pattern": "RMII_PHY_TO_MAC_CLK_R"
+        "pattern": "/ENET/RMII_PHY_TO_MAC_CLK_R"
       },
       {
         "netclass": "S50",
@@ -646,7 +651,7 @@
       },
       {
         "netclass": "S50",
-        "pattern": "RMII_PHY_TO_MAC_D0_R"
+        "pattern": "/ENET/RMII_PHY_TO_MAC_D0_R"
       },
       {
         "netclass": "S50",
@@ -654,7 +659,7 @@
       },
       {
         "netclass": "S50",
-        "pattern": "RMII_PHY_TO_MAC_D1_R"
+        "pattern": "/ENET/RMII_PHY_TO_MAC_D1_R"
       },
       {
         "netclass": "S50",
@@ -662,7 +667,7 @@
       },
       {
         "netclass": "S50",
-        "pattern": "RMII_PHY_TO_MAC_DV_R"
+        "pattern": "/ENET/RMII_PHY_TO_MAC_DV_R"
       }
     ]
   },
@@ -756,34 +761,10 @@
             "group_by": true
           },
           {
-            "name": "LIFECYCLE STATUS",
-            "label": "Manufacturer Lifecycle 1",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "SUPPLIER 1",
-            "label": "Supplier 1",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "SUPPLIER PART NUMBER 1",
-            "label": "Supplier Part Number 1",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "PRICE",
-            "label": "Supplier Unit Price 1",
-            "show": true,
-            "group_by": false
-          },
-          {
             "name": "Footprint",
             "label": "Footprint",
             "show": false,
-            "group_by": true
+            "group_by": false
           }
         ]
       }

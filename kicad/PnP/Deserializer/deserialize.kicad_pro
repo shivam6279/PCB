@@ -274,7 +274,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "unconnected_wire_endpoint|1854200|2159000|f097180d-3ead-432a-a6a1-7599563242c1|00000000-0000-0000-0000-000000000000|/3a3b9519-1d66-4839-b288-e0eab87a6a34|/3a3b9519-1d66-4839-b288-e0eab87a6a34|",
+        "Altium No-ERC directive"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -573,19 +578,19 @@
     "netclass_patterns": [
       {
         "netclass": "S50",
-        "pattern": "FPD0_DATA"
+        "pattern": "/FPD0_DATA"
       },
       {
         "netclass": "S50",
-        "pattern": "FPD0_DOUT_C_N"
+        "pattern": "/FPD0_DOUT_C_N"
       },
       {
         "netclass": "S50",
-        "pattern": "FPD1_DATA"
+        "pattern": "/FPD1_DATA"
       },
       {
         "netclass": "S50",
-        "pattern": "FPD1_DOUT_C_N"
+        "pattern": "/FPD1_DOUT_C_N"
       }
     ]
   },
@@ -688,7 +693,7 @@
             "name": "Footprint",
             "label": "Footprint",
             "show": false,
-            "group_by": true
+            "group_by": false
           }
         ]
       }

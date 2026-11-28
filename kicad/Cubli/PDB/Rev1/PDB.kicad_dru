@@ -70,19 +70,19 @@
 # Altium relief: 4 entries at 90 Angle (spoke count and angle are zone/pad properties in KiCad)
 # note: zones on F.Cu net GND include polygons named NONET_L03_P-001 as well as 'PolygonDIrect'; KiCad zones have no names, so all of them are treated as 'PolygonDIrect'
 (rule "PolygonRelief [SMD pads]"
-	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('F.Cu') && B.NetName == 'VIN')))) && A.Type == 'Pad' && A.Pad_Type == 'SMD'")
+	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == '/VIN') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Pad' && A.Pad_Type == 'SMD'")
 	(constraint zone_connection thermal_reliefs)
 	(constraint thermal_relief_gap (min 0.254mm))
 	(constraint thermal_spoke_width (min 0.254mm)))
 # Altium relief: 4 entries at 90 Angle (spoke count and angle are zone/pad properties in KiCad)
 (rule "PolygonRelief [through-hole pads]"
-	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('F.Cu') && B.NetName == 'VIN')))) && A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == '/VIN') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
 	(constraint zone_connection thermal_reliefs)
 	(constraint thermal_relief_gap (min 0.254mm))
 	(constraint thermal_spoke_width (min 0.254mm)))
 # KiCad always connects vias to zones solidly; kept for documentation
 (rule "PolygonRelief [vias]"
-	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('F.Cu') && B.NetName == 'VIN')))) && A.Type == 'Via'")
+	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == '/VIN') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Via'")
 	(constraint zone_connection solid))
 
 # Altium DiffPairsRouting priority 1: All

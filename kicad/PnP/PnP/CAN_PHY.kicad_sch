@@ -5,293 +5,11 @@
 	(uuid "aba6b18a-da33-4821-b5a4-d738be7401d0")
 	(paper "User" 431.8 279.4)
 	(title_block
-		(title "CAN PHY")
-		(date "2026-10-19")
+		(title "CAN_PHY")
 		(comment 2 "Shivam Sharma")
 		(comment 4 "1.0")
 	)
 	(lib_symbols
-		(symbol "PnP-altium-import:24V_MAIN_BAR"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "24V_MAIN"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name '24V_MAIN'"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "24V_MAIN_BAR_0_0"
-				(polyline
-					(pts
-						(xy -1.27 -2.54)
-						(xy 1.27 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "24V_MAIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "PnP-altium-import:GND_POWER_GROUND"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name 'GND'"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_POWER_GROUND_0_0"
-				(polyline
-					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LIB:GRT155R71H104KE01D"
 			(pin_numbers
 				(hide yes)
@@ -2468,6 +2186,305 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "LIB:Power_Ground"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power port, Altium power ground style (STYLE=4): a global net named by the Value field"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Power_Ground_0_1"
+				(polyline
+					(pts
+						(xy -2.54 -2.54)
+						(xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -3.302)
+						(xy 1.778 -3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.064)
+						(xy 1.016 -4.064)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -4.826)
+						(xy 0.254 -4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Power_Ground_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LIB:Power_Bar"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power port, Altium bar style (STYLE=2): a global net named by the Value field"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Power_Bar_0_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54)
+						(xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Power_Bar_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 142.24 91.44)
@@ -3236,7 +3253,7 @@
 		(uuid "d5bce74e-8d3b-4229-ae65-3241b9d61966")
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 160.02 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -3297,7 +3314,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "ff450918-4743-45ca-9ff5-4dbfb6884c5d")
 		)
 		(instances
@@ -3314,7 +3331,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 218.44 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -3375,7 +3392,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "35b93f41-84da-47f8-b45d-a04051f99b7b")
 		)
 		(instances
@@ -3403,26 +3420,25 @@
 		(dnp no)
 		(uuid "31d93045-5a48-4135-ad11-4faf72d750e9")
 		(property "Reference" "C1"
-			(at 144.526 96.774 90)
+			(at 144.526 96.774 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "100nF"
-			(at 139.954 93.472 90)
-			(hide yes)
+			(at 144.526 99.822 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:Generic 0402 capacitor"
@@ -3477,30 +3493,30 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
-			(at 142.24 99.06 0)
+			(at 144.526 102.362 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Voltage Rating" "50V"
-			(at 142.24 99.06 0)
+			(at 144.526 104.902 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Case/Package" "0402"
-			(at 142.24 99.06 0)
+			(at 144.526 107.442 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "ALTIUM_VALUE" "000uF"
@@ -3658,7 +3674,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 350.52 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -3719,7 +3735,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "e3f761e4-9be1-41f4-ba93-5baefdd92c82")
 		)
 		(instances
@@ -3747,29 +3763,28 @@
 		(dnp no)
 		(uuid "7bf09bba-01cb-46a1-8609-67df2ae0f04b")
 		(property "Reference" "R2"
-			(at 260.35 132.08 0)
+			(at 260.35 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "60.4"
-			(at 258.064 129.032 0)
-			(hide yes)
+			(at 260.35 134.874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
-		(property "Footprint" "Vault:0805 Resistor"
+		(property "Footprint" "LIB:0805 Resistor"
 			(at 259.08 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -3821,30 +3836,30 @@
 			)
 		)
 		(property "Power" "125mW"
-			(at 259.08 137.16 0)
+			(at 260.35 137.414 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 259.08 137.16 0)
+			(at 260.35 139.954 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Case/Package" "0805"
-			(at 259.08 137.16 0)
+			(at 260.35 142.494 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "ALTIUM_VALUE" "xOhm"
@@ -3894,7 +3909,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 294.64 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -3955,7 +3970,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "fc41571d-1868-4b65-9683-c61cad515284")
 		)
 		(instances
@@ -3983,28 +3998,28 @@
 		(dnp no)
 		(uuid "adf94390-7f94-49c4-917c-853b2d2766df")
 		(property "Reference" "U1"
-			(at 195.58 116.84 90)
+			(at 195.58 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "TJA1051TK/3/1J"
-			(at 195.58 140.208 90)
+			(at 195.58 140.208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Vault:TJA1044xxK"
+		(property "Footprint" "LIB:TJA1044xxK_ESC_STM32"
 			(at 203.2 127 0)
 			(hide yes)
 			(show_name no)
@@ -4095,12 +4110,12 @@
 			)
 		)
 		(property "Case/Package" "8-HVSON (3x3)"
-			(at 203.2 127 0)
+			(at 195.58 142.748 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
 		(property "Max Operating Temperature" "150°C"
@@ -4144,25 +4159,25 @@
 		(dnp no)
 		(uuid "c44af4fd-c138-4ce0-bf9a-234371ffb78c")
 		(property "Reference" "TVS1"
-			(at 304.546 119.38 90)
+			(at 304.546 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify right bottom)
 			)
 		)
 		(property "Value" "PESD2CANFD54VT-QR"
-			(at 304.546 137.668 90)
+			(at 304.546 137.668 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify right bottom)
 			)
 		)
 		(property "Footprint" "LIB:PESD2CANFD54VT-QR"
@@ -4257,8 +4272,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:24V_MAIN_BAR")
-		(at 350.52 116.84 180)
+		(lib_id "LIB:Power_Bar")
+		(at 350.52 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4318,7 +4333,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "2129e684-dd87-4e8f-ac19-5debc925c71d")
 		)
 		(instances
@@ -4335,7 +4350,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 187.96 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -4396,7 +4411,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "bd0b5756-e020-43b7-8052-c90ea0831bdc")
 		)
 		(instances
@@ -4424,29 +4439,28 @@
 		(dnp no)
 		(uuid "e040e99f-c9be-489d-81f9-f26110ce1547")
 		(property "Reference" "R1"
-			(at 260.35 114.046 0)
+			(at 260.35 114.046 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "60.4"
-			(at 258.064 111.252 0)
-			(hide yes)
+			(at 260.35 117.094 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
-		(property "Footprint" "Vault:Generic 0402 Resistor"
+		(property "Footprint" "LIB:0805 Resistor"
 			(at 259.08 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4498,30 +4512,30 @@
 			)
 		)
 		(property "Power" "125mW"
-			(at 259.08 119.38 0)
+			(at 260.35 119.634 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 259.08 119.38 0)
+			(at 260.35 122.174 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Case/Package" "0805"
-			(at 259.08 119.38 0)
+			(at 260.35 124.714 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "ALTIUM_VALUE" "xOhm"
@@ -4582,26 +4596,25 @@
 		(dnp no)
 		(uuid "eb01f2dc-8c7c-498b-a150-6ef465f5e1e0")
 		(property "Reference" "C2"
-			(at 162.306 96.774 90)
+			(at 162.306 96.774 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "100nF"
-			(at 157.734 93.472 90)
-			(hide yes)
+			(at 162.306 99.822 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:Generic 0402 capacitor"
@@ -4656,30 +4669,30 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
-			(at 160.02 99.06 0)
+			(at 162.306 102.362 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Voltage Rating" "50V"
-			(at 160.02 99.06 0)
+			(at 162.306 104.902 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Case/Package" "0402"
-			(at 160.02 99.06 0)
+			(at 162.306 107.442 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "ALTIUM_VALUE" "000uF"
@@ -4848,26 +4861,25 @@
 		(dnp no)
 		(uuid "faec21d8-0bb4-42a3-b3e5-92c31a85e361")
 		(property "Reference" "C3"
-			(at 276.86 124.46 0)
+			(at 276.86 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "4.7nF"
-			(at 279.146 143.002 0)
-			(hide yes)
+			(at 284.48 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:Generic 0402 capacitor"
@@ -4922,30 +4934,30 @@
 			)
 		)
 		(property "Temperature Coefficient" "X7R"
-			(at 281.94 127 0)
+			(at 284.48 132.08 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Voltage Rating" "100V"
-			(at 281.94 127 0)
+			(at 284.48 129.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "Case/Package" "0402"
-			(at 281.94 127 0)
+			(at 274.32 129.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right top)
 			)
 		)
 		(property "ALTIUM_VALUE" "000uF"
@@ -5040,7 +5052,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 142.24 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -5101,7 +5113,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "78811950-86d3-4863-b451-0d8612768838")
 		)
 		(instances
@@ -5135,9 +5147,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify left top)
 			)
 		)
 		(property "Value" "BM04B-SRSS-TB(LF)(SN)"
@@ -5146,9 +5158,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify left top)
 			)
 		)
 		(property "Footprint" "LIB:JST BM04B-SRSS-TB"

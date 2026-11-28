@@ -28,7 +28,7 @@
 (rule "BoardOutlineClearance"
 	(constraint edge_clearance (min 0.254mm)))
 
-# Altium via tenting top no, bottom no: written as the board default via tenting (Board Setup > Solder Mask/Paste)
+# Altium via tenting top no, bottom no here is not used: the higher priority rule "SolderMaskExpansion_Via" covers all vias and sets the board default via tenting
 (rule "SolderMaskExpansion"
 	(constraint solder_mask_expansion (opt 0.05mm)))
 

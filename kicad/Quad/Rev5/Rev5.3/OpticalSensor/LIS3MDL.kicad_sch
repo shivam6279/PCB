@@ -6,7 +6,6 @@
 	(paper "User" 431.8 279.4)
 	(title_block
 		(title "LIS3MDL")
-		(date "2026-10-19")
 	)
 	(lib_symbols
 		(symbol "LIB:C0402C104K4RACAUTO"
@@ -1231,12 +1230,12 @@
 		(uuid "881ddea0-28fe-4568-9f90-5303d3c1b6d9")
 	)
 	(label "{I2C}"
-		(at 281.94 127 180)
+		(at 281.94 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "8cbe8969-2c52-4e80-8aae-1635a8797fa3")
 	)
@@ -1304,12 +1303,12 @@
 	)
 	(hierarchical_label "I2C{I2C}"
 		(shape passive)
-		(at 281.94 127 0)
+		(at 281.94 127 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "ea25228c-8160-4ee4-9890-9ddd234f9898")
 	)
@@ -1343,19 +1342,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 195.834 131.572 0)
-			(hide yes)
+			(at 198.882 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0402_1005"
@@ -1589,28 +1587,28 @@
 		(dnp no)
 		(uuid "1e143fb8-22aa-4116-ad70-aa82d0cf50c0")
 		(property "Reference" "U8"
-			(at 213.36 121.92 90)
+			(at 213.36 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "LIS3MDLTR"
-			(at 231.14 121.92 90)
+			(at 231.14 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:LGA12_ST"
+		(property "Footprint" "LIB:LGA12_ST"
 			(at 213.36 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -1806,19 +1804,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "1 µF"
-			(at 178.054 126.492 0)
-			(hide yes)
+			(at 181.102 135.382 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0402_1005"
@@ -2059,19 +2056,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 185.674 126.492 0)
-			(hide yes)
+			(at 188.722 135.382 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0402_1005"
@@ -2295,7 +2291,7 @@
 	)
 	(global_label "I2C.SDA"
 		(shape passive)
-		(at 246.38 124.46 0)
+		(at 264.16 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2306,7 +2302,7 @@
 	)
 	(global_label "I2C.SCL"
 		(shape passive)
-		(at 246.38 127 0)
+		(at 264.16 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)

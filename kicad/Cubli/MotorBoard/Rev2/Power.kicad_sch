@@ -6,415 +6,8 @@
 	(paper "User" 431.8 279.4)
 	(title_block
 		(title "Power")
-		(date "2026-10-19")
 	)
 	(lib_symbols
-		(symbol "MotorBoard-altium-import:3V3_ARROW"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "3V3"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name '3V3'"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "3V3_ARROW_0_0"
-				(polyline
-					(pts
-						(xy -0.635 -1.27)
-						(xy 0.635 -1.27)
-						(xy 0 -2.54)
-						(xy -0.635 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "3V3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MotorBoard-altium-import:GND_POWER_GROUND"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name 'GND'"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_POWER_GROUND_0_0"
-				(polyline
-					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MotorBoard-altium-import:VBAT_ARROW"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VBAT"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name 'VBAT'"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "VBAT_ARROW_0_0"
-				(polyline
-					(pts
-						(xy -0.635 -1.27)
-						(xy 0.635 -1.27)
-						(xy 0 -2.54)
-						(xy -0.635 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "VBAT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LIB:877600616"
 			(pin_names
 				(hide yes)
@@ -3743,6 +3336,307 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "LIB:Power_Ground"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power port, Altium power ground style (STYLE=4): a global net named by the Value field"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Power_Ground_0_1"
+				(polyline
+					(pts
+						(xy -2.54 -2.54)
+						(xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -3.302)
+						(xy 1.778 -3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.064)
+						(xy 1.016 -4.064)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -4.826)
+						(xy 0.254 -4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Power_Ground_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LIB:Power_Arrow"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power port, Altium arrow style (STYLE=1): a global net named by the Value field"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Power_Arrow_0_1"
+				(polyline
+					(pts
+						(xy -0.635 1.27)
+						(xy 0.635 1.27)
+						(xy 0 2.54)
+						(xy -0.635 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Power_Arrow_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 177.8 111.76)
@@ -4796,25 +4690,25 @@
 		(dnp no)
 		(uuid "18aa2cf8-5a70-44a3-a39b-15704593c4c6")
 		(property "Reference" "J4"
-			(at 162.306 149.606 90)
+			(at 162.306 149.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "877600616"
-			(at 162.306 162.306 90)
+			(at 162.306 162.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:2mm 3x2 Male Right"
@@ -5112,7 +5006,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 154.94 119.38 270)
 		(unit 1)
 		(body_style 1)
@@ -5174,7 +5068,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "28de0aa2-1e16-426f-8d52-a094d065bb50")
 		)
 		(instances
@@ -5205,7 +5099,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "Green"
@@ -5216,7 +5110,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:LED 0603_1608 GREEN"
@@ -5493,19 +5387,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1µF"
-			(at 162.052 117.094 90)
-			(hide yes)
+			(at 170.18 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0603_1608"
@@ -5748,25 +5641,25 @@
 		(dnp no)
 		(uuid "4469a8a1-ab85-43cf-8771-05cd39636f8f")
 		(property "Reference" "J3"
-			(at 162.306 129.286 90)
+			(at 162.306 129.286 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "877600616"
-			(at 162.306 141.986 90)
+			(at 162.306 141.986 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:2mm 3x2 Male Right"
@@ -6064,7 +5957,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 154.94 99.06 270)
 		(unit 1)
 		(body_style 1)
@@ -6126,7 +6019,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "a874ea0e-67a2-4cc8-b033-43fe4ba99bc0")
 		)
 		(instances
@@ -6139,7 +6032,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 261.62 106.68 0)
 		(unit 1)
 		(body_style 1)
@@ -6200,7 +6093,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "85581287-c786-43b5-976d-e589ed1e8910")
 		)
 		(instances
@@ -6224,26 +6117,25 @@
 		(dnp no)
 		(uuid "53e336e4-499d-4dcc-93e0-aa2e5a756e11")
 		(property "Reference" "R10"
-			(at 274.066 148.844 90)
+			(at 274.066 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "1 kOhms"
-			(at 275.59 153.67 90)
-			(hide yes)
+			(at 274.066 153.416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:RES 0603_1608"
@@ -6484,8 +6376,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:VBAT_ARROW")
-		(at 203.2 119.38 180)
+		(lib_id "LIB:Power_Arrow")
+		(at 203.2 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6545,7 +6437,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "3fec51e7-e758-42cb-93ac-464fc1fcd1f8")
 		)
 		(instances
@@ -6576,19 +6468,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "100µF"
-			(at 205.994 118.872 0)
-			(hide yes)
+			(at 210.566 126.746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:CAP 1210_3225 - 2.8MM"
@@ -6820,7 +6711,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "62000621821"
@@ -6829,9 +6720,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:62000621821"
@@ -7030,8 +6921,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:VBAT_ARROW")
-		(at 154.94 152.4 270)
+		(lib_id "LIB:Power_Arrow")
+		(at 154.94 152.4 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7059,7 +6950,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -7092,7 +6983,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "bfc3bfd6-901d-4835-8563-ce13387869b9")
 		)
 		(instances
@@ -7105,7 +6996,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 180.34 165.1 90)
 		(unit 1)
 		(body_style 1)
@@ -7167,7 +7058,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "17e2f18d-e2b8-4421-9217-fe2625af2e6a")
 		)
 		(instances
@@ -7198,19 +7089,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1µF"
-			(at 264.414 96.012 0)
-			(hide yes)
+			(at 267.462 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0603_1608"
@@ -7453,7 +7343,7 @@
 		(dnp no)
 		(uuid "7dcd401c-eb59-4862-9a71-4f038278857d")
 		(property "Reference" "C15"
-			(at 279.328 101.092 0)
+			(at 279.3281 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7464,8 +7354,7 @@
 			)
 		)
 		(property "Value" "220µF"
-			(at 274.392 96.012 0)
-			(hide yes)
+			(at 279.3281 103.632 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7722,19 +7611,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "100µF"
-			(at 195.834 118.872 0)
-			(hide yes)
+			(at 200.406 126.746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:CAP 1210_3225 - 2.8MM"
@@ -7948,8 +7836,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:VBAT_ARROW")
-		(at 154.94 132.08 270)
+		(lib_id "LIB:Power_Arrow")
+		(at 154.94 132.08 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7977,7 +7865,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -8010,7 +7898,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "54b308ca-39f8-4673-83e6-d7d3253b9aa8")
 		)
 		(instances
@@ -8041,19 +7929,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1µF"
-			(at 162.052 162.814 90)
-			(hide yes)
+			(at 170.18 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0603_1608"
@@ -8296,14 +8183,14 @@
 		(dnp no)
 		(uuid "9bd19299-1bf7-4eea-b489-3fd749d5636a")
 		(property "Reference" "P5"
-			(at 248.666 96.266 90)
+			(at 248.666 96.266 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "B2B-PH-K-S(LF)(SN)"
@@ -8475,7 +8362,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 203.2 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -8536,7 +8423,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "ee733410-3c65-407a-9cad-df43c3ec65fd")
 		)
 		(instances
@@ -8549,7 +8436,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 292.1 149.86 90)
 		(unit 1)
 		(body_style 1)
@@ -8611,7 +8498,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "df7307dc-c93a-48bf-94c1-984a101f9de3")
 		)
 		(instances
@@ -8642,19 +8529,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1µF"
-			(at 162.052 142.494 90)
-			(hide yes)
+			(at 170.18 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0603_1608"
@@ -8886,7 +8772,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 180.34 144.78 90)
 		(unit 1)
 		(body_style 1)
@@ -8948,7 +8834,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "7bf38f4e-47ab-4b0e-9bae-216aa144af5f")
 		)
 		(instances
@@ -8961,8 +8847,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:VBAT_ARROW")
-		(at 182.88 86.36 90)
+		(lib_id "LIB:Power_Arrow")
+		(at 182.88 86.36 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8990,7 +8876,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -9023,7 +8909,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "6a1f3c53-8d74-4f11-85d1-d215bcfbc0b5")
 		)
 		(instances
@@ -9054,19 +8940,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1µF"
-			(at 162.052 96.774 90)
-			(hide yes)
+			(at 170.18 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0603_1608"
@@ -9298,8 +9183,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:3V3_ARROW")
-		(at 271.78 144.78 180)
+		(lib_id "LIB:Power_Arrow")
+		(at 271.78 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9359,7 +9244,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "67b31a5f-fc51-4021-a3ce-7955658451f2")
 		)
 		(instances
@@ -9372,8 +9257,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:VBAT_ARROW")
-		(at 182.88 106.68 90)
+		(lib_id "LIB:Power_Arrow")
+		(at 182.88 106.68 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9401,7 +9286,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -9434,7 +9319,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "d5703e31-927f-40ab-9a48-b81b8bf1d5ea")
 		)
 		(instances
@@ -9447,8 +9332,8 @@
 		)
 	)
 	(symbol
-		(lib_id "MotorBoard-altium-import:VBAT_ARROW")
-		(at 261.62 93.98 180)
+		(lib_id "LIB:Power_Arrow")
+		(at 261.62 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9508,7 +9393,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "eaa8c8bb-ae41-4d88-a805-c5e6bb081590")
 		)
 		(instances
@@ -9539,7 +9424,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "62000621821"
@@ -9548,9 +9433,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:62000621821"

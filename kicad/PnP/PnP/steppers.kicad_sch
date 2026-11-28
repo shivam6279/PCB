@@ -5,21 +5,27 @@
 	(uuid "37be5cc1-31db-4846-a914-8dd7bed7eb56")
 	(paper "User" 431.8 279.4)
 	(title_block
-		(title "Steppers")
-		(date "2026-10-19")
+		(title "steppers")
 		(comment 2 "Shivam Sharma")
 		(comment 4 "1.0")
 	)
 	(lib_symbols
-		(symbol "PnP-altium-import:GND_POWER_GROUND"
+		(symbol "LIB:Power_Ground"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
-				(at 0 0 0)
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -61,7 +67,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name 'GND'"
+			(property "Description" "Power port, Altium power ground style (STYLE=4): a global net named by the Value field"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -72,7 +78,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -83,7 +89,7 @@
 					)
 				)
 			)
-			(symbol "GND_POWER_GROUND_0_0"
+			(symbol "Power_Ground_0_1"
 				(polyline
 					(pts
 						(xy -2.54 -2.54)
@@ -149,8 +155,10 @@
 						(type none)
 					)
 				)
+			)
+			(symbol "Power_Ground_1_1"
 				(pin power_in line
-					(at 0 0 0)
+					(at 0 0 270)
 					(length 0)
 					(hide yes)
 					(name "GND"
@@ -160,7 +168,7 @@
 							)
 						)
 					)
-					(number ""
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2291,7 +2299,7 @@
 		(uuid "df9b60a0-3b5e-4770-a0c0-9a063e769f7d")
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 246.38 203.2 90)
 		(unit 1)
 		(body_style 1)
@@ -2353,7 +2361,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "bcb86402-303c-4af6-8198-53261e5c4b47")
 		)
 		(instances
@@ -2366,7 +2374,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 246.38 101.6 90)
 		(unit 1)
 		(body_style 1)
@@ -2428,7 +2436,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "a7c15210-d8db-4e5c-9c0d-996f046b31ef")
 		)
 		(instances
@@ -2441,7 +2449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 246.38 154.94 90)
 		(unit 1)
 		(body_style 1)
@@ -2503,7 +2511,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "3f669f29-cc8b-46ae-80f6-0efd295831d7")
 		)
 		(instances
@@ -2516,7 +2524,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 246.38 78.74 90)
 		(unit 1)
 		(body_style 1)
@@ -2578,7 +2586,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "3ce67674-56bc-4d59-8a69-0bbc887ecd69")
 		)
 		(instances
@@ -2591,7 +2599,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 246.38 180.34 90)
 		(unit 1)
 		(body_style 1)
@@ -2653,7 +2661,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "f575b5e3-f378-4ba2-aa92-8f30e6ea6072")
 		)
 		(instances
@@ -2666,7 +2674,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PnP-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 246.38 53.34 90)
 		(unit 1)
 		(body_style 1)
@@ -2728,7 +2736,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "9c5cf322-b909-40be-b160-0725c70510f4")
 		)
 		(instances

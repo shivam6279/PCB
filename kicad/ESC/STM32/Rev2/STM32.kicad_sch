@@ -6,293 +6,9 @@
 	(paper "User" 431.8 279.4)
 	(title_block
 		(title "STM32")
-		(date "2026-10-19")
 		(comment 1 "3")
 	)
 	(lib_symbols
-		(symbol "ESC_STM32-altium-import:3V3_MCU_ARROW"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "3V3_MCU"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name '3V3_MCU'"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "3V3_MCU_ARROW_0_0"
-				(polyline
-					(pts
-						(xy -0.635 -1.27)
-						(xy 0.635 -1.27)
-						(xy 0 -2.54)
-						(xy -0.635 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "3V3_MCU"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "ESC_STM32-altium-import:GND_POWER_GROUND"
-			(power global)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name 'GND'"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_POWER_GROUND_0_0"
-				(polyline
-					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 0 0 0)
-					(length 0)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LIB:Generic 0402"
 			(pin_numbers
 				(hide yes)
@@ -3608,6 +3324,307 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "LIB:Power_Ground"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power port, Altium power ground style (STYLE=4): a global net named by the Value field"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Power_Ground_0_1"
+				(polyline
+					(pts
+						(xy -2.54 -2.54)
+						(xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -3.302)
+						(xy 1.778 -3.302)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.064)
+						(xy 1.016 -4.064)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -4.826)
+						(xy 0.254 -4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Power_Ground_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LIB:Power_Arrow"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power port, Altium arrow style (STYLE=1): a global net named by the Value field"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Power_Arrow_0_1"
+				(polyline
+					(pts
+						(xy -0.635 1.27)
+						(xy 0.635 1.27)
+						(xy 0 2.54)
+						(xy -0.635 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Power_Arrow_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 266.7 93.98)
@@ -5683,12 +5700,12 @@
 		(uuid "082ff23a-d199-4f30-a9b1-724a6ccca37a")
 	)
 	(label "{I2C}"
-		(at 58.42 203.2 0)
+		(at 58.42 203.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "092ad96f-5e30-4117-87bc-9f50de8f74af")
 	)
@@ -5733,12 +5750,12 @@
 		(uuid "1cde7c26-b494-497f-8906-431bc15d456c")
 	)
 	(label "{SPI}"
-		(at 58.42 226.06 0)
+		(at 58.42 226.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "1e33f263-82e3-4a68-b9e0-92561159a95d")
 	)
@@ -5783,12 +5800,12 @@
 		(uuid "28e71e53-7c57-4cb3-8f2f-d0911da1dfdb")
 	)
 	(label "{ENC}"
-		(at 60.96 185.42 0)
+		(at 60.96 185.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "2ab31003-ca57-4ef2-ae3c-b98c28d54380")
 	)
@@ -6539,7 +6556,7 @@
 	)
 	(hierarchical_label "ENC{ENC}"
 		(shape passive)
-		(at 60.96 185.42 180)
+		(at 60.96 185.42 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6561,7 +6578,7 @@
 	)
 	(hierarchical_label "I2C{I2C}"
 		(shape passive)
-		(at 58.42 203.2 180)
+		(at 58.42 203.2 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6616,7 +6633,7 @@
 	)
 	(hierarchical_label "SPI{SPI}"
 		(shape passive)
-		(at 58.42 226.06 180)
+		(at 58.42 226.06 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6802,28 +6819,28 @@
 		(dnp no)
 		(uuid "03b7864e-04f9-4310-a227-d8c14a24f3f7")
 		(property "Reference" "C20"
-			(at 254.254 85.09 90)
+			(at 254.254 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 254.254 90.932 90)
+			(at 254.254 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6973,28 +6990,28 @@
 		(dnp no)
 		(uuid "0aba0e47-2d15-4275-920f-1c288db30ecd")
 		(property "Reference" "C25"
-			(at 149.86 86.36 0)
+			(at 149.86 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 160.02 86.36 0)
+			(at 160.02 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 157.48 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7133,7 +7150,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 149.86 86.36 270)
 		(unit 1)
 		(body_style 1)
@@ -7195,7 +7212,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "ba1d8644-6972-48b0-aeb6-b7e6d06367a4")
 		)
 		(instances
@@ -7208,7 +7225,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 210.82 238.76 0)
 		(unit 1)
 		(body_style 1)
@@ -7269,7 +7286,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "956acb0c-909f-4efe-aa7e-531e2dec5205")
 		)
 		(instances
@@ -7293,28 +7310,28 @@
 		(dnp no)
 		(uuid "25b09d4a-51e4-4c91-ae49-8601fdcda0d0")
 		(property "Reference" "R38"
-			(at 215.646 57.404 90)
+			(at 215.646 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Value" "1k"
-			(at 215.9 60.96 90)
+			(at 215.9 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify left)
 			)
 		)
-		(property "Footprint" "IC:RES_0402"
+		(property "Footprint" "LIB:RES_0402"
 			(at 218.44 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7426,8 +7443,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:3V3_MCU_ARROW")
-		(at 251.46 71.12 180)
+		(lib_id "LIB:Power_Arrow")
+		(at 251.46 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7487,7 +7504,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "ba62c773-380d-429d-b90a-f8ae9feeac7a")
 		)
 		(instances
@@ -7500,7 +7517,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 345.44 157.48 0)
 		(unit 1)
 		(body_style 1)
@@ -7561,7 +7578,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "5f9dedf2-50ed-4431-8b73-3ce071747f57")
 		)
 		(instances
@@ -7574,7 +7591,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 170.18 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -7635,7 +7652,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "61b298f5-1529-4cb4-864e-2e5955eef125")
 		)
 		(instances
@@ -7648,8 +7665,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:3V3_MCU_ARROW")
-		(at 210.82 213.36 180)
+		(lib_id "LIB:Power_Arrow")
+		(at 210.82 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7709,7 +7726,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "867eb975-85eb-4906-9edf-e429e76619b1")
 		)
 		(instances
@@ -7733,28 +7750,28 @@
 		(dnp no)
 		(uuid "398c8533-d204-447a-9eb8-65a91adf6598")
 		(property "Reference" "C58"
-			(at 345.948 148.844 90)
+			(at 345.948 148.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 345.694 154.432 90)
+			(at 345.694 154.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 345.44 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7893,7 +7910,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 271.78 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -7954,7 +7971,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "76783ab1-3687-457e-85de-2668f3409169")
 		)
 		(instances
@@ -7978,28 +7995,28 @@
 		(dnp no)
 		(uuid "4bb7023a-e08d-4ec4-940e-2fa54fa70d35")
 		(property "Reference" "R33"
-			(at 215.646 44.704 90)
+			(at 215.646 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Value" "2k"
-			(at 215.9 48.26 90)
+			(at 215.9 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify left)
 			)
 		)
-		(property "Footprint" "IC:RES_0402"
+		(property "Footprint" "LIB:RES_0402"
 			(at 218.44 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8127,7 +8144,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify left bottom)
 			)
@@ -8138,7 +8155,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify left bottom)
 			)
@@ -8399,7 +8416,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 248.92 195.58 0)
 		(unit 1)
 		(body_style 1)
@@ -8460,7 +8477,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "d6b0a5c3-980e-4b8b-88bb-1f3fef9dc529")
 		)
 		(instances
@@ -8490,9 +8507,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify left top)
 			)
 		)
 		(property "Value" "SM07B-SRSS-TB(LF)(SN)"
@@ -8501,9 +8518,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify left top)
 			)
 		)
 		(property "Footprint" "LIB:JST SM07B-SRSS-TB"
@@ -8847,7 +8864,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify left bottom)
 			)
@@ -8858,7 +8875,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
 				(justify left bottom)
 			)
@@ -9130,28 +9147,28 @@
 		(dnp no)
 		(uuid "8a76a51e-6a1d-4547-8ed8-16fb4338e4a5")
 		(property "Reference" "U6"
-			(at 205.74 83.82 90)
+			(at 205.74 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "STM32H573RIV6"
-			(at 205.74 196.088 90)
+			(at 205.74 196.088 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:68-VFQFPN"
+		(property "Footprint" "LIB:68-VFQFPN"
 			(at 220.98 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9535,9 +9552,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify left top)
 			)
 		)
 		(property "Value" "27MHz"
@@ -9546,9 +9563,9 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify left top)
 			)
 		)
 		(property "Footprint" "LIB:ABRACON ASD"
@@ -9788,28 +9805,28 @@
 		(dnp no)
 		(uuid "8fdc7e3f-c6f2-4cb3-962f-f42d6a3fe9ca")
 		(property "Reference" "C22"
-			(at 279.654 85.09 90)
+			(at 279.654 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 279.654 90.932 90)
+			(at 279.654 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 279.4 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9959,28 +9976,28 @@
 		(dnp no)
 		(uuid "9eed4758-5dc0-446c-899f-edbda3d2eced")
 		(property "Reference" "C24"
-			(at 305.054 85.09 90)
+			(at 305.054 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 305.054 90.932 90)
+			(at 305.054 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 304.8 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10130,28 +10147,28 @@
 		(dnp no)
 		(uuid "aa590199-ba96-4238-a689-425ad28d9065")
 		(property "Reference" "C64"
-			(at 253.746 112.014 0)
+			(at 253.746 112.014 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 263.652 112.014 0)
+			(at 263.652 112.014 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 261.62 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -10301,28 +10318,28 @@
 		(dnp no)
 		(uuid "ae04191e-7608-442d-a16a-3fa4c9873260")
 		(property "Reference" "C63"
-			(at 253.746 106.934 0)
+			(at 253.746 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 263.652 106.934 0)
+			(at 263.652 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify right top)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 261.62 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10472,28 +10489,28 @@
 		(dnp no)
 		(uuid "b6920b4d-b5f2-43a4-bd93-2ff1c27f8f2b")
 		(property "Reference" "C23"
-			(at 292.354 85.09 90)
+			(at 292.354 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 292.354 90.932 90)
+			(at 292.354 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 292.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10632,8 +10649,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:3V3_MCU_ARROW")
-		(at 345.44 139.7 180)
+		(lib_id "LIB:Power_Arrow")
+		(at 345.44 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10693,7 +10710,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "a4279cec-c684-444d-af46-f4c3ac92363b")
 		)
 		(instances
@@ -10706,7 +10723,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 274.32 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -10767,7 +10784,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "b2de0348-cede-4baf-a0df-2db555717071")
 		)
 		(instances
@@ -10780,7 +10797,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 200.66 45.72 270)
 		(unit 1)
 		(body_style 1)
@@ -10842,7 +10859,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "84d33f78-e12e-41ef-b5e8-8c71326b1eaa")
 		)
 		(instances
@@ -10855,8 +10872,8 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:3V3_MCU_ARROW")
-		(at 167.64 71.12 180)
+		(lib_id "LIB:Power_Arrow")
+		(at 167.64 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10916,7 +10933,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "5e48b2e8-0c31-49b8-a416-ed590cfbbea0")
 		)
 		(instances
@@ -10940,28 +10957,28 @@
 		(dnp no)
 		(uuid "fb16cc37-ca5d-446a-93cc-be31621fdbe7")
 		(property "Reference" "R11"
-			(at 168.656 78.486 0)
+			(at 168.656 78.486 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "4.7k"
-			(at 168.656 81.026 0)
+			(at 168.656 81.026 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
-		(property "Footprint" "IC:RES_0402"
+		(property "Footprint" "LIB:RES_0402"
 			(at 167.64 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -11084,28 +11101,28 @@
 		(dnp no)
 		(uuid "fb8d4569-aaf3-4f42-b21e-707c5cc89094")
 		(property "Reference" "C21"
-			(at 266.954 85.09 90)
+			(at 266.954 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 266.954 90.932 90)
+			(at 266.954 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:CAP_0402"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 266.7 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11244,7 +11261,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ESC_STM32-altium-import:GND_POWER_GROUND")
+		(lib_id "LIB:Power_Ground")
 		(at 200.66 58.42 270)
 		(unit 1)
 		(body_style 1)
@@ -11306,7 +11323,7 @@
 				)
 			)
 		)
-		(pin ""
+		(pin "1"
 			(uuid "aa160566-8f57-44a3-b4e8-6ec53bb22df6")
 		)
 		(instances
@@ -11320,56 +11337,56 @@
 	)
 	(global_label "ENC.B"
 		(shape passive)
-		(at 200.66 160.02 0)
+		(at 177.8 160.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "679d2daf-0e1f-4480-844f-55a0fb6d4ba0")
 	)
 	(global_label "ENC.A"
 		(shape passive)
-		(at 200.66 121.92 0)
+		(at 177.8 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c46ae913-042d-4025-8f9e-fe5a0b866224")
 	)
 	(global_label "ENC.A"
 		(shape passive)
-		(at 200.66 127 0)
+		(at 177.8 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "61768433-cb3e-41b8-bf95-50b302f31fb8")
 	)
 	(global_label "SPI.MISO"
 		(shape passive)
-		(at 200.66 124.46 0)
+		(at 177.8 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "db67bf33-b77f-46b3-ac53-35fea41f866d")
 	)
 	(global_label "ENC.I"
 		(shape passive)
-		(at 200.66 147.32 0)
+		(at 177.8 147.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "0382d257-709a-4201-a812-e5e7216f6522")
 	)

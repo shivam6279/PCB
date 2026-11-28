@@ -101,18 +101,18 @@
 # Altium DiffPairsRouting priority 1: InDifferentialPair('USB.D')
 # pair track widths per layer (min/pref/max): F.Cu 0.1524/0.1524/0.175006, In1.Cu 0.1524/0.1524/0.175006, In2.Cu 0.1524/0.1524/0.175006, B.Cu 0.1524/0.1524/0.175006 mm; they go to the diff pair presets, not to DRC (Altium does not check them in DRC either)
 (rule "DiffPairsRouting_USB"
-	(condition "A.inDiffPair('*') && (A.NetName == 'USB.D_P' || A.NetName == 'USB.D_N')")
+	(condition "A.inDiffPair('*') && (A.NetName == '/U_PIC32MZDA/USB.D_P' || A.NetName == '/U_PIC32MZDA/USB.D_N')")
 	(constraint diff_pair_gap (min 0.2032mm) (opt 0.2032mm) (max 0.381mm))
 	(constraint diff_pair_uncoupled (max 2.54mm)))
 
 # Altium matched lengths: all nets in scope within the tolerance of the longest
 (rule "MatchedLengths_USB"
-	(condition "(A.NetName == 'USB.D_P' || A.NetName == 'USB.D_N')")
+	(condition "(A.NetName == '/U_PIC32MZDA/USB.D_P' || A.NetName == '/U_PIC32MZDA/USB.D_N')")
 	(constraint skew (max 0.127mm)))
 
 # Altium matched lengths: all nets in scope within the tolerance of the longest
 (rule "MatchedLengths_LCD"
-	(condition "(A.hasNetclass('LCD.R[0..7]') || A.hasNetclass('LCD.G[0..7]') || A.hasNetclass('LCD.B[0..7]') || A.NetName == 'LCD.PCLK' || A.NetName == 'LCD.VSYNC' || A.NetName == 'LCD.HSYNC')")
+	(condition "(A.hasNetclass('LCD.R[0..7]') || A.hasNetclass('LCD.G[0..7]') || A.hasNetclass('LCD.B[0..7]') || A.NetName == '/U_LCD/LCD.PCLK' || A.NetName == '/U_LCD/LCD.VSYNC' || A.NetName == '/U_LCD/LCD.HSYNC')")
 	(constraint skew (max 0.5mm)))
 
 # ---- Altium rules with no KiCad equivalent (kept for reference, not active) ----

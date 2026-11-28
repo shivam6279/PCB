@@ -34376,7 +34376,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:FP-B4B-XH-AM_LF_SN-MFG"
+		(property "Footprint" "LIB:FP-B4B-XH-AM_LF_SN-MFG_PnP"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40041,7 +40041,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:29-VQFN-HR (4x4)"
+		(property "Footprint" "LIB:29-VQFN-HR (4x4)_Cubli_Charger"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51478,7 +51478,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:ESP32-C3-MINI-1-N4"
+		(property "Footprint" "LIB:ESP32-C3-MINI-1-N4_PnP"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54125,7 +54125,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:F32Q-1A7H1-11022"
+		(property "Footprint" "LIB:F32Q-1A7H1-11022_PnP_Deserializer"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62851,7 +62851,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:ICM-20948"
+		(property "Footprint" "LIB:ICM-20948_Quad_FlightController"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64249,7 +64249,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:SON50P200X200X80-9N"
+		(property "Footprint" "LIB:WSON-8_2x2"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76334,7 +76334,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:1616_1.6x1.6x0.9_LED"
+		(property "Footprint" "LIB:1616_1.6x1.6x0.9_LED_PnP_LED_ring"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89392,7 +89392,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:QFP40P2200X2200X160-177N"
+		(property "Footprint" "LIB:QFP40P2200X2200X160-177N_LCD_Controller"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92833,7 +92833,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LIB:CUI PJ-002AH-SMT-TR"
+		(property "Footprint" "LIB:CUI PJ-002AH-SMT-TR_PnP"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94177,7 +94177,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:SOT-89-5"
+		(property "Footprint" "LIB:SOT-89-5_LCD_Controller"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94988,6 +94988,426 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Power_Arrow"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power port, Altium arrow style (STYLE=1): a global net named by the Value field"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Power_Arrow_0_1"
+			(polyline
+				(pts
+					(xy -0.635 1.27) (xy 0.635 1.27) (xy 0 2.54) (xy -0.635 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Power_Arrow_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(hide yes)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Power_Bar"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power port, Altium bar style (STYLE=2): a global net named by the Value field"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Power_Bar_0_1"
+			(polyline
+				(pts
+					(xy -1.27 2.54) (xy 1.27 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Power_Bar_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(hide yes)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Power_Ground"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power port, Altium power ground style (STYLE=4): a global net named by the Value field"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Power_Ground_0_1"
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -3.302) (xy 1.778 -3.302)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.016 -4.064) (xy 1.016 -4.064)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.254 -4.826) (xy 0.254 -4.826)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Power_Ground_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -107615,7 +108035,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:20-UFQFPN (3x3)"
+		(property "Footprint" "LIB:20-UFQFPN (3x3)_Cubli_Charger"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -133792,7 +134212,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:TJA1044xxK"
+		(property "Footprint" "LIB:TJA1044xxK_ESC_STM32"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -134818,7 +135238,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:XDFN-4"
+		(property "Footprint" "LIB:XDFN-4_Cubli_MainBoard"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -137932,7 +138352,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:VSON-10_3x3x1.0mm_P0.5mm"
+		(property "Footprint" "LIB:VSON-10_3x3x1.0mm_P0.5mm_PnP_Deserializer"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -142792,7 +143212,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:VSON-10"
+		(property "Footprint" "LIB:VSON-10_Cubli_MotorBoard"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -144213,7 +144633,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:USB-C_USB4105-GF-A"
+		(property "Footprint" "LIB:USB-C_USB4105-GF-A_PnP"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -144711,7 +145131,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:USB4140-GF-0230-C"
+		(property "Footprint" "LIB:USB4140-GF-0230-C_Cubli_Charger"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -147176,7 +147596,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:XDCR_VL53L3CXV0DH_1"
+		(property "Footprint" "LIB:XDCR_VL53L3CXV0DH_1_Quad_OpticalSensor"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -169694,7 +170114,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:M12_lens_holder_20mm"
+		(property "Footprint" "LIB:M12_lens_holder_20mm_PnP_Camera"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -182020,7 +182440,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:Generic 0402 capacitor"
+		(property "Footprint" "LIB:CAP_0402"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -182179,7 +182599,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:Generic 0402 Resistor"
+		(property "Footprint" "LIB:RES_0402"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -186778,7 +187198,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:MMCX-J-P-H-ST-SM1"
+		(property "Footprint" "LIB:MMCX-J-P-H-ST-SM1_PnP_Camera"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -198980,7 +199400,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "LIB:STL220N6F7"
+		(property "Footprint" "LIB:STL220N6F7_PnP"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

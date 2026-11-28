@@ -35,7 +35,7 @@
 	(condition "(!A.existsOnLayer('F.SilkS') && !A.existsOnLayer('B.SilkS'))")
 	(constraint edge_clearance (min 0.127mm)))
 
-# Altium via tenting top no, bottom no: written as the board default via tenting (Board Setup > Solder Mask/Paste)
+# Altium via tenting top no, bottom no here is not used: the higher priority rule "SolderMaskExpansionVia" covers all vias and sets the board default via tenting
 (rule "SolderMaskExpansion"
 	(constraint solder_mask_expansion (opt 0.1016mm)))
 
@@ -69,19 +69,19 @@
 # Altium relief: 4 entries at 90 Angle (spoke count and angle are zone/pad properties in KiCad)
 # note: zones on F.Cu net VBAT include polygons named NONET_L03_P-001 as well as 'PolygonDirect'; KiCad zones have no names, so all of them are treated as 'PolygonDirect'
 (rule "PolygonRelief [SMD pads]"
-	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == '12V') || (B.existsOnLayer('B.Cu') && B.NetName == '5VREG_SW') || (B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_U') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_V') || (B.existsOnLayer('B.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('B.Cu') && B.NetName == 'Vin') || (B.existsOnLayer('F.Cu') && B.NetName == '12V') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'OUT_W') || (B.existsOnLayer('F.Cu') && B.NetName == 'SH_U_R') || (B.existsOnLayer('F.Cu') && B.NetName == 'SH_V_R') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Pad' && A.Pad_Type == 'SMD'")
+	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == '/OUT_U') || (B.existsOnLayer('B.Cu') && B.NetName == '/OUT_V') || (B.existsOnLayer('B.Cu') && B.NetName == '/U_Power/5VREG_SW') || (B.existsOnLayer('B.Cu') && B.NetName == '12V') || (B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('B.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('B.Cu') && B.NetName == 'VIN') || (B.existsOnLayer('F.Cu') && B.NetName == '/OUT_W') || (B.existsOnLayer('F.Cu') && B.NetName == '/U_Half_Bridges/SH_U_R') || (B.existsOnLayer('F.Cu') && B.NetName == '/U_Half_Bridges/SH_V_R') || (B.existsOnLayer('F.Cu') && B.NetName == '12V') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Pad' && A.Pad_Type == 'SMD'")
 	(constraint zone_connection thermal_reliefs)
 	(constraint thermal_relief_gap (min 0.254mm))
 	(constraint thermal_spoke_width (min 0.254mm)))
 # Altium relief: 4 entries at 90 Angle (spoke count and angle are zone/pad properties in KiCad)
 (rule "PolygonRelief [through-hole pads]"
-	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == '12V') || (B.existsOnLayer('B.Cu') && B.NetName == '5VREG_SW') || (B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_U') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_V') || (B.existsOnLayer('B.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('B.Cu') && B.NetName == 'Vin') || (B.existsOnLayer('F.Cu') && B.NetName == '12V') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'OUT_W') || (B.existsOnLayer('F.Cu') && B.NetName == 'SH_U_R') || (B.existsOnLayer('F.Cu') && B.NetName == 'SH_V_R') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == '/OUT_U') || (B.existsOnLayer('B.Cu') && B.NetName == '/OUT_V') || (B.existsOnLayer('B.Cu') && B.NetName == '/U_Power/5VREG_SW') || (B.existsOnLayer('B.Cu') && B.NetName == '12V') || (B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('B.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('B.Cu') && B.NetName == 'VIN') || (B.existsOnLayer('F.Cu') && B.NetName == '/OUT_W') || (B.existsOnLayer('F.Cu') && B.NetName == '/U_Half_Bridges/SH_U_R') || (B.existsOnLayer('F.Cu') && B.NetName == '/U_Half_Bridges/SH_V_R') || (B.existsOnLayer('F.Cu') && B.NetName == '12V') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
 	(constraint zone_connection thermal_reliefs)
 	(constraint thermal_relief_gap (min 0.254mm))
 	(constraint thermal_spoke_width (min 0.254mm)))
 # KiCad always connects vias to zones solidly; kept for documentation
 (rule "PolygonRelief [vias]"
-	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == '12V') || (B.existsOnLayer('B.Cu') && B.NetName == '5VREG_SW') || (B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_U') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_V') || (B.existsOnLayer('B.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('B.Cu') && B.NetName == 'Vin') || (B.existsOnLayer('F.Cu') && B.NetName == '12V') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'OUT_W') || (B.existsOnLayer('F.Cu') && B.NetName == 'SH_U_R') || (B.existsOnLayer('F.Cu') && B.NetName == 'SH_V_R') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Via'")
+	(condition "(B.Type == 'Zone' && !(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == '/OUT_U') || (B.existsOnLayer('B.Cu') && B.NetName == '/OUT_V') || (B.existsOnLayer('B.Cu') && B.NetName == '/U_Power/5VREG_SW') || (B.existsOnLayer('B.Cu') && B.NetName == '12V') || (B.existsOnLayer('B.Cu') && B.NetName == 'GND') || (B.existsOnLayer('B.Cu') && B.NetName == 'VBAT') || (B.existsOnLayer('B.Cu') && B.NetName == 'VIN') || (B.existsOnLayer('F.Cu') && B.NetName == '/OUT_W') || (B.existsOnLayer('F.Cu') && B.NetName == '/U_Half_Bridges/SH_U_R') || (B.existsOnLayer('F.Cu') && B.NetName == '/U_Half_Bridges/SH_V_R') || (B.existsOnLayer('F.Cu') && B.NetName == '12V') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'VBAT')))) && A.Type == 'Via'")
 	(constraint zone_connection solid))
 
 # Altium DiffPairsRouting priority 1: All
@@ -95,20 +95,22 @@
 
 # Altium waived: Clearance "Clearance" between Track #2552 and Via #116, waived by Shivam Sharma 2025-03-09 (Waived)
 # Altium waived: ShortCircuit "ShortCircuit" between Track #2552 and Via #116, waived by Shivam Sharma 2025-03-09 (Waived)
-# KiCad keeps exclusions by exact marker position, so the waiver is a clearance rule with severity ignore between these two nets
-(rule "Altium waiver VBAT / VBAT_SNS_N"
-	(condition "A.NetName == 'VBAT' && B.NetName == 'VBAT_SNS_N'")
+# KiCad keeps exclusions by exact marker position, so the waiver is a clearance and hole clearance rule with severity ignore between these two nets
+(rule "Altium waiver /U_Power/VBAT_SNS_N / VBAT"
+	(condition "A.NetName == '/U_Power/VBAT_SNS_N' && B.NetName == 'VBAT'")
 	(constraint clearance (min 0mm))
+	(constraint hole_clearance (min 0mm))
 	(severity ignore))
 
 # Altium waived: Clearance "Clearance" between Pad #386 and Track #2729, waived by Shivam Sharma 2025-01-10
 # Altium waived: Clearance "Clearance" between Pad #386 and Track #2755, waived by Shivam Sharma 2025-01-10
 # Altium waived: ShortCircuit "ShortCircuit" between Pad #386 and Track #2729, waived by Shivam Sharma 2025-01-10
 # Altium waived: ShortCircuit "ShortCircuit" between Pad #386 and Track #2755, waived by Shivam Sharma 2025-01-10
-# KiCad keeps exclusions by exact marker position, so the waiver is a clearance rule with severity ignore between these two nets
-(rule "Altium waiver VBAT_SNS_P / Vin"
-	(condition "A.NetName == 'VBAT_SNS_P' && B.NetName == 'Vin'")
+# KiCad keeps exclusions by exact marker position, so the waiver is a clearance and hole clearance rule with severity ignore between these two nets
+(rule "Altium waiver /U_Power/VBAT_SNS_P / VIN"
+	(condition "A.NetName == '/U_Power/VBAT_SNS_P' && B.NetName == 'VIN'")
 	(constraint clearance (min 0mm))
+	(constraint hole_clearance (min 0mm))
 	(severity ignore))
 
 # ---- Altium rules with no KiCad equivalent (kept for reference, not active) ----

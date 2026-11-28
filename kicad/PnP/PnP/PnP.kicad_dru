@@ -45,7 +45,7 @@
 (rule "BoardOutlineClearance_1"
 	(constraint edge_clearance (min 0.2mm)))
 
-# Altium via tenting top no, bottom no: written as the board default via tenting (Board Setup > Solder Mask/Paste)
+# Altium via tenting top no, bottom no here is not used: the higher priority rule "SolderMaskExpansion_via" covers all vias and sets the board default via tenting
 (rule "SolderMaskExpansion"
 	(constraint solder_mask_expansion (opt 0.05mm)))
 
@@ -75,13 +75,13 @@
 
 # note: zones on B.Cu net 24V_MAIN include polygons named  as well as 'PolygonDirect'; KiCad zones have no names, so all of them are treated as 'PolygonDirect'
 (rule "PolygonConnectStyle_Direct"
-	(condition "(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == '24V_MAIN') || (B.existsOnLayer('B.Cu') && B.NetName == '5V0_BUCK') || (B.existsOnLayer('B.Cu') && B.NetName == 'IP_SOURCE') || (B.existsOnLayer('B.Cu') && B.NetName == 'IP_VOUT_R') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1N_STP1') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1N_STP2') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1N_STP3') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1N_STP4') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1N_STP5') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1N_STP6') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1N_STP7') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1N_STP8') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1P_STP1') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1P_STP2') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1P_STP3') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1P_STP4') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1P_STP5') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1P_STP6') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1P_STP7') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_1P_STP8') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2N_STP1') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2N_STP2') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2N_STP3') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2N_STP4') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2N_STP5') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2N_STP6') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2N_STP7') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2N_STP8') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2P_STP1') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2P_STP2') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2P_STP3') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2P_STP4') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2P_STP5') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2P_STP6') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2P_STP7') || (B.existsOnLayer('B.Cu') && B.NetName == 'OUT_2P_STP8') || (B.existsOnLayer('F.Cu') && B.NetName == '24V_IN') || (B.existsOnLayer('F.Cu') && B.NetName == '24V_MAIN') || (B.existsOnLayer('F.Cu') && B.NetName == '5V0_BUCK') || (B.existsOnLayer('F.Cu') && B.NetName == '5V0_LOGIC') || (B.existsOnLayer('F.Cu') && B.NetName == 'BUCK_5V_SW') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND') || (B.existsOnLayer('F.Cu') && B.NetName == 'IP_SOURCE')))")
+	(condition "(B.Type == 'Zone' && ((B.existsOnLayer('B.Cu') && B.NetName == '/PWR/5V0_BUCK') || (B.existsOnLayer('B.Cu') && B.NetName == '/PWR/U_Input_Protection/IP_SOURCE') || (B.existsOnLayer('B.Cu') && B.NetName == '/PWR/U_Input_Protection/IP_VOUT_R') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP1/OUT_1N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP1/OUT_1P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP1/OUT_2N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP1/OUT_2P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP2/OUT_1N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP2/OUT_1P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP2/OUT_2N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP2/OUT_2P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP3/OUT_1N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP3/OUT_1P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP3/OUT_2N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP3/OUT_2P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP4/OUT_1N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP4/OUT_1P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP4/OUT_2N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP4/OUT_2P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP5/OUT_1N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP5/OUT_1P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP5/OUT_2N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP5/OUT_2P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP6/OUT_1N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP6/OUT_1P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP6/OUT_2N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP6/OUT_2P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP7/OUT_1N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP7/OUT_1P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP7/OUT_2N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP7/OUT_2P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP8/OUT_1N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP8/OUT_1P') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP8/OUT_2N') || (B.existsOnLayer('B.Cu') && B.NetName == '/STP/STP8/OUT_2P') || (B.existsOnLayer('B.Cu') && B.NetName == '24V_MAIN') || (B.existsOnLayer('F.Cu') && B.NetName == '/PWR/5V0_BUCK') || (B.existsOnLayer('F.Cu') && B.NetName == '/PWR/U_5V_Buck/BUCK_5V_SW') || (B.existsOnLayer('F.Cu') && B.NetName == '/PWR/U_Input_Protection/IP_SOURCE') || (B.existsOnLayer('F.Cu') && B.NetName == '24V_IN') || (B.existsOnLayer('F.Cu') && B.NetName == '24V_MAIN') || (B.existsOnLayer('F.Cu') && B.NetName == '5V0_LOGIC') || (B.existsOnLayer('F.Cu') && B.NetName == 'GND')))")
 	(constraint zone_connection solid))
 
 # Altium DiffPairsRouting priority 3: InDifferentialPairClass('USB')
 # pair track widths per layer (min/pref/max): F.Cu 0.219837/0.219837/0.219837, In1.Cu 0.124882/0.124882/0.124882, In2.Cu 0.124882/0.124882/0.124882, B.Cu 0.219837/0.219837/0.219837 mm; they go to the diff pair presets, not to DRC (Altium does not check them in DRC either)
 (rule "DiffPairs_USB"
-	(condition "A.inDiffPair('*') && (A.NetName == 'USB_DATA_P' || A.NetName == 'USB_DATA_N')")
+	(condition "A.inDiffPair('*') && (A.NetName == '/USB_DATA_P' || A.NetName == '/USB_DATA_N')")
 	(constraint diff_pair_gap (min 0.127mm) (opt 0.127mm) (max 0.127mm))
 	(constraint diff_pair_uncoupled (max 12.7mm)))
 
@@ -89,14 +89,14 @@
 # pair track widths per layer (min/pref/max): F.Cu 0.081458/0.2/0.2, In1.Cu 0.036116/0.2/0.2, In2.Cu 0.036116/0.2/0.2, B.Cu 0.081458/0.2/0.2 mm; they go to the diff pair presets, not to DRC (Altium does not check them in DRC either)
 # KiCad only recognises pairs named *P/*N or *+/*-, so it does not treat some of these nets as a pair and the gap/uncoupled checks do not run for them
 (rule "DiffPairs_CAN"
-	(condition "A.inDiffPair('*') && (A.NetName == 'CAN_CAN0_H' || A.NetName == 'CAN_CAN0_L' || A.NetName == 'CAN_CAN1_H' || A.NetName == 'CAN_CAN1_L')")
+	(condition "A.inDiffPair('*') && (A.NetName == '/CAN0/CAN_H' || A.NetName == '/CAN0/CAN_L' || A.NetName == '/CAN1/CAN_H' || A.NetName == '/CAN1/CAN_L')")
 	(constraint diff_pair_gap (min 0.127mm) (opt 0.127mm) (max 0.127mm))
 	(constraint diff_pair_uncoupled (max 12.7mm)))
 
 # Altium DiffPairsRouting priority 1: InDifferentialPairClass('D100_ENET')
 # pair track widths per layer (min/pref/max): F.Cu 0.131161/0.131161/0.131161, In1.Cu 0.066332/0.066332/0.066332, In2.Cu 0.066332/0.066332/0.066332, B.Cu 0.131161/0.131161/0.131161 mm; they go to the diff pair presets, not to DRC (Altium does not check them in DRC either)
 (rule "DiffPairs_ENET"
-	(condition "A.inDiffPair('*') && (A.NetName == 'ENET_100BASETX_RX_P' || A.NetName == 'ENET_100BASETX_RX_N' || A.NetName == 'ENET_100BASETX_TX_P' || A.NetName == 'ENET_100BASETX_TX_N' || A.NetName == 'ENET_100M_RD_P' || A.NetName == 'ENET_100M_RD_N' || A.NetName == 'ENET_100M_TD_P' || A.NetName == 'ENET_100M_TD_N')")
+	(condition "A.inDiffPair('*') && (A.NetName == '/ENET/ENET_100BASETX_RX_P' || A.NetName == '/ENET/ENET_100BASETX_RX_N' || A.NetName == '/ENET/ENET_100BASETX_TX_P' || A.NetName == '/ENET/ENET_100BASETX_TX_N' || A.NetName == '/ENET/ENET_100M_RD_P' || A.NetName == '/ENET/ENET_100M_RD_N' || A.NetName == '/ENET/ENET_100M_TD_P' || A.NetName == '/ENET/ENET_100M_TD_N')")
 	(constraint diff_pair_gap (min 0.127mm) (opt 0.127mm) (max 0.127mm))
 	(constraint diff_pair_uncoupled (max 12.7mm)))
 
@@ -106,7 +106,7 @@
 #   scope: All
 #   ISADVANCED=TRUE MINSOLDERMASKWIDTH=3.937mil
 
-# Altium rule "STP1" (RoomDefinition, priority 30): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "STP1" (RoomDefinition, priority 30): not a design rule in KiCad: the room is the placement rule area "STP1" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('STP1')
 #   VX0=31272.4798mil VY0=45965.3933mil VX1=31272.4798mil VY1=46168.4641mil VX2=31272.4798mil VY2=46349.5665mil
 #   VX3=31272.4799mil VY3=46349.5665mil VX4=31312.8343mil VY4=46349.5665mil VX5=31312.8343mil VY5=46585.787mil
@@ -117,7 +117,7 @@
 #   VX18=31396.4955mil VY18=45965.3933mil VX19=31272.4798mil VY19=45965.3933mil CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE
 #   LOCKCOMPONENTS=FALSE
 
-# Altium rule "STP2" (RoomDefinition, priority 29): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "STP2" (RoomDefinition, priority 29): not a design rule in KiCad: the room is the placement rule area "STP2" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('STP2')
 #   VX0=31812.8361mil VY0=46327.5986mil VX1=31812.8361mil VY1=46585.7876mil VX2=32354.4897mil VY2=46585.7876mil
 #   VX3=32354.4897mil VY3=46585.7876mil VX4=32354.4897mil VY4=46327.5986mil VX5=32292.4818mil VY5=46327.5986mil
@@ -127,7 +127,7 @@
 #   VX15=31857.521mil VY15=46000.827mil VX16=31857.521mil VY16=46327.5986mil VX17=31812.8361mil VY17=46327.5986mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "STP3" (RoomDefinition, priority 28): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "STP3" (RoomDefinition, priority 28): not a design rule in KiCad: the room is the placement rule area "STP3" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('STP3')
 #   VX0=32312.8344mil VY0=46327.598mil VX1=32312.8344mil VY1=46585.787mil VX2=32854.488mil VY2=46585.787mil
 #   VX3=32854.488mil VY3=46585.787mil VX4=32854.488mil VY4=46327.598mil VX5=32792.4801mil VY5=46327.598mil
@@ -137,7 +137,7 @@
 #   VX15=32357.5193mil VY15=46000.8264mil VX16=32357.5193mil VY16=46327.598mil VX17=32312.8344mil VY17=46327.598mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "STP4" (RoomDefinition, priority 27): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "STP4" (RoomDefinition, priority 27): not a design rule in KiCad: the room is the placement rule area "STP4" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('STP4')
 #   VX0=32812.8344mil VY0=46327.598mil VX1=32812.8344mil VY1=46585.787mil VX2=33354.488mil VY2=46585.787mil
 #   VX3=33354.488mil VY3=46585.787mil VX4=33354.488mil VY4=46327.598mil VX5=33292.4801mil VY5=46327.598mil
@@ -147,7 +147,7 @@
 #   VX15=32857.5193mil VY15=46000.8264mil VX16=32857.5193mil VY16=46327.598mil VX17=32812.8344mil VY17=46327.598mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "STP5" (RoomDefinition, priority 26): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "STP5" (RoomDefinition, priority 26): not a design rule in KiCad: the room is the placement rule area "STP5" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('STP5')
 #   VX0=31312.8344mil VY0=45748.8579mil VX1=31312.8344mil VY1=46007.0469mil VX2=31854.488mil VY2=46007.0469mil
 #   VX3=31854.488mil VY3=46007.0469mil VX4=31854.488mil VY4=45748.8579mil VX5=31792.4801mil VY5=45748.8579mil
@@ -157,7 +157,7 @@
 #   VX15=31357.5193mil VY15=45422.0863mil VX16=31357.5193mil VY16=45748.8579mil VX17=31312.8344mil VY17=45748.8579mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "STP6" (RoomDefinition, priority 25): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "STP6" (RoomDefinition, priority 25): not a design rule in KiCad: the room is the placement rule area "STP6" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('STP6')
 #   VX0=31812.8344mil VY0=45748.8579mil VX1=31812.8344mil VY1=46007.0469mil VX2=32354.488mil VY2=46007.0469mil
 #   VX3=32354.488mil VY3=46007.0469mil VX4=32354.488mil VY4=45748.8579mil VX5=32292.4801mil VY5=45748.8579mil
@@ -167,7 +167,7 @@
 #   VX15=31857.5193mil VY15=45422.0863mil VX16=31857.5193mil VY16=45748.8579mil VX17=31812.8344mil VY17=45748.8579mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "STP7" (RoomDefinition, priority 24): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "STP7" (RoomDefinition, priority 24): not a design rule in KiCad: the room is the placement rule area "STP7" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('STP7')
 #   VX0=32312.8344mil VY0=45748.8579mil VX1=32312.8344mil VY1=46007.0469mil VX2=32854.488mil VY2=46007.0469mil
 #   VX3=32854.488mil VY3=46007.0469mil VX4=32854.488mil VY4=45748.8579mil VX5=32792.4801mil VY5=45748.8579mil
@@ -177,7 +177,7 @@
 #   VX15=32357.5193mil VY15=45422.0863mil VX16=32357.5193mil VY16=45748.8579mil VX17=32312.8344mil VY17=45748.8579mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "STP8" (RoomDefinition, priority 23): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "STP8" (RoomDefinition, priority 23): not a design rule in KiCad: the room is the placement rule area "STP8" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('STP8')
 #   VX0=32812.8344mil VY0=45748.8579mil VX1=32812.8344mil VY1=46007.0469mil VX2=33354.488mil VY2=46007.0469mil
 #   VX3=33354.488mil VY3=46007.0469mil VX4=33354.488mil VY4=45748.8579mil VX5=33292.4801mil VY5=45748.8579mil
@@ -187,7 +187,7 @@
 #   VX15=32857.5193mil VY15=45422.0863mil VX16=32857.5193mil VY16=45748.8579mil VX17=32812.8344mil VY17=45748.8579mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "CAN0" (RoomDefinition, priority 22): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "CAN0" (RoomDefinition, priority 22): not a design rule in KiCad: the room is the placement rule area "CAN0" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('CAN0')
 #   VX0=34419.1334mil VY0=45789.2122mil VX1=34419.1334mil VY1=45943.0705mil VX2=34491.9681mil VY2=45943.0705mil
 #   VX3=34491.9681mil VY3=45948.976mil VX4=34602.5193mil VY4=45948.976mil VX5=34602.5193mil VY5=45988.2671mil
@@ -196,7 +196,7 @@
 #   VX12=34494.9209mil VY12=45789.2122mil VX13=34419.1334mil VY13=45789.2122mil CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE
 #   LOCKCOMPONENTS=FALSE
 
-# Altium rule "CAN1" (RoomDefinition, priority 21): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "CAN1" (RoomDefinition, priority 21): not a design rule in KiCad: the room is the placement rule area "CAN1" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('CAN1')
 #   VX0=34419.1333mil VY0=45541.1806mil VX1=34419.1333mil VY1=45695.0389mil VX2=34491.968mil VY2=45695.0389mil
 #   VX3=34491.968mil VY3=45700.9444mil VX4=34602.5192mil VY4=45700.9444mil VX5=34602.5192mil VY5=45740.2355mil
@@ -205,7 +205,7 @@
 #   VX12=34494.9208mil VY12=45541.1806mil VX13=34419.1333mil VY13=45541.1806mil CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE
 #   LOCKCOMPONENTS=FALSE
 
-# Altium rule "ENET" (RoomDefinition, priority 20): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "ENET" (RoomDefinition, priority 20): not a design rule in KiCad: the room is the placement rule area "ENET" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('ENET')
 #   VX0=33416.1806mil VY0=44974.2514mil VX1=33416.1806mil VY1=45515.905mil VX2=33674.3696mil VY2=45515.905mil
 #   VX3=33674.3696mil VY3=45507.0466mil VX4=33791.4956mil VY4=45507.0466mil VX5=33791.4956mil VY5=45495.2355mil
@@ -218,21 +218,21 @@
 #   VX24=33674.3696mil VY24=44974.2514mil VX25=33416.1806mil VY25=44974.2514mil CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE
 #   LOCKCOMPONENTS=FALSE
 
-# Altium rule "LDO1" (RoomDefinition, priority 19): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "LDO1" (RoomDefinition, priority 19): not a design rule in KiCad: the room is the placement rule area "LDO1" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('LDO1')
 #   VX0=34026.8106mil VY0=44366.968mil VX1=34026.8106mil VY1=44467.6767mil VX2=34026.8106mil VY2=44546.4167mil
 #   VX3=34026.8107mil VY3=44546.4167mil VX4=34058.6216mil VY4=44546.4167mil VX5=34058.6216mil VY5=44664.5271mil
 #   VX6=34446.0233mil VY6=44664.5271mil VX7=34446.0233mil VY7=44664.5271mil VX8=34446.0233mil VY8=44366.968mil
 #   VX9=34026.8106mil VY9=44366.968mil CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "LDO2" (RoomDefinition, priority 18): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "LDO2" (RoomDefinition, priority 18): not a design rule in KiCad: the room is the placement rule area "LDO2" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('LDO2')
 #   VX0=34372.8735mil VY0=43965.3931mil VX1=34372.8735mil VY1=44384.6058mil VX2=34473.5822mil VY2=44384.6058mil
 #   VX3=34552.3222mil VY3=44384.6058mil VX4=34552.3222mil VY4=44384.6057mil VX5=34552.3222mil VY5=44352.7948mil
 #   VX6=34670.4326mil VY6=44352.7948mil VX7=34670.4326mil VY7=44352.7948mil VX8=34670.4326mil VY8=43965.3931mil
 #   VX9=34372.8735mil VY9=43965.3931mil CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "U_5V_Buck" (RoomDefinition, priority 17): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "U_5V_Buck" (RoomDefinition, priority 17): not a design rule in KiCad: the room is the placement rule area "U_5V_Buck" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('U_5V_Buck')
 #   VX0=34097.6768mil VY0=44000.8262mil VX1=34097.6768mil VY1=44101.5349mil VX2=34133.1098mil VY2=44101.5349mil
 #   VX3=34133.1098mil VY3=44235.3933mil VX4=34136.5713mil VY4=44235.3933mil VX5=34136.5713mil VY5=44387.0497mil
@@ -241,62 +241,62 @@
 #   VX12=34339.7239mil VY12=44006.7318mil VX13=34158.2279mil VY13=44006.7318mil VX14=34158.2279mil VY14=44000.8262mil
 #   VX15=34097.6768mil VY15=44000.8262mil CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "COIL5" (RoomDefinition, priority 16): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "COIL5" (RoomDefinition, priority 16): not a design rule in KiCad: the room is the placement rule area "COIL5" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('COIL5')
 #   VX0=33351.8105mil VY0=45946.6138mil VX1=33351.8105mil VY1=46185.472mil VX2=33619.6845mil VY2=46185.472mil
 #   VX3=33619.6845mil VY3=46165.7083mil VX4=33631.3776mil VY4=46165.7083mil VX5=33631.3776mil VY5=46165.7083mil
 #   VX6=33631.3776mil VY6=45926.0233mil VX7=33489.724mil VY7=45926.0233mil VX8=33489.724mil VY8=45946.6138mil
 #   VX9=33351.8105mil VY9=45946.6138mil CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "BTN1" (RoomDefinition, priority 15): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "BTN1" (RoomDefinition, priority 15): not a design rule in KiCad: the room is the placement rule area "BTN1" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('BTN1')
 #   VX0=33434.9602mil VY0=45746.2201mil VX1=33434.9602mil VY1=45985.0783mil VX2=33702.8342mil VY2=45985.0783mil
 #   VX3=33702.8342mil VY3=45985.0783mil VX4=33702.8342mil VY4=45746.2201mil VX5=33434.9602mil VY5=45746.2201mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "BTN2" (RoomDefinition, priority 14): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "BTN2" (RoomDefinition, priority 14): not a design rule in KiCad: the room is the placement rule area "BTN2" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('BTN2')
 #   VX0=33639.6847mil VY0=45746.2201mil VX1=33639.6847mil VY1=45985.0783mil VX2=33907.5587mil VY2=45985.0783mil
 #   VX3=33907.5587mil VY3=45985.0783mil VX4=33907.5587mil VY4=45746.2201mil VX5=33639.6847mil VY5=45746.2201mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "BTN3" (RoomDefinition, priority 13): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "BTN3" (RoomDefinition, priority 13): not a design rule in KiCad: the room is the placement rule area "BTN3" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('BTN3')
 #   VX0=33844.4091mil VY0=45746.2201mil VX1=33844.4091mil VY1=45985.0783mil VX2=34112.2831mil VY2=45985.0783mil
 #   VX3=34112.2831mil VY3=45985.0783mil VX4=34112.2831mil VY4=45746.2201mil VX5=33844.4091mil VY5=45746.2201mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "BTN4" (RoomDefinition, priority 12): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "BTN4" (RoomDefinition, priority 12): not a design rule in KiCad: the room is the placement rule area "BTN4" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('BTN4')
 #   VX0=34049.1335mil VY0=45746.2201mil VX1=34049.1335mil VY1=45985.0783mil VX2=34317.0075mil VY2=45985.0783mil
 #   VX3=34317.0075mil VY3=45985.0783mil VX4=34317.0075mil VY4=45746.2201mil VX5=34049.1335mil VY5=45746.2201mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "BTN5" (RoomDefinition, priority 11): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "BTN5" (RoomDefinition, priority 11): not a design rule in KiCad: the room is the placement rule area "BTN5" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('BTN5')
 #   VX0=33434.9602mil VY0=45525.7477mil VX1=33434.9602mil VY1=45764.6059mil VX2=33702.8342mil VY2=45764.6059mil
 #   VX3=33702.8342mil VY3=45764.6059mil VX4=33702.8342mil VY4=45525.7477mil VX5=33434.9602mil VY5=45525.7477mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "BTN6" (RoomDefinition, priority 10): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "BTN6" (RoomDefinition, priority 10): not a design rule in KiCad: the room is the placement rule area "BTN6" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('BTN6')
 #   VX0=33639.6847mil VY0=45525.7477mil VX1=33639.6847mil VY1=45764.6059mil VX2=33907.5587mil VY2=45764.6059mil
 #   VX3=33907.5587mil VY3=45764.6059mil VX4=33907.5587mil VY4=45525.7477mil VX5=33639.6847mil VY5=45525.7477mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "BTN7" (RoomDefinition, priority 9): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "BTN7" (RoomDefinition, priority 9): not a design rule in KiCad: the room is the placement rule area "BTN7" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('BTN7')
 #   VX0=33844.4091mil VY0=45525.7477mil VX1=33844.4091mil VY1=45764.6059mil VX2=34112.2831mil VY2=45764.6059mil
 #   VX3=34112.2831mil VY3=45764.6059mil VX4=34112.2831mil VY4=45525.7477mil VX5=33844.4091mil VY5=45525.7477mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "BTN8" (RoomDefinition, priority 8): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "BTN8" (RoomDefinition, priority 8): not a design rule in KiCad: the room is the placement rule area "BTN8" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('BTN8')
 #   VX0=34049.1335mil VY0=45525.7477mil VX1=34049.1335mil VY1=45764.6059mil VX2=34317.0075mil VY2=45764.6059mil
 #   VX3=34317.0075mil VY3=45764.6059mil VX4=34317.0075mil VY4=45525.7477mil VX5=34049.1335mil VY5=45525.7477mil
 #   CONFINEMENTSTYLE=ConfineIn FORMATCOPY=TRUE LOCKCOMPONENTS=FALSE
 
-# Altium rule "COIL1" (RoomDefinition, priority 7): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "COIL1" (RoomDefinition, priority 7): not a design rule in KiCad: the room is the placement rule area "COIL1" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('COIL1')
 #   VX0=33415.275mil VY0=46270.8263mil VX1=33415.275mil VY1=46509.6845mil VX2=33683.149mil VY2=46509.6845mil
 #   VX3=33683.149mil VY3=46489.9208mil VX4=33694.8421mil VY4=46489.9208mil VX5=33694.8421mil VY5=46489.9208mil
@@ -307,7 +307,7 @@
 #   scope: InNet('5V0_LOGIC')
 #   VOLTAGE= 0.000
 
-# Altium rule "COIL2" (RoomDefinition, priority 6): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "COIL2" (RoomDefinition, priority 6): not a design rule in KiCad: the room is the placement rule area "COIL2" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('COIL2')
 #   VX0=33717.9525mil VY0=46206.4552mil VX1=33717.9525mil VY1=46445.3134mil VX2=33985.8265mil VY2=46445.3134mil
 #   VX3=33985.8265mil VY3=46425.5497mil VX4=33997.5196mil VY4=46425.5497mil VX5=33997.5196mil VY5=46425.5497mil
@@ -322,7 +322,7 @@
 #   scope: All
 #   ISADVANCED=TRUE BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=Alternating VIAGRID=1mil
 
-# Altium rule "COIL3" (RoomDefinition, priority 5): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "COIL3" (RoomDefinition, priority 5): not a design rule in KiCad: the room is the placement rule area "COIL3" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('COIL3')
 #   VX0=34084.0939mil VY0=46206.4563mil VX1=34084.0939mil VY1=46445.3145mil VX2=34351.9679mil VY2=46445.3145mil
 #   VX3=34351.9679mil VY3=46425.5508mil VX4=34363.661mil VY4=46425.5508mil VX5=34363.661mil VY5=46425.5508mil
@@ -337,7 +337,7 @@
 #   scope: (CompPinCount < 5)
 #   ISADVANCED=TRUE BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=OutThenIn VIAGRID=1mil
 
-# Altium rule "COIL6" (RoomDefinition, priority 4): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "COIL6" (RoomDefinition, priority 4): not a design rule in KiCad: the room is the placement rule area "COIL6" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('COIL6')
 #   VX0=33717.9522mil VY0=45946.6138mil VX1=33717.9522mil VY1=46185.472mil VX2=33985.8262mil VY2=46185.472mil
 #   VX3=33985.8262mil VY3=46165.7083mil VX4=33997.5193mil VY4=46165.7083mil VX5=33997.5193mil VY5=46165.7083mil
@@ -352,7 +352,7 @@
 #   scope: IsSOIC
 #   ISADVANCED=TRUE BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=Alternating VIAGRID=1mil
 
-# Altium rule "COIL7" (RoomDefinition, priority 3): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "COIL7" (RoomDefinition, priority 3): not a design rule in KiCad: the room is the placement rule area "COIL7" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('COIL7')
 #   VX0=34084.0939mil VY0=45946.6138mil VX1=34084.0939mil VY1=46185.472mil VX2=34351.9679mil VY2=46185.472mil
 #   VX3=34351.9679mil VY3=46165.7083mil VX4=34363.661mil VY4=46165.7083mil VX5=34363.661mil VY5=46165.7083mil
@@ -367,7 +367,7 @@
 #   scope: IsLCC
 #   ISADVANCED=TRUE BGADIR=Out BGAVIAMODE=Centered FANOUTSTYLE=Auto FANOUTDIRECTION=Alternating VIAGRID=1mil
 
-# Altium rule "COIL8" (RoomDefinition, priority 2): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "COIL8" (RoomDefinition, priority 2): not a design rule in KiCad: the room is the placement rule area "COIL8" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('COIL8')
 #   VX0=34450.2357mil VY0=45946.6138mil VX1=34450.2357mil VY1=46185.472mil VX2=34718.1097mil VY2=46185.472mil
 #   VX3=34718.1097mil VY3=46165.7083mil VX4=34729.8028mil VY4=46165.7083mil VX5=34729.8028mil VY5=46165.7083mil
@@ -423,7 +423,7 @@
 #   ISADVANCED=TRUE PAD.PLANECONNECTSTYLE=Relief PAD.RELIEFEXPANSION=20mil PAD.RELIEFENTRIES=4 PAD.RELIEFCONDUCTORWIDTH=10mil PAD.RELIEFAIRGAP=10mil
 #   VIA.PLANECONNECTSTYLE=Direct VIA.RELIEFEXPANSION=20mil VIA.RELIEFENTRIES=4 VIA.RELIEFCONDUCTORWIDTH=10mil VIA.RELIEFAIRGAP=10mil
 
-# Altium rule "COIL4" (RoomDefinition, priority 1): no KiCad equivalent here (rooms would need rule areas drawn in the board)
+# Altium rule "COIL4" (RoomDefinition, priority 1): not a design rule in KiCad: the room is the placement rule area "COIL4" in the board (Board > Rule Areas; placement by component class where the room scope is one)
 #   scope: InComponentClass('COIL4')
 #   VX0=34448.2678mil VY0=46208.4237mil VX1=34448.2678mil VY1=46447.2819mil VX2=34716.1418mil VY2=46447.2819mil
 #   VX3=34716.1418mil VY3=46427.5182mil VX4=34727.8349mil VY4=46427.5182mil VX5=34727.8349mil VY5=46427.5182mil

@@ -6,7 +6,6 @@
 	(paper "User" 431.8 279.4)
 	(title_block
 		(title "ICM-20948")
-		(date "2026-10-19")
 	)
 	(lib_symbols
 		(symbol "LIB:ICM-20948"
@@ -1513,28 +1512,28 @@
 		(dnp no)
 		(uuid "1621f444-30c2-4161-9be3-b63500569f56")
 		(property "Reference" "U3"
-			(at 220.98 127 90)
+			(at 220.98 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "ICM-20948"
-			(at 220.98 154.94 90)
+			(at 220.98 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "IC:ICM-20948"
+		(property "Footprint" "LIB:ICM-20948_Quad_FlightController"
 			(at 220.98 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -1736,19 +1735,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 189.992 134.874 90)
-			(hide yes)
+			(at 198.12 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0402_1005"
@@ -1989,19 +1987,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 189.992 129.794 90)
-			(hide yes)
+			(at 198.12 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0402_1005"
@@ -2242,19 +2239,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 189.992 124.714 90)
-			(hide yes)
+			(at 198.12 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right top)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0402_1005"
@@ -2478,7 +2474,7 @@
 	)
 	(global_label "SPI.MISO"
 		(shape passive)
-		(at 254 139.7 0)
+		(at 266.7 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2489,7 +2485,7 @@
 	)
 	(global_label "SPI.SCK"
 		(shape passive)
-		(at 254 134.62 0)
+		(at 266.7 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2500,7 +2496,7 @@
 	)
 	(global_label "SPI.MOSI"
 		(shape passive)
-		(at 254 137.16 0)
+		(at 266.7 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2511,7 +2507,7 @@
 	)
 	(global_label "INT.INT_MPU"
 		(shape passive)
-		(at 254 129.54 0)
+		(at 254 129.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)

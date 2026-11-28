@@ -193,13 +193,13 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "4" smd circle
 			(at 0 0)
 			(size 1.4 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "~{CS}")
+			(net "/~{CS}")
 			(thermal_bridge_angle 90)
 			(uuid "532d9ddb-b2b1-418d-92d0-19d6891557fd")
 		)
@@ -251,6 +251,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -308,13 +309,13 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "4" smd circle
 			(at 0 0)
 			(size 1.4 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "SCLK")
+			(net "/SCLK")
 			(thermal_bridge_angle 90)
 			(uuid "a8222c6e-7cfe-46c5-8358-e35ed2da0b8b")
 		)
@@ -366,6 +367,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -377,7 +379,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "IC:TP  0.8mm"
+	(footprint "LIB:TP  0.8mm"
 		(layer "F.Cu")
 		(uuid "50cd0f12-ccdf-44e8-a413-7cdb868df42c")
 		(at 152.9011 102.903601)
@@ -418,7 +420,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Test point"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -429,16 +431,130 @@
 				)
 			)
 		)
-		(path "/1f25378f-0f60-4742-aba4-9875e86f543a/63cef9ac-d739-5795-a844-c63a05213cfe")
+		(path "/8022d110-deeb-4f90-a765-d6846121eb2d")
 		(sheetname "Top")
-		(sheetfile "Top.kicad_sch")
+		(sheetfile "Encoder_AAS3301.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.55 -0.55)
+			(end 0.55 -0.55)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bba2612f-37bb-55af-97c9-ebfd7751e955")
+		)
+		(fp_line
+			(start -0.55 0.55)
+			(end -0.55 -0.55)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8846b170-8521-5e39-9822-bd87b88e0b9d")
+		)
+		(fp_line
+			(start 0.55 -0.55)
+			(end 0.55 0.55)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0c755a2c-017c-5ecf-97b4-c2be2108c753")
+		)
+		(fp_line
+			(start 0.55 0.55)
+			(end -0.55 0.55)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "757242d2-8eea-520b-8415-658e95c68bd8")
+		)
+		(fp_line
+			(start -0.4 -0.4)
+			(end 0.4 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d73efca9-8503-5a83-ac35-63ab96e2972d")
+		)
+		(fp_line
+			(start -0.4 0.4)
+			(end -0.4 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ecf21e5d-9d32-59d5-85cb-069e1f1164d3")
+		)
+		(fp_line
+			(start -0.25 0)
+			(end 0.25 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3df92b5f-cc43-57bb-9c83-4c459d4d580c")
+		)
+		(fp_line
+			(start 0 -0.25)
+			(end 0 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "faea37e6-b86b-5b3f-bae8-d69ff233c0a7")
+		)
+		(fp_line
+			(start 0.4 -0.4)
+			(end 0.4 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b6c1deba-ee8d-518e-895a-ba7e5ee9dc72")
+		)
+		(fp_line
+			(start 0.4 0.4)
+			(end -0.4 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b1cb1cf5-05a8-5065-928b-9e471c939e5c")
+		)
+		(fp_text user "${REFERENCE}"
+			(at -0.4 -0.45 0)
+			(layer "F.Fab")
+			(uuid "da0a511b-59fc-546d-9de5-e1774a2e0b85")
+			(effects
+				(font
+					(face "Consolas")
+					(size 0.35 0.35)
+					(thickness 0.1)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
 		(pad "1" smd circle
 			(at 0 0)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "PWM")
+			(net "/PWM")
 			(thermal_bridge_angle 90)
 			(uuid "e5b74c39-58e0-45fc-9a69-f64d14179032")
 		)
@@ -490,13 +606,13 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "4" smd circle
 			(at 0 0)
 			(size 1.4 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "MISO")
+			(net "/MISO")
 			(thermal_bridge_angle 90)
 			(uuid "b596aa42-6cc5-4bc7-a3e0-5d5a384d68bf")
 		)
@@ -548,7 +664,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "4" smd circle
 			(at 0 0)
@@ -590,7 +706,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -601,7 +717,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CONN HEADER SMD R/A 5POS 1MM"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -612,9 +728,328 @@
 				)
 			)
 		)
-		(path "/0964da3d-e1fd-4118-8aa9-b650b62eae2b/d6872513-9754-516f-ae85-6681bc017b1b")
+		(property "MPN" "SM05B-SRSS-TB(LF)(SN)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5dd8453-b44b-5068-b1fe-cc5ea04e63f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Connector Type" "Header"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f008297d-a4ea-56e1-a429-4dbf11c457a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Contact Finish - Mating" "Tin"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06779c7c-27b7-54f7-bd7c-bd505530b1c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Contact Finish - Post" "Tin"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60fdc32e-f7d7-51a5-b579-431cf6888234")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Contact Material" "Copper Alloy"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d299d47-5710-5243-b6d9-3ff3cf6a1eff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Contact Shape" "Square"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1164b04f-ba11-5860-b339-22758b496488")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Contact Type" "Male Pin"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2d9d901-cb18-5b17-9ef7-7ed950dd6f70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey Part Number" "455-1805-1-ND"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bde5e76-e483-5742-87dd-31e849ae83f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fastening Type" "Push-Pull"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bb03286-a02f-5a11-9989-94be74bfc9ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Features" "Solder Retention"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ded3768e-fb8e-5a02-bcb3-9db42eac4aa8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Insulation Color" "Natural"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15625709-98b2-5f5f-9d16-cc50460fe5b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Insulation Height" "0.114\" (2.90mm)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c3ca147-6943-5fe1-ab66-91925238e50b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Insulation Material" "Polyamide (PA), Nylon"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82b33dd7-70d6-5d73-821d-4375b34d8e12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST Sales America Inc."
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b80168d2-0317-5cfd-8a57-1850608178ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Series" "SR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "440860ad-d22a-5f2d-8fcd-b3dc535296e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Material Flammability Rating" "UL94 V-0"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8f0a548-21f2-53ed-962c-a4423d573a52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Current Rating" "0.7A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdff216c-7474-5b8a-b712-b8b51b73e87c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "85°C"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30110708-c1f4-5f0b-bdf9-96cb7b49d616")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-25°C"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bfd4ba6-c7eb-5c08-a7d7-6f542583fa14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "SMD"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f199c3c-4d33-5cd4-9edb-a9de4cc2456c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Positions Loaded" "All"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23ed0bf5-72dd-5e2b-b76b-a5a675689198")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Rows" "1"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fbb02fd-1b3d-532a-85bf-d8196678252f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "TapeAndReel"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4dbffe0b-21b6-5e2d-b2c0-47bd588f5421")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pins" "5"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0541c4d-2070-549e-b695-89f3ce9a4b3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch - Mating" "0.039\" (1.00mm)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f050f9a-f185-53a2-b814-3fcc2474bab0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Shrouding" "Shrouded - 4 Wall"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f1d23f4-e3be-5c5b-9a8c-05491e9871a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Style" "Board to Cable/Wire"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e56b3dee-1060-54d5-9858-cf7742bda881")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Solder"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65a087de-8544-596d-88fa-525479cda51e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b68c229-ecaf-55ca-98fa-1d733115de3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(path "/b4e93ab0-629e-4f7b-b8f0-341039310132")
 		(sheetname "Top")
-		(sheetfile "Top.kicad_sch")
+		(sheetfile "Encoder_AAS3301.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -820,21 +1255,21 @@
 			(at 0 2.032 90)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "A")
+			(net "/A")
 			(uuid "26ff2494-9567-4074-a0c7-b00eab6d2855")
 		)
 		(pad "4" smd rect
 			(at 1 2.032 90)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "B")
+			(net "/B")
 			(uuid "0026395b-03ea-4bfd-b078-3924ce318c91")
 		)
 		(pad "5" smd rect
 			(at 2 2.032 90)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "I")
+			(net "/I")
 			(uuid "c36ca068-7cb6-45f3-a3b3-69b74456b5bf")
 		)
 		(pad "M" smd rect
@@ -908,6 +1343,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -965,13 +1401,13 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "4" smd circle
 			(at 0 0)
 			(size 1.4 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "MOSI")
+			(net "/MOSI")
 			(thermal_bridge_angle 90)
 			(uuid "b6508803-400c-43c1-976f-222a88eec2fc")
 		)
@@ -1023,7 +1459,7 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr smd board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "4" smd circle
 			(at 0 0)
@@ -1081,6 +1517,7 @@
 				)
 			)
 		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(pad "" np_thru_hole circle
 			(at 0 0)
@@ -1124,7 +1561,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://api.kemet.com/component-edge/download/datasheet/C0402C104K3RAC7867.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1136,7 +1573,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CAP CER 0.1UF 25V X7R 0402"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1148,9 +1585,225 @@
 				(justify mirror)
 			)
 		)
-		(path "/be101a38-ee02-4df1-84c8-94432afb78f4/c9f08037-f097-5a09-9c31-201cff402f09")
+		(property "Temperature Coefficient" "X7R"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a71f78a9-aabd-54c9-91d7-0a36378ee9bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage Rating" "25V"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6d393e93-bcc0-546a-96e1-3437bb573c54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Case/Package" "0402 (1005 Metric)"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "348b16bc-2a11-5a4a-9431-e2cd0289134c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "ALTIUM_VALUE" "000uF"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5c093713-4a77-50f6-9f2a-b1238240a2d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "C0402C104K3RAC7867"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "47151824-c395-5e5e-bf6e-92e65b671a39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Applications" "Bypass, Decoupling"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "693deee0-5876-5b1a-a1e1-0951691d23e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Capacitance" "0.1 µF"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d8c0ab42-bcd2-529a-bdda-689a7565ed14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Device Package" "0402 (1005 Metric)"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c14b39a0-235c-5c72-ac22-755a4c44d715")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey Part Number" "399-14148-1-ND"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3e7481ea-205a-5528-ad73-7eecf8ce41f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "04199800-1a3d-5230-99eb-a608234c536f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer Series" "SMD Comm X7R"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e239fd0c-01c3-5da6-b930-cf1ef1d6a94f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0c12d62e-0f7d-5cfd-9efc-adbc0dad2c85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a3704b19-3a22-50b0-90a7-d4abf15f5252")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Mounting Technology" "SMD"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0e0d4317-48a7-5fd7-b77d-95882e420cf3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2d7b1eb0-397b-5676-8dc0-d6e43bd1d779")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Thickness (Max)" "0.022\" (0.55mm)"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a6ad36cc-e5f9-5724-b8d5-434d5c0a4f28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "40cd5597-5722-5682-b8d7-0934aa6ac815")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "packaging" "TapeAndReel"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "75a78b84-a834-529a-89d6-5a60aef57e98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/f97288b7-ab01-404f-aee0-9d78e5eec423")
 		(sheetname "Top")
-		(sheetfile "Top.kicad_sch")
+		(sheetfile "Encoder_AAS3301.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1414,7 +2067,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://api.kemet.com/component-edge/download/datasheet/C0402C104K3RAC7867.pdf"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -1426,7 +2079,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CAP CER 0.1UF 25V X7R 0402"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -1438,9 +2091,225 @@
 				(justify mirror)
 			)
 		)
-		(path "/ff8e4e04-eba9-4888-acdd-3b688f5e8342/cb09d78a-ce6c-5190-b9aa-6c94db1310d2")
+		(property "Temperature Coefficient" "X7R"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9fe62395-0c0c-52ea-bbed-82665ca84552")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Voltage Rating" "25V"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3006fd3b-0f84-5840-9c6c-9d7a6d63a13f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Case/Package" "0402 (1005 Metric)"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1eef9bb6-d25b-527e-9a35-fcb25fe865fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "ALTIUM_VALUE" "000uF"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "35f9245d-51e8-5aa5-8861-9775d3a02425")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "C0402C104K3RAC7867"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "877e42b7-f0db-536d-8a7e-81afbfc891fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Applications" "Bypass, Decoupling"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3064bf76-4413-5f67-ab9c-472e7933de92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Capacitance" "0.1 µF"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9cac46bb-8f0a-5b3b-8897-6c9c9ddce9cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Device Package" "0402 (1005 Metric)"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "81edb645-c8b4-502c-bb73-15d6c44b040a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "DigiKey Part Number" "399-14148-1-ND"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2314443e-ea95-5aa8-86e6-8a743233b988")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5deed4e4-82cf-5a42-83b7-78ebac4570e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer Series" "SMD Comm X7R"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ed134ae2-59b6-5ed2-b8eb-23df9a798b55")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e3a1a6b9-47b1-537c-8d1f-23e0c9946b17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "80d94231-6e77-5662-a7e4-3c6797e8702e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Mounting Technology" "SMD"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0c0dfe87-c0cb-5218-95b0-31cbd84c1fdb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e964a950-1cb7-5d09-9196-f182d7ca9794")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Thickness (Max)" "0.022\" (0.55mm)"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "29ef3d04-a4e9-5d9b-87ef-bd8aaf2921a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4b82f144-81b1-52fc-9740-ec3f1cc0639a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(property "packaging" "TapeAndReel"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "89b3a788-54f9-5e46-9c9d-3c515846c42c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/1a9b8986-d684-4cb5-aa64-fbdd6ace695d")
 		(sheetname "Top")
-		(sheetfile "Top.kicad_sch")
+		(sheetfile "Encoder_AAS3301.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1658,7 +2527,7 @@
 			(at -0.44 0)
 			(size 0.64 0.6)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "BYP")
+			(net "/BYP")
 			(uuid "5092cdf7-53dd-4f1d-b2c6-44cf3775add8")
 		)
 		(pad "2" smd rect
@@ -1698,7 +2567,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "A1339/AAS33001"
+		(property "Value" "AAS33001LLEATR"
 			(at 0.707898 -5.078435 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -1724,7 +2593,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "360° circular vertical Hall angle sensor, SPI / PWM / ABI / UVW outputs, single die, TSSOP-14"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -1737,9 +2606,126 @@
 				(justify mirror)
 			)
 		)
-		(path "/89184bb3-5de6-4cc6-bd32-652e12ebdaed/a782f051-58d0-5ada-8988-81172f429e5c")
+		(property "MPN" "AAS33001LLEATR"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7cf199d3-b134-5dc3-a070-d879e406735d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Case/Package" "TSSOP-14"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "efdaf872-db0b-505b-885e-09251ef86e7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Manufacturer" "Allegro MicroSystems"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "33779e48-d75d-5f50-9aed-41419226518f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Max Operating Temperature" "150°C"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a08574b3-3e8e-5b63-b0bc-c4591d25f971")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b4532bba-a731-53cc-b906-cb0e3b886df7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Mounting Technology" "SMD"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cdea35d8-d22f-5a46-954e-848299321f1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Pins" "14"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0cc639c1-eb2e-599e-960d-ffb58cc26281")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bfc925a3-d23b-517a-aa2f-3a5c3e78f996")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Sensor Type" "Magnetic angle"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "74993844-9bf5-5cef-be04-2e3822735a26")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/ee9bf9e3-ceb9-484e-ab63-33a34311395e")
 		(sheetname "Top")
-		(sheetfile "Top.kicad_sch")
+		(sheetfile "Encoder_AAS3301.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1944,7 +2930,7 @@
 			(at -3 1.95 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "BYP")
+			(net "/BYP")
 			(uuid "5d92b7bb-2dfd-46dc-91a9-1db847170b60")
 		)
 		(pad "2" smd rect
@@ -1965,7 +2951,7 @@
 			(at -3 -0.00001 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "PWM")
+			(net "/PWM")
 			(uuid "094c584a-7325-41d9-b96a-bfcb330091b3")
 		)
 		(pad "5" smd rect
@@ -1993,49 +2979,49 @@
 			(at 3 -1.95001 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "~{CS}")
+			(net "/~{CS}")
 			(uuid "b793e3da-2b8f-465a-820a-0ae3db8806b3")
 		)
 		(pad "9" smd rect
 			(at 3 -1.30001 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "SCLK")
+			(net "/SCLK")
 			(uuid "5ec47e53-dd22-4f3e-a422-c624cf4feabf")
 		)
 		(pad "10" smd rect
 			(at 3 -0.65001 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "MOSI")
+			(net "/MOSI")
 			(uuid "b7cf8888-552d-4439-8cfa-f63e4224db6e")
 		)
 		(pad "11" smd rect
 			(at 3 -0.00001 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "MISO")
+			(net "/MISO")
 			(uuid "0be63f31-c991-497d-81e6-083d11793aff")
 		)
 		(pad "12" smd rect
 			(at 3 0.65 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "A")
+			(net "/A")
 			(uuid "f52f056a-4b6b-42c4-ae16-04e75e358335")
 		)
 		(pad "13" smd rect
 			(at 3 1.3 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "B")
+			(net "/B")
 			(uuid "cb15557e-a452-41b4-b987-abdfd0c55e41")
 		)
 		(pad "14" smd rect
 			(at 3 1.95 90)
 			(size 1.7 0.45)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "I")
+			(net "/I")
 			(uuid "33c1775a-c500-454c-bfa5-2bb332b87993")
 		)
 		(embedded_fonts no)
@@ -2509,7 +3495,7 @@
 		(end 144.1011 106.303601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "~{CS}")
+		(net "/~{CS}")
 		(uuid "21d9b34d-6728-41e3-9a81-16b56aec5627")
 	)
 	(segment
@@ -2517,7 +3503,7 @@
 		(end 143.5011 108.885251)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "~{CS}")
+		(net "/~{CS}")
 		(uuid "2df9c4b6-e6a3-4dde-a8f1-55b37adcc7b2")
 	)
 	(segment
@@ -2525,7 +3511,7 @@
 		(end 144.1011 108.285251)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "~{CS}")
+		(net "/~{CS}")
 		(uuid "56112a6f-7681-4c28-95b6-4f17ccb4ca69")
 	)
 	(via
@@ -2537,7 +3523,7 @@
 			(front yes)
 			(back yes)
 		)
-		(net "~{CS}")
+		(net "/~{CS}")
 		(uuid "b40aaf88-e43f-4c18-a103-b6da1ca5ee57")
 	)
 	(segment
@@ -2545,7 +3531,7 @@
 		(end 146.55109 102.003601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "~{CS}")
+		(net "/~{CS}")
 		(uuid "1fc6557d-4106-4858-8dfa-3e321ce646e0")
 	)
 	(segment
@@ -2553,7 +3539,7 @@
 		(end 144.1011 105.303601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "~{CS}")
+		(net "/~{CS}")
 		(uuid "295960f8-8103-477a-91ce-1b5fb18dcac5")
 	)
 	(segment
@@ -2561,7 +3547,7 @@
 		(end 146.45309 102.101601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "~{CS}")
+		(net "/~{CS}")
 		(uuid "4928ee91-2ddf-4241-b093-4b8b88bb4a25")
 	)
 	(segment
@@ -2569,7 +3555,7 @@
 		(end 146.45309 102.951611)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "~{CS}")
+		(net "/~{CS}")
 		(uuid "6b7afc5b-9866-4ba3-afd9-1653ebda32b1")
 	)
 	(segment
@@ -2577,7 +3563,7 @@
 		(end 144.7291 106.303601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "SCLK")
+		(net "/SCLK")
 		(uuid "3cf3fa63-7653-4500-8fa0-d392e7122cbc")
 	)
 	(segment
@@ -2585,7 +3571,7 @@
 		(end 145.5011 109.003601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "SCLK")
+		(net "/SCLK")
 		(uuid "6f8c2e26-2f24-408b-b27c-8e21f4f8ec8f")
 	)
 	(segment
@@ -2593,7 +3579,7 @@
 		(end 145.46889 108.071391)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "SCLK")
+		(net "/SCLK")
 		(uuid "c0f29e24-1358-4849-b46b-c235ffa603e8")
 	)
 	(segment
@@ -2601,7 +3587,7 @@
 		(end 145.46889 108.071391)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "SCLK")
+		(net "/SCLK")
 		(uuid "dd608029-9e7c-4e61-8b25-774597b5c565")
 	)
 	(via
@@ -2613,7 +3599,7 @@
 			(front yes)
 			(back yes)
 		)
-		(net "SCLK")
+		(net "/SCLK")
 		(uuid "624ca9a4-878a-430b-8cf4-cde65df4c15e")
 	)
 	(segment
@@ -2621,7 +3607,7 @@
 		(end 147.20109 103.103611)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "SCLK")
+		(net "/SCLK")
 		(uuid "9738f483-114a-4464-96aa-044ee33586ae")
 	)
 	(segment
@@ -2629,7 +3615,7 @@
 		(end 144.7291 105.575601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "SCLK")
+		(net "/SCLK")
 		(uuid "b7fecf72-ad51-4725-8566-4565b07d0b16")
 	)
 	(segment
@@ -2637,7 +3623,7 @@
 		(end 147.20109 102.003601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "SCLK")
+		(net "/SCLK")
 		(uuid "e508e587-1c37-4f55-bf7f-f1682c047aec")
 	)
 	(segment
@@ -2645,7 +3631,7 @@
 		(end 152.49663 103.008071)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "PWM")
+		(net "/PWM")
 		(uuid "0d2b630f-4c40-4ea6-bd4e-332e0f93bae7")
 	)
 	(segment
@@ -2653,7 +3639,7 @@
 		(end 152.79663 103.008071)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "PWM")
+		(net "/PWM")
 		(uuid "3a60ee06-c1d7-412b-a516-91ab422d865d")
 	)
 	(segment
@@ -2661,7 +3647,7 @@
 		(end 151.04817 104.456531)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "PWM")
+		(net "/PWM")
 		(uuid "7f6f1c37-1c4d-44ab-9464-ee88eff7dee7")
 	)
 	(segment
@@ -2669,7 +3655,7 @@
 		(end 152.9011 102.903601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "PWM")
+		(net "/PWM")
 		(uuid "a4637496-241c-4ff9-853a-3845f192d806")
 	)
 	(segment
@@ -2677,7 +3663,7 @@
 		(end 151.04817 104.956531)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "PWM")
+		(net "/PWM")
 		(uuid "a8fff111-5abd-41f1-8bdb-564e8c4528df")
 	)
 	(via
@@ -2689,7 +3675,7 @@
 			(front yes)
 			(back yes)
 		)
-		(net "PWM")
+		(net "/PWM")
 		(uuid "047ac0c1-7702-460f-8651-55a203d6c7a3")
 	)
 	(segment
@@ -2697,7 +3683,7 @@
 		(end 151.0011 105.003601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "PWM")
+		(net "/PWM")
 		(uuid "5fb88fad-f79f-438d-a6ed-24cc9bb4b846")
 	)
 	(segment
@@ -2705,7 +3691,7 @@
 		(end 148.5011 106.903601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "PWM")
+		(net "/PWM")
 		(uuid "6bb80f47-0c12-4056-aa3e-dba907b8dd6a")
 	)
 	(segment
@@ -2713,7 +3699,7 @@
 		(end 150.4011 105.003601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "PWM")
+		(net "/PWM")
 		(uuid "d915135f-7f2f-4142-a2d2-1f2300aef32c")
 	)
 	(segment
@@ -2721,7 +3707,7 @@
 		(end 149.5011 109.003601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "MISO")
+		(net "/MISO")
 		(uuid "058fc1b5-33e0-4a56-b8ed-77f8c98bd910")
 	)
 	(segment
@@ -2729,7 +3715,7 @@
 		(end 146.8011 106.303601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "MISO")
+		(net "/MISO")
 		(uuid "2834fff4-d32d-410e-93f3-8cfb2bc31158")
 	)
 	(via
@@ -2741,7 +3727,7 @@
 			(front yes)
 			(back yes)
 		)
-		(net "MISO")
+		(net "/MISO")
 		(uuid "b301efca-b62f-4523-9d7f-db7fc702c610")
 	)
 	(segment
@@ -2749,7 +3735,7 @@
 		(end 148.5011 103.803601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "MISO")
+		(net "/MISO")
 		(uuid "2237f7d2-e858-469a-8961-8aa36f41c01b")
 	)
 	(segment
@@ -2757,7 +3743,7 @@
 		(end 148.5011 102.003601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "MISO")
+		(net "/MISO")
 		(uuid "31423438-cfe8-4f53-8233-d4012db5de74")
 	)
 	(segment
@@ -3021,7 +4007,7 @@
 		(end 149.1511 100.753601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "A")
+		(net "/A")
 		(uuid "5eada1f2-ee03-4172-96d4-bc1c8a4274f8")
 	)
 	(segment
@@ -3029,7 +4015,7 @@
 		(end 148.5011 101.403601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "A")
+		(net "/A")
 		(uuid "b28d8bbd-21bf-4841-b3d4-821c8ad7b362")
 	)
 	(segment
@@ -3037,7 +4023,7 @@
 		(end 148.5011 103.335601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "A")
+		(net "/A")
 		(uuid "b8620a84-daa6-461e-9fd6-b0645fd76d8b")
 	)
 	(segment
@@ -3045,7 +4031,7 @@
 		(end 148.5011 103.035601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "A")
+		(net "/A")
 		(uuid "ed98f8fd-d6f5-4c2b-b644-4194ec9b5d53")
 	)
 	(via
@@ -3057,7 +4043,7 @@
 			(front yes)
 			(back yes)
 		)
-		(net "A")
+		(net "/A")
 		(uuid "4fdcce6e-ef25-43e5-8bb9-c7408d184d92")
 	)
 	(segment
@@ -3065,7 +4051,7 @@
 		(end 149.1511 100.753601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "A")
+		(net "/A")
 		(uuid "a6e81bde-1013-463a-a3ce-4be3e39fc1d4")
 	)
 	(segment
@@ -3073,7 +4059,7 @@
 		(end 149.5011 101.803601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "B")
+		(net "/B")
 		(uuid "03275555-b5cc-429c-81da-8abf77918f24")
 	)
 	(segment
@@ -3081,7 +4067,7 @@
 		(end 149.8011 101.503601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "B")
+		(net "/B")
 		(uuid "073a4986-1031-4709-867a-adda9820185f")
 	)
 	(segment
@@ -3089,7 +4075,7 @@
 		(end 149.8011 100.803601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "B")
+		(net "/B")
 		(uuid "95007ab9-381f-4195-804b-364acf472e1d")
 	)
 	(segment
@@ -3097,7 +4083,7 @@
 		(end 149.5011 103.035601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "B")
+		(net "/B")
 		(uuid "96d3f8b4-f8ff-4293-b356-1b20fd1e62e8")
 	)
 	(segment
@@ -3105,7 +4091,7 @@
 		(end 149.5011 103.335601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "B")
+		(net "/B")
 		(uuid "f3f42ac2-e371-48cc-9d17-b903bf6b1174")
 	)
 	(via
@@ -3117,7 +4103,7 @@
 			(front yes)
 			(back yes)
 		)
-		(net "B")
+		(net "/B")
 		(uuid "2fa2fe6a-9d03-47ea-b0c9-88507d78ba15")
 	)
 	(segment
@@ -3125,7 +4111,7 @@
 		(end 149.8011 100.753601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "B")
+		(net "/B")
 		(uuid "73eddfd2-3d7a-430e-ad7d-8c2209c9fa04")
 	)
 	(segment
@@ -3133,7 +4119,7 @@
 		(end 150.5011 100.870161)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "I")
+		(net "/I")
 		(uuid "0a24ca40-c19c-449f-b93e-d6540e98eca8")
 	)
 	(segment
@@ -3141,7 +4127,7 @@
 		(end 150.4511 100.753601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "I")
+		(net "/I")
 		(uuid "2bc8e27d-73f3-4717-82f5-115caab6175f")
 	)
 	(segment
@@ -3149,7 +4135,7 @@
 		(end 150.5011 100.870161)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "I")
+		(net "/I")
 		(uuid "eb366fd9-37ad-4cad-b0b1-4202a2fefa6c")
 	)
 	(via
@@ -3161,7 +4147,7 @@
 			(front yes)
 			(back yes)
 		)
-		(net "I")
+		(net "/I")
 		(uuid "a20af82c-f025-400b-8cd7-13076838771c")
 	)
 	(segment
@@ -3169,7 +4155,7 @@
 		(end 150.4511 100.753601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "I")
+		(net "/I")
 		(uuid "39f0442b-0b05-4ec8-b129-5fed90a5ef7e")
 	)
 	(segment
@@ -3177,7 +4163,7 @@
 		(end 145.40417 106.350671)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "MOSI")
+		(net "/MOSI")
 		(uuid "4675910a-68ea-4b8d-9aa8-d030ea78b012")
 	)
 	(segment
@@ -3185,7 +4171,7 @@
 		(end 147.5011 109.003601)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "MOSI")
+		(net "/MOSI")
 		(uuid "7281012c-6271-49dc-b28f-3d5d4171342b")
 	)
 	(segment
@@ -3193,7 +4179,7 @@
 		(end 145.40417 106.350671)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "MOSI")
+		(net "/MOSI")
 		(uuid "b0de4f44-5f6f-48c1-a80f-555b5591b5f8")
 	)
 	(via
@@ -3205,7 +4191,7 @@
 			(front yes)
 			(back yes)
 		)
-		(net "MOSI")
+		(net "/MOSI")
 		(uuid "6652a1dd-bfb8-4c6a-95ee-688152329e1b")
 	)
 	(segment
@@ -3213,7 +4199,7 @@
 		(end 145.3571 105.872591)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "MOSI")
+		(net "/MOSI")
 		(uuid "c02301f7-409f-4357-a759-227ccfb1562f")
 	)
 	(segment
@@ -3221,7 +4207,7 @@
 		(end 147.85109 102.003601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "MOSI")
+		(net "/MOSI")
 		(uuid "f81f475e-6b44-46d2-a878-43c2995ed096")
 	)
 	(segment
@@ -3229,7 +4215,7 @@
 		(end 147.85109 103.378591)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "MOSI")
+		(net "/MOSI")
 		(uuid "faf39247-55c9-4756-b0f3-39589b3f8a56")
 	)
 	(segment
@@ -3237,7 +4223,7 @@
 		(end 150.4511 108.003601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "BYP")
+		(net "/BYP")
 		(uuid "3e48a95a-ef81-4c95-a589-ab250b7e6f3a")
 	)
 	(segment
@@ -3245,7 +4231,7 @@
 		(end 151.4011 108.543601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "BYP")
+		(net "/BYP")
 		(uuid "4913f849-9ed7-4052-94f8-8e9cc7d75d39")
 	)
 	(segment
@@ -3253,7 +4239,7 @@
 		(end 150.5491 108.543601)
 		(width 0.254)
 		(layer "B.Cu")
-		(net "BYP")
+		(net "/BYP")
 		(uuid "ea7d5de1-59d0-47f6-946a-bcc6040672d9")
 	)
 	(zone

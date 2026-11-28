@@ -6,7 +6,6 @@
 	(paper "User" 431.8 279.4)
 	(title_block
 		(title "BMP390")
-		(date "2026-10-19")
 	)
 	(lib_symbols
 		(symbol "LIB:C0402C104K4RACAUTO"
@@ -1212,12 +1211,12 @@
 		(uuid "52b375d7-d883-43d8-a526-24004bfabc4d")
 	)
 	(label "{I2C}"
-		(at 276.86 132.08 180)
+		(at 276.86 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "72626079-05e2-4e9d-829e-9839e3a88471")
 	)
@@ -1285,12 +1284,12 @@
 	)
 	(hierarchical_label "I2C{I2C}"
 		(shape passive)
-		(at 276.86 132.08 0)
+		(at 276.86 132.08 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "9f2088ea-f1d8-441f-a1f9-1b75ea09fb47")
 	)
@@ -1324,19 +1323,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 198.374 131.572 0)
-			(hide yes)
+			(at 201.168 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0402_1005"
@@ -1577,19 +1575,18 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "0.1 µF"
-			(at 188.214 131.572 0)
-			(hide yes)
+			(at 191.008 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:CAP 0402_1005"
@@ -1823,25 +1820,25 @@
 		(dnp no)
 		(uuid "b8204061-4199-48b0-813e-d430a0ed7db7")
 		(property "Reference" "U6"
-			(at 215.9 127 90)
+			(at 215.9 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Value" "BMP390"
-			(at 228.6 127 90)
+			(at 228.6 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(property "Footprint" "LIB:BMP390L"
@@ -2017,7 +2014,7 @@
 	)
 	(global_label "I2C.SDA"
 		(shape passive)
-		(at 243.84 132.08 0)
+		(at 259.08 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2028,7 +2025,7 @@
 	)
 	(global_label "I2C.SCL"
 		(shape passive)
-		(at 243.84 129.54 0)
+		(at 259.08 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2039,12 +2036,12 @@
 	)
 	(global_label "BMP_INT"
 		(shape passive)
-		(at 243.84 142.24 0)
+		(at 243.84 142.24 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "89ed1be7-ec76-4a9f-b77b-52e4e5603c49")
 	)
