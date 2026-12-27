@@ -1,0 +1,59 @@
+{
+  "mpn": "ERJ-6CWDR027V",
+  "symbol": "ERJ-6CWDR027V",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/ERJ-6CWDR027V.pdf",
+    "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C313.pdf"
+  },
+  "sources": {
+    "Power": "p2 ratings, ERJ6CW (0805)",
+    "Tolerance": "p1/p2, D = ±0.5 %",
+    "Temperature Coefficient": "p2, ERJ6CW ±75",
+    "Voltage Rating": "Panasonic ERJ-6CW p2 \"RCWV = √(Power Rating × Resistance Value)\"; 0.5 W p1; √(0.5 W × 0.027 Ω) = 116 mV",
+    "Min Operating Temperature": "p2, -55 to +125 °C",
+    "Max Operating Temperature": "p2",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "No voltage rating: only RCWV = sqrt(P × R), 116 mV at 27 mΩ / 0.5 W (about 4.3 A).",
+    "Max operating temperature is 125 °C (AEC-Q200 Grade 1); old field said 125 °C too.",
+    "Datasheet says AEC-Q200 compliant but \"please contact us for automotive of ERJ*CW/LW\" (p1).",
+    "12-25 (fixes33, required fields): Voltage Rating = 116 mV (Panasonic ERJ-6CW p2 \"RCWV = √(Power Rating × Resistance Value)\"; 0.5 W p1; √(0.5 W × 0.027 Ω) = 116 mV)"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:91f80bf8b69d62996b5c2de0aecf61db07f855453a1e99937a2370071a68e6ea",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:39f333c533823b78368e1434431511ab6c34d86040809b13d9f3ead6223e19b5",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "mpn": "VL53L3CXV0DH/1",
+  "symbol": "VL53L3CXV0DH_1",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/VL53L3CXV0DH_1.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/vl53l3cx.pdf"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Range": "p20 7.2 min 10 mm, Table 15 max 310 cm white indoor (170 cm grey 17 %)",
+    "Accuracy": "p21 Table 16, 30 ms budget",
+    "Interface": "p1 features",
+    "Supply Voltage Range": "p18 Table 12 AVDD",
+    "Supply Current": "p19 Table 14, 23 °C 2.8 V",
+    "Min Operating Temperature": "p17 Table 10, ambient",
+    "Max Operating Temperature": "p17 Table 10, ambient",
+    "Case/Package": "p1, p31 order codes",
+    "Resolution": "p20 driver parameter RangeMilliMeter",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Range depends on target and light: white 310 cm, grey 17 % 170 cm indoor; outdoor overcast about 70–110 cm (p20 Table 15).",
+    "Ranging drifts 1.3 mm/°C unless the self-calibration is redone (stop/start) when temperature changes (p21).",
+    "AVDD abs max 3.6 V (p18). Pin 8 is DNC (do not connect), not on the symbol.",
+    "12-26 (short fields): Supply Current was \"16 mA @ active ranging, average (18 mA max, 40 mA peak); 5 µA @ HW standby\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Resolution: not specified as such; the driver reports distance in whole millimetres (RangeMilliMeter)"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:81351570a6e3e8b679e4f105f3fca70c7433519a5f30fdfe5cc6f4abfcfef6ec",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d2c2bc8340e5d73b72c00feb2f16db74f5a4d88335f0315db73c0522e5fc47bc",
+      "committed": false
+    }
+  ]
+}

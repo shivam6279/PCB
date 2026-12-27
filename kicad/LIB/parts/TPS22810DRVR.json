@@ -1,0 +1,58 @@
+{
+  "mpn": "TPS22810DRVR",
+  "symbol": "TPS22810DRVR",
+  "part_type": "Power Switch",
+  "datasheet": {
+    "file": "datasheets/TPS22810DRVR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps22810.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4 ROC",
+    "Input Voltage Abs Max": "p4",
+    "On Resistance": "p1 typ",
+    "Current Limit": "p4 IMAX DRV",
+    "Quiescent Current": "p5 typ",
+    "Max Operating Temperature": "p4 ROC TA",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Description said 2 A: that is the SOT-23 (DBV) version; the WSON (DRV) carries 3 A at TA 65 °C (p4). Old Max Operating Temperature 125°C: datasheet -40–105 °C.",
+    "DRV pinout differs from DBV; the symbol matches DRV (VOUT 1, QOD 2, CT 3, GND 4, EN/UVLO 5, VIN 6) (p3).",
+    "12-26 (short fields): Quiescent Current was \"62 µA @ VIN 12 V; 0.5 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/slvmbv7a, subckt TPS22810_TRANS), but plain ngspice refuses it: PSpice syntax, ngspice: no such function 'if'. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:c76e32bafb38bbd34fecc7e6065ad8238f7a460e05b3d88c431f6189511db6fe",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ae186625ec26589bce19209370970835615e4f086de2dd126d334b950aab26b4",
+      "committed": false
+    }
+  ]
+}

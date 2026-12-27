@@ -1,0 +1,93 @@
+{
+  "mpn": "SQ2325ES-T1_GE3",
+  "symbol": "SQ2325ES-T1_GE3",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/SQ2325ES-T1_GE3.pdf",
+    "url": "https://www.vishay.com/docs/67847/sq2325es.pdf"
+  },
+  "sources": {
+    "Rds(on) Max": "p2, Id -0.5 A, Tc 25 °C (3.4 Ω at 125 °C, 4.4 Ω at 175 °C)",
+    "Vgs(th) Min": "p2 (typ -3 V)",
+    "Id Max @ 25 °C": "p1, Tc 25 °C (-0.48 A at 125 °C)",
+    "Qg": "p2 typ (max 10 nC)",
+    "Ciss": "p2 typ (max 250 pF)",
+    "Coss": "p2 typ (max 25 pF)",
+    "Crss": "p2 typ (max 22 pF)",
+    "Body Diode Vsd": "p2 max (typ -0.8 V)",
+    "Power Dissipation": "p1, Tc 25 °C",
+    "Thermal Resistance J-C": "not given; junction-to-foot 50 °C/W, junction-to-ambient 166 °C/W (p1)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj (normalised to 25 °C, Vgs -10 V, Id -0.5 A)": {
+      "x_°C": [
+        -50,
+        -25,
+        0,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150,
+        175
+      ],
+      "y_ratio": [
+        0.53,
+        0.68,
+        0.84,
+        1.0,
+        1.18,
+        1.38,
+        1.6,
+        1.84,
+        2.1,
+        2.38
+      ],
+      "page": 4
+    }
+  },
+  "notes": [
+    "Old Description \"1.3 ohm\" is the typical value; the datasheet maximum is 1.77 Ω (p2).",
+    "Model: Vishay's own SQ2325ES_PS.lib (Rev B 2013, from https://www.vishay.com/docs/64293/sq2325es.zip), used unchanged; it loads in ngspice.",
+    "Maker model checked in ngspice at Vgs -10 V, Id -0.5 A: Rds(on) 0.94 Ω at 25 °C (datasheet typ 1.3 Ω, max 1.77 Ω: the model is about 27 % below typical), 1.78 Ω at 125 °C (max 3.4 Ω), 2.29 Ω at 175 °C (max 4.4 Ω); 1.04 Ω at Vgs -6 V, 1.31 Ω at Vgs -4.5 V. Its rise with temperature (×1.89 at 125 °C) follows the p4 curve (×1.84).",
+    "No Qrr / trr given.",
+    "12-25 (card 52): Sim.Library links spice/SQ2325ES_T1_GE3.lib, Vishay's model with R1 (drain resistance) raised 0.8829 → 1.2579 Ω (subckt SQ2325ES_ADJ) so Rds(on) is the datasheet typical: ngspice 1.30 Ω at Vgs -10 V, -0.5 A, 25 °C (max 1.77), 1.40 Ω at -6 V, 1.66 Ω at -4.5 V, 2.48 Ω at 125 °C (max 3.4), 3.18 Ω at 175 °C (max 4.4). The maker's file stays unchanged in spice/SQ2325ES_T1_GE3/."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/SQ2325ES_T1_GE3.lib",
+    "maker_file": "spice/SQ2325ES_T1_GE3/SQ2325ES_PS.lib",
+    "url": "https://www.vishay.com/docs/64293/sq2325es.zip",
+    "why": "",
+    "adjusted": "R1 0.8829 → 1.2579 Ω: Rds(on) 1.30 Ω at Vgs -10 V, Id -0.5 A, 25 °C (datasheet typ 1.3, max 1.77)"
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "Obsolete"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b7f3091a6a8151ab10fc6b53acad0cc0d66f104aff7ab5d1bbe5b00c6b1fd5ba",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Model: Vishay's SQ2325ES model with its drain resistance R1 raised 0.8829 → 1.2579 Ω so Rds(on) is the datasheet's 1.3 Ω typ at Vgs -10 V, -0.5 A, 25 °C (was 0.93 Ω); spice/SQ2325ES_T1_GE3.lib, the maker file kept unchanged in spice/SQ2325ES_T1_GE3/ (card 52); Assembly field: Reflow (card 39)",
+      "what": "Sim.Library \"${KILU_LIB}/spice/SQ2325ES_T1_GE3/SQ2325ES_PS.lib\" → \"${KILU_LIB}/spice/SQ2325ES_T1_GE3.lib\"; Sim.Name \"SQ2325ES\" → \"SQ2325ES_ADJ\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:5cc8fcef0b3a11c832fda380b5ce46bbd1989d3a2d7dc79ecb254430ca4f1eb2",
+      "committed": false
+    }
+  ]
+}

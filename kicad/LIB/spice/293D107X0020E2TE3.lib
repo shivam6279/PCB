@@ -1,0 +1,9 @@
+* 293D107X0020E2TE3: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 0.0001 F, ESR 0.5 Ω, ESL 3e-09 H, leakage 2e-05 A at 20 V.
+* Terminals: 1 2. Datasheet: https://www.vishay.com/docs/40002/293d.pdf
+.subckt 293D107X0020E2TE3 1 2
+R1 1 a 0.5
+L1 a b 3e-09
+C1 b 2 0.0001
+R2 b 2 1e+06
+.ends

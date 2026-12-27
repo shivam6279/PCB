@@ -1,0 +1,70 @@
+{
+  "mpn": "PT4110E89E",
+  "symbol": "PT4110E89E",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/PT4110E89E.pdf",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/aafd678ca62c29181b8442241236b02d.pdf?productCode=C93793"
+  },
+  "sources": {
+    "Case/Package": "p1 ordering: PT4110E89E = SOT89-5, Pb free; p2 EP (SOT89-5 only) internally GND",
+    "Min Operating Temperature": "p1 ordering temperature range and p3 TOPT -40..+85 °C (ambient); TJ -40..125 °C",
+    "Max Operating Temperature": "p3 TOPT",
+    "Input Voltage Range": "p3 recommended VIN 2.7..5.5 V",
+    "Input Voltage Abs Max": "p2 abs max VIN -0.3..7 V (SW -0.3..40 V)",
+    "Output Voltage Range": "p1 features: 35 V maximum step-up voltage; p3 VOV open-circuit shutdown 35 V typ",
+    "Output Current Max": "p1 description: LED current 5–20 mA set by the ballast resistor",
+    "Current Limit": "p3 ILIMIT min 1.2 A, typ 1.5 A",
+    "Switching Frequency": "p3 FSW 1.0/1.2/1.5 MHz min/typ/max",
+    "Feedback Voltage": "p3 VFB 280/300/320 mV",
+    "Quiescent Current": "p3 IOP typ 3 mA (max 5), IOFF typ 0.1 µA (max 1 µA), VIN 3.6 V, TA 25 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Switching Regulator is the closest Part Type: a boost converter that regulates LED current (300 mV across the FB resistor), not an output voltage.",
+    "SOT-89-5 has an exposed pad internally connected to GND (p2); the symbol has no EP pin: check the footprint's tab is grounded.",
+    "EN takes PWM dimming 100 Hz – 100 kHz (p2). Open-load protection at 35 V.",
+    "Old Manufacturer 'PowTech' becomes 'CR Powtech' (China Resources Powtech); old fields had no temperatures. The Datasheet link is an LCSC copy of PT4110_DS Rev EN_1.3.",
+    "Old Mounting Technology 'SMD' becomes 'Surface Mount'.",
+    "12-26 (short fields): Quiescent Current was \"3 mA @ active; 0.1 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "CR Powtech publishes no SPICE model (none found)"
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "not carried (tried PT4110E89E, PT4110; only TI PT4110A/C modules = Obsolete, different part)",
+      "mouser": "not carried (same variants)",
+      "maker": "LCSC C93793 (CR-PowTech's main distributor) shows \"Discontinued\" (checked 2026-12-26); maker site refuses automated reads",
+      "maker_url": "https://www.crpowtech.com/",
+      "other": "LCSC C93793 'PT4110E89E' PowTech(CR-PowTech(Shanghai)): no stock figure, no status text; LCSC hosts maker datasheet"
+    },
+    "reason": "main distributor of the maker marks the part Discontinued"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e44737a501462ca007bdddffc12d1fbbfa3787f39526024390719425a3abaef8",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:5548393186a3b8c645e894eb28e6130ad67db8acd11aac4cc06619d09231d2e3",
+      "committed": false
+    }
+  ]
+}

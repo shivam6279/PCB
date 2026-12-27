@@ -1,0 +1,62 @@
+{
+  "mpn": "LM5148PSQRGYRQ1",
+  "symbol": "LM5148PSQRGYRQ1",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/LM5148PSQRGYRQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/lm5148-q1.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p6 ROC",
+    "Input Voltage Abs Max": "p6",
+    "Output Voltage Range": "p6 ROC; p8 fixed setpoints",
+    "Current Limit": "p10 VCS-TH typ (49–73 mV)",
+    "Switching Frequency": "p9, RT",
+    "Feedback Voltage": "p8 VREF (795–808 mV)",
+    "Quiescent Current": "p7",
+    "Max Operating Temperature": "p1 grade 1 ambient",
+    "Case/Package": "p1 package information",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Controller: the output current is set by the external MOSFETs and the sense resistor (Rs = 60 mV / Ipeak).",
+    "Old Description says 19-VQFN; the PSQ version (19-pin) has a pinout different from the 24-pin LM5148QRGYRQ1 (p4, p5). The symbol matches the 19-pin table.",
+    "12-26 (short fields): Output Voltage Range was \"0.8–55 V; 3.3 V, 5 V, 12 V fixed\"; the field keeps the first rating only.",
+    "12-26 (short fields): Quiescent Current was \"9.5 µA @ sleep, VOUT 3.3 V; 2.3 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "No PSpice or TINA-TI model found on the TI product page."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:fe72d06354383fb8a6d527982636a5d7eb0bf0d1ee204844bf809daf92d018a3",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:bb813e3b30b09e250137d4172ea30dbfa223a6a215dfff1fdb5bf09e0ea0263a",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "mpn": "GRM155R71H103KA88D",
+  "symbol": "GRM155R71H103KA88D Generic 0402",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRM155R71H103KA88D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM155R71H103KA88-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Tolerance": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Voltage Rating": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Dielectric": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Min Operating Temperature": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Max Operating Temperature": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Case/Package": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Mounting Technology": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Manufacturer": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "MPN": "Murata reference sheet GRM155R71H103KA88-01A p1-2 (rated value, dimensions, part numbering)",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Size / Dimension": "Digi-Key product data",
+    "Thickness (Max)": "Digi-Key product data",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1.0Vrms), typical",
+    "Lifecycle": "Digi-Key Active (GRM155R71H103KA88D, stock 1654912), Mouser no status (stock 36685), 2026-12-26"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0,
+        24.0,
+        26.0,
+        28.0,
+        30.0,
+        32.0,
+        34.0,
+        36.0,
+        38.0,
+        40.0,
+        42.0,
+        44.0,
+        46.0,
+        48.0,
+        50.0
+      ],
+      "y_%": [
+        0.0,
+        0.34,
+        0.26,
+        -0.26,
+        -0.94,
+        -1.76,
+        -2.74,
+        -3.94,
+        -5.37,
+        -7.02,
+        -8.89,
+        -10.96,
+        -13.19,
+        -15.56,
+        -18.04,
+        -20.6,
+        -23.22,
+        -25.87,
+        -28.53,
+        -31.19,
+        -33.83,
+        -36.43,
+        -39.0,
+        -41.51,
+        -43.96,
+        -46.35
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1.0Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "The same Murata part as LIB GRM155R71H103KA88D (which is on the CAP 0402_1005 land): this symbol carries it on the Generic 0402 capacitor land that PnP Solder_Tool C42-C45 are placed on, so the board keeps its footprints. Model, datasheet and data are shared with it.",
+    "SPICE: the LIB model of GRM155R71H103KA88D (spice/GRM155R71H103KA88D_bias.lib) as it is; ngspice check passes, C at 1 MHz 9.45 nF.",
+    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: PnP\\Solder_Tool C42 C43 C44 C45."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GRM155R71H103KA88D_bias.lib",
+    "maker_file": "spice/GRM155R71H103KA88D/GRM155R71H103KA88.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grm-n-v79 archive)",
+    "why": "",
+    "fit": {
+      "V0": "53.19 V",
+      "n": 2.39,
+      "zmin": [
+        89229487.20001069,
+        0.05947936491066385,
+        0.05939241338380752
+      ]
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 01:03",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e23c4ff1bf73f523dcfe2a3d0b142d1a1a85a9e9c98d408722d7027c41d3f0b9",
+      "committed": false
+    }
+  ]
+}

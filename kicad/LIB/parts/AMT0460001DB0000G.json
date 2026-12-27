@@ -1,0 +1,61 @@
+{
+  "mpn": "AMT0460001DB0000G",
+  "symbol": "AMT0460001DB0000G",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/AMT0460001DB0000G.pdf",
+    "url": "https://www.anytek.com.cn/Upload/AMT46001DB-7b45acb360cf4b4f972e1388d06f4d06.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p1 technical specification 1: Current 120 A",
+    "Case/Package": "p1 drawing (46001DB, DWG 8AMT0026 rev A0): 16.00 x 14.00, height 18.00, PCB layout 4 x Ø4.80 on 10.00 x 16.50",
+    "Mating Part": "p1 section A-A: M6x1.0 thread",
+    "Manufacturer": "p1 title block, Amphenol Anytek",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Copper alloy terminal and steel spacer, both matte tin. Recommended torque 20 lbf·in (p1). The four symbol pins are the four legs of the one terminal; tie them to the same net.",
+    "Footprint LIB:\"Copy of AMT0450003DB0000G\" has the name of the M5 part but its pads are right for this M6 part: 4 pads at ±5.00 / ±8.25 mm (10.00 x 16.50). It uses 4.8 x 1.9 mm slots where the drawing asks for Ø4.80 mm round holes (legs 4.00 x 1.50 mm): fine for the legs, but check with the board house; rename the footprint.",
+    "Old fields agree with the drawing (M6, 120 A). Old Gender \"Female\" dropped (a screw terminal has none); Manufacturer Series \"Screw Terminal\" repeats Connector Type and Max Current Rating repeats Current Rating per Contact: dropped; Pins \"1\" dropped (4 legs).",
+    "The drawing gives no voltage or temperature rating.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "fixed 12-25: footprint renamed from \"Copy of AMT0450003DB0000G\" to AMT0460001DB0000G; 4.8 x 1.9 mm oval slots changed to round 4.80 mm holes per the Anytek drawing PCB layout, pads 6.6 mm round, courtyard +/-8.55 x +/-11.8 mm"
+  ],
+  "unsure": [
+    "Min/Max Operating Temperature, Voltage Rating: not in the drawing."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ce239a80aace7ac598eb042ae180477fe5732a75d0f23977a2ed38ef952d0a50",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:b19b20e27402ee5d1774f2ca1122bc2b535f8640f842d60b387b5b0af1dd2664",
+      "committed": false
+    }
+  ]
+}

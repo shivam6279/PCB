@@ -1,0 +1,8 @@
+* GRM155R61C105MA12D: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-06 F, ESR 0.0151 Ω, ESL 1.79e-10 H, DC bias C/(1+(V/3.23594 V)^1.5).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM155R61C105MA12-01A-EN_PDF_CERAMICCAPACITORSMD
+.subckt GRM155R61C105MA12D 1 2
+R1 1 a 0.0151
+L1 a b 1.79e-10
+C1 b 2 C='1e-06/(1+pow(abs(v(b,2))/3.23594,1.5))'
+.ends

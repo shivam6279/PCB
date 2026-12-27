@@ -1,0 +1,65 @@
+{
+  "mpn": "MCP73831T-2ACI/OT",
+  "symbol": "MCP73831T-2ACI_OT",
+  "part_type": "Battery Charger",
+  "datasheet": {
+    "file": "datasheets/MCP73831T-2ACI_OT.pdf",
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP73831-Family-Data-Sheet-DS20001984H.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p3 DC characteristics",
+    "Input Voltage Abs Max": "p3",
+    "Output Voltage": "p3, VREG 4.168-4.232 V (MCP7383X-2)",
+    "Output Current Max": "p1; p3 IREG 450-550 mA at RPROG 2 kΩ",
+    "Quiescent Current": "p3 ISS typ",
+    "Output Capacitor Required": "p18 section 6.1.1.4",
+    "Dropout": "not given; pass RDSON 350 mΩ typ (p4)",
+    "Chemistry": "p1",
+    "Cells": "p1 (single-cell)",
+    "Charge Current Max": "p1 Features (15–500 mA); p3 IREG",
+    "Charge Voltage": "p3 VREG, MCP7383X-2; p1 accuracy",
+    "Topology": "p1 Features (linear charge management controller)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "No Part Type for a battery charger: Linear Regulator is the closest (it is a linear CC/CV charger). Output Voltage is the charge regulation voltage.",
+    "Charge current is set by RPROG: IREG = 1000 V / RPROG (2 kΩ → 505 mA). Option code 2AC: 4.20 V, preconditioning and termination per the product identification table.",
+    "ESD 4 kV HBM. The symbol pin order (1 STAT, 2 VSS, 3 VBAT, 4 VDD, 5 PROG) matches the SOT-23-5.",
+    "12-25: Part Type Linear Regulator -> Battery Charger; fields filled from the datasheet"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Microchip publishes no plain SPICE model for the MCP73831 (only its MPLAB Mindi simulator library, not downloadable here)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b8390cf24a43067250aaf572b396bb128157e5e6017d0cf4cf26b69303ed2343",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:89cb3fac624fe86cf5128c74b4a0f7753c69321e606aabf889d324e92dba3ae4",
+      "committed": false
+    }
+  ]
+}

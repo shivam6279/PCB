@@ -1,0 +1,65 @@
+{
+  "mpn": "MT18B104K500CT",
+  "symbol": "MT18B104K500CT",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/MT18B104K500CT.pdf",
+    "url": "https://www.mouser.com/datasheet/2/210/WTC_MLCC_Automotive_MT-3081537.pdf"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "approval sheet How to order",
+    "Tolerance": "approval sheet How to order",
+    "Voltage Rating": "approval sheet How to order",
+    "Capacitance": "approval sheet How to order",
+    "Min Operating Temperature": "approval sheet X7R -55 to +125 °C",
+    "Max Operating Temperature": "approval sheet X7R -55 to +125 °C",
+    "Case/Package": "approval sheet How to order",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "no maker data available",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "No maker SPICE model or DC-bias data found (Walsin publishes neither for MT parts; the approval sheet has none). Fitted with C only (no DC bias).",
+    "Part number decoded from the approval sheet: MT = automotive (AEC-Q200), 18 = 0603, B = X7R, 104, K = ±10 %, 500 = 50 V, C = Cu/Ni/Sn, T = 7\" reel.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-25: DC bias fitted from Taiyo Yuden HMK107B7104MA (100 nF 100 V X7R 0603, TY-COMPAS): DC bias ESTIMATED from a similar part (no maker data: none in the datasheet, none found online), its relative curve times 100 nF at 10 points to 50 V. ESR (5 mΩ) and ESL (by case) are still defaults. Supersedes the no-DC-bias note above."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: no maker data."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/MT18B104K500CT.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:75a3a0839bbf7861ed91089c1b8b5ef4e953be51b68b2b5136a281035a202081",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b8c1fee1add3a12b1e64174b1ade6b985e535632d1db3a4b611440c6a9536ea9",
+      "committed": false
+    }
+  ]
+}

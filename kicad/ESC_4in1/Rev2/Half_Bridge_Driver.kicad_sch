@@ -8,201 +8,7 @@
 		(title "Half_Bridge_Driver")
 	)
 	(lib_symbols
-		(symbol "IC:U_Half Bridge Driver_1_2_Diode_IC.IntLib"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "DFN1608D-2 (SOD1608)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*Diode{space}DFN1608D-2{space}(SOD1608)*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "U_Half Bridge Driver_1_2_Diode_IC.IntLib_1_0"
-				(polyline
-					(pts
-						(xy -1.27 -3.81)
-						(xy 1.27 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27)
-						(xy -1.27 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.08)
-						(xy 0 -3.81)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27)
-						(xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -3.81)
-						(xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "BLUE(C)"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LIB:RK73H1ETTP1432F"
+		(symbol "LIB:CRCW040222R0FKED"
 			(pin_numbers
 				(hide yes)
 			)
@@ -225,7 +31,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "14.3 kOhms"
+			(property "Value" "22"
 				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -248,7 +54,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.koaspeer.com/catimages/Products/RK73H/RK73H.pdf"
+			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -259,7 +65,7 @@
 					)
 				)
 			)
-			(property "Description" "RES 14.3K OHM 1% 1/10W 0402"
+			(property "Description" "Thick film chip resistor, 22 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -270,18 +76,7 @@
 					)
 				)
 			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "MPN" "RK73H1ETTP1432F"
+			(property "MPN" "CRCW040222R0FKED"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -292,7 +87,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0402 (1005 Metric)"
+			(property "Case/Package" "0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -314,29 +109,7 @@
 					)
 				)
 			)
-			(property "Device Package" "0402 (1005 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "2019-RK73H1ETTP1432FCT-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+			(property "Features" "Automotive AEC-Q200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -358,7 +131,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "KOA Speer Electronics, Inc."
+			(property "Manufacturer" "Vishay"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -369,7 +142,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Series" "RK73H"
+			(property "Manufacturer Series" "CRCW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -413,7 +186,7 @@
 					)
 				)
 			)
-			(property "Packaging" "CutTape"
+			(property "Packaging" "TapeAndReel"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -424,7 +197,7 @@
 					)
 				)
 			)
-			(property "Power" "0.1W, 1/10W"
+			(property "Power" "0.063W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -446,7 +219,7 @@
 					)
 				)
 			)
-			(property "Resistance" "14.3 kOhms"
+			(property "Resistance" "22Ω"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -468,17 +241,6 @@
 					)
 				)
 			)
-			(property "Supplier Device Package" "0402"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Temperature Coefficient" "±100ppm/°C"
 				(at 0 0 0)
 				(show_name no)
@@ -490,7 +252,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "±1%"
+			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -501,17 +263,77 @@
 					)
 				)
 			)
-			(symbol "RK73H1ETTP1432F_1_0"
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CRCW040222R0FKED_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -583,7 +405,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "0.1 µF"
+			(property "Value" "100nF"
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -606,7 +428,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRT033R6YA104KE01-01.pdf"
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT033R6YA104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -617,7 +439,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 0.1UF 35V X5R 0201"
+			(property "Description" "Ceramic capacitor 100 nF ±10 % 35 V X5R 0201, Murata GRT AEC-Q200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -626,17 +448,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "GRT033R6YA104KE01D"
@@ -661,7 +472,7 @@
 					)
 				)
 			)
-			(property "Capacitance" "0.1 µF"
+			(property "Capacitance" "100nF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -672,7 +483,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0201 (0603 Metric)"
+			(property "Case/Package" "0201"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -683,29 +494,7 @@
 					)
 				)
 			)
-			(property "Device Package" "0201 (0603 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "490-GRT033R6YA104KE01DCT-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Murata Electronics"
+			(property "Manufacturer" "Murata"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -749,7 +538,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -782,7 +582,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X5R"
+			(property "Dielectric" "X5R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -804,7 +604,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "±10%"
+			(property "Tolerance" "10%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -837,11 +637,87 @@
 					)
 				)
 			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "6.99nF @ 35V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GRT033R6YA104KE01D_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GRT033R6YA104KE01"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=Port1 2=Port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GRT033R6YA104KE01D_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -853,8 +729,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -866,8 +741,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -879,8 +753,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -952,7 +825,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "10 kOhms"
+			(property "Value" "10k"
 				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -975,7 +848,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.vishay.com/docs/20052/crcw0201e3.pdf"
+			(property "Datasheet" "https://www.vishay.com/docs/20052/crcw0201e3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -986,7 +859,7 @@
 					)
 				)
 			)
-			(property "Description" "RES SMD 10K OHM 1% 1/20W 0201"
+			(property "Description" "Thick film chip resistor, 10 kΩ ±1 %, 0.05 W, 0201, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -995,17 +868,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "CRCW020110K0FKED"
@@ -1019,7 +881,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0201 (0603 Metric)"
+			(property "Case/Package" "0201"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1041,28 +903,6 @@
 					)
 				)
 			)
-			(property "Device Package" "0201 (0603 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "541-10.0KAABCT-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Height - Seated (Max)" "0.010\" (0.26mm)"
 				(at 0 0 0)
 				(show_name no)
@@ -1074,7 +914,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Vishay Dale"
+			(property "Manufacturer" "Vishay"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1140,7 +980,7 @@
 					)
 				)
 			)
-			(property "Power" "0.05W, 1/20W"
+			(property "Power" "0.05W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1151,7 +991,7 @@
 					)
 				)
 			)
-			(property "Resistance" "10 kOhms"
+			(property "Resistance" "10kΩ"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1173,17 +1013,6 @@
 					)
 				)
 			)
-			(property "Supplier Device Package" "0201"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Temperature Coefficient" "±100ppm/°C"
 				(at 0 0 0)
 				(show_name no)
@@ -1195,7 +1024,73 @@
 					)
 				)
 			)
-			(property "Tolerance" "±1%"
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "30V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1209,14 +1104,8 @@
 			(symbol "CRCW020110K0FKED_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -1282,7 +1171,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "FD6288Q"
+			(property "Value" ""
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1304,7 +1193,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.100y.com.tw/pdf_file/80-Fortior-FD6288Q.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1315,7 +1204,7 @@
 					)
 				)
 			)
-			(property "Description" "Three-phase half-bridge gate driver, 250V, 5-20V supply, 200ns deadtime, QFN-24 (4x4)"
+			(property "Description" "Three-phase half-bridge gate driver, 250 V, 5–20 V supply, +1.5 A/-1.8 A, 200 ns built-in deadtime, QFN-24 (4x4)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1324,117 +1213,20 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "Texas_Instruments-Purchase-URL" "https://snapeda.com/shop?store=Texas+Instruments&id=3625400"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
-				)
-			)
-			(property "MF" "Texas Instruments"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
-				)
-			)
-			(property "Price" "None"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
-				)
-			)
-			(property "Availability" "Warning"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
-				)
-			)
-			(property "Package" "VSON-10 Texas Instruments"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
-				)
-			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/UCC27282DRCR/Texas%20Instruments/view-part/3625400/?ref=snap"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
-				)
-			)
-			(property "DigiKey-Purchase-URL" "https://snapeda.com/shop?store=DigiKey&id=3625400"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
-				)
-			)
-			(property "MP" "UCC27282DRCR"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
-				)
-			)
-			(property "ALTIUM_VALUE" "*"
-				(at 0 -18.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left)
 				)
 			)
 			(property "MPN" "FD6288Q"
+				(at -1.27 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Case/Package" "QFN-24 4x4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1445,18 +1237,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "QFN-24 (4x4)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Fortior Tech"
+			(property "Manufacturer" "Fortior Technology"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1478,17 +1259,6 @@
 					)
 				)
 			)
-			(property "Max Supply Voltage" "20V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Min Operating Temperature" "-40°C"
 				(at 0 0 0)
 				(show_name no)
@@ -1500,7 +1270,7 @@
 					)
 				)
 			)
-			(property "Min Supply Voltage" "5V"
+			(property "Mounting Technology" "Surface Mount"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1511,7 +1281,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1556,6 +1326,116 @@
 				)
 			)
 			(property "ki_fp_filters" "*QFN50P400X400X100-25N*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Gate Driver"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "5.0–20V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Abs Max" "25V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "High-Side Voltage Max" "250V @ VS offset"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Peak Source Current" "1.5A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Peak Sink Current" "1.8A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Propagation Delay" "300ns @ turn-on"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "UVLO" "4.6V @ VCC/VBS rising"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1644,24 +1524,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 10.16 0)
-					(length 5.08)
-					(name "MODE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1904,24 +1766,6 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 12.7 0)
-					(length 5.08)
-					(name "DT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at -5.08 35.56 0)
 					(length 5.08)
 					(name "INHA"
@@ -1986,6 +1830,408 @@
 						)
 					)
 					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LIB:PMEG4010EPK-QYL"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 2.54 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LIB:Diode DFN1608D-2 (SOD1608)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EPK-Q.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky barrier rectifier 40V 1A DFN1608D-2 (SOD1608), 600mV @ 1A, AEC-Q101"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "PMEG4010EPK-QYL"
+				(at 2.54 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "DFN1608D-2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Diode Type" "Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Nexperia"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Series" "Automotive, AEC-Q101"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Diode{space}DFN1608D-2{space}(SOD1608)*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Operating Temperature" "-55°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Operating Temperature" "150°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Reverse Voltage" "40V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Forward Current" "1A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Forward Voltage" "600mV @ If 1A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Reverse Leakage" "20µA @ Vr 40V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Surge Current" "5A @ tp 8ms"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Reverse Recovery Time" "3ns (maker gives typ only)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Junction Capacitance" "60pF @ Vr 1V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PMEG4010EPK-QYL_1_0"
+				(polyline
+					(pts
+						(xy -1.27 -3.81)
+						(xy 1.27 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27)
+						(xy -1.27 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08)
+						(xy 0 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27)
+						(xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.81)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2075,11 +2321,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Bar_0_1"
 				(polyline
 					(pts
-						(xy -1.27 2.54)
-						(xy 1.27 2.54)
+						(xy -1.27 2.54) (xy 1.27 2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2091,8 +2347,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2205,11 +2460,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Ground_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2221,8 +2486,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
 					)
 					(stroke
 						(width 0.254)
@@ -2234,8 +2498,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
 					)
 					(stroke
 						(width 0.254)
@@ -2247,8 +2510,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
 					)
 					(stroke
 						(width 0.254)
@@ -2260,8 +2522,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
+						(xy 0 0) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -3514,7 +3775,7 @@
 		(uuid "e2c36c54-bf98-4b86-9d03-9ca54481d52e")
 	)
 	(symbol
-		(lib_id "LIB:RK73H1ETTP1432F")
+		(lib_id "LIB:CRCW040222R0FKED")
 		(at 266.7 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -3535,7 +3796,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "22 Ohm"
+		(property "Value" "22"
 			(at 269.24 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3557,7 +3818,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.koaspeer.com/catimages/Products/RK73H/RK73H.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 266.7 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3568,7 +3829,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 14.3K OHM 1% 1/10W 0402"
+		(property "Description" "Thick film chip resistor, 22 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 266.7 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3587,25 +3848,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R14_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R14_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R14_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R14_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.063W"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3614,7 +3875,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3623,7 +3884,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3632,16 +3893,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
-			(at 266.7 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RK73H1ETTP1432F"
+		(property "MPN" "CRCW040222R0FKED"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3659,25 +3911,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 266.7 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "2019-RK73H1ETTP1432FCT-ND"
-			(at 266.7 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+		(property "Features" "Automotive AEC-Q200"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3695,7 +3929,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "KOA Speer Electronics, Inc."
+		(property "Manufacturer" "Vishay"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3704,7 +3938,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Series" "RK73H"
+		(property "Manufacturer Series" "CRCW"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3740,7 +3974,7 @@
 				(hide yes)
 			)
 		)
-		(property "Packaging" "CutTape"
+		(property "Packaging" "TapeAndReel"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3758,7 +3992,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "14.3 kOhms"
+		(property "Resistance" "22Ω"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3776,7 +4010,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0402"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 142.24 0)
 			(effects
 				(font
@@ -3785,13 +4019,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "Part Type" "Resistor"
 			(at 266.7 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 266.7 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 266.7 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3817,7 +4108,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 251.46 127 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3839,7 +4130,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRT033R6YA104KE01-01.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT033R6YA104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 248.92 127 0)
 			(hide yes)
 			(show_name no)
@@ -3850,7 +4141,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 35V X5R 0201"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 35 V X5R 0201, Murata GRT AEC-Q200"
 			(at 248.92 127 0)
 			(hide yes)
 			(show_name no)
@@ -3869,31 +4160,22 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "C3_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "C3_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "C3_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "C3_3")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 248.92 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(property "Voltage Rating" "35V"
@@ -3905,7 +4187,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0201 (0603 Metric)"
+		(property "Case/Package" "0201"
 			(at 248.92 127 0)
 			(effects
 				(font
@@ -3914,7 +4196,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 248.92 127 0)
 			(effects
 				(font
@@ -3941,7 +4223,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
+		(property "Capacitance" "100nF"
 			(at 248.92 127 0)
 			(effects
 				(font
@@ -3950,25 +4232,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0201 (0603 Metric)"
-			(at 248.92 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "490-GRT033R6YA104KE01DCT-ND"
-			(at 248.92 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Murata"
 			(at 248.92 127 0)
 			(effects
 				(font
@@ -4004,7 +4268,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 248.92 127 0)
 			(effects
 				(font
@@ -4040,7 +4304,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 248.92 127 0)
 			(effects
 				(font
@@ -4056,6 +4320,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "6.99nF @ 35V DC, 25°C"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT033R6YA104KE01D_bias.lib"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT033R6YA104KE01"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 248.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4081,7 +4444,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 251.46 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4103,7 +4466,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRT033R6YA104KE01-01.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT033R6YA104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 248.92 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4114,7 +4477,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 35V X5R 0201"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 35 V X5R 0201, Murata GRT AEC-Q200"
 			(at 248.92 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4133,31 +4496,22 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "C2_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "C2_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "C2_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "C2_3")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 248.92 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(property "Voltage Rating" "35V"
@@ -4169,7 +4523,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0201 (0603 Metric)"
+		(property "Case/Package" "0201"
 			(at 248.92 139.7 0)
 			(effects
 				(font
@@ -4178,7 +4532,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 248.92 139.7 0)
 			(effects
 				(font
@@ -4205,7 +4559,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
+		(property "Capacitance" "100nF"
 			(at 248.92 139.7 0)
 			(effects
 				(font
@@ -4214,25 +4568,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0201 (0603 Metric)"
-			(at 248.92 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "490-GRT033R6YA104KE01DCT-ND"
-			(at 248.92 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Murata"
 			(at 248.92 139.7 0)
 			(effects
 				(font
@@ -4268,7 +4604,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 248.92 139.7 0)
 			(effects
 				(font
@@ -4304,7 +4640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 248.92 139.7 0)
 			(effects
 				(font
@@ -4320,6 +4656,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "6.99nF @ 35V DC, 25°C"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT033R6YA104KE01D_bias.lib"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT033R6YA104KE01"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4385,24 +4820,35 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 203.2 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dd185930-3f4e-4a5f-8efe-87530b00e7f1")
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -4453,7 +4899,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/20052/crcw0201e3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20052/crcw0201e3.pdf"
 			(at 266.7 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -4464,7 +4910,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 10K OHM 1% 1/20W 0201"
+		(property "Description" "Thick film chip resistor, 10 kΩ ±1 %, 0.05 W, 0201, power @ 70°C"
 			(at 266.7 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -4483,25 +4929,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R20_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R20_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R20_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R20_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.05W, 1/20W"
+		(property "Power" "0.05W"
 			(at 266.7 175.26 0)
 			(effects
 				(font
@@ -4510,7 +4956,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 175.26 0)
 			(effects
 				(font
@@ -4519,7 +4965,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0201 (0603 Metric)"
+		(property "Case/Package" "0201"
 			(at 266.7 175.26 0)
 			(effects
 				(font
@@ -4528,7 +4974,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10k"
 			(at 266.7 175.26 0)
 			(effects
 				(font
@@ -4555,24 +5001,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0201 (0603 Metric)"
-			(at 266.7 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "541-10.0KAABCT-ND"
-			(at 266.7 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Height - Seated (Max)" "0.010\" (0.26mm)"
 			(at 266.7 175.26 0)
 			(effects
@@ -4582,7 +5010,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Vishay"
 			(at 266.7 175.26 0)
 			(effects
 				(font
@@ -4636,7 +5064,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "10 kOhms"
+		(property "Resistance" "10kΩ"
 			(at 266.7 175.26 0)
 			(effects
 				(font
@@ -4654,7 +5082,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0201"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 175.26 0)
 			(effects
 				(font
@@ -4663,13 +5091,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "Part Type" "Resistor"
 			(at 266.7 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "30V"
+			(at 266.7 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 266.7 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4695,7 +5180,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "FD6288Q"
+		(property "Value" ""
 			(at 218.44 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4717,7 +5202,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.100y.com.tw/pdf_file/80-Fortior-FD6288Q.pdf"
 			(at 203.2 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -4728,7 +5213,7 @@
 				)
 			)
 		)
-		(property "Description" "Three-phase half-bridge gate driver, 250V, 5-20V supply, 200ns deadtime, QFN-24 (4x4)"
+		(property "Description" "Three-phase half-bridge gate driver, 250 V, 5–20 V supply, +1.5 A/-1.8 A, 200 ns built-in deadtime, QFN-24 (4x4)"
 			(at 203.2 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -4810,106 +5295,36 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "U1_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "U1_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "U1_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "U1_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Texas_Instruments-Purchase-URL" "https://snapeda.com/shop?store=Texas+Instruments&id=3625400"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MF" "Texas Instruments"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price" "None"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Availability" "Warning"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package" "VSON-10 Texas Instruments"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/UCC27282DRCR/Texas%20Instruments/view-part/3625400/?ref=snap"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey-Purchase-URL" "https://snapeda.com/shop?store=DigiKey&id=3625400"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MP" "UCC27282DRCR"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "*"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "MPN" "FD6288Q"
+			(at 218.44 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Case/Package" "QFN-24 4x4"
 			(at 203.2 165.1 0)
 			(effects
 				(font
@@ -4918,16 +5333,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "QFN-24 (4x4)"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Fortior Tech"
+		(property "Manufacturer" "Fortior Technology"
 			(at 203.2 165.1 0)
 			(effects
 				(font
@@ -4945,15 +5351,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Supply Voltage" "20V"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Min Operating Temperature" "-40°C"
 			(at 203.2 165.1 0)
 			(effects
@@ -4963,16 +5360,7 @@
 				(hide yes)
 			)
 		)
-		(property "Min Supply Voltage" "5V"
-			(at 203.2 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 203.2 165.1 0)
 			(effects
 				(font
@@ -4997,6 +5385,127 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Gate Driver"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "5.0–20V"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Abs Max" "25V"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "High-Side Voltage Max" "250V @ VS offset"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Peak Source Current" "1.5A"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Peak Sink Current" "1.8A"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Propagation Delay" "300ns @ turn-on"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "UVLO" "4.6V @ VCC/VBS rising"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 203.2 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -5044,7 +5553,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/20052/crcw0201e3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20052/crcw0201e3.pdf"
 			(at 266.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -5055,7 +5564,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 10K OHM 1% 1/20W 0201"
+		(property "Description" "Thick film chip resistor, 10 kΩ ±1 %, 0.05 W, 0201, power @ 70°C"
 			(at 266.7 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -5074,25 +5583,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R22_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R22_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R22_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R22_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.05W, 1/20W"
+		(property "Power" "0.05W"
 			(at 266.7 180.34 0)
 			(effects
 				(font
@@ -5101,7 +5610,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 180.34 0)
 			(effects
 				(font
@@ -5110,7 +5619,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0201 (0603 Metric)"
+		(property "Case/Package" "0201"
 			(at 266.7 180.34 0)
 			(effects
 				(font
@@ -5119,7 +5628,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10k"
 			(at 266.7 180.34 0)
 			(effects
 				(font
@@ -5146,24 +5655,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0201 (0603 Metric)"
-			(at 266.7 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "541-10.0KAABCT-ND"
-			(at 266.7 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Height - Seated (Max)" "0.010\" (0.26mm)"
 			(at 266.7 180.34 0)
 			(effects
@@ -5173,7 +5664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Vishay"
 			(at 266.7 180.34 0)
 			(effects
 				(font
@@ -5227,7 +5718,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "10 kOhms"
+		(property "Resistance" "10kΩ"
 			(at 266.7 180.34 0)
 			(effects
 				(font
@@ -5245,15 +5736,6 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0201"
-			(at 266.7 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 180.34 0)
 			(effects
@@ -5263,9 +5745,75 @@
 				(hide yes)
 			)
 		)
+		(property "Part Type" "Resistor"
+			(at 266.7 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "30V"
+			(at 266.7 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 266.7 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
-		(lib_id "IC:U_Half Bridge Driver_1_2_Diode_IC.IntLib")
+		(lib_id "LIB:PMEG4010EPK-QYL")
 		(at 218.44 109.22 270)
 		(unit 1)
 		(body_style 1)
@@ -5286,7 +5834,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Diode"
+		(property "Value" ""
 			(at 210.312 107.696 90)
 			(hide yes)
 			(show_name no)
@@ -5309,7 +5857,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EPK-Q.pdf"
 			(at 218.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5320,7 +5868,7 @@
 				)
 			)
 		)
-		(property "Description" "DFN1608D-2 (SOD1608)"
+		(property "Description" "Schottky barrier rectifier 40V 1A DFN1608D-2 (SOD1608), 600mV @ 1A, AEC-Q101"
 			(at 218.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5439,7 +5987,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER" "Cree"
+		(property "Manufacturer" "Nexperia"
 			(at 210.312 107.696 90)
 			(hide yes)
 			(show_name no)
@@ -5559,6 +6107,204 @@
 				(justify left bottom)
 			)
 		)
+		(property "MPN" "PMEG4010EPK-QYL"
+			(at 216.916 106.172 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Case/Package" "DFN1608D-2"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Diode Type" "Schottky"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Series" "Automotive, AEC-Q101"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Diode"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "150°C"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Voltage" "40V"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Current" "1A"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Voltage" "600mV @ If 1A"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Leakage" "20µA @ Vr 40V"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Surge Current" "5A @ tp 8ms"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Recovery Time" "3ns (maker gives typ only)"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Junction Capacitance" "60pF @ Vr 1V"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 218.44 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "30137b6a-3181-4f82-a13a-7be8f3191b25")
 		)
@@ -5567,19 +6313,19 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "D2_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "D2_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "D2_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "D2_3")
 					(unit 1)
 				)
@@ -5608,7 +6354,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 251.46 152.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5630,7 +6376,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRT033R6YA104KE01-01.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT033R6YA104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 248.92 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -5641,7 +6387,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 35V X5R 0201"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 35 V X5R 0201, Murata GRT AEC-Q200"
 			(at 248.92 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -5660,31 +6406,22 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "C1_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "C1_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "C1_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "C1_3")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(property "Voltage Rating" "35V"
@@ -5696,7 +6433,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0201 (0603 Metric)"
+		(property "Case/Package" "0201"
 			(at 248.92 152.4 0)
 			(effects
 				(font
@@ -5705,7 +6442,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 248.92 152.4 0)
 			(effects
 				(font
@@ -5732,7 +6469,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
+		(property "Capacitance" "100nF"
 			(at 248.92 152.4 0)
 			(effects
 				(font
@@ -5741,25 +6478,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0201 (0603 Metric)"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "490-GRT033R6YA104KE01DCT-ND"
-			(at 248.92 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Murata"
 			(at 248.92 152.4 0)
 			(effects
 				(font
@@ -5795,7 +6514,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 248.92 152.4 0)
 			(effects
 				(font
@@ -5831,7 +6550,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 248.92 152.4 0)
 			(effects
 				(font
@@ -5849,9 +6568,108 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "6.99nF @ 35V DC, 25°C"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT033R6YA104KE01D_bias.lib"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT033R6YA104KE01"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 248.92 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
-		(lib_id "LIB:RK73H1ETTP1432F")
+		(lib_id "LIB:CRCW040222R0FKED")
 		(at 266.7 160.02 0)
 		(unit 1)
 		(body_style 1)
@@ -5872,7 +6690,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "22 Ohm"
+		(property "Value" "22"
 			(at 269.24 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5894,7 +6712,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.koaspeer.com/catimages/Products/RK73H/RK73H.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 266.7 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -5905,7 +6723,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 14.3K OHM 1% 1/10W 0402"
+		(property "Description" "Thick film chip resistor, 22 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 266.7 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -5924,25 +6742,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R17_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R17_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R17_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R17_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.063W"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -5951,7 +6769,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -5960,7 +6778,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -5969,16 +6787,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
-			(at 266.7 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RK73H1ETTP1432F"
+		(property "MPN" "CRCW040222R0FKED"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -5996,25 +6805,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 266.7 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "2019-RK73H1ETTP1432FCT-ND"
-			(at 266.7 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+		(property "Features" "Automotive AEC-Q200"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -6032,7 +6823,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "KOA Speer Electronics, Inc."
+		(property "Manufacturer" "Vishay"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -6041,7 +6832,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Series" "RK73H"
+		(property "Manufacturer Series" "CRCW"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -6077,7 +6868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Packaging" "CutTape"
+		(property "Packaging" "TapeAndReel"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -6095,7 +6886,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "14.3 kOhms"
+		(property "Resistance" "22Ω"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -6113,7 +6904,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0402"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 160.02 0)
 			(effects
 				(font
@@ -6122,13 +6913,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "Part Type" "Resistor"
 			(at 266.7 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 266.7 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 266.7 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6194,24 +7042,35 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 195.58 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a58aacc8-2e82-4759-861d-4c72f81f6af0")
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -6219,7 +7078,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:RK73H1ETTP1432F")
+		(lib_id "LIB:CRCW040222R0FKED")
 		(at 266.7 147.32 0)
 		(unit 1)
 		(body_style 1)
@@ -6240,7 +7099,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "22 Ohm"
+		(property "Value" "22"
 			(at 269.24 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6262,7 +7121,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.koaspeer.com/catimages/Products/RK73H/RK73H.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 266.7 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6273,7 +7132,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 14.3K OHM 1% 1/10W 0402"
+		(property "Description" "Thick film chip resistor, 22 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 266.7 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6292,25 +7151,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R15_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R15_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R15_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R15_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.063W"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6319,7 +7178,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6328,7 +7187,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6337,16 +7196,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
-			(at 266.7 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RK73H1ETTP1432F"
+		(property "MPN" "CRCW040222R0FKED"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6364,25 +7214,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 266.7 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "2019-RK73H1ETTP1432FCT-ND"
-			(at 266.7 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+		(property "Features" "Automotive AEC-Q200"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6400,7 +7232,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "KOA Speer Electronics, Inc."
+		(property "Manufacturer" "Vishay"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6409,7 +7241,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Series" "RK73H"
+		(property "Manufacturer Series" "CRCW"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6445,7 +7277,7 @@
 				(hide yes)
 			)
 		)
-		(property "Packaging" "CutTape"
+		(property "Packaging" "TapeAndReel"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6463,7 +7295,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "14.3 kOhms"
+		(property "Resistance" "22Ω"
 			(at 266.7 147.32 0)
 			(effects
 				(font
@@ -6481,15 +7313,6 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0402"
-			(at 266.7 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 147.32 0)
 			(effects
@@ -6499,9 +7322,75 @@
 				(hide yes)
 			)
 		)
+		(property "Part Type" "Resistor"
+			(at 266.7 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 266.7 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 266.7 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
-		(lib_id "LIB:RK73H1ETTP1432F")
+		(lib_id "LIB:CRCW040222R0FKED")
 		(at 266.7 154.94 0)
 		(unit 1)
 		(body_style 1)
@@ -6522,7 +7411,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "22 Ohm"
+		(property "Value" "22"
 			(at 269.24 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6544,7 +7433,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.koaspeer.com/catimages/Products/RK73H/RK73H.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 266.7 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6555,7 +7444,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 14.3K OHM 1% 1/10W 0402"
+		(property "Description" "Thick film chip resistor, 22 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 266.7 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6574,25 +7463,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R16_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R16_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R16_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R16_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.063W"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6601,7 +7490,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6610,7 +7499,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6619,16 +7508,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
-			(at 266.7 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RK73H1ETTP1432F"
+		(property "MPN" "CRCW040222R0FKED"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6646,25 +7526,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 266.7 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "2019-RK73H1ETTP1432FCT-ND"
-			(at 266.7 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+		(property "Features" "Automotive AEC-Q200"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6682,7 +7544,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "KOA Speer Electronics, Inc."
+		(property "Manufacturer" "Vishay"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6691,7 +7553,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Series" "RK73H"
+		(property "Manufacturer Series" "CRCW"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6727,7 +7589,7 @@
 				(hide yes)
 			)
 		)
-		(property "Packaging" "CutTape"
+		(property "Packaging" "TapeAndReel"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6745,7 +7607,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "14.3 kOhms"
+		(property "Resistance" "22Ω"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6763,7 +7625,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0402"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 154.94 0)
 			(effects
 				(font
@@ -6772,13 +7634,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "Part Type" "Resistor"
 			(at 266.7 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 266.7 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 266.7 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6844,24 +7763,35 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 279.4 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "101e870a-6ff6-400d-812a-94f1ea709663")
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -6930,24 +7860,35 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 142.24 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "11ed3afd-fe7c-409c-bc9d-c93e35019762")
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -6955,7 +7896,7 @@
 		)
 	)
 	(symbol
-		(lib_id "IC:U_Half Bridge Driver_1_2_Diode_IC.IntLib")
+		(lib_id "LIB:PMEG4010EPK-QYL")
 		(at 218.44 114.3 270)
 		(unit 1)
 		(body_style 1)
@@ -6976,7 +7917,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Diode"
+		(property "Value" ""
 			(at 210.312 112.776 90)
 			(hide yes)
 			(show_name no)
@@ -6999,7 +7940,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EPK-Q.pdf"
 			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7010,7 +7951,7 @@
 				)
 			)
 		)
-		(property "Description" "DFN1608D-2 (SOD1608)"
+		(property "Description" "Schottky barrier rectifier 40V 1A DFN1608D-2 (SOD1608), 600mV @ 1A, AEC-Q101"
 			(at 218.44 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -7129,7 +8070,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER" "Cree"
+		(property "Manufacturer" "Nexperia"
 			(at 210.312 112.776 90)
 			(hide yes)
 			(show_name no)
@@ -7249,6 +8190,203 @@
 				(justify left bottom)
 			)
 		)
+		(property "MPN" "PMEG4010EPK-QYL"
+			(at 215.9 117.348 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "DFN1608D-2"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Diode Type" "Schottky"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Series" "Automotive, AEC-Q101"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Diode"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "150°C"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Voltage" "40V"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Current" "1A"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Voltage" "600mV @ If 1A"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Leakage" "20µA @ Vr 40V"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Surge Current" "5A @ tp 8ms"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Recovery Time" "3ns (maker gives typ only)"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Junction Capacitance" "60pF @ Vr 1V"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 218.44 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02bf1576-f729-4d41-8051-229f745a0e23")
 		)
@@ -7257,19 +8395,19 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "D3_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "D3_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "D3_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "D3_3")
 					(unit 1)
 				)
@@ -7320,7 +8458,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/20052/crcw0201e3.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20052/crcw0201e3.pdf"
 			(at 266.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7331,7 +8469,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 10K OHM 1% 1/20W 0201"
+		(property "Description" "Thick film chip resistor, 10 kΩ ±1 %, 0.05 W, 0201, power @ 70°C"
 			(at 266.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7350,25 +8488,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R21_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R21_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R21_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R21_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.05W, 1/20W"
+		(property "Power" "0.05W"
 			(at 266.7 177.8 0)
 			(effects
 				(font
@@ -7377,7 +8515,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 177.8 0)
 			(effects
 				(font
@@ -7386,7 +8524,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0201 (0603 Metric)"
+		(property "Case/Package" "0201"
 			(at 266.7 177.8 0)
 			(effects
 				(font
@@ -7395,7 +8533,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10k"
 			(at 266.7 177.8 0)
 			(effects
 				(font
@@ -7422,24 +8560,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0201 (0603 Metric)"
-			(at 266.7 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "541-10.0KAABCT-ND"
-			(at 266.7 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Height - Seated (Max)" "0.010\" (0.26mm)"
 			(at 266.7 177.8 0)
 			(effects
@@ -7449,7 +8569,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Vishay"
 			(at 266.7 177.8 0)
 			(effects
 				(font
@@ -7503,7 +8623,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "10 kOhms"
+		(property "Resistance" "10kΩ"
 			(at 266.7 177.8 0)
 			(effects
 				(font
@@ -7521,15 +8641,6 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0201"
-			(at 266.7 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 177.8 0)
 			(effects
@@ -7539,9 +8650,75 @@
 				(hide yes)
 			)
 		)
+		(property "Part Type" "Resistor"
+			(at 266.7 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "30V"
+			(at 266.7 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 266.7 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
-		(lib_id "LIB:RK73H1ETTP1432F")
+		(lib_id "LIB:CRCW040222R0FKED")
 		(at 266.7 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -7562,7 +8739,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "22 Ohm"
+		(property "Value" "22"
 			(at 269.24 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7584,7 +8761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.koaspeer.com/catimages/Products/RK73H/RK73H.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 266.7 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7595,7 +8772,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 14.3K OHM 1% 1/10W 0402"
+		(property "Description" "Thick film chip resistor, 22 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 266.7 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7614,25 +8791,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R3_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R3_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R3_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R3_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.063W"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7641,7 +8818,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7650,7 +8827,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7659,16 +8836,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
-			(at 266.7 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RK73H1ETTP1432F"
+		(property "MPN" "CRCW040222R0FKED"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7686,25 +8854,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 266.7 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "2019-RK73H1ETTP1432FCT-ND"
-			(at 266.7 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+		(property "Features" "Automotive AEC-Q200"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7722,7 +8872,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "KOA Speer Electronics, Inc."
+		(property "Manufacturer" "Vishay"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7731,7 +8881,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Series" "RK73H"
+		(property "Manufacturer Series" "CRCW"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7767,7 +8917,7 @@
 				(hide yes)
 			)
 		)
-		(property "Packaging" "CutTape"
+		(property "Packaging" "TapeAndReel"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7785,7 +8935,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "14.3 kOhms"
+		(property "Resistance" "22Ω"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7803,7 +8953,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0402"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 129.54 0)
 			(effects
 				(font
@@ -7812,13 +8962,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "Part Type" "Resistor"
 			(at 266.7 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 266.7 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 266.7 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -7884,24 +9091,35 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 142.24 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1116cf70-32da-41bf-8b36-32ba3c6d63e3")
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -7909,7 +9127,7 @@
 		)
 	)
 	(symbol
-		(lib_id "IC:U_Half Bridge Driver_1_2_Diode_IC.IntLib")
+		(lib_id "LIB:PMEG4010EPK-QYL")
 		(at 218.44 104.14 270)
 		(unit 1)
 		(body_style 1)
@@ -7930,7 +9148,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "Diode"
+		(property "Value" ""
 			(at 210.312 102.616 90)
 			(hide yes)
 			(show_name no)
@@ -7953,7 +9171,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EPK-Q.pdf"
 			(at 218.44 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7964,7 +9182,7 @@
 				)
 			)
 		)
-		(property "Description" "DFN1608D-2 (SOD1608)"
+		(property "Description" "Schottky barrier rectifier 40V 1A DFN1608D-2 (SOD1608), 600mV @ 1A, AEC-Q101"
 			(at 218.44 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8083,7 +9301,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER" "Cree"
+		(property "Manufacturer" "Nexperia"
 			(at 210.312 102.616 90)
 			(hide yes)
 			(show_name no)
@@ -8203,6 +9421,203 @@
 				(justify left bottom)
 			)
 		)
+		(property "MPN" "PMEG4010EPK-QYL"
+			(at 215.9 101.092 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "DFN1608D-2"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Diode Type" "Schottky"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Series" "Automotive, AEC-Q101"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Diode"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "150°C"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Voltage" "40V"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Current" "1A"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Voltage" "600mV @ If 1A"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Leakage" "20µA @ Vr 40V"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Surge Current" "5A @ tp 8ms"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse Recovery Time" "3ns (maker gives typ only)"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Junction Capacitance" "60pF @ Vr 1V"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 218.44 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d27ca91a-1dbd-4b76-bb6c-480f1233008b")
 		)
@@ -8211,19 +9626,19 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "D1_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "D1_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "D1_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "D1_3")
 					(unit 1)
 				)
@@ -8292,24 +9707,35 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 193.04 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "51921134-e07a-4d4b-b116-5ffc9f4c4b67")
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "#PWR?")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -8317,7 +9743,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:RK73H1ETTP1432F")
+		(lib_id "LIB:CRCW040222R0FKED")
 		(at 266.7 134.62 0)
 		(unit 1)
 		(body_style 1)
@@ -8338,7 +9764,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "22 Ohm"
+		(property "Value" "22"
 			(at 269.24 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8360,7 +9786,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.koaspeer.com/catimages/Products/RK73H/RK73H.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 266.7 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8371,7 +9797,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 14.3K OHM 1% 1/10W 0402"
+		(property "Description" "Thick film chip resistor, 22 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 266.7 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8390,25 +9816,25 @@
 		)
 		(instances
 			(project "ESC_4in1"
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/147a0b64-1042-4794-a6a1-16c6605f5a83"
 					(reference "R13_4")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/56889425-138a-45cd-9c4a-4e1391577a46"
 					(reference "R13_2")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/5bff75a4-e5ce-45f0-b699-5a683393c06c"
 					(reference "R13_1")
 					(unit 1)
 				)
-				(path "/d2c0bc22-933e-4fea-87cd-d2abd39e6cba/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
+				(path "/8ee5b41d-31bc-4efb-9c34-a8f5368bcf2d/eec7bb4a-d347-4670-8d22-9efb7d707dcc/a1c72433-363e-4b75-9cf5-82fe4426104c"
 					(reference "R13_3")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.063W"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8417,7 +9843,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8426,7 +9852,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8435,16 +9861,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
-			(at 266.7 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RK73H1ETTP1432F"
+		(property "MPN" "CRCW040222R0FKED"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8462,25 +9879,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 266.7 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "2019-RK73H1ETTP1432FCT-ND"
-			(at 266.7 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+		(property "Features" "Automotive AEC-Q200"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8498,7 +9897,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "KOA Speer Electronics, Inc."
+		(property "Manufacturer" "Vishay"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8507,7 +9906,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Series" "RK73H"
+		(property "Manufacturer Series" "CRCW"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8543,7 +9942,7 @@
 				(hide yes)
 			)
 		)
-		(property "Packaging" "CutTape"
+		(property "Packaging" "TapeAndReel"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8561,7 +9960,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "14.3 kOhms"
+		(property "Resistance" "22Ω"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8579,7 +9978,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0402"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 266.7 134.62 0)
 			(effects
 				(font
@@ -8588,13 +9987,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "Part Type" "Resistor"
 			(at 266.7 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 266.7 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 266.7 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 266.7 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 266.7 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 266.7 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)

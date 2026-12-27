@@ -1,0 +1,58 @@
+{
+  "mpn": "XZCDGK53W-8VF",
+  "symbol": "XZCDGK53W-8VF",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/XZCDGK53W-8VF.pdf",
+    "url": "https://www.sunledusa.com/products/spec/XZCDGK53W-8VF.pdf"
+  },
+  "sources": {
+    "Forward Voltage": "p1, typ (max 3.1 V)",
+    "Forward Current Max": "p1, absolute maximum ratings",
+    "Luminous Intensity": "p1, typ (min 250 mcd), CIE127-2007",
+    "Wavelength": "p1, dominant typ (peak 515 nm)",
+    "Min Operating Temperature": "p1, Ta",
+    "Max Operating Temperature": "p1, Ta",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Rated at 2 mA test current (ultra low current series): at 20 mA it is far brighter and Vf is higher; the model is fitted at 2 mA only.",
+    "Peak pulse 150 mA (1/10 duty, 0.1 ms), power dissipation 102.5 mW, reverse voltage 5 V, capacitance 45 pF @ 0 V (p1).",
+    "Wavelength - Peak (515 nm) dropped as it repeats the wavelength data; the list keeps the dominant 525 nm."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/XZCDGK53W_8VF.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5afebb28cd10b9d716ea2e1e7adc34e07e8a9041405ec17e7ecf4c8ff71a9dfd",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:64be908cc3a657825a21188201aceff364e479ab06e3de7391fb307eccf23648",
+      "committed": false
+    }
+  ]
+}

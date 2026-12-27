@@ -1,0 +1,57 @@
+{
+  "mpn": "USB4105-GF-A",
+  "symbol": "USB4105-GF-A",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/USB4105-GF-A.pdf",
+    "url": "https://gct.co/files/drawings/usb4105.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p1 Electrical: current rating",
+    "Voltage Rating": "p1 Voltage Rating 48 V DC",
+    "Min Operating Temperature": "p1 -40 °C to +85 °C",
+    "Description": "p1 title: USB Type C Receptacle for USB 2.0, SMT Type, PCB Top Mount; ordering grid GF = gold flash, A = tape & reel, blank = 0.95 mm stake",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MANUFACTURER WRONG in the library: it says Molex; USB4105 is a GCT (Global Connector Technology) part.",
+    "OLD Voltage Rating 20 V disagrees: GCT rates it 48 V DC (240 W power rating). Old Case/Package \"TH USB-C\" replaced: signal pins are SMT, only the shell stakes (0.95 mm) are through hole.",
+    "Contact resistance 40 mΩ max initial; 20,000 cycles. VBUS/GND pins mate first.",
+    "12-26 (short fields): Current Rating per Contact was \"5 A @ VBUS pins together; 6.25 A @ GND pins together; 1.25 A @ A5/B5; 0.25 A @ others\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a39d1961f0cdaed905a97c792ef8525ed3bf7fe98c30e2035d7566f71535ff5e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a74e22211bbd8d13a06f76b9f39189f8d8246becf1cf414194abcc4b82f2d165",
+      "committed": false
+    }
+  ]
+}

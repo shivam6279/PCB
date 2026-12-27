@@ -1,0 +1,62 @@
+{
+  "mpn": "LM5012QDDARQ1",
+  "symbol": "LM5012QDDARQ1",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/LM5012QDDARQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/lm5012-q1.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p6 ROC",
+    "Input Voltage Abs Max": "p5",
+    "Output Current Max": "p6 IOUT",
+    "Current Limit": "p7 IPEAK typ (2.8–3.6 A)",
+    "Switching Frequency": "p6 FSW",
+    "Feedback Voltage": "p6 VREF (1.181–1.218 V)",
+    "Quiescent Current": "p6 IQ-SLEEP, IQ-SHUTDOWN",
+    "Max Operating Temperature": "p1, grade 1 ambient",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Max Operating Temperature 150°C is the junction limit; AEC-Q100 grade 1 ambient is -40–125 °C (p1). A diode is needed (non-synchronous).",
+    "Bootstrap capacitor must be 1.5–2.5 nF (2.2 nF nominal) (p6).",
+    "12-26 (short fields): Quiescent Current was \"10 µA @ sleep, non-switching; 3.1 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Output Voltage Range: the datasheet gives the 1.2 V reference and the 50 ns minimum off-time, not an explicit maximum output voltage."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "No PSpice or TINA-TI model found on the TI product page."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:9cc8e766fb41fa4cfa3601510cec9f7e03f998b23a7bcea888b316b4ff68f96c",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:1664327e1e460bc98f7f5b973cd9eb045883e6a1aff7a05d7348894ba8f18a6e",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "mpn": "TPS7A2028PDBVR",
+  "symbol": "TPS7A2028PDBVR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/TPS7A2028PDBVR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf?ts=1798063952844&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FTPS7A20"
+  },
+  "sources": {
+    "Input Voltage Range": "p5 Recommended Operating Conditions VIN 1.6-6.0 V",
+    "Input Voltage Abs Max": "p5 Absolute Maximum Ratings VIN -0.3 to 6.5 V",
+    "Output Voltage": "p44 orderable TPS7A2028PDBVR (28 = 2.8 V)",
+    "Output Current Max": "p1 300 mA",
+    "Dropout": "p6 VDO 2.5 V <= VOUT < 5.5 V, DBV package, IOUT 300 mA: 145 mV max (only max given)",
+    "Quiescent Current": "p6 IGND 6.5 µA typ, 8.5 µA max at TJ 25 °C, IOUT 0",
+    "PSRR": "p7 VIN = VOUT + 1 V, IOUT 20 mA",
+    "Output Capacitor Required": "p5 Recommended Operating Conditions COUT 1-200 µF; p1 stable with 1 µF minimum ceramic",
+    "Min Operating Temperature": "p5 Recommended Operating Conditions, junction TJ",
+    "Max Operating Temperature": "p5 Recommended Operating Conditions, junction TJ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Min Supply Voltage 3.1V is VOUT + 0.3 V, the datasheet's test condition; the device range is 1.6-6.0 V (in practice VIN >= 2.8 V + dropout).",
+    "Old Frequency 1.7MHz is junk (an LDO has no switching frequency); dropped.",
+    "Output voltage tolerance ±1.5 % for VOUT >= 2.8 V in DBV (p6).",
+    "Pinout checked against p4 DBV: 1 IN, 2 GND, 3 EN, 4 N/C, 5 OUT (matches the symbol).",
+    "12-25 (libfix2): Footprint: TI SOT-23-5, TI's DBV0005A example board layout (pads 1.1 x 0.6 mm, rows 2.6 mm apart, datasheet TPS7A2028PDBVR.pdf p57); was SOT23-3_3x5x1.1mm_P0.95mm (rows 2.3 mm apart, a 3x5 name). SOT23-3_3x5x1.1mm_P0.95mm is kept: it is placed in PnP Camera, Gantry_ZR, PnP and Solder_Tool (card 7)",
+    "12-26 (short fields): PSRR was \"95 dB @ 1 kHz; 75 dB @ 100 kHz; 45 dB @ 1 MHz (IOUT 20 mA)\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes only the adjustable TPS7A20 PSpice transient model (SBVM961.ZIP, https://www.ti.com/lit/zip/sbvm961, subckt TPS7A20_ADJ_TRANS), not a 2.8 V fixed one; downloaded to maker\\TPS7A2028PDBVR\\sbvm961\\, and it does not load in ngspice with the models.py --check run (netlist error at line 231, PSpice syntax)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ab228a5334946060c73509f6099dbd01762ae5f737c4c5a9efc98869430c01a2",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:514d8e8167a80ea10ba1a3f0127a8538547b5de6eba95f02e9ff3939ab20deff",
+      "committed": false
+    },
+    {
+      "rev": 3,
+      "date": "2026-12-25 23:40",
+      "message": "Footprint: TI SOT-23-5, TI's DBV0005A example board layout (pads 1.1 x 0.6 mm, rows 2.6 mm apart, datasheet TPS7A2028PDBVR.pdf p57); was SOT23-3_3x5x1.1mm_P0.95mm (rows 2.3 mm apart, a 3x5 name). SOT23-3_3x5x1.1mm_P0.95mm is kept: it is placed in PnP Camera, Gantry_ZR, PnP and Solder_Tool (card 7)",
+      "what": "Footprint \"LIB:SOT23-3_3x5x1.1mm_P0.95mm\" → \"LIB:TI SOT-23-5\"",
+      "fingerprint": "v1:3d16e5bc29a0424e861f4d6a8df131e4aec7ffd4c67e84d416a4192176183ee5",
+      "committed": false
+    }
+  ]
+}

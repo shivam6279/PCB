@@ -1,0 +1,61 @@
+{
+  "mpn": "992G4",
+  "symbol": "992G4",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/992G4.pdf",
+    "url": "https://www.mouser.com/datasheet/2/22/DS-SB50(5)[1]-1158116.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p3 specifications: UL 1977 wire to wire (6 AWG) 120 A, wire to PCB 50 A",
+    "Voltage Rating": "p3 Voltage Rating AC/DC UL 1977 600",
+    "Min Operating Temperature": "p3 standard -20 to 105 °C",
+    "Case/Package": "p1 ordering: Blue 48V 992G4",
+    "Assembly": "Anderson Powerpole housing: snaps onto its PC5930/PC5933 PCB contacts, not soldered itself"
+  },
+  "curves": {},
+  "notes": [
+    "992G4 is the empty housing only (blue = 48 V keying). On a PCB it needs two PCB contacts ordered separately: Powerclaw PC5930T (tin) or PC5930S (silver), 55 A.",
+    "Old Max Current Rating 120 A is the wire-to-wire rating; through a PCB contact UL rates 50 A. Hot plug: 40 A PCB-to-wire (250 cycles, 120 V DC).",
+    "Recommended PCB voltage per IEC 60950-1 with the standard Powerclaw contact: 950 V; creepage 9.5 mm. Max PCB thickness 0.15 in for the standard contact.",
+    "Symbol pins 1_1..1_3 (+) and 2_1..2_3 (-) are the legs of the two PCB contacts.",
+    "Old Mounting Technology \"Cable\" replaced by Through Hole (the footprint mounts it with PCB contacts). Old Datasheet field was empty; set to datasheet_url.",
+    "12-26 (short fields): Current Rating per Contact was \"50 A @ wire to PCB; 120 A @ wire to wire\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Mounting Technology: a housing alone is a cable part; Through Hole assumes the PC5930 PCB contacts the footprint is for."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ec354da4dd50d2b6b4841e753e29c43da59aee02bbfaa8f64de7344718705e60",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Mechanical (card 39)",
+      "what": "Assembly added \"Mechanical\"",
+      "fingerprint": "v1:b95061a5311e1f509582c4d874e9b8fba3a2258b8339fd9dea3c917ba13169f4",
+      "committed": false
+    }
+  ]
+}

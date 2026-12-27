@@ -1,0 +1,65 @@
+{
+  "mpn": "INA280A1IDCKR",
+  "symbol": "INA280A1IDCKR",
+  "part_type": "Current Sense Amplifier",
+  "datasheet": {
+    "file": "datasheets/ina280.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ina280.pdf?ts=1798090491440"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Gain": "p5 6.5 G A1 devices",
+    "Bandwidth": "p5 6.5 BW A1, VSENSE 200 mV, CLOAD 5 pF",
+    "Common-Mode Range": "p1 features, p4 6.1/6.3",
+    "Offset Voltage": "p5 6.5 Vos, TA 25 °C",
+    "Gain Error": "p5 6.5",
+    "Supply Voltage Range": "p4 6.3, p5 6.5",
+    "Output Swing": "p5 6.5 swing, TA -40 to 125 °C",
+    "Capacitive Load Max": "p5 6.5, no isolation resistor",
+    "Min Operating Temperature": "p4 6.3, ambient",
+    "Max Operating Temperature": "p4 6.3, ambient",
+    "Case/Package": "p3, p20 addendum",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Gain checked in the EC table (p5): A1 = 20 V/V.",
+    "Common-mode voltage can go below VS under some conditions (p4 note, Figure 7-1). Abs max supply 22 V.",
+    "Old Nominal Supply Current 370 µA agrees (IQ typ, 500 µA max at 25 °C, 600 µA over temperature); kept, as the list has no Quiescent Current field for this type.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/INA280A1IDCKR/INA280A1.lib",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/SBOMBN8",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:190f4b31e1b7068e2a37564d03a2ad188343840a39c940386b608083f4173d14",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:8f32b5d8a7940cd5f48f2306d613d8980bc024cd7f40678fd5e3d166126599d9",
+      "committed": false
+    }
+  ]
+}

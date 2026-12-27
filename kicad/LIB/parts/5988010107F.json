@@ -1,0 +1,59 @@
+{
+  "mpn": "5988010107F",
+  "symbol": "5988010107F",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/5988010107F.pdf",
+    "url": "https://media.digikey.com/pdf/Data%20Sheets/Dialight%20PDFs/598_Series_0603_Pkg.pdf"
+  },
+  "sources": {
+    "Forward Voltage": "p1, ordering table, 598-8010-107F, typ (min 1.8 V, max 2.4 V)",
+    "Forward Current Max": "p1, absolute ratings, 598-8010-107F",
+    "Luminous Intensity": "p1, typ (40–80 mcd)",
+    "Wavelength": "p1, dominant, typ (630–640 nm)",
+    "Min Operating Temperature": "p1, absolute ratings, Ta",
+    "Max Operating Temperature": "p1, absolute ratings, Ta",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Datasheet is the 598 series sheet; this MPN is the row 598-8010-107F (red AlInGaP).",
+    "Old Datasheet field was missing \"https:\"; the datasheet_url is used.",
+    "Symbol pin 1 = anode, pin 2 = cathode (the footprint puts its cathode mark at pad 2); Dialight drawings number the cathode 1, the library is consistent with itself.",
+    "Power dissipation 60 mW, peak pulse current 100 mA, reverse voltage 5 V (p1)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/5988010107F.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1101468101d0c3ca5048788c399b4df1c71fefa88a7a1141c0401cd5cab24e5f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:42ad99d6719c120e228f5813ecc4f9b50f1da18a1414270ccc1a485d5f2b93da",
+      "committed": false
+    }
+  ]
+}

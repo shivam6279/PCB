@@ -25,7 +25,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "ICM-20948"
+			(property "Value" ""
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -47,7 +47,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://cdn.sparkfun.com/assets/7/f/e/c/d/DS-000189-ICM-20948-v1.3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -58,7 +58,7 @@
 					)
 				)
 			)
-			(property "Description" "9-axis IMU (accel / gyro / magnetometer), I2C/SPI, QFN-24 (3x3)"
+			(property "Description" "9-axis IMU (gyro / accel / AK09916 magnetometer), 16-bit, DMP, I2C/SPI, QFN-24 3x3 mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -70,17 +70,17 @@
 				)
 			)
 			(property "MPN" "ICM-20948"
-				(at 0 0 0)
+				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
+					(justify left bottom)
 				)
 			)
-			(property "Case/Package" "QFN-24 (3x3)"
+			(property "Case/Package" "QFN-24 3x3"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -113,17 +113,6 @@
 					)
 				)
 			)
-			(property "Max Supply Voltage" "3.6V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Min Operating Temperature" "-40°C"
 				(at 0 0 0)
 				(show_name no)
@@ -135,7 +124,7 @@
 					)
 				)
 			)
-			(property "Min Supply Voltage" "1.71V"
+			(property "Mounting Technology" "Surface Mount"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -146,7 +135,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -179,7 +168,7 @@
 					)
 				)
 			)
-			(property "Sensor Type" "IMU"
+			(property "Sensor Type" "IMU, 9-axis (gyroscope + accelerometer + magnetometer)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -202,6 +191,105 @@
 				)
 			)
 			(property "ki_fp_filters" "*ICM-20948*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Sensor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Range" "±250–±2000dps @ gyro; ±2–±16g @ accel; ±4900µT @ mag"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Accuracy" "±1.5% @ gyro sensitivity; ±5dps @ gyro ZRO; ±0.5% @ accel sensitivity; ±25mg @ accel zero-g"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resolution" "16bit"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Interface" "I2C 400 kHz; SPI 7 MHz"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "1.71–3.6V @ VDD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Current" "3.11mA @ 9-axis low-noise"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Obsolete"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -503,7 +591,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "0.1 µF"
+			(property "Value" "100nF"
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -526,7 +614,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+			(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -537,7 +625,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+			(property "Description" "Ceramic capacitor 100 nF ±10 % 16 V X7R 0402, KEMET C1023 X7R automotive (AEC-Q200)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -546,17 +634,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "C0402C104K4RACAUTO"
@@ -581,7 +658,7 @@
 					)
 				)
 			)
-			(property "Capacitance" "0.1 µF"
+			(property "Capacitance" "100nF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -592,29 +669,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0402 (1005 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Device Package" "0402 (1005 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "399-6828-1-ND"
+			(property "Case/Package" "0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -669,7 +724,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -702,7 +768,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -724,7 +790,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "±10%"
+			(property "Tolerance" "10%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -757,11 +823,87 @@
 					)
 				)
 			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "38nF @ 16V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K4RACAUTO_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "C0402C104K4RACAUTO_KSIM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "C0402C104K4RACAUTO_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -773,8 +915,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -786,8 +927,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -799,8 +939,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1552,7 +1691,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "ICM-20948"
+		(property "Value" ""
 			(at 220.98 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1574,7 +1713,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://cdn.sparkfun.com/assets/7/f/e/c/d/DS-000189-ICM-20948-v1.3.pdf"
 			(at 220.98 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -1585,7 +1724,7 @@
 				)
 			)
 		)
-		(property "Description" "9-axis IMU (accel / gyro / magnetometer), I2C/SPI, QFN-24 (3x3)"
+		(property "Description" "9-axis IMU (gyro / accel / AK09916 magnetometer), 16-bit, DMP, I2C/SPI, QFN-24 3x3 mm"
 			(at 220.98 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -1648,14 +1787,16 @@
 		)
 		(property "MPN" "ICM-20948"
 			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
-		(property "Case/Package" "QFN-24 (3x3)"
+		(property "Case/Package" "QFN-24 3x3"
 			(at 220.98 154.94 0)
 			(effects
 				(font
@@ -1682,15 +1823,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Supply Voltage" "3.6V"
-			(at 220.98 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Min Operating Temperature" "-40°C"
 			(at 220.98 154.94 0)
 			(effects
@@ -1700,16 +1832,7 @@
 				(hide yes)
 			)
 		)
-		(property "Min Supply Voltage" "1.71V"
-			(at 220.98 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 220.98 154.94 0)
 			(effects
 				(font
@@ -1736,13 +1859,123 @@
 				(hide yes)
 			)
 		)
-		(property "Sensor Type" "IMU"
+		(property "Sensor Type" "IMU, 9-axis (gyroscope + accelerometer + magnetometer)"
 			(at 220.98 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Sensor"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Range" "±250–±2000dps @ gyro; ±2–±16g @ accel; ±4900µT @ mag"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Accuracy" "±1.5% @ gyro sensitivity; ±5dps @ gyro ZRO; ±0.5% @ accel sensitivity; ±25mg @ accel zero-g"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resolution" "16bit"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Interface" "I2C 400 kHz; SPI 7 MHz"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "1.71–3.6V @ VDD"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Current" "3.11mA @ 9-axis low-noise"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Obsolete"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 220.98 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -1768,7 +2001,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 198.12 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1790,7 +2023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf"
 			(at 195.58 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -1801,7 +2034,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 16 V X7R 0402, KEMET C1023 X7R automotive (AEC-Q200)"
 			(at 195.58 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -1826,15 +2059,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 195.58 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "16V"
 			(at 195.58 137.16 0)
 			(effects
@@ -1844,7 +2068,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 195.58 137.16 0)
 			(effects
 				(font
@@ -1853,7 +2077,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 195.58 137.16 0)
 			(effects
 				(font
@@ -1880,25 +2104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
-			(at 195.58 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 195.58 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-6828-1-ND"
+		(property "Capacitance" "100nF"
 			(at 195.58 137.16 0)
 			(effects
 				(font
@@ -1943,7 +2149,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 195.58 137.16 0)
 			(effects
 				(font
@@ -1979,7 +2185,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 195.58 137.16 0)
 			(effects
 				(font
@@ -1995,6 +2201,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "38nF @ 16V DC, 25°C"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K4RACAUTO_bias.lib"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0402C104K4RACAUTO_KSIM"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 195.58 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -2020,7 +2325,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 198.12 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2042,7 +2347,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf"
 			(at 195.58 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2053,7 +2358,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 16 V X7R 0402, KEMET C1023 X7R automotive (AEC-Q200)"
 			(at 195.58 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2078,15 +2383,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 195.58 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "16V"
 			(at 195.58 132.08 0)
 			(effects
@@ -2096,7 +2392,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 195.58 132.08 0)
 			(effects
 				(font
@@ -2105,7 +2401,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 195.58 132.08 0)
 			(effects
 				(font
@@ -2132,25 +2428,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
-			(at 195.58 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 195.58 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-6828-1-ND"
+		(property "Capacitance" "100nF"
 			(at 195.58 132.08 0)
 			(effects
 				(font
@@ -2195,7 +2473,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 195.58 132.08 0)
 			(effects
 				(font
@@ -2231,7 +2509,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 195.58 132.08 0)
 			(effects
 				(font
@@ -2247,6 +2525,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "38nF @ 16V DC, 25°C"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K4RACAUTO_bias.lib"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0402C104K4RACAUTO_KSIM"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 195.58 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -2272,7 +2649,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 198.12 127 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2294,7 +2671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf"
 			(at 195.58 127 0)
 			(hide yes)
 			(show_name no)
@@ -2305,7 +2682,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 16 V X7R 0402, KEMET C1023 X7R automotive (AEC-Q200)"
 			(at 195.58 127 0)
 			(hide yes)
 			(show_name no)
@@ -2330,15 +2707,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 195.58 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "16V"
 			(at 195.58 127 0)
 			(effects
@@ -2348,7 +2716,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 195.58 127 0)
 			(effects
 				(font
@@ -2357,7 +2725,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 195.58 127 0)
 			(effects
 				(font
@@ -2384,25 +2752,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
-			(at 195.58 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 195.58 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-6828-1-ND"
+		(property "Capacitance" "100nF"
 			(at 195.58 127 0)
 			(effects
 				(font
@@ -2447,7 +2797,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 195.58 127 0)
 			(effects
 				(font
@@ -2483,7 +2833,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 195.58 127 0)
 			(effects
 				(font
@@ -2499,6 +2849,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "38nF @ 16V DC, 25°C"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K4RACAUTO_bias.lib"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0402C104K4RACAUTO_KSIM"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 195.58 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)

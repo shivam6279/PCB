@@ -1,0 +1,111 @@
+{
+ "mpn": "KGM15CR51A226MT",
+ "symbol": "0603ZD226MAT2A",
+ "part_type": "Capacitor Ceramic",
+ "datasheet": {
+  "file": "datasheets/0603ZD226MAT2A.pdf",
+  "url": "https://www.mouser.com/datasheet/2/40/cx5r-2835979.pdf"
+ },
+ "sources": {
+  "Manufacturer": "datasheet",
+  "Dielectric": "datasheet part number code (22 µF = 226, Z = 10 V, D = X5R, M = ±20 %); SpiCat product page",
+  "Tolerance": "datasheet part number code (22 µF = 226, Z = 10 V, D = X5R, M = ±20 %); SpiCat product page",
+  "Voltage Rating": "datasheet part number code (22 µF = 226, Z = 10 V, D = X5R, M = ±20 %); SpiCat product page",
+  "Capacitance": "datasheet part number code (22 µF = 226, Z = 10 V, D = X5R, M = ±20 %); SpiCat product page",
+  "Min Operating Temperature": "datasheet Operating Temperature Range -55 to +85 °C",
+  "Max Operating Temperature": "datasheet Operating Temperature Range -55 to +85 °C",
+  "Case/Package": "datasheet part number code (22 µF = 226, Z = 10 V, D = X5R, M = ±20 %); SpiCat product page",
+  "Mounting Technology": "SMD chip (datasheet)",
+  "Capacitance @ Rated Voltage": "KYOCERA AVX SpiCat DC bias data (25 °C), typical"
+ },
+ "curves": {
+  "Capacitance change vs DC bias": {
+   "x_V": [
+    0.0,
+    0.4,
+    0.8,
+    1.2,
+    1.6,
+    2.0,
+    2.4,
+    2.8,
+    3.2,
+    3.6,
+    4.0,
+    4.4,
+    4.8,
+    5.2,
+    5.6,
+    6.0,
+    6.4,
+    6.8,
+    7.2,
+    7.6,
+    8.0,
+    8.4,
+    8.8,
+    9.2,
+    9.6,
+    10.0
+   ],
+   "y_%": [
+    0.0,
+    -2.59,
+    -8.3,
+    -16.47,
+    -26.19,
+    -36.49,
+    -46.49,
+    -55.52,
+    -63.17,
+    -69.27,
+    -73.89,
+    -77.2,
+    -79.46,
+    -80.93,
+    -81.83,
+    -82.37,
+    -82.67,
+    -82.83,
+    -82.91,
+    -82.95,
+    -82.97,
+    -82.98,
+    -82.99,
+    -82.99,
+    -82.99,
+    -82.99
+   ],
+   "source": "KYOCERA AVX SpiCat DC bias data (25 °C) (change from the nominal capacitance)"
+  }
+ },
+ "notes": [
+  "DC bias (KYOCERA AVX SpiCat DC bias data, typical): -80.3 % at 5 V, -83 % at the rated 10 V.",
+  "KYOCERA AVX SpiCat marks 0603ZD226MAT2A as a historical PN: new PN KGM15CR51A226MT (\"no change in form, fit or function\"). MPN kept as the library has it.",
+  "No maker SPICE netlist: KYOCERA AVX SpiCat gives DC-bias and impedance/ESR data (CSV, kept in maker\\0603ZD226MAT2A) and S-parameters, no netlist; SpiCalci is a Windows program. Fitted model with the SpiCat bias points.",
+  "Old Thickness (Max) 0.90 mm disagrees with SpiCat T max 1.0 mm for this PN.",
+  "model.fit: ESR from the maker |Z| minimum (1.54 MHz, 2.31 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+  "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+  "Old Datasheet field was empty; set to datasheet_url.",
+  "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+  "fixed 12-25: MPN 0603ZD226MAT2A -> KGM15CR51A226MT (maker rename, same part; both active at Digi-Key/Mouser); symbol renamed"
+ ],
+ "unsure": [
+  "Fitted DC-bias model: the maker curve falls steeply to 5 V and then stays flat near 3.8 µF to 10 V; C/(1+(V/V0)^n) cannot follow both, so the model is up to about 30 % off the curve (21 % low at 1.2 V, 26 % high near 5 V, 23 % low at the rated 10 V). Use the curve for exact values."
+ ],
+ "model": {
+  "origin": "fitted",
+  "file": "spice/0603ZD226MAT2A.lib",
+  "maker_file": "",
+  "url": "",
+  "why": ""
+ },
+ "lifecycle": {
+  "value": "Active",
+  "checked": "2026-12-25",
+  "sources": {
+   "digikey": "Active",
+   "mouser": null
+  }
+ }
+}

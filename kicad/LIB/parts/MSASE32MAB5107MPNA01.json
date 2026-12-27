@@ -1,0 +1,99 @@
+{
+  "mpn": "MSASE32MAB5107MPNA01",
+  "symbol": "MSASE32MAB5107MPNA01",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/MSASE32MAB5107MPNA01.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5731/MSR01_e.pdf"
+  },
+  "sources": {
+    "Capacitance": "LCSC spec sheet p1 (Taiyo Yuden spec sheet 2023-03-10)",
+    "Case/Package": "p1 L 3.2 × W 2.5 × T 2.5 ±0.3 mm",
+    "Capacitance @ Rated Voltage": "Taiyo Yuden TY-COMPAS DC bias data (ty_CDCBB.txt), 25 °C: 91.7 µF at 0 V, 12.1 µF at 16 V",
+    "Min Operating Temperature": "p1 -55 to +85 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "DC bias": {
+      "x_V": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "y_µF": [
+        91.75,
+        92.04,
+        81.67,
+        68.78,
+        57.35,
+        40.83,
+        30.18,
+        22.97,
+        18.0,
+        14.54,
+        12.09
+      ],
+      "page": "TY-COMPAS DC Bias(C)"
+    }
+  },
+  "notes": [
+    "Strong DC bias loss: about 57 µF left at 4 V, 30 µF at 8 V, 12 µF (12 %) at the rated 16 V (Taiyo Yuden data). Size the bank for the working voltage.",
+    "The maker SPICE model is small-signal at 0 V DC bias (it shows the 0 V capacitance, ≈ 92 µF effective at low frequency); it does not model the DC bias loss.",
+    "Same part as the library's EMK325ABJ107MM-P (Taiyo Yuden previous part number). The model files were copied from the TY-COMPAS download already in maker\\EMK325ABJ107MM-P (Taiyo Yuden file, Control No. 220601).",
+    "tan δ max 10 %, insulation resistance 100 MΩ·µF min. Old \"packaging\" field kept.",
+    "12-25: DC bias fitted from Taiyo Yuden TY-COMPAS data (ty_CDCBB.txt, 0.6 V and 1-16 V; ESR at the |Z| minimum 709 kHz, ESL from it, ty_CIMP.txt). Sim.Library now links this fit, spice/MSASE32MAB5107MPNA01.lib (subckt MSASE32MAB5107MPNA01); the maker's 0 V model stays in spice/MSASE32MAB5107MPNA01/, unlinked.",
+    "12-25: combined model: maker network + DC bias from Taiyo Yuden TY-COMPAS (measured, ty_CDCBB.txt): Sim.Library links spice/MSASE32MAB5107MPNA01_bias.lib (subckt MSASE32MAB5107_PNA01, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/5.529 V)^1.83) (pad/fringe CL kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 4.5 % of the 80 maker points, 9.5 % of nominal at the rated 16 V. The simple fit spice/MSASE32MAB5107MPNA01.lib stays, unlinked.",
+    "12-25 (libfix2): Footprint: CAP 1210_3225 - 2.8MM, whose 3D model is 2.8 mm high (the part: T 2.5 mm, 2.8 mm max); was CAP 1210_3225 - 1MM with a 1.0 mm model. The pads of the two footprints are the same (sweep, like card 5)"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/MSASE32MAB5107MPNA01_bias.lib",
+    "maker_file": "spice/MSASE32MAB5107MPNA01/MSASE32MAB5107MPNA01.cir",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/or/detail?pn=MSASE32MAB5107MPNA01&u=M",
+    "why": "",
+    "fitted_file": "spice/MSASE32MAB5107MPNA01.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1c7f269d226d64b3c7da53fb5e30aedccda6e8ee944d0e63338efd8bc09d2a31",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:fe20d2e30746dc0251c7f7fa784aa635dfb49a187cf674fb3c63f2ace59a3e8a",
+      "committed": false
+    },
+    {
+      "rev": 3,
+      "date": "2026-12-25 23:40",
+      "message": "Footprint: CAP 1210_3225 - 2.8MM, whose 3D model is 2.8 mm high (the part: T 2.5 mm, 2.8 mm max); was CAP 1210_3225 - 1MM with a 1.0 mm model. The pads of the two footprints are the same (sweep, like card 5)",
+      "what": "Footprint \"LIB:CAP 1210_3225 - 1MM\" → \"LIB:CAP 1210_3225 - 2.8MM\"",
+      "fingerprint": "v1:c9eb23c4ddaefc66589e2af9f7a7761c5f664b28dc108dafa761cf76ed860435",
+      "committed": false
+    }
+  ]
+}

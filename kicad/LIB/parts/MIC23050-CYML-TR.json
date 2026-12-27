@@ -1,0 +1,62 @@
+{
+  "mpn": "MIC23050",
+  "symbol": "MIC23050-CYML-TR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/MIC23050.pdf",
+    "url": "https://docs.rs-online.com/5f66/A700000014313602.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p3 operating ratings",
+    "Input Voltage Abs Max": "p3",
+    "Current Limit": "p3 IMAX typ (0.65-1.7 A)",
+    "Switching Frequency": "p3, 3.4-4.6 MHz at 120 mA",
+    "Quiescent Current": "p3 IQ_HLL typ (max 32 µA)",
+    "Min Operating Temperature": "p4 junction temperature range",
+    "Feedback Voltage": "not applicable: fixed output, SNS senses VOUT",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MPN has no output-voltage suffix: the variant (e.g. MIC23050-xxYML) is not chosen; the part cannot be ordered as is.",
+    "Inductor 0.47-2.2 µH; COUT 4.7 µF typ; CFF 560 pF in the test circuit. Max duty cycle 80 % min.",
+    "Datasheet DS20006903A (2024). Temperatures are junction. Pin 3 is NC (not on the symbol); pin 9 is the exposed pad (PGND).",
+    "made 12-25 from MIC23050: 1.0 V fixed output (datasheet p21 order code)."
+  ],
+  "unsure": [
+    "Output Voltage Range: depends on the chosen fixed-voltage option"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "no plain SPICE model published (Microchip offers MPLAB Mindi simulator models only)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e7203f5a955f2a00f0711eebcb8800a0681ba2994e002d049559d170db57a463",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a8fa9aca2282184a594d16e0a95a2ad9ff609acabdf0b0b61e8d3ca4d8097241",
+      "committed": false
+    }
+  ]
+}

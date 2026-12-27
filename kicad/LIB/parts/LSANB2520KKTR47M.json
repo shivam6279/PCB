@@ -1,0 +1,68 @@
+{
+  "mpn": "LSANB2520KKTR47M",
+  "symbol": "MAKK2520TR47M",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/MAKK2520TR47M.pdf",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=LSANB2520KKTR47M"
+  },
+  "sources": {
+    "Inductance": "p1 0.47 uH ±20 %, measuring frequency 2 MHz",
+    "Saturation Current": "p1, Saturation Current (max) 3.9 A, (typ) 4.5 A (ΔL 30 %); rated",
+    "Rated Current": "p1 Rated Current (max) 3.2 A = temperature rise current (ΔT = 40 °C)",
+    "DC Resistance": "p1 DC Resistance (max) 46 mΩ, typ 35 mΩ",
+    "Self-Resonant Frequency": "not given (TY model header: SRF -Hz)",
+    "Min Operating Temperature": "p1 -40 to +105 °C including self heating"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0,
+        0.2,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "y_µH": [
+        0.486,
+        0.488,
+        0.477,
+        0.446,
+        0.409,
+        0.372,
+        0.338
+      ],
+      "page": 2
+    }
+  },
+  "notes": [
+    "PN RENAMED: Taiyo Yuden now calls MAKK2520TR47M \"LSANB2520KKTR47M\" (Previous PN on the spec sheet).",
+    "No SRF in the datasheet; the L vs frequency curve on p2 shows self-resonance near 110–120 MHz.",
+    "Soft saturation: L drops about 30 % by 5 A (curve p2).",
+    "Maker model: Taiyo Yuden TY-COMPAS SPICE (General Type, 25 °C, 0 A bias): small-signal only, no saturation.",
+    "Old Datasheet field pointed to the TY-COMPAS detail page; replaced by the spec sheet (datasheet_url).",
+    "fixed 12-25: MPN MAKK2520TR47M -> LSANB2520KKTR47M (maker rename, same part; both active at Digi-Key/Mouser); symbol renamed",
+    "12-25: Saturation Current 3.9 A @ ΔL -30 %; 4.5 A typ @ ΔL -30 % from p1, Saturation Current (max) 3.9 A, (typ) 4.5 A (ΔL 30 %); model saturates (fitted to the L vs DC bias curve, p2).",
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+  ],
+  "unsure": [
+    "Shielded: the spec sheet does not say; \"Yes\" is the old field (DigiKey \"Shielded\")."
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/MAKK2520TR47M/LSANB2520KKTR47M.cir",
+    "maker_file": "",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=LSANB2520KKTR47M&fileType=cir_file",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  }
+}

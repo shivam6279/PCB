@@ -1,0 +1,67 @@
+{
+  "mpn": "PMW3901MB-TXQT",
+  "symbol": "PMW3901MB-TXQT",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/PMW3901MB-TXQT.pdf",
+    "url": "https://www.ftcelectronics.com/datasheets-3d/114991252.pdf"
+  },
+  "sources": {
+    "Range": "p1 key parameters: working range 80 mm to infinity; p3 Table 3 speed max 7.4 rad/s",
+    "Resolution": "p1 key features: 16-bit motion data registers",
+    "Interface": "p1: 4-wire SPI @ 2 MHz; p3 fSCLK max 2 MHz",
+    "Supply Voltage Range": "p3 Table 3: VDD 1.8..2.1 V (VDDIO 1.8..3.6 V, VDDIO ≥ VDD)",
+    "Supply Current": "p4: IDD_RUN typ 9 mA, VDD = VDDIO = 2.0 V, TA 25 °C",
+    "Min Operating Temperature": "p3 Table 3 Recommended Operating Conditions: ambient TA 0..40 °C",
+    "Max Operating Temperature": "p3 Table 3, ambient",
+    "Case/Package": "p1 key parameters and ordering information",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Operating temperature is only 0..40 °C ambient (p3 Table 3); storage -40..85 °C.",
+    "Needs the separate LN03-ZSZ lens assembly (p1 ordering information).",
+    "VDD core 1.8–2.1 V (abs max 2.1 V!); VDDIO 1.8–3.6 V.",
+    "The Datasheet link is a distributor mirror (ftcelectronics.com) of PixArt's datasheet v1.00; the text copy has 11 of its pages.",
+    "Old Mounting Technology 'SMD' becomes 'Surface Mount'."
+  ],
+  "unsure": [
+    "Accuracy: the datasheet gives none.",
+    "Resolution: no counts-per-distance figure in the pages read; only the 16-bit motion register width."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": "not carried",
+      "maker": "PixArt lists PMW3901MB-TXQT on its own product page (Optical Motion Tracking) with no EOL/discontinued mark",
+      "maker_url": "https://www.pixart.com/products-detail/44/PMW3901MB-TXQT"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e908bb39a4a7bd32064cdd42abe5a41e6f50c49a0456e736aef8abe712b978e2",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ba3224073c5a8698b43d662192092cd44f6bbb01f0ca63232d69b16267a650b6",
+      "committed": false
+    }
+  ]
+}

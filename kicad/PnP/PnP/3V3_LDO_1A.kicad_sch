@@ -56,7 +56,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71C224ME02-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -67,7 +67,7 @@
 					)
 				)
 			)
-			(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 16V, 20% +Tol, 20% -Tol, X7R, 15% TC, 0.22uF, Surface Mount, 0402"
+			(property "Description" "Ceramic capacitor 220 nF ±20 % 16 V X7R 0402, Murata GCM AEC-Q200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -76,31 +76,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "GCM155R71C224ME02D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -155,7 +133,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -177,7 +166,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -221,11 +210,109 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "220nF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "40.8nF @ 16V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GCM155R71C224ME02D_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GCM155R71C224ME02"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=Port1 2=Port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GCM155R71C224ME02D_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -237,8 +324,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -250,8 +336,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -263,8 +348,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -359,7 +443,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R61A475ME13-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -370,7 +454,7 @@
 					)
 				)
 			)
-			(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 10V, 20% +Tol, 20% -Tol, X5R, 15% TC, 4.7uF, Surface Mount, 0402"
+			(property "Description" "Ceramic capacitor 4.7 µF ±20 % 10 V X5R 0402, Murata GRT AEC-Q200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -379,31 +463,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "GRT155R61A475ME13D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -480,6 +542,17 @@
 					)
 				)
 			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Multilayer" "Yes"
 				(at 0 0 0)
 				(show_name no)
@@ -524,17 +597,6 @@
 					)
 				)
 			)
-			(property "Rated DC Voltage (URdc)" "10V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Reach SVHC Compliant" "Yes"
 				(at 0 0 0)
 				(show_name no)
@@ -557,7 +619,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X5R"
+			(property "Dielectric" "X5R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -579,29 +641,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "0%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance  (fill in as +-)" "20%"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Tolerance (fill in as +-)" "20%"
+			(property "Tolerance" "20%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -634,11 +674,109 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "4.7µF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "759nF @ 10V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GRT155R61A475ME13D_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GRT155R61A475ME13"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=Port1 2=Port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GRT155R61A475ME13D_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -650,8 +788,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -663,8 +800,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -676,8 +812,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -743,7 +878,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "TLV77733PDBVR"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -755,7 +890,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIB:SOT23-3_3x5x1.1mm_P0.95mm"
+			(property "Footprint" "LIB:TI SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -766,7 +901,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv777.pdf?ts=1798091249824"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -777,7 +912,7 @@
 					)
 				)
 			)
-			(property "Description" "1A small-size high-PSRR low-dropout (LDO) regulator with enable 5-SOT-23 -40 to 125"
+			(property "Description" "LDO regulator, fixed 3.3 V, 1 A, 1.5-5.5 V in, high PSRR (60 dB at 1 kHz), enable, active output pulldown, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -789,28 +924,16 @@
 				)
 			)
 			(property "MPN" "TLV77733PDBVR"
-				(at 0 0 0)
+				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
 			(property "Case/Package" "SOT-23-5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Dropout Voltage" "585mV"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -832,17 +955,6 @@
 					)
 				)
 			)
-			(property "Max Supply Voltage" "5.5V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Min Operating Temperature" "-40°C"
 				(at 0 0 0)
 				(show_name no)
@@ -854,7 +966,7 @@
 					)
 				)
 			)
-			(property "Min Supply Voltage" "1.45V"
+			(property "Mounting Technology" "Surface Mount"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -865,7 +977,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -876,29 +988,7 @@
 					)
 				)
 			)
-			(property "Nominal Supply Current" "141µA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Output Current" "1A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Output Voltage" "3.3V"
+			(property "Output Voltage" "3.3V (±2%)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -932,6 +1022,127 @@
 				)
 			)
 			(property "ki_keywords" "Regulators"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Linear Regulator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Input Voltage Range" "1.5–5.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Input Voltage Abs Max" "6.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Output Current Max" "1A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dropout" "495mV @ 1A, Tj 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Quiescent Current" "98µA (141µA max) @ VIN 5.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PSRR" "60dB @ 1kHz"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Output Capacitor Required" "Yes, 0.47–40 µF effective, ESR ≤ 100 mΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1133,8 +1344,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 121.92)
-			(xy 246.38 121.92)
+			(xy 236.22 121.92) (xy 246.38 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1144,8 +1354,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 127)
-			(xy 208.28 121.92)
+			(xy 208.28 127) (xy 208.28 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1155,8 +1364,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 121.92)
-			(xy 261.62 121.92)
+			(xy 246.38 121.92) (xy 261.62 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1166,8 +1374,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 124.46)
-			(xy 238.76 124.46)
+			(xy 236.22 124.46) (xy 238.76 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1177,8 +1384,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 121.92)
-			(xy 276.86 121.92)
+			(xy 261.62 121.92) (xy 276.86 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1188,8 +1394,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 134.62)
-			(xy 193.04 139.7)
+			(xy 193.04 134.62) (xy 193.04 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1199,8 +1404,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 121.92)
-			(xy 208.28 121.92)
+			(xy 193.04 121.92) (xy 208.28 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1210,8 +1414,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 134.62)
-			(xy 177.8 139.7)
+			(xy 177.8 134.62) (xy 177.8 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1221,8 +1424,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 127)
-			(xy 208.28 127)
+			(xy 210.82 127) (xy 208.28 127)
 		)
 		(stroke
 			(width 0)
@@ -1232,8 +1434,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 139.7)
-			(xy 261.62 139.7)
+			(xy 246.38 139.7) (xy 261.62 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1243,8 +1444,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 121.92)
-			(xy 177.8 121.92)
+			(xy 165.1 121.92) (xy 177.8 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1254,8 +1454,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 139.7)
-			(xy 246.38 139.7)
+			(xy 238.76 139.7) (xy 246.38 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1265,8 +1464,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 127)
-			(xy 238.76 139.7)
+			(xy 238.76 127) (xy 238.76 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1276,8 +1474,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 121.92)
-			(xy 210.82 121.92)
+			(xy 208.28 121.92) (xy 210.82 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1287,8 +1484,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 139.7)
-			(xy 261.62 134.62)
+			(xy 261.62 139.7) (xy 261.62 134.62)
 		)
 		(stroke
 			(width 0)
@@ -1298,8 +1494,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 124.46)
-			(xy 246.38 121.92)
+			(xy 246.38 124.46) (xy 246.38 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1309,8 +1504,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 121.92)
-			(xy 193.04 121.92)
+			(xy 177.8 121.92) (xy 193.04 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1320,8 +1514,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 139.7)
-			(xy 193.04 139.7)
+			(xy 177.8 139.7) (xy 193.04 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1331,8 +1524,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 124.46)
-			(xy 193.04 121.92)
+			(xy 193.04 124.46) (xy 193.04 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1342,8 +1534,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 134.62)
-			(xy 246.38 139.7)
+			(xy 246.38 134.62) (xy 246.38 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1353,8 +1544,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 124.46)
-			(xy 177.8 121.92)
+			(xy 177.8 124.46) (xy 177.8 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1364,8 +1554,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 127)
-			(xy 238.76 127)
+			(xy 236.22 127) (xy 238.76 127)
 		)
 		(stroke
 			(width 0)
@@ -1375,8 +1564,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 124.46)
-			(xy 261.62 121.92)
+			(xy 261.62 124.46) (xy 261.62 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1386,8 +1574,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 124.46)
-			(xy 238.76 127)
+			(xy 238.76 124.46) (xy 238.76 127)
 		)
 		(stroke
 			(width 0)
@@ -1397,8 +1584,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 139.7)
-			(xy 177.8 139.7)
+			(xy 165.1 139.7) (xy 177.8 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1408,8 +1594,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 139.7)
-			(xy 238.76 139.7)
+			(xy 193.04 139.7) (xy 238.76 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1471,7 +1656,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3caa0a0f-7527-446d-97ad-89e30010a335")
-		(property "Reference" "C3_PWR"
+		(property "Reference" "C3_PWR_LDO2"
 			(at 248.666 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1504,7 +1689,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71C224ME02-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1515,11 +1700,242 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 16V, 20% +Tol, 20% -Tol, X7R, 15% TC, 0.22uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 220 nF ±20 % 16 V X7R 0402, Murata GCM AEC-Q200"
 			(at 246.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "16V"
+			(at 248.666 135.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Case/Package" "0402"
+			(at 248.666 137.922 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" "220nF"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM155R71C224ME02D"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitor Type" "Ceramic"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pins" "2"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "20%"
+			(at 246.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 248.666 132.842 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "220nF"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "40.8nF @ 16V DC, 25°C"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM155R71C224ME02D_bias.lib"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM155R71C224ME02"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 246.38 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1534,122 +1950,14 @@
 		)
 		(instances
 			(project "PnP"
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
 					(reference "C3_PWR_LDO2")
 					(unit 1)
 				)
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
 					(reference "C3_PWR_LDO1")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 248.666 132.842 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Voltage Rating" "16V"
-			(at 248.666 135.382 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Case/Package" "0402"
-			(at 248.666 137.922 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "GCM155R71C224ME02D"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Capacitor Type" "Ceramic"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "125°C"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "20%"
-			(at 246.38 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 	)
@@ -1664,7 +1972,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63137df9-a711-40d9-a073-734038208218")
-		(property "Reference" "C1_PWR"
+		(property "Reference" "C1_PWR_LDO2"
 			(at 180.086 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1697,7 +2005,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R61A475ME13-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 177.8 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1708,11 +2016,319 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 10V, 20% +Tol, 20% -Tol, X5R, 15% TC, 4.7uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 4.7 µF ±20 % 10 V X5R 0402, Murata GRT AEC-Q200"
 			(at 177.8 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "10V"
+			(at 180.086 135.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Case/Package" "0402"
+			(at 180.086 137.922 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" "4.7µF"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRT155R61A475ME13D"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitor Type" "Ceramic"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric Material" "Ceramic"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "85°C"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Multilayer" "Yes"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pins" "2"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "20%"
+			(at 177.8 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 180.086 132.842 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7µF"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "759nF @ 10V DC, 25°C"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R61A475ME13D_bias.lib"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R61A475ME13"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 177.8 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1727,212 +2343,14 @@
 		)
 		(instances
 			(project "PnP"
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
 					(reference "C1_PWR_LDO2")
 					(unit 1)
 				)
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
 					(reference "C1_PWR_LDO1")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 180.086 132.842 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Voltage Rating" "10V"
-			(at 180.086 135.382 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Case/Package" "0402"
-			(at 180.086 137.922 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "GRT155R61A475ME13D"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Capacitor Type" "Ceramic"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric Material" "Ceramic"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "85°C"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Surface Mount"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Multilayer" "Yes"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package Shape" "Rectangular"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Packaging" "Tape and Reel"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated DC Voltage (URdc)" "10V"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reach SVHC Compliant" "Yes"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "RoHS Compliant" "Yes"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Termination" "Wraparound"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0%"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance  (fill in as +-)" "20%"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance (fill in as +-)" "20%"
-			(at 177.8 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 	)
@@ -1947,7 +2365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ded661e-a372-45ea-93ee-2d3f214fd04a")
-		(property "Reference" "C4_PWR"
+		(property "Reference" "C4_PWR_LDO2"
 			(at 263.906 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1980,7 +2398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R61A475ME13-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 261.62 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1991,11 +2409,319 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 10V, 20% +Tol, 20% -Tol, X5R, 15% TC, 4.7uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 4.7 µF ±20 % 10 V X5R 0402, Murata GRT AEC-Q200"
 			(at 261.62 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "10V"
+			(at 263.906 135.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Case/Package" "0402"
+			(at 263.906 137.922 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" "4.7µF"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRT155R61A475ME13D"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitor Type" "Ceramic"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric Material" "Ceramic"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "85°C"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Multilayer" "Yes"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package Shape" "Rectangular"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "Tape and Reel"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pins" "2"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reach SVHC Compliant" "Yes"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Termination" "Wraparound"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "20%"
+			(at 261.62 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 263.906 132.842 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7µF"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "759nF @ 10V DC, 25°C"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R61A475ME13D_bias.lib"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R61A475ME13"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 261.62 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2010,212 +2736,14 @@
 		)
 		(instances
 			(project "PnP"
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
 					(reference "C4_PWR_LDO2")
 					(unit 1)
 				)
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
 					(reference "C4_PWR_LDO1")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 263.906 132.842 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Voltage Rating" "10V"
-			(at 263.906 135.382 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Case/Package" "0402"
-			(at 263.906 137.922 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "GRT155R61A475ME13D"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Capacitor Type" "Ceramic"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric Material" "Ceramic"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "85°C"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Surface Mount"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Multilayer" "Yes"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package Shape" "Rectangular"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Packaging" "Tape and Reel"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rated DC Voltage (URdc)" "10V"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Reach SVHC Compliant" "Yes"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "RoHS Compliant" "Yes"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Termination" "Wraparound"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "0%"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance  (fill in as +-)" "20%"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance (fill in as +-)" "20%"
-			(at 261.62 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 	)
@@ -2230,7 +2758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a49ee056-31af-4e0f-bea0-615536771999")
-		(property "Reference" "U1_PWR"
+		(property "Reference" "U1_PWR_LDO2"
 			(at 215.9 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2241,7 +2769,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "TLV77733PDBVR"
+		(property "Value" ""
 			(at 215.9 132.588 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2263,7 +2791,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv777.pdf?ts=1798091249824"
 			(at 223.52 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2274,11 +2802,231 @@
 				)
 			)
 		)
-		(property "Description" "1A small-size high-PSRR low-dropout (LDO) regulator with enable 5-SOT-23 -40 to 125"
+		(property "Description" "LDO regulator, fixed 3.3 V, 1 A, 1.5-5.5 V in, high PSRR (60 dB at 1 kHz), enable, active output pulldown, SOT-23-5"
 			(at 223.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLV77733PDBVR"
+			(at 215.9 132.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Case/Package" "SOT-23-5"
+			(at 223.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 223.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 223.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 223.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Output Voltage" "3.3V (±2%)"
+			(at 223.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pins" "5"
+			(at 223.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS Compliant" "Yes"
+			(at 223.52 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Linear Regulator"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Input Voltage Range" "1.5–5.5V"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Input Voltage Abs Max" "6.5V"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Output Current Max" "1A"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dropout" "495mV @ 1A, Tj 25°C"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Quiescent Current" "98µA (141µA max) @ VIN 5.5V"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PSRR" "60dB @ 1kHz"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Output Capacitor Required" "Yes, 0.47–40 µF effective, ESR ≤ 100 mΩ"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2302,131 +3050,14 @@
 		)
 		(instances
 			(project "PnP"
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
 					(reference "U1_PWR_LDO2")
 					(unit 1)
 				)
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
 					(reference "U1_PWR_LDO1")
 					(unit 1)
 				)
-			)
-		)
-		(property "MPN" "TLV77733PDBVR"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Case/Package" "SOT-23-5"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dropout Voltage" "585mV"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "125°C"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Supply Voltage" "5.5V"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-40°C"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Supply Voltage" "1.45V"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Nominal Supply Current" "141µA"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Output Current" "1A"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Output Voltage" "3.3V"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "5"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "RoHS Compliant" "Yes"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 	)
@@ -2441,7 +3072,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e49076de-2d71-42d1-94d1-601cfc7e0d35")
-		(property "Reference" "C2_PWR"
+		(property "Reference" "C2_PWR_LDO2"
 			(at 195.326 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2474,7 +3105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71C224ME02-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 193.04 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2485,11 +3116,242 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 16V, 20% +Tol, 20% -Tol, X7R, 15% TC, 0.22uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 220 nF ±20 % 16 V X7R 0402, Murata GCM AEC-Q200"
 			(at 193.04 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "16V"
+			(at 195.326 135.382 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Case/Package" "0402"
+			(at 195.326 137.922 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" "220nF"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GCM155R71C224ME02D"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitor Type" "Ceramic"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "125°C"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pins" "2"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "20%"
+			(at 193.04 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 195.326 132.842 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "220nF"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "40.8nF @ 16V DC, 25°C"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM155R71C224ME02D_bias.lib"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM155R71C224ME02"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 193.04 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2504,122 +3366,14 @@
 		)
 		(instances
 			(project "PnP"
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/081bca39-9bb1-45c6-8570-656f055bebe4"
 					(reference "C2_PWR_LDO2")
 					(unit 1)
 				)
-				(path "/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
+				(path "/38e0c384-5fea-4a07-8e90-1306ffb3d323/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e/beafedc2-784a-49e4-b82a-0aed8df7b2c9"
 					(reference "C2_PWR_LDO1")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 195.326 132.842 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Voltage Rating" "16V"
-			(at 195.326 135.382 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Case/Package" "0402"
-			(at 195.326 137.922 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "GCM155R71C224ME02D"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Capacitor Type" "Ceramic"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "125°C"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-55°C"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "20%"
-			(at 193.04 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 	)

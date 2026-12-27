@@ -1,0 +1,128 @@
+{
+  "mpn": "GRT033R6YA104KE01D",
+  "symbol": "GRT033R6YA104KE01D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRT033R6YA104KE01D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT033R6YA104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "p2 Rated Value (GRT033R6YA104KE01-01A reference sheet)",
+    "Tolerance": "p2 Rated Value",
+    "Voltage Rating": "p2 Rated Value",
+    "Dielectric": "p2 Temperature Characteristics (Public STD code)",
+    "Min Operating Temperature": "p2 Operating Temp. Range",
+    "Max Operating Temperature": "p2 Operating Temp. Range",
+    "Case/Package": "p2 Type & Dimension (size code)",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1Vrms), typical",
+    "Mounting Technology": "p2 Mounting Method (SMD chip)",
+    "Manufacturer": "p1",
+    "MPN": "p2 part numbering; package code D in the p2 Package table",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        1.4,
+        2.8,
+        4.2,
+        5.6,
+        7.0,
+        8.4,
+        9.8,
+        11.2,
+        12.6,
+        14.0,
+        15.4,
+        16.8,
+        18.2,
+        19.6,
+        21.0,
+        22.4,
+        23.8,
+        25.2,
+        26.6,
+        28.0,
+        29.4,
+        30.8,
+        32.2,
+        33.6,
+        35.0
+      ],
+      "y_%": [
+        0.0,
+        -6.98,
+        -22.31,
+        -38.44,
+        -51.92,
+        -62.06,
+        -69.33,
+        -74.44,
+        -78.04,
+        -80.63,
+        -82.54,
+        -84.04,
+        -85.29,
+        -86.39,
+        -87.41,
+        -88.36,
+        -89.24,
+        -90.02,
+        -90.67,
+        -91.2,
+        -91.57,
+        -91.82,
+        -91.97,
+        -92.12,
+        -92.39,
+        -93.01
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (Murata SimSurfing, 25 °C, typical): -85.9 % at 17.5 V, -93 % at the rated 35 V. Size the part for the capacitance at the working voltage, not the nominal value.",
+    "SPICE: Murata's own netlist (SimSurfing / murata.com netlist library v79), a broadband 100 Hz-6 GHz equivalent circuit at 25 °C and 0 V DC bias. It does not change with DC bias; Murata's dynamic (DC-bias) model exists only encrypted for LTspice/HSPICE, which ngspice cannot load. For DC-bias work use the fitted model with the bias points out\\spice\\GRT033R6YA104KE01D_bias_fit.lib (same pins).",
+    "AEC-Q200 series (Murata GRT/GCM, automotive).",
+    "model.fit: ESR and ESL from Murata SimSurfing |Z| minimum (38.1 MHz, 34.8 mΩ), bias points from SimSurfing.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "Sim.Library links the DC-bias fit (spice\\GRT033R6YA104KE01D.lib, fitted to the maker bias points); the maker's 0 V netlist (GRT033R6YA104KE01.mod) is staged beside it, unlinked, in spice\\GRT033R6YA104KE01D\\.",
+    "12-25: combined model: maker network + DC bias from Murata SimSurfing (measured, simsurfing_c_dcbias_capchange.json): Sim.Library links spice/GRT033R6YA104KE01D_bias.lib (subckt GRT033R6YA104KE01, pins Port1 Port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/4.926 V)^1.38) (pad/fringe C14 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 12.6 % of the 200 maker points, 4.8 % of nominal at the rated 35 V. The simple fit spice/GRT033R6YA104KE01D.lib stays, unlinked."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GRT033R6YA104KE01D_bias.lib",
+    "maker_file": "spice/GRT033R6YA104KE01D/GRT033R6YA104KE01.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grt-n-v79 archive)",
+    "why": "",
+    "fitted_file": "spice/GRT033R6YA104KE01D.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e44a8157948e94c4e556d561baa4879df7735b0c1412ac9b4ee948b5587176f3",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:96d906dc79c4df38afdc8bcd0d6bb2544f17d8ded0e515a3a67614f2f248bb3e",
+      "committed": false
+    }
+  ]
+}

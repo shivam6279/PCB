@@ -1,0 +1,59 @@
+{
+  "mpn": "ERJ-2GEJ103X",
+  "symbol": "ERJ-2GEJ103X",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/Panasonic_ERJ_general.pdf",
+    "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
+  },
+  "sources": {
+    "Power": "p2 ratings, ERJ2G",
+    "Voltage Rating": "p2, limiting element voltage (overload 100 V)",
+    "Tolerance": "p1, J = ±5 %",
+    "Temperature Coefficient": "p2, 10 Ω to 1 MΩ: ±200",
+    "Min Operating Temperature": "p2, -55 to +155 °C",
+    "Max Operating Temperature": "p2",
+    "Case/Package": "p1, 2GE = 0402",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old field AECQ \"No\" disagrees with the datasheet: ERJ2G is AEC-Q200 Grade 0 (p1, p2). Change it if it matters (not a list field, left as is).",
+    "RCWV is sqrt(P × R) or 50 V, whichever is lower: at 10 kΩ about 32 V.",
+    "fixed 12-25: AECQ = Yes (AEC-Q200 Grade 0)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5f04977f24e19dd16079f2499bdb797b2e2e396d6dc161f06ea937bed163ff1e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a563076b832c44990084a53b9b41ced27016d964131756bc899b2115a8690937",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "mpn": "AT42QT1010-MAHR",
+  "symbol": "AT42QT1010-MAHR",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/AT42QT1010-MAHR.pdf",
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/40001946A.pdf"
+  },
+  "sources": {
+    "Supply Voltage Range": "p17, recommended Vdd +1.8 to 5.5 V (abs max 6.5 V)",
+    "Supply Current": "p20, table 5-3, IddI / Idd typ",
+    "Resolution": "p20, acquisition resolution 9 typ, 14 max bits",
+    "Range": "p20, Cx load capacitance range 2–50 pF (recommended 5–50 pF, p17)",
+    "Min Operating Temperature": "p17, operating temperature -40 to +85 °C (ambient)",
+    "Max Operating Temperature": "p17",
+    "Interface": "p1, digital output, active high",
+    "Case/Package": "p2/p22, 8-pin UDFN/USON; centre pad to ground (p15)",
+    "Datasheet": "Microchip DS40001946A, checked with curl -I (200, application/pdf)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The old datasheet (Mouser doc8287) was a 2010 Atmel 4-page family brochure for the AT42QT101x; replaced by the full Microchip datasheet DS40001946A.",
+    "Manufacturer was missing; added Microchip Technology (Atmel was bought by Microchip).",
+    "Old Case/Package \"8-UFDFN\" replaced by the datasheet's name \"8-pin UDFN/USON\".",
+    "Needs a sense capacitor Cs 2–50 nF (p17); key outline 6 × 6 mm or larger; max on-duration about 60 s, then recalibrates.",
+    "The exposed pad (symbol pin 9) is ground: no tracks under it (p15).",
+    "12-26 (short fields): Supply Current was \"34 µA @ 3 V LP mode; 378.5 µA @ 3 V fast mode; 16.5 µA @ 1.8 V LP mode\"; the field keeps the first rating only.",
+    "12-26: Microchip DS40001946A full datasheet (UDFN pinout p5-6, 8MA4 package p22); was a 5-page brochure"
+  ],
+  "unsure": [
+    "Description: the old one (\"S-PDSO-N8 Buttons 1997 ... 14b\") was rewritten from the datasheet"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:186721065e59a72af20356d493d7a27da20c2f827d48f3ac6ec6ad90cd97ce5c",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:cf0de861ff9c9d4e6ba943f9df6a3d97961172696f47021b34381b41e202ba48",
+      "committed": false
+    }
+  ]
+}

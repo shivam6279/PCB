@@ -1,0 +1,60 @@
+{
+  "mpn": "V1F6-M3/H",
+  "symbol": "V1F6-M3_H",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/V1F6-M3_H.pdf",
+    "url": "https://www.vishay.com/docs/87555/v1f6.pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "p1, VRRM",
+    "Forward Current": "p1, IF(AV)",
+    "Forward Voltage": "p2, max, 25 °C (typ 0.52 V; 0.45 V typ @ 0.5 A)",
+    "Reverse Leakage": "p2, max, 25 °C",
+    "Surge Current": "p1, IFSM 8.3 ms half sine",
+    "Junction Capacitance": "p2, typ, 1 MHz",
+    "Min Operating Temperature": "p1, TJ",
+    "Max Operating Temperature": "p1, TJ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Vishay maker model p_v1f6.txt (2025) is a plain .MODEL V1F6 D (no .subckt): use as Sim.Device D, Sim.Name V1F6.",
+    "High leakage for a 60 V part (270 µA max at 25 °C, 5 mA at 125 °C): mind it in battery or high-impedance circuits.",
+    "Symbol pin 1 = anode, pin 2 = cathode."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/V1F6_M3_H/p_v1f6.txt",
+    "maker_file": "",
+    "url": "https://www.vishay.com/docs/98940/p_v1f6.txt",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:92fec0537407319c87531f78e6010c0053784e79f8cc09fa56c9bbbe734a6f56",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:6767a7f2dee59c9223a81d14703a70d45fd16215df4ec5c38a3dbdd86e9ee442",
+      "committed": false
+    }
+  ]
+}

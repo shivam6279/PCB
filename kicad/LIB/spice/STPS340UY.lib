@@ -1,0 +1,7 @@
+* STPS340UY: FITTED by Kiluminium from datasheet values, not the maker's model.
+* IS=3.79575e-05 N=2.16103 CJO=2.5e-10 BV=40.
+* Terminals: A K. Datasheet: https://www.st.com/resource/en/datasheet/stps340-y.pdf
+.subckt STPS340UY A K
+D1 A K STPS340UY_D
+.model STPS340UY_D D(IS=3.79575e-05 N=2.16103 CJO=2.5e-10 BV=40)
+.ends

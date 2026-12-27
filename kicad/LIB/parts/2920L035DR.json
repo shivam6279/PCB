@@ -1,0 +1,61 @@
+{
+  "mpn": "2920L035DR",
+  "symbol": "2920L035DR",
+  "part_type": "PTC Fuse",
+  "datasheet": {
+    "file": "datasheets/2920L035DR.pdf",
+    "url": "https://www.littelfuse.com/assetdocs/resettable-ptcs-2920l-datasheet?assetguid=f237e8c2-1ed9-4c13-a738-dbe0738b3d2c"
+  },
+  "sources": {
+    "Hold Current": "datasheet electrical characteristics, 2920L035 (20 °C still air)",
+    "Trip Current": "datasheet",
+    "Voltage Rating": "datasheet V max",
+    "Resistance": "datasheet R min (initial) to R1max (1 h after reflow/trip)",
+    "Min Operating Temperature": "datasheet Operating Temperature -40 to +85 °C",
+    "Max Operating Temperature": "datasheet",
+    "MPN": "datasheet ordering numbers: 2920L035DR = tape and reel, 1500 pcs",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Hold current derates with ambient: 0.15 A at 85 °C (datasheet derating table).",
+    "I max 10 A at 72 V; maximum time to trip 5 s at 2.5 A; tripped dissipation 2.5 W typ (datasheet).",
+    "Resistance field: 0.5 Ω minimum as delivered, 4 Ω maximum one hour after reflow or a trip (R1max).",
+    "Old \"Current Rating\" 350 mA renamed to Hold Current (same value).",
+    "Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:4f4f307e79b6948e44f49ec06864ad38cdd8bb62855d85c38329e7aa38ea2bed",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:8056b6230229992f5c129b2f1ad20f3662db1290204a03567e230c035b2425d3",
+      "committed": false
+    }
+  ]
+}

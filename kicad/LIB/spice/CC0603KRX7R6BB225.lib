@@ -1,0 +1,8 @@
+* CC0603KRX7R6BB225: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias, ESR and ESL read off the YAGEO spec sheet graphs (p2)), not the maker's model.
+* C 2.2e-06 F, ESR 0.0075 Ω, ESL 1.66e-09 H, DC bias C/(1+(V/6.83912 V)^2.2).
+* Terminals: 1 2. Datasheet: https://yageogroup.com/download/specsheet/CC0603KRX7R6BB225
+.subckt CC0603KRX7R6BB225 1 2
+R1 1 a 0.0075
+L1 a b 1.66e-09
+C1 b 2 C='2.2e-06/(1+pow(abs(v(b,2))/6.83912,2.2))'
+.ends

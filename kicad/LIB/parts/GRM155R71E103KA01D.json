@@ -1,0 +1,127 @@
+{
+  "mpn": "GRM155R71E103KA01D",
+  "symbol": "GRM155R71E103KA01D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRM155R71E103KA01D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM155R71E103KA01-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Tolerance": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Voltage Rating": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Dielectric": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Min Operating Temperature": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Max Operating Temperature": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Case/Package": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Mounting Technology": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Manufacturer": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "MPN": "Murata reference sheet GRM155R71E103KA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Size / Dimension": "Digi-Key product data",
+    "Thickness (Max)": "Digi-Key product data",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1.0Vrms), typical",
+    "Lifecycle": "Digi-Key Active (GRM155R71E103KA01D, stock 984498), Mouser no status (stock 58824), 2026-12-26"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0,
+        16.0,
+        17.0,
+        18.0,
+        19.0,
+        20.0,
+        21.0,
+        22.0,
+        23.0,
+        24.0,
+        25.0
+      ],
+      "y_%": [
+        0.0,
+        1.14,
+        1.42,
+        1.14,
+        0.56,
+        -0.16,
+        -0.93,
+        -1.71,
+        -2.48,
+        -3.27,
+        -4.09,
+        -4.98,
+        -5.95,
+        -7.04,
+        -8.24,
+        -9.58,
+        -11.05,
+        -12.64,
+        -14.34,
+        -16.13,
+        -17.99,
+        -19.9,
+        -21.81,
+        -23.72,
+        -25.59,
+        -27.39
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1.0Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (Murata SimSurfing, 25 °C, typical): +1.0 % at 3.3 V, -0.2 % at 5 V, -6.5 % at 12.5 V, -27.4 % at 25 V. Size the part for the capacitance at the working voltage, not the nominal value.",
+    "SPICE: combined model, Murata's own netlist (GRM155R71E103KA01.mod, murata.com netlist library v79, 0 V, 25 °C) with every network capacitor times 1/(1+(|V|/34.66 V)^2.85) (pad/fringe C13 kept fixed), fitted to the 200 SimSurfing DC-bias points: 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 1.4 % of the maker points, 67.9 % of nominal at the rated 25 V. Sim.Library links spice/GRM155R71E103KA01D_bias.lib (subckt GRM155R71E103KA01, pins Port1 Port2); the maker's file is in spice/GRM155R71E103KA01D/.",
+    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: ESC\\STM32\\Rev2 C4 C7 C42 C43 C44 C51 C52."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GRM155R71E103KA01D_bias.lib",
+    "maker_file": "spice/GRM155R71E103KA01D/GRM155R71E103KA01.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grm-n-v79 archive)",
+    "why": "",
+    "fit": {
+      "V0": "34.66 V",
+      "n": 2.85,
+      "zmin": [
+        85278652.3093519,
+        0.08259955436154272,
+        0.08256373499177068
+      ]
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 01:03",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b4f2e7221b745c6146452be1dc11024915fa06d96332b89315157a11d4f42d42",
+      "committed": false
+    }
+  ]
+}

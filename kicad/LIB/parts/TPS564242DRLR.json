@@ -1,0 +1,61 @@
+{
+  "mpn": "TPS564242DRLR",
+  "symbol": "TPS564242DRLR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/TPS564242DRLR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps564242.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4 ROC",
+    "Input Voltage Abs Max": "p4",
+    "Output Voltage Range": "p1",
+    "Output Current Max": "p1",
+    "Current Limit": "p5 IOCL_LS typ (4.5–7.5 A)",
+    "Switching Frequency": "p5 FSW at VOUT 3.3 V",
+    "Feedback Voltage": "p5 VREF",
+    "Quiescent Current": "p1, p5",
+    "Max Operating Temperature": "p4 ROC junction",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Temperatures are junction (ROC).",
+    "TPS564242 = Eco-mode (pulse skipping at light load); TPS564247 is the FCCM version.",
+    "12-26 (short fields): Quiescent Current was \"120 µA; 2 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "No PSpice or TINA-TI model found on the TI product page."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:c7da160b033eb20d396bcd2ccdbcb54f95d772237dd014a361cca86d34a98c4a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c657a0f73a0c201a9f1d1c8b344c4982cfa2e578382b564eba85a9b2db1764f4",
+      "committed": false
+    }
+  ]
+}

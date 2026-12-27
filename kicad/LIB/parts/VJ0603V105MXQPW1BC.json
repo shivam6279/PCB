@@ -1,0 +1,113 @@
+{
+  "mpn": "VJ0603Y105KXQCW1BC",
+  "symbol": "VJ0603V105MXQPW1BC",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/Vishay_VJ_W1BC_series.pdf",
+    "url": "https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf"
+  },
+  "sources": {
+    "Capacitance": "W1BC series 28548 p1 electrical specifications / p3 ordering code",
+    "Tolerance": "W1BC series 28548 p1 electrical specifications / p3 ordering code",
+    "Voltage Rating": "W1BC series 28548 p1 electrical specifications / p3 ordering code",
+    "Dielectric": "W1BC series 28548 p1 electrical specifications / p3 ordering code",
+    "Min Operating Temperature": "W1BC series 28548 p1 electrical specifications / p3 ordering code",
+    "Max Operating Temperature": "W1BC series 28548 p1 electrical specifications / p3 ordering code",
+    "Case/Package": "W1BC series p4 dimensions, size 0603 code X (selection chart p8: 1 µF 10 V X7R = X)",
+    "Manufacturer": "datasheet",
+    "Mounting Technology": "SMD chip",
+    "Capacitance @ Rated Voltage": "no maker DC-bias data",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "12-25 replaced (card 38): was VJ0603V105MXQPW1BC, Y5V, and obsolete. Vishay VJ0603Y105KXQCW1BC: the same W1BC series, 1 µF 10 V 0603, X7R, -55 to 125 °C. Active (Digi-Key), Mouser 17 061 in stock.",
+    "Datasheet: Vishay VJ....W1BC series, document 28548, revision 12-Aug-2026 (X7R selection chart p8).",
+    "Fitted model: DC bias ESTIMATED from a similar part (no maker data: none in the series document): Murata GRM188R71A105KA61 (1 µF 10 V X7R 0603, SimSurfing, read 12-25), its relative curve times 1 µF at 10 points to 10 V (-61.2 % at 10 V). ESR (5 mΩ) and ESL (by case) are defaults.",
+    "Placed copies keep their saved fields (MPN, and the old Sim.Library, whose model file stays in spice/): ERC part_field_differs lists them."
+  ],
+  "unsure": [
+    "Model DC bias: estimated from a Murata part, not Vishay data."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/VJ0603Y105KXQCW1BC.lib",
+    "maker_file": "",
+    "url": "",
+    "why": "",
+    "fitted": "2026-12-25; DC bias ESTIMATED from Murata GRM188R71A105KA61 (no maker data); ESR 5 mΩ and ESL by case are defaults",
+    "fit": {
+      "C": "1 µF",
+      "case": "0603",
+      "V_rated": "10 V",
+      "bias": [
+        [
+          "1 V",
+          "1.051 µF"
+        ],
+        [
+          "2 V",
+          "1.012 µF"
+        ],
+        [
+          "3 V",
+          "924.4 nF"
+        ],
+        [
+          "4 V",
+          "820.4 nF"
+        ],
+        [
+          "5 V",
+          "718.4 nF"
+        ],
+        [
+          "6 V",
+          "627 nF"
+        ],
+        [
+          "7 V",
+          "549 nF"
+        ],
+        [
+          "8 V",
+          "484.2 nF"
+        ],
+        [
+          "9 V",
+          "431.3 nF"
+        ],
+        [
+          "10 V",
+          "388.2 nF"
+        ]
+      ]
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ba90364efe9e578bbad3c826c2ac7fb26ef99ac3763d974723f683640c9e884a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Replaced VJ0603V105MXQPW1BC (Y5V, and obsolete) by VJ0603Y105KXQCW1BC; fields, datasheet, ordering data and model refreshed (card 38); symbol name VJ0603V105MXQPW1BC kept: placed in projects; Assembly field: Reflow (card 39)",
+      "what": "Description \"Ceramic capacitor 1 µF ±20 % 10 V Y5V 0603, Vishay Vitramon VJ W1BC (obsolete)\" → \"Ceramic capacitor 1 µF ±10 % 10 V X7R 0603, Vishay Vitramon VJ W1BC\"; MPN \"VJ0603V105MXQPW1BC\" → \"VJ0603Y105KXQCW1BC\"; Tolerance \"±20 %\" → \"±10 %\"; Dielectric \"Y5V\" → \"X7R\"; Case/Package \"0603 (1608 Metric)\" → \"0603 (1608 Metric), T 0.80 +0.15/-0.10 mm\"; Thickness (Max) \"0.034\" (0.87mm)\" → \"0.037\" (0.95mm)\"; Min Operating Temperature \"-25 °C\" → \"-55 °C\"; Max Operating Temperature \"85 °C\" → \"125 °C\"; Sim.Library \"${KILU_LIB}/spice/VJ0603V105MXQPW1BC.lib\" → \"${KILU_LIB}/spice/VJ0603Y105KXQCW1BC.lib\"; Sim.Name \"VJ0603V105MXQPW1BC\" → \"VJ0603Y105KXQCW1BC\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:7c9b6b64e17a012f10f31dac0bdb99b6d5e1ac785cdefb049ddc7647b0050fe6",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "mpn": "93LC56BT-I/OT",
+  "symbol": "93LC56BT-I_OT",
+  "part_type": "Memory",
+  "datasheet": {
+    "file": "datasheets/93LC56BT-I_OT.pdf",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/93AA56X-93LC56X-93C56X-2-Kbit-Microwire-Compatible-Serial-EEPROM-Data-Sheet.pdf"
+  },
+  "sources": {
+    "Type": "p1 description",
+    "Density": "p1 features, 'B' version 128 x 16-bit (no ORG pin)",
+    "Interface": "p1, three-wire Microwire compatible serial I/O",
+    "Max Clock": "p4 table 1-2 A1: 2 MHz at 2.5–5.5 V (3 MHz is for the 'C' versions only)",
+    "Supply Voltage Range": "p1 device selection table, 93LC56B",
+    "Min Operating Temperature": "p1, industrial (I) -40 to +85 °C",
+    "Max Operating Temperature": "p1, industrial (I)",
+    "Case/Package": "p2 package types, 6-lead SOT-23 (OT)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Interface \"SPI\" disagrees with the datasheet: it is Microwire (3-wire, CS active high, DO shows Ready/Busy). Many SPI masters can drive it, but it is not SPI mode-compatible in every detail.",
+    "Old Description says -40 to 125 °C; the -I part is -40 to +85 °C (E is the 125 °C grade).",
+    "Fixed 16-bit word (B version, no ORG pin). SOT-23-6 pinout DO, VSS, DI, CLK, CS, VCC matches the symbol (p2).",
+    "Old fields Memory Size, Memory Format, Min/Max Supply Voltage, Clock Frequency, Frequency and Ambient Temperature Range High repeat list fields and are dropped. The datasheet read is revision DS20001794J (2023)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f9e01f754f83cbb11d02581f03dbfc45f95ea9cdcf55f63095d809b4d21b4ea8",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c5c13faad6e90fd70d1fce0f76219ce3a51ee3e9f64aba14bc8d509cd492e16f",
+      "committed": false
+    }
+  ]
+}

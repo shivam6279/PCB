@@ -1,0 +1,101 @@
+{
+  "mpn": "DMN61D8L-7",
+  "symbol": "DMN61D8L-7",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/DMN61D8L-7.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/DMN61D8L.pdf"
+  },
+  "sources": {
+    "Vds Max": "p2",
+    "Vgs Max": "p2",
+    "Vgs(th) Min": "p3, Id 1 mA",
+    "Vgs(th) Max": "p3",
+    "Rds(on) Max": "p3, Id 0.15 A (typ 1.1 / 1.4 Ω)",
+    "Id Max @ 25 °C": "p2, SOT23, note 6",
+    "Qg": "p3 typ, Vds 12 V Id 150 mA",
+    "Ciss": "p3 typ",
+    "Coss": "p3 typ",
+    "Crss": "p3 typ",
+    "Body Diode Vsd": "p3, max (no typ)",
+    "Qrr": "not given",
+    "Thermal Resistance J-C": "not given (only RθJA 208 / 321 °C/W)",
+    "Power Dissipation": "p3 SOT23 notes 6 / 5",
+    "Min Operating Temperature": "p3, TJ",
+    "Max Operating Temperature": "p3, TJ",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj": {
+      "x_°C": [
+        -50,
+        -25,
+        0,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150
+      ],
+      "y_norm": [
+        0.65,
+        0.76,
+        0.88,
+        1.0,
+        1.18,
+        1.37,
+        1.57,
+        1.78,
+        2.0
+      ],
+      "page": 4
+    }
+  },
+  "notes": [
+    "Built-in drain-gate active clamp and gate ESD/series resistor: meant for driving relays and solenoids without a freewheeling diode (clamp energy 200 mJ at 85 °C, p2). Gate leakage is µA-level (IGSS ±60 µA at 3 V) because of the internal gate network.",
+    "Vgs max is only ±12 V.",
+    "Maker model is Diodes Inc. DMN61D8LQ.spice.txt (the automotive-grade Q version of the same device; Diodes publishes no file named DMN61D8L). Subckt DMN61D8LQ, terminals 10 50 30 = D G S, includes the clamp and ESD structures. Checked: loads in ngspice.",
+    "Symbol pins: 1 = gate, 2 = source, 3 = drain.",
+    "The Diodes file carries stray double-quoted lines (a CSV export artefact, e.g. \"**Pin order...\") ; ngspice skips them and the model loads, other simulators may complain.",
+    "12-26 (short fields): Rds(on) Max was \"1.8 Ω @ Vgs 5 V; 2.4 Ω @ Vgs 3 V\"; the field keeps the first rating only.",
+    "12-26 (short fields): Power Dissipation was \"610 mW @ 1 in² Cu; 390 mW @ minimum pad\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "model: DMN61D8LQ model used for DMN61D8L (same die per Diodes naming; not stated in the DMN61D8L sheet)."
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/DMN61D8L_7/DMN61D8LQ.spice.txt",
+    "maker_file": "",
+    "url": "https://www.diodes.com/spice/download/1888/DMN61D8LQ.spice.txt",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e02b3e7ae0b4f814d9029e07087cfb77a2766fe475e2a4156b6e8e215cb288f4",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:68c00c70812879c3ba05fcb43dd98c62be3adfef3a3d6a0ac9f8526fef6df9d6",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+* KGM15AR71H103KT: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-08 F, ESR 0.0678 Ω, ESL 7.85e-10 H, DC bias C/(1+(V/114.815 V)^1.75).
+* Terminals: 1 2. Datasheet: https://www.mouser.com/datasheet/2/40/KGM_X7R-3223212.pdf
+.subckt KGM15AR71H103KT 1 2
+R1 1 a 0.0678
+L1 a b 7.85e-10
+C1 b 2 C='1e-08/(1+pow(abs(v(b,2))/114.815,1.75))'
+.ends

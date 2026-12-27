@@ -1,0 +1,61 @@
+{
+  "mpn": "5973005507F",
+  "symbol": "5973005507F",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/5973005507F.pdf",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/c482b62281b47c283631c023b1a31c42.pdf?productCode=C6075748"
+  },
+  "sources": {
+    "Forward Voltage": "p1, operating characteristics, typ",
+    "Forward Current Max": "p1, absolute maximum ratings, RED (630nm)",
+    "Luminous Intensity": "p1, typ (min 71 mcd)",
+    "Wavelength": "p1, dominant typ (627–633 nm)",
+    "Min Operating Temperature": "p1",
+    "Max Operating Temperature": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Datasheet is Dialight drawing C-18369 rev B (597-3XX5-50XF family); the old Datasheet field pointed to rev A on dialightsignalsandcomponents.com, the read copy (datasheet_url, LCSC) is used.",
+    "Old field \"Lens Color\" holds \"0.68mm\" (a height, not a colour): wrong, worth deleting by hand.",
+    "Absolute ratings (p1): 84 mW, 100 mA peak, 5 V reverse; reverse current 10 µA max @ 5 V; viewing angle 160°.",
+    "Symbol pin 1 = anode, pin 2 = cathode (footprint cathode mark at pad 2); the drawing numbers the cathode 1, the library is consistent with itself."
+  ],
+  "unsure": [
+    "Forward Current Max: the drawing table came out of the PDF as one run of numbers (84 / 35 / 100 / 5); 35 mA is read as the forward current column, check against the drawing."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/5973005507F.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": "End of Life"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e741a6a88c49918b75bf29fe64c26aecdfd8488215cff9b1d51f107f731ee028",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0aced82e49159b579f444b5db7b21539a8c105f1c5fb54e30307f2015deb7cf7",
+      "committed": false
+    }
+  ]
+}

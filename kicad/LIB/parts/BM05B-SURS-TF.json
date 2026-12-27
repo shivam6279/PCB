@@ -1,0 +1,59 @@
+{
+  "mpn": "BM05B-SURS-TF",
+  "symbol": "BM05B-SURS-TF",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/JST_SUR_series.pdf",
+    "url": "https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "eSUR p1",
+    "Voltage Rating": "eSUR p1",
+    "Positions": "eSUR p2 header table",
+    "Mating Part": "eSUR p2 socket table",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Current 0.5 A with AWG #32, 0.2 A with AWG #36 (eSUR p1). IDC socket, 7-strand tin-coated wire only.",
+    "Mating: IDC socket 05SUR-32S (AWG #32) or 05SUR-36L (AWG #36).",
+    "Symbol pin names are wrong: 3=1, 4=2, 5=2 (should match the number). S1/S2 are the solder tabs (reinforcement), named \"1\"/\"2\"; check the symbol.",
+    "Old Datasheet field was empty; set to the JST SUR sheet. Old Mounting Technology \"Board\" replaced.",
+    "fixed 12-25: pins 3/4/5 named 3/4/5 (were \"1\"/\"2\"/\"2\"); solder tabs S1/S2 named MP (were \"1\"/\"2\").",
+    "12-26 (short fields): Current Rating per Contact was \"0.5 A @ AWG 32; 0.2 A @ AWG 36\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:648a3621a1d3b57157a35fd6770d8d16398260d5abf35d20be71a75bf00865f4",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:14d0f0634ba78ac09df82ecfb148a1752d15ff9a82c2bbf2b5f50b2d07d15d16",
+      "committed": false
+    }
+  ]
+}

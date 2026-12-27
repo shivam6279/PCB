@@ -1,0 +1,10 @@
+* HTEH20120H2R2MSR: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 2.2e-06 H, DCR 0.09 Ω; saturates: L(I) = L0*(0.93436/(1+(|I|/2.996 A)^2.411)+0.06564), fitted to the L vs DC bias curve, p3.
+* Terminals: 1 2. Datasheet: https://mouser.com/datasheet/2/632/HTEH20120H_000__A3_-3570524.pdf
+.subckt HTEH20120H2R2MSR 1 2
+R1 1 a 0.09
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=2.2e-06*(0.93436/(1+pow(abs(i(VL1s))/2.996,2.411))+0.06564)*v(L1x)
+.ends

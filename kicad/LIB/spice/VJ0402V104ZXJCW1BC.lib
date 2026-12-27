@@ -1,0 +1,8 @@
+* VJ0402V104ZXJCW1BC: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias ESTIMATED from Samsung CL05F104ZO5NNN (no maker data); ESR 5 mΩ and ESL by case are defaults), not the maker's model.
+* C 1e-07 F, ESR 0.005 Ω, ESL 4e-10 H, DC bias C/(1+(V/2.91743 V)^1.5).
+* Terminals: 1 2. Datasheet: https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf
+.subckt VJ0402V104ZXJCW1BC 1 2
+R1 1 a 0.005
+L1 a b 4e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/2.91743,1.5))'
+.ends

@@ -1,0 +1,65 @@
+{
+  "mpn": "SFW15R-1STE1LF",
+  "symbol": "SFW15R-1STE1LF",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/SFW15R-1STE1LF.pdf",
+    "url": "https://www.amphenol-icc.com/fpc-ffc-sfw15r1ste1lf.html"
+  },
+  "sources": {
+    "Current Rating per Contact": "product spec SC-SFW10 rev F p4, 8-2: 1 A AC/DC per contact",
+    "Voltage Rating": "SC-SFW10 p4, 8-1: 100 V AC/DC",
+    "Min Operating Temperature": "SC-SFW10 p4, 8-3: -55 to +105 °C including terminal temperature rise",
+    "Max Operating Temperature": "SC-SFW10 p4, 8-3",
+    "Case/Package": "drawing 10172241 rev A sheet 2: A 20.8 (n = 15), B 19.6, C 14.0, D 16.3, height 2.7, depth 5.5 (slider closed)",
+    "Mating Part": "drawing sheet 2: recommended cable 0.3 ± 0.08 mm, insertion depth 3.35 mm, note 1 bottom contact type",
+    "Pitch": "drawing sheet 2",
+    "Manufacturer": "drawing title block, Amphenol FCI",
+    "Total Current Rating": "LIB/datasheets/SFW15R-1STE1LF_spec.pdf (Amphenol FCI SC-SFW10 rev F), p4 sec 8 Rating, note: \"Allowable maximum current for one contact is 1A. Total allowable current for a whole connector is the value which is shown in the following figure.\" Graph Total Current (A) vs number of contacts: straight line 1 A at 1 contact to 3 A at 15 contacts (the knee falls exactly on the 15/3 A grid point), then to 6 A at 30.",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "TOTAL CURRENT LIMIT: 1 A per contact, but the whole 15-way connector is limited to about 3 A total (SC-SFW10 p4 graph).",
+    "OLD FIELDS WRONG: Connector Type \"BOARD STACKING CONNECTOR\" (it is an FFC/FPC ZIF socket); Case/Package \"15-ZIF_0.1mm\" (the pitch is 1.0 mm); Height 2.9 mm (drawing: 2.7 mm). Old Width 5.5 mm and Length 20.8 mm agree with the drawing.",
+    "Contact resistance < 30 mΩ initial; insulation > 500 MΩ at 500 V DC; withstands 500 V AC for 1 min; 20 slider cycles (SC-SFW10 p4-5). Contacts phosphor bronze, matte tin 1.5 µm on terminals; PPS housing UL94V-0; 260 °C peak reflow for 10 s.",
+    "Symbol pins S1/S2 (SHLD) are the two mounting plates (solder tabs), not a shield.",
+    "E1 = embossed tape, 2000 per Ø380 reel (sheet 1). Ratings come from product spec SC-SFW10 (LIB\\datasheets\\SFW15R-1STE1LF_spec.pdf); the drawing 10172241 is the datasheet PDF.",
+    "Old \"Manufacturer Series\" SFW-R dropped (in the Description and Case/Package now), Max Current Rating repeats Current Rating per Contact, Pins replaced by Positions. Old temperature fields read \"105Â°C\" / \"-55Â°C\" (a UTF-8 °C read as Latin-1); the list fields replace them.",
+    "12-25 (card 45): Total Current Rating 3 A @ 15 contacts (maker's total-current graph): LIB/datasheets/SFW15R-1STE1LF_spec.pdf (Amphenol FCI SC-SFW10 rev F), p4 sec 8 Rating, note: \"Allowable maximum current for one contact is 1A. Total allowable current for a whole connector is the value which is shown in the following figure.\" Graph Total Current (A) vs number of contacts: straight line 1 A at 1 contact to 3 A at 15 contacts (the knee falls exactly on the 15/3 A grid point), then to 6 A at 30."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:7282ffd15511d7f3dbdff08ccef0378e285a7f814f333f11385045684d42a0d7",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Total Current Rating from the maker's document (card 45); Assembly field: Reflow (card 39)",
+      "what": "Total Current Rating added \"3 A @ 15 contacts (maker's total-current graph)\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:659e28be4f1eaa6340322498e2271d15ba631fe8557000b4ce189b21a0855561",
+      "committed": false
+    }
+  ]
+}

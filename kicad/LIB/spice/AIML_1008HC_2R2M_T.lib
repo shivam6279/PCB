@@ -1,0 +1,12 @@
+* AIML-1008HC-2R2M-T: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 2.2e-06 H, DCR 0.09 Ω, SRF 4e+07 Hz (Cp 7.19611e-12 F); saturates: L(I) = L0*(0.8394/(1+(|I|/1.048 A)^2.025)+0.1606), fitted to the TDK MLP2520S2R2MT0S1 L vs DC bias curve (MLP2520 sheet p8; 2.2 µH 2520 multilayer ferrite, DCR 0.090 Ω like this part); saturation ESTIMATED (no Isat and no curve in the Abracon sheet or at Digi-Key): shape of a comparable part, TDK MLP2520S2R2MT0S1, scaled to L0 2.2 µH.
+* Terminals: 1 2. Datasheet: https://abracon.com/Magnetics/inductors/AIML-1008HC.pdf
+.subckt AIML_1008HC_2R2M_T 1 2
+R1 1 a 0.09
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=2.2e-06*(0.8394/(1+pow(abs(i(VL1s))/1.048,2.025))+0.1606)*v(L1x)
+C1 1 2 7.19611e-12
+R2 1 2 16587.6
+.ends

@@ -1,0 +1,62 @@
+{
+  "mpn": "24LC00T-I/OT",
+  "symbol": "24LC00T-I_OT",
+  "part_type": "Memory",
+  "datasheet": {
+    "file": "datasheets/24LC00T-I_OT.pdf",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/24AA00-24LC00-24C00-Data-Sheet-20001178J.pdf"
+  },
+  "sources": {
+    "Density": "p1 description, organized as 16 x 8",
+    "Interface": "p1, 2-wire I2C compatible",
+    "Max Clock": "p3 table 1-2, FCLK",
+    "Supply Voltage Range": "p1 device selection table, 24LC00 2.5–5.5 V",
+    "Min Operating Temperature": "p1, industrial (I) -40 to +85 °C",
+    "Max Operating Temperature": "p1, industrial (I)",
+    "Case/Package": "p4 pin function table, 5-pin SOT-23 (OT)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "400 kHz only with Vcc 4.5–5.5 V; below 4.5 V the bus is limited to 100 kHz (p3). The old description's \"400kHz\" needs that condition.",
+    "No address pins: only one 24XX00 per bus. Write cycle 4 ms max, no page buffer beyond the single byte write (p3).",
+    "SOT-23 pin 4 is NC; the symbol leaves it out (pins 1, 2, 3, 5 only). Add pin 4 as NC if the footprint has it.",
+    "Old fields Memory Size, Min/Max Supply Voltage repeat Density and Supply Voltage Range and are dropped.",
+    "fixed 12-25: pin 4 NC added (type no_connect), right side between SCL and SDA (datasheet p4: SOT-23 pin 4 NC).",
+    "12-26 (short fields): Max Clock was \"400 kHz @ Vcc 4.5–5.5 V; 100 kHz @ Vcc 2.5–4.5 V\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5b6e57729564867b977ee679a48ae31de4a208992cc03c80baaa5096ff13f18e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:5caec55d934a5fe5419cf7d5d17625f06438e5a33ca6fa7130d16b8c92dbbcfb",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "mpn": "877600616",
+  "symbol": "877600616",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/877600616.pdf",
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/877/87760/877600616_sd.pdf"
+  },
+  "sources": {
+    "Positions": "p1 legend 87760-**** : 06 circuits, mating option 1 (4.00 mm), plating 6 (0.38 µm gold)",
+    "Pitch": "p1 recommended PCB layout 2.00 x 2.00 mm, holes Ø0.90",
+    "Case/Package": "p1 title MGRID 2MM DUAL ROW HDR R/A, SD-87760-109 rev A18",
+    "Current Rating per Contact": "Molex PS-87761-100 (Milli-Grid product specification), rev C, EC 632095, 2020/02/13, sheet 7 of 17 §4.2: \"2.00 Amp ... MAXIMUM current carrying capacity of a fully loaded connector with all circuits powered in still air ... 30 °C maximum temperature rise limit over ambient\"",
+    "Total Current Rating": "LIB/datasheets/877600616_spec.pdf (Molex PS-87761-100 rev C, Milli-Grid, covers series 87760), p7 sec 4.2: \"2.00 Amp ... Ratings shown represent MAXIMUM current carrying capacity of a fully loaded connector with all circuits powered in still air. Ratings are based on a 30 °C maximum temperature rise\". Part is 6 circuits (2x3).",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "LIBRARY FIELDS COPIED FROM ANOTHER PART: this symbol carried the Würth WR-PHD 62000621821 data (Manufacturer Part Number 62000621821, its datasheet link, \"Socket header\", Orientation Vertical, 2 A / 250 VAC / 500 VAC / 20 mΩ, Tube). None of it is this part; all dropped.",
+    "877600616 = 87760-0616: Milli-Grid 2.00 mm dual-row RIGHT-ANGLE MALE header, 6 circuits, mating length 4.00 mm, 0.38 µm gold in contact area. Pins 0.50 mm square phosphor bronze, housing PCT black.",
+    "The sales drawing gives no current, voltage or temperature rating (product spec PS-87761-100 applies, not in hand). Old -40/105 °C came from the Würth copy and is replaced by \"-\".",
+    "The old Mounting Technology \"Board\" is replaced; ComponentLink1 (we-online.de) also belongs to the Würth copy, remove it by hand.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "fixed 12-25: fields trimmed to the Part Type list; removed RoHS Compliant. Ratings stay \"-\": Molex refused the product spec, Digi-Key and Mouser give none.",
+    "filled 12-25 from Molex product spec PS-87761-100-001 (got through the browser): 2.00 A max per contact (all circuits powered, 30 °C rise), 125 V AC (RMS)/DC, -55 to +125 °C. The spec series table calls 87760 vertical, but the part drawing SD-87760-109 is the right-angle header.",
+    "12-25 (cards 48/57): Confirmed: PS-87761-100 rev C sheet 7 gives 2.00 A (all circuits, 30 °C rise), 125 V AC (RMS)/DC, -55 to +125 °C, as filled today.",
+    "12-25 (card 45): Total Current Rating 12 A @ all 6 circuits powered (2 A each): LIB/datasheets/877600616_spec.pdf (Molex PS-87761-100 rev C, Milli-Grid, covers series 87760), p7 sec 4.2: \"2.00 Amp ... Ratings shown represent MAXIMUM current carrying capacity of a fully loaded connector with all circuits powered in still air. Ratings are based on a 30 °C maximum temperature rise\". Part is 6 circuits (2x3)."
+  ],
+  "unsure": [
+    "Current Rating per Contact, Voltage Rating, Min/Max Operating Temperature: not in the sales drawing (see PS-87761-100).",
+    "Mating Part: the drawing names no receptacle part number."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5d02cc45db5a3a4bc5d028e833562dc10b8d375032bce132e55f8bf4dd3f0c6b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Ratings from the maker's documents: Current Rating per Contact (cards 48, 57); Total Current Rating from the maker's document (card 45); Assembly field: Wave (card 39)",
+      "what": "Current Rating per Contact \"2 A\" → \"2 A @ 30 °C rise, all circuits powered\"; Total Current Rating added \"12 A @ all 6 circuits powered (2 A each)\"; Assembly added \"Wave\"",
+      "fingerprint": "v1:71075601d5828cb5379971fa9904e84804cd553a55c8c3cda7e115a8059e642a",
+      "committed": false
+    }
+  ]
+}

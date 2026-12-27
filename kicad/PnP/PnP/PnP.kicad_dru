@@ -19,7 +19,7 @@
 	(constraint track_width (min 0.127mm) (opt 0.254mm) (max 0.5mm)))
 
 # Altium Width priority 1: InNetClass('S50')
-# Altium: widths driven by a 50 ohm impedance profile (KiCad custom rules only keep the resulting widths)
+# Altium: widths driven by a 50 ohm impedance profile (the profile itself is a KiCad tuning profile)
 (rule "Width_S50 [outer]"
 	(layer outer)
 	(condition "A.hasNetclass('S50')")

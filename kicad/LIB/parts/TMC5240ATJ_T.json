@@ -1,0 +1,74 @@
+{
+  "mpn": "TMC5240ATJ+T",
+  "symbol": "TMC5240ATJ+T",
+  "part_type": "Motor Driver",
+  "datasheet": {
+    "file": "datasheets/TMC5240ATJ_T.pdf",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/tmc5240.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p10 electrical characteristics, VS 4.5–36 V",
+    "Input Voltage Abs Max": "p10 absolute maximum ratings, VS to GND 41 V",
+    "On Resistance": "p11 output specifications, RONHS 0.12 / 0.22 Ω, RONLS 0.11 / 0.2 Ω (bits 10)",
+    "Current Limit": "p12 protection circuits, OCP threshold; p1 IFS 3 A via IREF (KIFS 36 A·kΩ)",
+    "Quiescent Current": "p10-11, IVS sleep and quiescent (SLEEPN 1, DRV_ENN 1)",
+    "Min Operating Temperature": "p10, operating temperature range -40 to 125 °C",
+    "Max Operating Temperature": "p10",
+    "Case/Package": "p10 package information, TQFN32 5 x 5 mm (T3255+5C)",
+    "Motor Type": "p1 Description",
+    "Supply Voltage Range": "p1 Benefits and Features",
+    "Output Current (RMS)": "p1 Description and Features (IRMS)",
+    "Peak Current": "p1 Features (IMAX, IRMS)",
+    "Interface": "p1 Features",
+    "Microstepping": "p1 Features (256 microsteps per full step)",
+    "Rds(on)": "p1 Features; p47 Table 16; p11 gives RONHS 0.12 (0.22 max) Ω, RONLS 0.11 (0.2 max) Ω @ full-scale bits 10",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Filed as Power Switch, like the earlier DRV8244/DRV8245 motor drivers (no motor-driver Part Type in the list).",
+    "2.1 A RMS per bridge at room temperature on a 4-layer board (θJA 29 °C/W); the RMS current is thermally limited. Thermal shutdown 165 °C, VS UVLO 3.9 V falling (p1, p12).",
+    "IREF resistor 12–60 kΩ sets full scale (12 kΩ = 3 A); VDD1V8 needs ≥2.2 µF, VCP-VS 1 µF, CPI-CPO 22 nF 50 V (p12, p16). SPI up to 10 MHz; UART when UART_EN high.",
+    "Symbol pin 24 is named VSS; the datasheet's pin 24 is VS (motor supply, like 17, 20, 21). Rename it and connect it to VS, not to ground.",
+    "Old Min/Max Supply Voltage repeat Input Voltage Range and are dropped.",
+    "fixed 12-25: pin 24 VSS -> VS (motor supply, like 17/20/21; datasheet p15 TQFN pin configuration).",
+    "fixed 12-25: pin 3 VDDAV8 -> VDD1V8 (datasheet p16 pin table).",
+    "12-25: Part Type Power Switch -> Motor Driver; fields filled from the datasheet",
+    "12-26 (short fields): Peak Current was \"5 A @ bridge peak (OCP); 3 A @ sine wave peak\"; the field keeps the first rating only.",
+    "12-26: datasheet unchanged; land pattern 90-0013 (TQFN32 5x5, pads 0.30 x 0.80, 4.83 c-c, EP 3.15) added as a second file TMC5240ATJ_T_landpattern_90-0013.pdf"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "ADI publishes no SPICE model for the TMC5240"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:55503b68c1502e1164656bae91aa6ee3aebbb86f52fd9d9247237b2dabd27376",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4daab5b610d13bc832277da3c61b10acb41fb7c38ea084f836ce9e6be94d4e47",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "mpn": "T2M-115-01-L-D-TH-DS",
+  "symbol": "T2M-115-01-L-D-TH-DS",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/Samtec_T2M.pdf",
+    "url": "https://suddendocs.samtec.com/catalog_english/t2m.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "Samtec product spec T2M/S2M (suddendocs productspecs/t2m-s2m.pdf) 3.1; catalog p1 says 2.6 A (2 pins powered)",
+    "Voltage Rating": "product spec 3.2 350 VAC; catalog p1 350 VAC / 495 VDC",
+    "Min Operating Temperature": "catalog p1 and product spec 3.3, -55 to +125 °C",
+    "Mating Part": "catalog p2: T2M -DS mates with S2M-DS and S2SX/S2SXT -SS/-DS",
+    "Positions": "part number 115 = 15 per row, -D double row",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old \"Max Current Rating\" 3.8 A disagreed with the datasheet: Samtec gives 2.6 A per pin (2 pins powered / one pin per row powered). Datasheet wins; old field dropped.",
+    "Option codes: -01 lead style, -L = 10 µ\" gold on contact / matte tin tail, -D double row, -TH through hole, -DS screw down (screws not part of the header).",
+    "Symbol pins MH1–MH6 are the mechanical (screw-down / hold) pads of the footprint, not contacts.",
+    "Old Connector Type \"BOARD CONNECTOR\" and Mounting Technology \"Board\" replaced by the list words.",
+    "12-26 (short fields): Voltage Rating was \"350 V AC; 495 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:df8b6247e167ece3c803d0eae8f4a3258acfeb2036e28ee63b7198c31398c5de",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:ccccb1a4f2ee9ee806b09ca017fc901ffc48ba9b5fd7239612d18bf9ade1993f",
+      "committed": false
+    }
+  ]
+}

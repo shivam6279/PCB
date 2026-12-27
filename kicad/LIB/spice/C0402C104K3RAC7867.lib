@@ -1,0 +1,8 @@
+* C0402C104K3RAC7867: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-07 F, ESR 0.017 Ω, ESL 2.31e-10 H, DC bias C/(1+(V/14.6218 V)^2.0).
+* Terminals: 1 2. Datasheet: https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf
+.subckt C0402C104K3RAC7867 1 2
+R1 1 a 0.017
+L1 a b 2.31e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/14.6218,2.0))'
+.ends

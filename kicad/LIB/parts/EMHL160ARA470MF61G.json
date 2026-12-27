@@ -1,0 +1,65 @@
+{
+  "mpn": "EMHL160ARA470MF61G",
+  "symbol": "EMHL160ARA470MF61G",
+  "part_type": "Capacitor Electrolytic",
+  "datasheet": {
+    "file": "datasheets/EMHL160ARA470MF61G.pdf",
+    "url": "https://chemi-con.com/wp-content/uploads/2021/05/Alchip-MHL-Series.pdf"
+  },
+  "sources": {
+    "Capacitance": "p2 Standard Ratings (16 V, 47 µF, F61)",
+    "Tolerance": "p1 Specifications",
+    "Voltage Rating": "p2",
+    "ESR": "p2 ESR max, 20 °C, 100 kHz",
+    "Ripple Current": "p2 Rated ripple current (125 °C, 100 kHz)",
+    "Leakage Current": "p1 I = 0.01CV max (0.01 x 47 x 16)",
+    "Lifetime @ Temperature": "p1 Endurance F61: 2,000 h at 125 °C",
+    "Min Operating Temperature": "p1 Category Temperature Range",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p1 Dimensions, size code F61 (φD 6.3, L 5.8, base 6.6 x 6.6)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Ripple at 120 Hz is 0.93 x 110 mA = 102 mA (p2 frequency multipliers), as the old \"Ripple Current @ Low Frequency\" field says.",
+    "ESR at -40 °C rises to 22 Ω max (p2). tan δ max 0.20 at 120 Hz.",
+    "Leakage current and ESR are maximum values; the fitted model uses them as they are (no typical values given).",
+    "No maker SPICE model (Chemi-Con publishes none for this series). Fitted."
+  ],
+  "unsure": [
+    "model.fit ESR/I_leak: datasheet maximums, typical parts are lower."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/EMHL160ARA470MF61G.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:34b10dcf06c64abb738bee3362855c298e23d533f8851ee5f1106007c574b6d8",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:78ae7dc27412ab5386c92f65ac6c84ae78320457e33084c8cd77e51a87add8fb",
+      "committed": false
+    }
+  ]
+}

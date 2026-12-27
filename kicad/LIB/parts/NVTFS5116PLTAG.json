@@ -1,0 +1,101 @@
+{
+  "mpn": "NVTFS5116PLTAG",
+  "symbol": "NVTFS5116PLTAG",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/NVTFS5116PLTAG.pdf",
+    "url": "https://www.onsemi.com/pdf/datasheet/nvtfs5116pl-d.pdf"
+  },
+  "sources": {
+    "Vds Max": "p1 maximum ratings",
+    "Vgs Max": "p1",
+    "Vgs(th) Min": "p2, Id -250 µA",
+    "Vgs(th) Max": "p2",
+    "Rds(on) Max": "p2, Id -7 A (typ 37 / 51 mΩ)",
+    "Id Max @ 25 °C": "p1",
+    "Qg": "p2 typ, Vds -48 V Id -7 A (14 nC @ -4.5 V)",
+    "Ciss": "p2 typ",
+    "Coss": "p2 typ",
+    "Crss": "p2 typ",
+    "Body Diode Vsd": "p2 typ, 25 °C (max -1.2 V)",
+    "Qrr": "p2 typ",
+    "Thermal Resistance J-C": "p1, RθJ-mb (junction to mounting board, top)",
+    "Power Dissipation": "p1",
+    "Min Operating Temperature": "p1, TJ",
+    "Max Operating Temperature": "p1, TJ",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj": {
+      "x_°C": [
+        -50,
+        -25,
+        0,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150,
+        175
+      ],
+      "y_norm": [
+        0.6,
+        0.73,
+        0.86,
+        1.0,
+        1.15,
+        1.32,
+        1.49,
+        1.66,
+        1.84,
+        2.03
+      ],
+      "page": 3
+    }
+  },
+  "notes": [
+    "Old Description (\"6A ... 0.072ohm\") mixes the Ta-rated current (-6 A) with the -4.5 V Rds(on); the headline ratings are -14 A (Tmb) and 52 mΩ max @ -10 V.",
+    "Old Case/Package \"Power-SO8\" is wrong: the part is WDFN-8 3.3 x 3.3 (µ8FL).",
+    "Maker model onsemi nvtfs5116pl.lib.txt (Symmetry MODPEX, 2012, PSpice format but plain SPICE): subckt nvtfs5116pltag, terminals 1 2 3 = D G S. Checked: loads in ngspice.",
+    "Pins 1, 2, 3 are all source: only pin 1 is mapped. Pin 5 is drain (the symbol has one drain pin for pads 5–8).",
+    "12-26 (short fields): Rds(on) Max was \"52 mΩ @ Vgs -10 V; 72 mΩ @ Vgs -4.5 V\"; the field keeps the first rating only.",
+    "12-26 (short fields): Id Max @ 25 °C was \"-14 A @ Tmb 25 °C; -6 A @ Ta 25 °C\"; the field keeps the first rating only.",
+    "12-26 (short fields): Power Dissipation was \"21 W @ Tmb 25 °C; 3.2 W @ Ta 25 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/NVTFS5116PLTAG/nvtfs5116pl.lib.txt",
+    "maker_file": "",
+    "url": "https://www.onsemi.com/download/models/txt/nvtfs5116pl.lib.txt",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:62a46ef8da8f19fee73da590b612716b78dc67ff06337652c2d10bc6a2b2fb3f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d2095ca233a4361db4fc965f36115138ef9f50e3eef83213f922b92a31d5b339",
+      "committed": false
+    }
+  ]
+}

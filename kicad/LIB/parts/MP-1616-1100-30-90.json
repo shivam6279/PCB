@@ -1,0 +1,61 @@
+{
+  "mpn": "MP-1616-1100-30-90",
+  "symbol": "MP-1616-1100-30-90",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/MP-1616-1100-30-90.pdf",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/43dfe7e5a0faf0a3a74087ec97e561fd.pdf?productCode=C17405741"
+  },
+  "sources": {
+    "Forward Voltage": "p4 typ (max 3.5 V), Tc 25 °C",
+    "Forward Current Max": "p4 absolute maximum (pulse 300 mA)",
+    "Luminous Intensity": "p3, typical luminous flux for -30-90 (min 42 lm)",
+    "Min Operating Temperature": "p4 Topr",
+    "Wavelength": "white LED: CCT 3000 K instead (p3)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old \"Forward Current\" 3.3 A is wrong: 200 mA max (150 mA test current). Old \"Forward Voltage\" 3.5 V is the maximum.",
+    "Luminous Intensity holds the luminous flux in lm (the datasheet gives no mcd); viewing angle 170°.",
+    "Fit points are read off the Vf-If curve (p7), which gives about 3.1 V at 150 mA, lower than the table typ 3.3 V. Rs 1.7 Ω chosen so the two points fit with n ≈ 3.",
+    "Pd 700 mW, Tj max 125 °C, Rth j-sp 22 °C/W: derate per the case temperature."
+  ],
+  "unsure": [
+    "fit vf: graph readings",
+    "Manufacturer: datasheet is Luminus Devices (old fields gave none)"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/MP_1616_1100_30_90.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "NRND",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Not For New Designs",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:25baab5984591e45e4c76abeccea9904bd0dfde0e09f081a342193d2e9065ab9",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:2d77b3f597139ae197ead10923d5b8e529943ce5df15ad5e477e4b1a0f56da38",
+      "committed": false
+    }
+  ]
+}

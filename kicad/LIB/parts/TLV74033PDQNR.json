@@ -1,0 +1,65 @@
+{
+  "mpn": "TLV74033PDQNR",
+  "symbol": "TLV74033PDQNR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/TLV74033PDQNR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv740p.pdf"
+  },
+  "sources": {
+    "Datasheet": "corrected: TLV740P datasheet SBVS401B (downloaded to maker\\TLV74033PDQNR\\tlv740p.pdf)",
+    "Input Voltage Range": "tlv740p p4 Recommended Operating Conditions VIN 1.4-5.5 V",
+    "Input Voltage Abs Max": "tlv740p p4 Absolute Maximum Ratings VIN -0.3 to 6.0 V",
+    "Output Voltage": "tlv740p p24 orderable TLV74033PDQNR, marking 33",
+    "Output Current Max": "tlv740p p5 maximum output current 300 mA",
+    "Dropout": "tlv740p p5 VDO 2.1 V <= VOUT <= 3.3 V, IOUT 300 mA: 460 mV typ, 500 mV max",
+    "Quiescent Current": "tlv740p p5 IGND 50 µA typ, 80 µA max, IOUT 0",
+    "PSRR": "tlv740p p5 VIN 5.4 V, VOUT 3.3 V, IOUT 150 mA",
+    "Output Capacitor Required": "tlv740p p4 Recommended Operating Conditions COUT 1-100 µF",
+    "Min Operating Temperature": "tlv740p p4 Recommended Operating Conditions, junction TJ",
+    "Max Operating Temperature": "tlv740p p4 Recommended Operating Conditions, junction TJ -40 to 85 °C; p24 orderable -40 to 85",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Datasheet corrected: the library pointed at the TLV1851-Q1 comparator datasheet; the right one is https://www.ti.com/lit/ds/symlink/tlv740p.pdf.",
+    "Old field Max Operating Temperature 125°C disagrees with the datasheet: TLV740P is specified for TJ -40 to 85 °C (abs max operating TJ 125 °C); the datasheet wins.",
+    "Foldback current limit: 360 mA typ, only 40 mA into a short (p5); loads with high start-up current may not start.",
+    "Pinout checked against tlv740p p3 DQN: 1 OUT, 2 GND, 3 EN, 4 IN, thermal pad (matches the symbol).",
+    "12-26 (short fields): PSRR was \"67 dB @ 100 Hz; 45 dB @ 10 kHz; 32 dB @ 1 MHz\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice transient model (SBVM959.ZIP, https://www.ti.com/lit/zip/sbvm959), downloaded to maker\\TLV74033PDQNR\\sbvm959\\, but it does not load in ngspice with the models.py --check run: netlist error at line 78 of tlv740.lib (PSpice syntax), circuit not parsed; the model is the generic TLV740 subckt (IN EN GND OUT)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f9eba56de009294b1dd257e4ce5ac02a9aaaa144c3fa139091544b9b48ff9090",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:476a79eea8395d30b78b912bf37b13aac26d59dd986b9e6874919fa44a55a4cd",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "mpn": "MAL215099704E3",
+  "symbol": "MAL215099704E3",
+  "part_type": "Capacitor Electrolytic",
+  "datasheet": {
+    "file": "datasheets/MAL215099704E3.pdf",
+    "url": "https://www.vishay.com/docs/28395/150crz.pdf"
+  },
+  "sources": {
+    "Capacitance": "p9 table 6 row 80 V / 220 µF, 99704E3",
+    "ESR": "p9 Z max 0.250 Ω at 100 kHz 20 °C (2.00 Ω at -40 °C); ESR at 100 Hz = tan δ/(2πfC) = 0.10/(2π·100·220 µF)",
+    "Ripple Current": "p9 IR 750 mA",
+    "Leakage Current": "p9 IL2 176 µA (≤ 0.01 CR UR)",
+    "Lifetime @ Temperature": "p9 life code L3; p11 L3 endurance 3000 h, useful life 5000 h at 105 °C, 250 000 h at 40 °C with 1.8 × IR",
+    "Min Operating Temperature": "p1 category temperature 80–100 V: -40 to +105 °C",
+    "Case/Package": "p9 nominal case 12.5 × 12.5 × 16",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "ESR: the datasheet gives only maxima (Z at 100 kHz, tan δ at 100 Hz); the fitted model uses 0.25 Ω, i.e. a worst-case ESR. ESL 11 nH typ for Ø ≥ 12.5 mm (p9).",
+    "Surge voltage ≤ 1.1 × UR (88 V); reverse voltage ≤ 1 V for short periods.",
+    "Old fields: \"Capacitor Type\" and the rest agree with the datasheet; Manufacturer was missing (Vishay BCcomponents).",
+    "12-26 (short fields): ESR was \"0.25 Ω @ 100 kHz (Z max, 20 °C); 0.72 Ω @ 100 Hz (from tan δ 0.10)\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/MAL215099704E3.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:18dda942998c866b1f2f9e65d8760d246a20a090cde9bca705c1770e5f5f15b4",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:f7827c774e60d4fd4196e7893550681f4c4ae188b12c7996688d4d396f48cd39",
+      "committed": false
+    }
+  ]
+}

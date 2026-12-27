@@ -1,0 +1,56 @@
+{
+  "mpn": "SDR03EZPJ221",
+  "symbol": "SDR03EZPJ221",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/SDR03EZPJ221.pdf",
+    "url": "https://fscdn.rohm.com/jp/products/databook/datasheet/passive/resistor/chip_resistor/sdr-j.pdf"
+  },
+  "sources": {
+    "Power": "p1 lineup table SDR03 0.4 W, rated ambient 70 °C, rated terminal 130 °C",
+    "Temperature Coefficient": "p1 SDR03 J (±5 %) 1 Ω–10 MΩ ±200 ppm/°C",
+    "Voltage Rating": "p1 note: rated voltage = √(P × R) or max element voltage 150 V, whichever is smaller → √(0.4 × 220) = 9.4 V",
+    "Min Operating Temperature": "p1 -55 to +155 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Power 0.3 W disagreed with the datasheet (rev 2025.12): SDR03 is rated 0.4 W at 70 °C ambient. Datasheet wins.",
+    "The datasheet file in the library is the Japanese edition.",
+    "Max element voltage 150 V."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:cf30ab34eedb014450895ae1db1480e608b4fe53dfb8f9e82c2cb1d54aeadd0c",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:496db5242f74ff934e61b1a26125aee10fecce22b3353b22955aa51fb2011725",
+      "committed": false
+    }
+  ]
+}

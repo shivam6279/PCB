@@ -1,0 +1,68 @@
+{
+  "mpn": "LTC4368CMS-1#PBF",
+  "symbol": "LTC4368CMS-1#PBF",
+  "part_type": "Protection Controller",
+  "datasheet": {
+    "file": "datasheets/ADI_LTC4368.pdf",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4368.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p3, VIN operating range 2.5–60 V (protection range -40 to 100 V)",
+    "Input Voltage Abs Max": "p2 absolute maximum, VIN -40 to 100 V",
+    "On Resistance": "external back-to-back MOSFETs (none inside)",
+    "Current Limit": "p3 ΔVSENSE,F 40 / 50 / 60 mV (VOUT = VIN); ΔVSENSE,R",
+    "Quiescent Current": "p3 IVIN on 30 / 100 µA, off 5 / 25 µA (VOUT and SENSE draw another 50 µA typ when on)",
+    "Min Operating Temperature": "p2 order information, C grade 0 to 70 °C",
+    "Max Operating Temperature": "p2",
+    "Case/Package": "p2 MS10 package",
+    "Function": "p1 Features and Description",
+    "Gate Drive": "p1 Features; p4 Electrical Characteristics, ΔVGATE",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Controller only: drives a pair of external back-to-back N-channel MOSFETs (gate drive 10–13.1 V above VOUT for VIN ≥12 V). UV and OV thresholds 500 mV ±1.5 % via external dividers; 32 ms turn-on delay blocks 50/60 Hz AC.",
+    "Old field AECQ \"Yes\" does not fit this order code: only the #W versions (I and H grade) are the AEC-Q100 automotive parts (p3). This is the C grade, 0 to 70 °C.",
+    "ADI publishes the LTC4368 only as an LTspice model; none used.",
+    "-1 version: symmetric ±50 mV forward and reverse circuit breaker.",
+    "Old Description \"Power Supply Support Circuit\" is a generic distributor text; replaced. MSOP pinout VIN, UV, OV, RETRY, GND, SHDN, FAULT, VOUT, SENSE, GATE matches the symbol (p2). θJA 160 °C/W.",
+    "fixed 12-25: AECQ = No (C grade, 0-70 C; only the #W I/H grade parts are AEC-Q100).",
+    "12-25: Part Type Power Switch -> Protection Controller; fields filled from the datasheet",
+    "12-26 (short fields): Input Voltage Abs Max was \"100 V; -40 V reverse\"; the field keeps the first rating only.",
+    "12-26 (short fields): Quiescent Current was \"30 µA (100 µA max) on; 5 µA (25 µA max) shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "ADI publishes this part only as an LTspice model (built into LTspice, encrypted), not plain SPICE"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:3c3dffe272e97bc10b67cd19b123b394d94dcb03eadfdc1b7529f15df94ff07d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:eff077ce680192e2726be33de1965935516d2bbb4e07f8fb4525f1991464b126",
+      "committed": false
+    }
+  ]
+}

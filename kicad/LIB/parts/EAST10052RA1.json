@@ -1,0 +1,64 @@
+{
+  "mpn": "EAST10052RA1",
+  "symbol": "EAST10052RA1",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/EAST10052RA1.pdf",
+    "url": "https://www.mouser.com/datasheet/2/143/EAST10052RA1-1662867.pdf"
+  },
+  "sources": {
+    "Colour": "datasheet device selection guide (AlGaInP brilliant red)",
+    "Forward Voltage": "datasheet electro-optical characteristics, min/max at 5 mA",
+    "Forward Current Max": "datasheet absolute maximum ratings",
+    "Luminous Intensity": "datasheet, min/max at 5 mA",
+    "Wavelength": "datasheet peak wavelength (typ); dominant 617.5–633.5 nm",
+    "Min Operating Temperature": "datasheet Topr -40 to +85 °C",
+    "Max Operating Temperature": "datasheet Topr",
+    "Case/Package": "datasheet package dimension",
+    "Mounting Technology": "datasheet",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old \"Voltage - Forward (Vf) (Typ)\" 2.05 V is not in the datasheet: it gives only 1.75–2.35 V at 5 mA (no typical); the typical curve reads about 1.78 V at 5 mA, 1.92 V at 20 mA. Correct or remove that field by hand.",
+    "Dominant wavelength 617.5–633.5 nm; Wavelength field is the peak (632 nm).",
+    "Pin 1 = anode, pin 2 = cathode (datasheet polarity); the symbol (base \"LED\") has pin 1 at the triangle's flat side: consistent.",
+    "No maker SPICE model (Everlight publishes none). Fitted from two points of the forward curve (read off the graph)."
+  ],
+  "unsure": [
+    "model.fit vf points: read off a small graph (±0.03 V)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/EAST10052RA1.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:cfbd84f629a000fea4791e6af6b31aa03e4a5896e1841c75adeca09503f79cc6",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b73b2a3bb3f06defe2de8488a5a8fbdc00e10d3cbcdfe605d7f8639ba45eef6d",
+      "committed": false
+    }
+  ]
+}

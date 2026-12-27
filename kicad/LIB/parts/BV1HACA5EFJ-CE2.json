@@ -1,0 +1,67 @@
+{
+  "mpn": "BV1HACA5EFJ-CE2",
+  "symbol": "BV1HACA5EFJ-CE2",
+  "part_type": "Power Switch",
+  "datasheet": {
+    "file": "datasheets/BV1HACA5EFJ-CE2.pdf",
+    "url": "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/ipd/bv1haca5efj-c-e.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p10 recommended operating conditions",
+    "Input Voltage Abs Max": "p5, VIN -0.3 to +40 V",
+    "On Resistance": "p10, RON max (150 mΩ typ at 25 °C)",
+    "Current Limit": "p26 table 2, IOCD2 vs RLIM; p10 IOCD1 5.7 / 8.5 / 11.3 A",
+    "Quiescent Current": "p10, ICC 2.0 typ / 4.5 max mA; ISTB 0.5 µA max at 25 °C, 20 µA at 150 °C",
+    "Min Operating Temperature": "p10, operating Tj -40 to +150 °C",
+    "Max Operating Temperature": "p10, Tj",
+    "Case/Package": "p1 package",
+    "Mounting Technology": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Temperatures are junction (Tj) limits; there is no ambient rating. θJA 27 °C/W on 2s2p, 130 °C/W on 1s (p6).",
+    "Variable overcurrent detection is latch-off: after tBLANK 30 ms typ the output turns off and FLAG goes low until EN is cycled (p10, p21). RLIM must be 50–200 kΩ; tolerance is wide (±35 %, e.g. 0.74–1.54 A at 100 kΩ).",
+    "Short-circuit protection is guaranteed only up to VIN 24 V (p5, VINLIM). Output clamp 45–55 V for inductive loads; EAS 62 mJ at 25 °C, 1 A.",
+    "Exposed pad is IN (power input), not GND: symbol pin 9 = IN is right; pads 7 and 8 are OUT. Pin 6 is N.C., connect to GND (p3).",
+    "Old field Description says 28 V; that is the operating max, the absolute max is 40 V. Old Datasheet field was empty; set to the ROHM PDF.",
+    "ROHM's product page lists design models only behind its support pages (no direct SPICE file found by curl); none used.",
+    "12-26 (short fields): On Resistance was \"200 mΩ @ Tj 25 °C; 330 mΩ @ Tj 150 °C\"; the field keeps the first rating only.",
+    "12-26 (short fields): Current Limit was \"0.75–2.07 A typ, set by RLIM 200–50 kΩ (1.14 A @ RLIM 100 kΩ); fixed limit 8.5 A typ\"; the field keeps the first rating only.",
+    "12-26 (short fields): Quiescent Current was \"4.5 mA @ VIN 24 V (on); 0.5 µA standby @ 25 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "no plain SPICE model downloadable from the ROHM product page"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "New Product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d233c10e1d29226e063b3b09ac5f9f052caf12550fe66687728409fcdcb7ae49",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:9acef748984e3dc08f13c6d715e560408857bee3488bf2a6305368248ac99c92",
+      "committed": false
+    }
+  ]
+}

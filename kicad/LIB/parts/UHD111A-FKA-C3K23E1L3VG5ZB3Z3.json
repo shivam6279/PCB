@@ -1,0 +1,66 @@
+{
+  "mpn": "UHD111A-FKA-C3K23E1L3VG5ZB3Z3",
+  "symbol": "UHD111A-FKA-C3K23E1L3VG5ZB3Z3",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/UHD111A-FKA-C3K23E1L3VG5ZB3Z3.pdf",
+    "url": "https://www.mouser.com/datasheet/2/723/HB_UHD111A_FKA-3402029.pdf"
+  },
+  "sources": {
+    "Forward Voltage": "datasheet VF(min)–VF(max)",
+    "Forward Current Max": "datasheet absolute maximum ratings",
+    "Luminous Intensity": "datasheet IV(avg)",
+    "Wavelength": "datasheet dominant wavelength",
+    "Min Operating Temperature": "datasheet Topr -40 to +85 °C",
+    "Max Operating Temperature": "datasheet Topr",
+    "Case/Package": "p8 mechanical dimensions",
+    "Mounting Technology": "p8",
+    "Manufacturer": "datasheet",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Description said \"10A/10A/10A\": the maximum is 10 mA per colour (p2). Replaced.",
+    "Pinout (p8): 1 = blue cathode, 2 = green cathode, 3 = red cathode, 4 = common anode; the symbol (B, G, R, A) agrees.",
+    "Old fields had no Manufacturer, Case/Package, temperatures or Mounting Technology; added from the datasheet.",
+    "SPICE: no maker model (Cree LED publishes none). Fitted per colour from two points of the p5 forward curves (read off the graphs); out\\spice\\UHD111A_FKA_C3K23E1L3VG5ZB3Z3.lib holds the three diodes in one subckt (terminals A KR KG KB). Each channel was verified on its own.",
+    "Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [
+    "model.fit vf points: read off small graphs (±0.03 V).",
+    "model.fit Rs per channel is not a datasheet value: chosen so the emission coefficient comes out 2 (red) / 2.5 (green, blue) through the two curve points."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/UHD111A_FKA_C3K23E1L3VG5ZB3Z3.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1c1ce4325ba37f5faa00cffb64e954672b4e20e00fe03c57332f86e3670be933",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:782994daa991b494af4f313e63a35c79859bda0771fc9eafc9f6ab6e6cd5a523",
+      "committed": false
+    }
+  ]
+}

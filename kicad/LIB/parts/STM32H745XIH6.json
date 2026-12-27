@@ -1,0 +1,58 @@
+{
+  "mpn": "STM32H745XIH6",
+  "symbol": "STM32H745XIH6",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/stm32h745xi.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stm32h745xi.pdf"
+  },
+  "sources": {
+    "Core": "p1 features",
+    "Max Clock": "p1; VOS0 only with LDO, TJ ≤ 105 °C",
+    "Flash": "p240, I = 2 MB",
+    "RAM": "p1 features",
+    "Supply Voltage Range": "p14: 1.71 V with the internal supervisor, down to 1.62 V with an external supervisor (PDR_ON low)",
+    "Max Operating Temperature": "ordering information, temperature code",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "480 MHz (VOS0) only with the LDO regulator on and TJ ≤ 105 °C; with SMPS the M7 tops out at 400 MHz.",
+    "Supply below 1.71 V needs an external supervisor with PDR_ON tied to VSS.",
+    "12-26 (short fields): Max Clock was \"480 MHz @ M7; 240 MHz @ M4\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:95da2350622072fdc383cd2c0d9624907fe364c2edb750f17efce99613093123",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0929c0cba245836ec1715d62b76b427501cefae16c007f4da18917d54798b2db",
+      "committed": false
+    }
+  ]
+}

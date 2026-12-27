@@ -1,0 +1,65 @@
+{
+  "mpn": "B2972USNG20D000814U1930",
+  "symbol": "B2972USNG20D000814U1930",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/B2972USNG20D000814U1930.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2406/B2972USNG20D000814U1930%20V1.1.pdf"
+  },
+  "sources": {
+    "Forward Voltage": "p7, electro-optical characteristics, typ (max 2.4 V red, 3.9 V green); test current 20 mA p6",
+    "Forward Current Max": "p7, absolute maximum ratings, both dice",
+    "Luminous Intensity": "p7, typ",
+    "Wavelength": "p7, dominant",
+    "Min Operating Temperature": "p7, TOP",
+    "Max Operating Temperature": "p7, TOP",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The model maps by the datasheet (physical pads), not by the wrong symbol pin names: pin 1 = A, pin 2 = K of the green die.",
+    "Only one die is modelled (the fitted model has two terminals): the green die on pins 1–2. Red die on pins 4 (A) / 3 (K): Vf 2.0 V @ 20 mA typ; a second model would be needed to simulate it.",
+    "Pulse forward current 40 mA red / 60 mA green (1/10 duty, 0.1 ms); power 48 mW red / 78 mW green (p7).",
+    "Old field \"Pins = 2\" is wrong (4 pads).",
+    "Correction 12-24 (checked on the datasheet p7 polarity drawing): the symbol is RIGHT (pin 1 = cathode Die1, pin 2 = anode Die1, pin 3 = anode Die2, pin 4 = cathode Die2); an earlier note here said the LEDs were reversed, which was wrong. The model pin map was the error: Sim.Pins is now 1=K 2=A.",
+    "fixed 12-25: Pins field 2 -> 4 (4 pads); Sim.Pins 1=K 2=A unchanged.",
+    "12-25: both dice modelled (template \"dice\", models.py: separate-die LED, subckt terminals A1 K1 A2 K2, one fitted diode per die to its own colour's p7 table typ and forward curve); Sim.Pins 1=K1 2=A1 3=A2 4=K2."
+  ],
+  "unsure": [
+    "model: curves read off the p9 graph by colour (about ±0.01 V). Die 1 green keeps the curve shape moved up 0.22 V onto the p7 typ 3.3 V @ 20 mA (the curve itself shows 3.08 V @ 20 mA); its fitted N = 5.8 is high (curve fit of an InGaN die). Die 2 red: curve and table agree (2.0 V @ 20 mA)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/B2972USNG20D000814U1930.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:db8e278d01a7b03c30340a63f4707c02915f73f95250f4a10df08823bed94215",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:5483fa30b0f33e3d7e05061e06e63a1c377bff93665ba0259c917ec71283ae1f",
+      "committed": false
+    }
+  ]
+}

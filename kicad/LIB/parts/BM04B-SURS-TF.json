@@ -1,0 +1,59 @@
+{
+  "mpn": "BM04B-SURS-TF",
+  "symbol": "BM04B-SURS-TF",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/JST_SUR_series.pdf",
+    "url": "https://www.jst-mfg.com/product/pdf/eng/eSUR.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "eSUR p1",
+    "Voltage Rating": "eSUR p1",
+    "Positions": "eSUR p2 header table",
+    "Mating Part": "eSUR p2 socket table",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Current 0.5 A with AWG #32, 0.2 A with AWG #36 (eSUR p1). IDC socket, 7-strand tin-coated wire only.",
+    "Mating: IDC socket 04SUR-32S (AWG #32) or 04SUR-36L (AWG #36).",
+    "Symbol pin names are wrong: 3=1, 4=2 (should match the number). S1/S2 are the solder tabs (reinforcement), named \"1\"/\"2\"; check the symbol.",
+    "Old Datasheet field was empty; set to the JST SUR sheet. Old Mounting Technology \"Board\" replaced.",
+    "fixed 12-25: pins 3/4 named 3/4 (were \"1\"/\"2\"); solder tabs S1/S2 named MP (were \"1\"/\"2\").",
+    "12-26 (short fields): Current Rating per Contact was \"0.5 A @ AWG 32; 0.2 A @ AWG 36\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:9bbcbc42d9f325b0a39ca657efcbba6cc0b0cd5236f76e3e80dc7a7b13b89f83",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4d05ca8deb33507c178c9f3c46a4878cb2db2e403cf291fa774b2af6d4c23d62",
+      "committed": false
+    }
+  ]
+}

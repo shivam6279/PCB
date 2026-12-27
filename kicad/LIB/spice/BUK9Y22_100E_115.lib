@@ -1,0 +1,7 @@
+* BUK9Y22-100E,115: FITTED by Kiluminium from datasheet values, not the maker's model.
+* VDMOS from Vgs(th) 0.799 V, Rds(on) 0.0168 Ω at Vgs 10 V, Ciss/Coss/Crss, body diode 0.82 V at 15 A.
+* Terminals: D G S. Datasheet: https://cdn.eicom.ru/media/PDF/3920987.pdf
+.subckt BUK9Y22_100E_115 D G S
+M1 D G S S BUK9Y22_100E_115_M
+.model BUK9Y22_100E_115_M VDMOS(VTO=0.799 KP=215.643 RD=0.0130368 RS=0.0032592 LAMBDA=0.01 CGDMAX=5.2e-10 CGDMIN=3.9e-11 CGS=3.35e-09 CJO=1.06e-10 IS=4.96259e-11 N=1.2 RB=0.0084 BV=100 TT=2.56944e-08)
+.ends

@@ -1,0 +1,66 @@
+{
+  "mpn": "ESDLC3V3L-TP",
+  "symbol": "ESDLC3V3L-TP",
+  "part_type": "TVS",
+  "datasheet": {
+    "file": "datasheets/ESDLC3V3L-TP.pdf",
+    "url": "https://www.mccsemi.com/pdf/Products/ESDLC3V3L(DFN1006-2).pdf"
+  },
+  "sources": {
+    "Standoff Voltage": "p2, VRWM",
+    "Breakdown Voltage Min": "p2, VPT min (punch-through, IT 2 µA); snap-back VSB 2.8 V @ 50 mA",
+    "Clamping Voltage": "p2, VC max, 8/20 µs",
+    "Peak Pulse Current": "p1, IEC 61000-4-5",
+    "Peak Pulse Power": "p1",
+    "Capacitance": "p2, CJ typ, 1 MHz",
+    "Direction": "symbol and DigiKey; datasheet circuit drawing is an image",
+    "Min Operating Temperature": "p1, junction",
+    "Max Operating Temperature": "p1, junction",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Punch-through device: no avalanche breakdown voltage; the list field holds VPT (3.5 V min) instead. It snaps back to 2.8 V at 50 mA, which the fitted model does not show.",
+    "The model is fitted to max values (no typical given): break at 3.5 V, 1.15 Ω to reach 15 V at 10 A; at 1 A it gives about 4.7 V vs 7 V max in the sheet.",
+    "Old Datasheet field points to the \"-A\" revision PDF; datasheet_url (the copy read) is used.",
+    "Symbol pin 1 = anode, pin 2 = cathode (cathode band of footprint 0402 at pad 2).",
+    "12-26 (short fields): Clamping Voltage was \"15 V @ Ipp 10 A; 7 V @ Ipp 1 A\"; the field keeps the first rating only.",
+    "12-26 (short fields): Capacitance was \"22 pF @ Vr 0 V; 14 pF @ Vr 3.3 V\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Direction: the datasheet shows it only as a drawing; taken from the symbol and the distributor data."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/ESDLC3V3L_TP.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5affb1e3864375ae460b4b77802ea11524738870146b8e339335aac4863b1b42",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:6783aef6b9ea415a66e9827c832450dab05271813ed70119cee7c6f0b68a3eb2",
+      "committed": false
+    }
+  ]
+}

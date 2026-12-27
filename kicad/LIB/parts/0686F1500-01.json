@@ -1,0 +1,61 @@
+{
+  "mpn": "0686F1500-01",
+  "symbol": "0686F1500-01",
+  "part_type": "Fuse",
+  "datasheet": {
+    "file": "datasheets/0686F1500-01.pdf",
+    "url": "https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-c2f-series.pdf"
+  },
+  "sources": {
+    "Rated Current": "p2, row 0686F1500-XX: 1.5 A, marking code R",
+    "Voltage Rating": "p1, 300 mA–8 A / 32 V AC, 63 V DC",
+    "Breaking Capacity": "p1, 35 A @ 32 V AC, 50 A @ 63 V DC",
+    "Speed": "p1, \"Fast Acting\"",
+    "Resistance": "p2, nominal cold resistance 0.088 Ω",
+    "Min Operating Temperature": "p1, -55 °C to 125 °C",
+    "Max Operating Temperature": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Max voltage drop 0.185 V and 0.28 W at 1.5 A; melting I²t 0.008 A²s at 10 In (p2).",
+    "Bel recommends running at no more than 80 % of rating continuously (p2 note).",
+    "Old description gave only the 35 A AC interrupting rating; DC is 50 A @ 63 V. Old Datasheet field was empty.",
+    "12-26 (short fields): Voltage Rating was \"32 V AC; 63 V DC\"; the field keeps the first rating only.",
+    "12-26 (short fields): Breaking Capacity was \"35 A @ 32 V AC; 50 A @ 63 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:61e18265deb44c5bc106d6a8d27ce04c0d260ceddb345741b37a6f57f22a80cc",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:cb33344dda4dd3a0c844be6e38864a6b99ea8a4468b93e3eb4c4b7f43331d402",
+      "committed": false
+    }
+  ]
+}

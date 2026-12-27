@@ -178,8 +178,8 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_height_ratio": 1.0,
-          "td_length_ratio": 0.5,
+          "td_height_ratio": 0.7,
+          "td_length_ratio": 0.3,
           "td_maxheight": 2.0,
           "td_maxlen": 1.0,
           "td_on_pad_in_zone": false,
@@ -201,7 +201,7 @@
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
           "td_height_ratio": 1.0,
-          "td_length_ratio": 0.5,
+          "td_length_ratio": 1.0,
           "td_maxheight": 2.0,
           "td_maxlen": 1.0,
           "td_on_pad_in_zone": false,
@@ -1037,6 +1037,26 @@
         "via_diameter": 0.45,
         "via_drill": 0.2,
         "wire_width": 6
+      },
+      {
+        "name": "Net colour #6E6EFF",
+        "priority": 28,
+        "schematic_color": "rgba(110, 110, 255, 1.000)"
+      },
+      {
+        "name": "Net colour #FD8300",
+        "priority": 29,
+        "schematic_color": "rgba(253, 131, 0, 1.000)"
+      },
+      {
+        "name": "Net colour #FF6E6E",
+        "priority": 30,
+        "schematic_color": "rgba(255, 110, 110, 1.000)"
+      },
+      {
+        "name": "Net colour #FFFF00",
+        "priority": 31,
+        "schematic_color": "rgba(255, 255, 0, 1.000)"
       }
     ],
     "meta": {
@@ -1436,6 +1456,26 @@
       {
         "netclass": "SNS_U[1..4]",
         "pattern": "SNS_U4"
+      },
+      {
+        "netclass": "Net colour #6E6EFF",
+        "pattern": "3V3_MCU1"
+      },
+      {
+        "netclass": "Net colour #6E6EFF",
+        "pattern": "3V3_MCU2"
+      },
+      {
+        "netclass": "Net colour #FD8300",
+        "pattern": "5V"
+      },
+      {
+        "netclass": "Net colour #FFFF00",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Net colour #FF6E6E",
+        "pattern": "VBAT"
       }
     ]
   },

@@ -1,0 +1,43 @@
+{
+  "mpn": "TJA1103AHN/0Z",
+  "symbol": "TJA1103AHN",
+  "part_type": "Interface",
+  "datasheet": {
+    "file": "datasheets/TJA1103AHN.pdf",
+    "url": "https://www.nxp.com/docs/en/data-sheet/TJA1103.pdf"
+  },
+  "sources": {
+    "Standard": "p1-2 features",
+    "Data Rate": "p1 general description",
+    "Supply Voltage Range": "p190 table 341, VDDA_AO / VREGD_IN 3.3 V or 2.5 V operation, VDDIO 1.8 / 2.5 / 3.3 V signalling",
+    "Bus Fault Voltage": "p189 table 340, Vx on TRX_P, TRX_M -0.5 to +4 V; Vtrt pulses 1, 2a, 3a, 3b",
+    "ESD Rating": "p189-190 table 340, VESD",
+    "Min Operating Temperature": "p190 table 340, Tamb -40 to +125 °C (Tvj 150 °C leading)",
+    "Max Operating Temperature": "p190",
+    "Case/Package": "p2 features, 36-pin HVQFN 6 x 6 mm"
+  },
+  "curves": {},
+  "notes": [
+    "Symbol is TJA1103AHN, MPN TJA1103AHN/0Z (the orderable reel). The A variant has MII/RMII/RGMII; the B variant (SGMII) has different pins 29/34 (VDDA_SO/SI).",
+    "125 °C ambient only if self-heating is ≤25 °C (Tvj 150 °C limit, Rth(j-a) 38 K/W on 2s2p) (p190 note 6).",
+    "MDI pins need no external ESD protection or filter (p2), but the common-mode choke / termination of the application circuit (section 13) is still needed for EMC.",
+    "Bus Fault Voltage: the PHY's MDI is AC coupled in the application; the DC limit of the pins themselves is only -0.5 to +4 V.",
+    "Old field Supply Voltage repeats Supply Voltage Range and is dropped; the DigiKey and Mouser links are purchase links (not kept); their part numbers stay."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "IBIS only if needed; no SPICE"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  }
+}

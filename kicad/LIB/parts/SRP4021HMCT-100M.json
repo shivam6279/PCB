@@ -1,0 +1,84 @@
+{
+  "mpn": "SRP4021HMCT-100M",
+  "symbol": "SRP4021HMCT-100M",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/SRP4021HMCT-100M.pdf",
+    "url": "https://www.bourns.com/docs/Product-Datasheets/SRP4021HMCT.pdf"
+  },
+  "sources": {
+    "Inductance": "p1 table @ 100 kHz 1 V",
+    "DC Resistance": "p1 DCR typ 126 / max 145 mΩ",
+    "Rated Current": "p1 Irms typ (ΔT 40 °C)",
+    "Saturation Current": "p1 table, Isat typ (inductance drops 30 %); rated",
+    "Self-Resonant Frequency": "p1 SRF min 17 MHz",
+    "Case/Package": "p1 dimensions 4.3 ±0.3 × 4.2 ±0.2 × 1.9 ±0.2 mm",
+    "Min Operating Temperature": "p1 general specifications -40 to +125 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0,
+        0.9,
+        1.8,
+        2.25,
+        2.7,
+        3.3,
+        3.6,
+        4.5
+      ],
+      "y_µH": [
+        9.99,
+        9.58,
+        8.95,
+        8.47,
+        7.94,
+        7.27,
+        6.89,
+        5.63
+      ],
+      "page": 2
+    }
+  },
+  "notes": [
+    "Old DCR \"0.145\" had no unit: it is the 145 mΩ maximum (126 mΩ typ).",
+    "Carbonyl powder core. Curve points read off the p2 L vs I chart by eye (±0.2 µH). Model uses typical DCR and the SRF minimum.",
+    "12-25: Saturation Current 3.3 A typ @ ΔL -30 % from p1 table, Isat typ (inductance drops 30 %); model saturates (fitted to the L vs I chart, p2).",
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/SRP4021HMCT_100M.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "New Product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:3c4d04f6fcb287d63e925b97aa7087c196b022fa6ab154451cda16ed6ae18fd9",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c5b6cdbdefff4b8a3f9b73511533ae6a00321510a7996005737e052ad68cded7",
+      "committed": false
+    }
+  ]
+}

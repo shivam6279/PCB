@@ -1,0 +1,8 @@
+* C0402C104K4RACAUTO: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-07 F, ESR 0.0216 Ω, ESL 4.4e-10 H, DC bias C/(1+(V/12.5893 V)^2.3).
+* Terminals: 1 2. Datasheet: https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf
+.subckt C0402C104K4RACAUTO 1 2
+R1 1 a 0.0216
+L1 a b 4.4e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/12.5893,2.3))'
+.ends

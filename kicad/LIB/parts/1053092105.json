@@ -1,0 +1,68 @@
+{
+  "mpn": "1053092105",
+  "symbol": "1053092105",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/1053092105.pdf",
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/105/105309/1053092105_sd.pdf"
+  },
+  "sources": {
+    "Positions": "SD-105309-100 rev H1 p3 table (105309-2105)",
+    "Current Rating per Contact": "Molex PS-105300-100 rev H (2020-07-29), copy at https://www.zeuthen.desy.de/~sulanke/Projects/ICECUBE/mDOM/PCA/mainboard_con/con_MOLEX-Nano-Fit-105300.pdf, sec 4.3",
+    "Voltage Rating": "PS-105300-100 sec 4.1",
+    "Max Operating Temperature": "PS-105300-100 sec 4.4 (tin)",
+    "Min Operating Temperature": "PS-105300-100 sec 4.4",
+    "Mating Part": "SD-105309-100 rev H1 p5 note 5",
+    "Mounting Technology": "SD-105309-100 rev H1 p1 recommended PCB layout (plated holes)",
+    "Total Current Rating": "Molex PS-105300-100 rev H (Nano-Fit product spec, referenced on the part drawing; copy at LIB/datasheets/Molex_PS-105300-100.pdf), p7 sec 4.3 table \"Wire to Board Current Rating (Amp Max.) ... Connector fully loaded with all circuits powered\", 20 AWG row, single row 5-circuit column: *7.25 A (* = interpolated by Molex in the table); note 4 p8 \"Data is for all circuits powered.\"",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Drawing SD-105309-100 rev H1 p3: 105309-2105 = 5 circuits, tin contact area, natural housing; vertical, single row, kinked pins, through hole, PCB 1.6–2.4 mm.",
+    "Current is Molex's guideline at 20 AWG with every circuit powered and 30 °C rise (PS-105300-100 table 4.3): 22 AWG gives less (6.5 A at the smallest size). Derate for ambient, trace size and neighbours.",
+    "Operating temperature includes the current's temperature rise: 105 °C max for tin, 115 °C for gold (PS sec 4.4).",
+    "molex.com refused every download here (curl timed out, headless browser got HTTP/2 protocol errors), so the product specification came from a third-party copy.",
+    "Old Max Current Rating \"8A\" disagrees: the spec gives 7.25 A for 5 circuits (single row, 20 AWG).",
+    "Old Max Operating Temperature \"115°C\" disagrees: 105 °C for tin plating (PS sec 4.4).",
+    "Old Voltage Rating \"300V\" disagrees: the spec gives 250 V AC (RMS)/DC (sec 4.1).",
+    "Old Description (\"2Pos ... Molex 105309-2202\") was wrong: 105309-2105 is 5 circuits, tin (drawing p3); description rewritten.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "Old Mounting Technology \"Board\" replaced with \"Through Hole\".",
+    "12-25 (card 45): Total Current Rating 36.25 A @ all 5 circuits powered (7.25 A each, 20 AWG wire): Molex PS-105300-100 rev H (Nano-Fit product spec, referenced on the part drawing; copy at LIB/datasheets/Molex_PS-105300-100.pdf), p7 sec 4.3 table \"Wire to Board Current Rating (Amp Max.) ... Connector fully loaded with all circuits powered\", 20 AWG row, single row 5-circuit column: *7.25 A (* = interpolated by Molex in the table); note 4 p8 \"Data is for all circuits powered.\""
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8fb7ea9fa40352820052b50d29b065fa7cd7d9e0daa68dba573829aceed12648",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Total Current Rating from the maker's document (card 45); Assembly field: Wave (card 39)",
+      "what": "Total Current Rating added \"36.25 A @ all 5 circuits powered (7.25 A each, 20 AWG wire)\"; Assembly added \"Wave\"",
+      "fingerprint": "v1:ba90a18abb6839dd3c6cdde25e84b0be34f76c5067efc25f96e35d9085828a5b",
+      "committed": false
+    }
+  ]
+}

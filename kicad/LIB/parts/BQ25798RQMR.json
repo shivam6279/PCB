@@ -1,0 +1,66 @@
+{
+  "mpn": "BQ25798RQMR",
+  "symbol": "BQ25798RQMR",
+  "part_type": "Battery Charger",
+  "datasheet": {
+    "file": "datasheets/BQ25798RQMR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/bq25798.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p9 VVBUS_OP",
+    "Input Voltage Abs Max": "p7 VBUS, VAC1/2",
+    "Output Voltage Range": "p10 VREG_RANGE, VSYSMIN_REG_RNG",
+    "Output Current Max": "p11 ICHG_RANGE",
+    "Current Limit": "p11 IINDPM_RANGE",
+    "Switching Frequency": "p1",
+    "Quiescent Current": "p1, p8 IQ_BAT_ON",
+    "Max Operating Temperature": "p7 TA ambient -40–85 °C",
+    "Chemistry": "p1 Description",
+    "Cells": "p1 title and Features",
+    "Charge Current Max": "p7 Recommended Operating Conditions (fast charging current); p11 ICHG_RANGE 0.05–5 A",
+    "Charge Voltage": "p10 VREG_RANGE, VREG_STEP",
+    "Topology": "p1 Description",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Battery charger, not a plain regulator: Switching Regulator is the closest Part Type.",
+    "Old Max Operating Temperature 125°C is the junction limit; the datasheet ambient range is -40–85 °C (p7). Changed to 85 °C.",
+    "No feedback pin: voltages and currents are set over I2C and the PROG resistor (PROG sets default frequency and cell count at power-up).",
+    "12-25: Part Type Switching Regulator -> Battery Charger; fields filled from the datasheet"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "No PSpice or TINA-TI model found on the TI product page."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:434ca3bd3d0320f9b5576bce5490e0627f9aa8ec0841e511f85fb3e288c240f7",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:dbed2b2c2d058dc802f310326bed5121e429a113ee7ed23eb7acb453422fd57d",
+      "committed": false
+    }
+  ]
+}

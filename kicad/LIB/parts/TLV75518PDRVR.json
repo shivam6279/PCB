@@ -1,0 +1,66 @@
+{
+  "mpn": "TLV75518PDRVR",
+  "symbol": "TLV75518PDRVR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/tlv755p.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+  },
+  "sources": {
+    "Datasheet": "corrected: TLV755P datasheet SBVS320D (downloaded to maker\\TLV75518PDRVR\\tlv755p.pdf)",
+    "Input Voltage Range": "tlv755p p4 Recommended Operating Conditions VIN 1.45-5.5 V",
+    "Input Voltage Abs Max": "tlv755p p4 Absolute Maximum Ratings VIN -0.3 to 6.0 V",
+    "Output Voltage": "tlv755p p27 orderable TLV75518PDRVR",
+    "Output Current Max": "tlv755p p4 Recommended Operating Conditions IOUT 0-500 mA",
+    "Dropout": "tlv755p p6 VDO 1.8 V <= VOUT < 2.5 V, IOUT 500 mA: 325 mV typ, 380 mV max (TJ -40 to 85 °C), 400 mV max (TJ -40 to 125 °C)",
+    "Quiescent Current": "tlv755p p5 IGND 25 µA typ, 31 µA max at TJ 25 °C, IOUT 0",
+    "PSRR": "tlv755p p6 VIN = VOUT + 1 V, IOUT 50 mA",
+    "Output Capacitor Required": "tlv755p p4 Recommended Operating Conditions COUT 1-200 µF",
+    "Min Operating Temperature": "tlv755p p4 Recommended Operating Conditions, junction TJ",
+    "Max Operating Temperature": "tlv755p p4 Recommended Operating Conditions, junction TJ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Datasheet corrected: the library pointed at the TLV1851-Q1 comparator datasheet; the right one is https://www.ti.com/lit/ds/symlink/tlv755p.pdf.",
+    "Old Dropout Voltage 400mV is the max over TJ -40 to 125 °C for 1.8 V out; typical is 325 mV.",
+    "Pinout checked against tlv755p p3 DRV: 1 OUT, 2 NC, 3 GND, 4 EN, 5 NC, 6 IN, thermal pad (matches the symbol).",
+    "Foldback current limit 720 mA typ, 355 mA into a short (p5).",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default).",
+    "12-26 (short fields): PSRR was \"52 dB @ 1 kHz; 46 dB @ 100 kHz; 52 dB @ 1 MHz\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/TLV75518PDRVR/TLV75518P_TRANS.lib",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/sbvm840",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d3e0b2038fa19443f75a21aed1873429f36b29f087769beb7fe3a685ea2fd303",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:355961fcba4ddd031076540c66c0de1096bf8ac161e9cdaf4b46a0d61fadb7c9",
+      "committed": false
+    }
+  ]
+}

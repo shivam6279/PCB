@@ -1,0 +1,78 @@
+{
+  "mpn": "GCM1555C1H7R0CA16J",
+  "symbol": "GCM1555C1H7R0CA16J",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GCM1555C1H7R0CA16J.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1555C1H7R0CA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "p2 Rated Value (GCM1555C1H7R0CA16-01A reference sheet)",
+    "Tolerance": "p2 Rated Value",
+    "Voltage Rating": "p2 Rated Value",
+    "Dielectric": "p2 Temperature Characteristics (Public STD code)",
+    "Min Operating Temperature": "p2 Operating Temp. Range",
+    "Max Operating Temperature": "p2 Operating Temp. Range",
+    "Case/Package": "p2 Type & Dimension (size code)",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange: 0 % change up to the rated voltage",
+    "Mounting Technology": "p2 Mounting Method (SMD chip)",
+    "Manufacturer": "p1",
+    "MPN": "p2 part numbering; package code J in the p2 Package table",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0,
+        50
+      ],
+      "y_%": [
+        0,
+        0
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1Vrms"
+    }
+  },
+  "notes": [
+    "C0G: Murata SimSurfing shows no capacitance change with DC bias (0 % up to the rated voltage).",
+    "SPICE: Murata's own netlist (SimSurfing / murata.com netlist library v79), broadband 100 Hz-6 GHz equivalent circuit at 25 °C, 0 V DC bias.",
+    "Old Tolerance \"3.5%\" is wrong: the datasheet gives ±0.25 pF (code C) for this 7 pF part.",
+    "Old Datasheet field was empty; now the Murata reference sheet address.",
+    "AEC-Q200 series (Murata GRT/GCM, automotive).",
+    "model.fit: ESR and ESL from Murata SimSurfing |Z| minimum (3229 MHz, 444 mΩ), bias points from SimSurfing."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/GCM1555C1H7R0CA16J/GCM1555C1H7R0CA16.mod",
+    "maker_file": "",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (gcm-n-v79 archive)",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8fd57f8f89d046e68a3b20ff1cc122fed6d181d9152b40517b776ab404d85f9f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:63ab71bfc784b77d1fbe3fa020ae65ee5bb3b2218165d5010cde8057a2007aaa",
+      "committed": false
+    }
+  ]
+}

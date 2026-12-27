@@ -1,0 +1,69 @@
+{
+  "mpn": "AZ1117IH-3.3TRG1",
+  "symbol": "AZ1117IH-3.3TRG1",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/AZ1117IH-3.3TRG1.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/AZ1117I.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p3, recommended VIN max 15 V (no min given); the min is VOUT + 1.5 V, the lower edge of the specified range 1.5 V ≤ VIN−VOUT ≤ 10 V (p5)",
+    "Input Voltage Abs Max": "p3, absolute maximum VIN 18 V",
+    "Min Operating Temperature": "p3, operating JUNCTION temperature -40 to +125 °C",
+    "Max Operating Temperature": "p3, operating JUNCTION temperature",
+    "Output Voltage": "p6, AZ1117I-3.3 VOUT 3.267/3.3/3.333 V at 25 °C (3.235–3.365 V over temperature)",
+    "Output Current Max": "p6, load regulation specified 1 mA ≤ IOUT ≤ 1 A; current limit 1 A min, 1.35 A typ",
+    "Dropout": "p6, VDROP SOT223 typ 1.2 V, max 1.3 V at IOUT 0.8 A",
+    "Quiescent Current": "p6, IQ IOUT 0, typ (6 mA max)",
+    "PSRR": "p6, f 120 Hz, COUT 22 µF, VIN−VOUT 3 V, IOUT 300 mA",
+    "Output Capacitor Required": "p2 note 4",
+    "Case/Package": "p10 ordering, H = SOT223",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Min Input Voltage 4.8 V is VOUT + 1.5 V, the lower edge of the datasheet's specified range; the datasheet itself gives no VIN min, only dropout 1.2 V typ / 1.3 V max at 0.8 A (so about 4.6 V works at 0.8 A). Kept as 4.8 V in Input Voltage Range.",
+    "Old Max Supply Voltage 15 V matches the recommended VIN max (p3); abs max is 18 V.",
+    "Old description said \"0-15V in\": there is no 0 V minimum, see above.",
+    "Old AECQ \"Yes\" disagrees with the datasheet: the AZ1117I is an industrial part; for AEC-Q parts Diodes says to contact them (p1). AECQ is order data so it is kept: check it.",
+    "Needs at least 1.7 mA typ (5 mA max) minimum load on the ADJ version (p3); quiescent current of this fixed version is 4 mA typ."
+  ],
+  "unsure": [
+    "Input Voltage Range: the 4.8 V minimum is derived from the spec condition VIN−VOUT ≥ 1.5 V, not stated as a minimum",
+    "Output Current Max: 1 A from the load-regulation range and the 1 A minimum current limit; no explicit rating",
+    "SOT223 tab: VOUT is the usual AZ1117 tab, not confirmed from the text extraction"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Diodes Incorporated publishes SPICE models only for discretes (its SPICE model library lists bipolar, MOSFET and diode models); no regulator model is listed, and the product page is behind a Cloudflare check that refuses automated access"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b91be467e392c62deaea35ea1e2c96a369abfb0c9d8ea5c6721a4eb1e073402f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:9b9db23c2eea396f3a6e55146959fde7a1e86f3e83e5c5863f952964aeaec1ad",
+      "committed": false
+    }
+  ]
+}

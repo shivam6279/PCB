@@ -1,0 +1,61 @@
+{
+  "mpn": "TC7PZ17FU,LJ(CT",
+  "symbol": "TC7PZ17FU,LJ(CT",
+  "part_type": "Logic",
+  "datasheet": {
+    "file": "datasheets/TC7PZ17FU_LJ_CT.pdf",
+    "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14436&prodName=TC7PZ17FU"
+  },
+  "sources": {
+    "Function": "p1 functional description; p2 truth table",
+    "Supply Voltage Range": "p3 operating ranges",
+    "Propagation Delay": "p7 tables 9.4 (25 °C) and 9.6 (-40 to 125 °C, J(CT parts)",
+    "Min Operating Temperature": "p1 note 2 / p3 note 4: ordering part numbers ending in J(CT are -40 to 125 °C",
+    "Max Operating Temperature": "p3",
+    "Case/Package": "p1 packaging US6",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Max Operating Temperature \"85°C\" disagrees with the datasheet: part numbers ending in J(CT (this one) are rated -40 to 125 °C; only the other order codes are -40 to 85 °C (p1, p3).",
+    "Output current ±24 mA at 3.0 V; unused inputs must be tied to VCC or GND (p3). Inputs and the powered-down output tolerate 5.5 V.",
+    "Old Min/Max Supply Voltage repeat Supply Voltage Range and are dropped. Pin assignment on p2 is a drawing; the symbol (1A, GND, 2A, 2Y, VCC, 1Y) matches the usual US6 pinout for this part but was not read from text.",
+    "12-26 (short fields): Propagation Delay was \"3.7 ns typ, 6.3 ns max @ Vcc 3.3 V, 15 pF; 4.4 ns typ, 7.2 ns max @ 3.3 V, 50 pF, 25 °C; 8.5 ns max @ 3.3 V, 50 pF, -40–125 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Pins: datasheet pin assignment is an image, not checked"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d3051bd68e9ecf748ea3cbdb1f9153e40efd3decf7c7551d34670e89f58f5ceb",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:dfd24582c9c608c235217d33c7be670247d18a35957f5197bae3b16f7ffa694a",
+      "committed": false
+    }
+  ]
+}

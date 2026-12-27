@@ -1,0 +1,62 @@
+{
+  "mpn": "ASMPH-0603-R47M-T",
+  "symbol": "ASMPH-0603-R47M-T",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/ASMPH-0603-R47M-T.pdf",
+    "url": "https://www.farnell.com/datasheets/2581450.pdf"
+  },
+  "sources": {
+    "Inductance": "p1, spec table, row ASMPH-0603-R47, 1 MHz",
+    "Tolerance": "p2, M = ±20 %",
+    "Saturation Current": "p1 table, Isat typ (L -30 %); rated",
+    "Rated Current": "p1, Irms max 1100 mA (+40 °C rise)",
+    "DC Resistance": "p1, DCR 0.15 Ω ±25 %",
+    "Self-Resonant Frequency": "p1, SRF min 180 MHz",
+    "Shielded": "p1, features: magnetically shielded",
+    "Min Operating Temperature": "p1, -40 °C to +85 °C",
+    "Max Operating Temperature": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old fields disagreed with the datasheet: DCR was \"98m\" (datasheet 150 mΩ ±25 %, up to 188 mΩ), Current - Saturation was 1.8 A (datasheet 1.2 A typ), and the temperature range was -55 to 125 °C (datasheet -40 to +85 °C).",
+    "Mounting Technology was \"SMT\", now \"Surface Mount\".",
+    "12-25: Saturation Current 1.2 A typ @ ΔL -30 % from p1 table, Isat typ (L -30 %); model saturates (fitted to Isat 1.2 A typ (L -30 %, p1) with the multilayer-ferrite curve shape of TDK MLP2520S4R7ST0S1 (p9 of its sheet) (ESTIMATED from Isat (no curve): multilayer-ferrite shape (TDK MLP2520 4.7 µH fit: n 1.976, floor 0.04) anchored at L -30 % at 1.2 A)).",
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/ASMPH_0603_R47M_T.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8f3ccf18705f3b0904a1f1ada3fe3988db991b043c2fb4cdba137cfd5c833861",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:54d894d6cde704e6e7e7f7fc4725af6a9df57d492b8b8fd9b68e783ed10868d3",
+      "committed": false
+    }
+  ]
+}

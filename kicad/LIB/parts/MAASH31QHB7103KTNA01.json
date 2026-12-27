@@ -1,0 +1,111 @@
+{
+ "mpn": "MAASH31QHB7103KTNA01",
+ "symbol": "HMF316B7103KFHT",
+ "part_type": "Capacitor Ceramic",
+ "datasheet": {
+  "file": "datasheets/HMF316B7103KFHT.pdf",
+  "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASH31QHB7103KTNA01"
+ },
+ "sources": {
+  "Manufacturer": "datasheet",
+  "Dielectric": "spec sheet (MAASH31QHB7103KTNA01) characteristics table",
+  "Tolerance": "spec sheet (MAASH31QHB7103KTNA01) characteristics table",
+  "Voltage Rating": "spec sheet (MAASH31QHB7103KTNA01) characteristics table",
+  "Capacitance": "spec sheet (MAASH31QHB7103KTNA01) characteristics table",
+  "Min Operating Temperature": "spec sheet -55 to +125 °C",
+  "Case/Package": "spec sheet dimensions",
+  "Max Operating Temperature": "spec sheet -55 to +125 °C",
+  "Mounting Technology": "SMD chip (datasheet)",
+  "Capacitance @ Rated Voltage": "Taiyo Yuden TY-COMPAS DC Bias characteristic (25 °C), typical"
+ },
+ "curves": {
+  "Capacitance change vs DC bias": {
+   "x_V": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0,
+    32.0,
+    36.0,
+    40.0,
+    44.0,
+    48.0,
+    52.0,
+    56.0,
+    60.0,
+    64.0,
+    68.0,
+    72.0,
+    76.0,
+    80.0,
+    84.0,
+    88.0,
+    92.0,
+    96.0,
+    100.0
+   ],
+   "y_%": [
+    0.0,
+    1.52,
+    3.05,
+    3.82,
+    3.85,
+    3.88,
+    3.66,
+    3.43,
+    3.12,
+    2.72,
+    2.31,
+    1.79,
+    1.27,
+    0.7,
+    0.07,
+    -0.56,
+    -1.29,
+    -2.01,
+    -2.76,
+    -3.52,
+    -4.29,
+    -5.1,
+    -5.91,
+    -6.76,
+    -7.64,
+    -8.52
+   ],
+   "source": "Taiyo Yuden TY-COMPAS DC Bias characteristic (25 °C) (change from the nominal capacitance)"
+  }
+ },
+ "notes": [
+  "DC bias (Taiyo Yuden TY-COMPAS DC Bias characteristic, typical): 1.01 % at 50 V, -8.52 % at the rated 100 V.",
+  "Taiyo Yuden renamed the part: HMF316B7103KFHT is now MAASH31QHB7103KTNA01 (spec sheet \"Previous PN\"). MPN kept as the library has it; maker files are under the new PN in maker\\HMF316B7103KFHT.",
+  "Footprint is named \"CAP 1206_3216 - 1.8MM\"; the part is 1.15 ±0.10 mm thick: check the 3D height.",
+  "model.fit: ESR from the maker |Z| minimum (58.2 MHz, 69.7 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+  "SPICE: Taiyo Yuden's \"Standard Model\" netlist from TY-COMPAS, 25 °C and 0 V DC bias; it does not follow DC bias. Sim.Library links the DC-bias fit instead (spice\\HMF316B7103KFHT.lib, fitted to the maker bias points, same pins); the maker's netlist is staged beside it, unlinked, in spice\\HMF316B7103KFHT\\ for 0 V work.",
+  "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+  "Old Datasheet field (https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=HMF316B7103KFHT&u=M) replaced by the datasheet read here (https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASH31QHB7103KTNA01).",
+  "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+  "fixed 12-25: MPN HMF316B7103KFHT -> MAASH31QHB7103KTNA01 (maker rename, same part; both active at Digi-Key/Mouser); symbol renamed",
+  "12-25: combined model: maker network + DC bias from Taiyo Yuden TY-COMPAS (measured, ty_CDCBA.json): Sim.Library links spice/MAASH31QHB7103KTNA01_bias.lib (subckt MAASH31QHB7103_TNA01, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/208.4 V)^4) (pad/fringe CL kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 3.8 % of the 10 maker points, 95.8 % of nominal at the rated 100 V. The simple fit spice/HMF316B7103KFHT.lib stays, unlinked."
+ ],
+ "unsure": [],
+ "model": {
+  "origin": "maker + DC bias (combined)",
+  "file": "spice/MAASH31QHB7103KTNA01_bias.lib",
+  "maker_file": "spice/HMF316B7103KFHT/MAASH31QHB7103KTNA01.cir",
+  "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=MAASH31QHB7103KTNA01&fileType=cir_file",
+  "why": "",
+  "fitted_file": "spice/HMF316B7103KFHT.lib"
+ },
+ "lifecycle": {
+  "value": "Active",
+  "checked": "2026-12-25",
+  "sources": {
+   "digikey": "Active",
+   "mouser": null
+  }
+ }
+}

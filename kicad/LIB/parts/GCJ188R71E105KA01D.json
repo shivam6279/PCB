@@ -1,0 +1,129 @@
+{
+  "mpn": "GCJ188R71E105KA01D",
+  "symbol": "GCJ188R71E105KA01D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GCJ188R71E105KA01D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188R71E105KA01-02B-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "datasheet Rated Value",
+    "Tolerance": "datasheet Rated Value",
+    "Voltage Rating": "datasheet Rated Value",
+    "Capacitance": "datasheet Rated Value",
+    "Min Operating Temperature": "datasheet Operating Temp. Range -55 to 125 °C",
+    "Case/Package": "datasheet Type & Dimension",
+    "MPN": "datasheet package code D = 180 mm reel paper tape",
+    "Max Operating Temperature": "datasheet Operating Temp. Range -55 to 125 °C",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1.0Vrms, typical",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0,
+        16.0,
+        17.0,
+        18.0,
+        19.0,
+        20.0,
+        21.0,
+        22.0,
+        23.0,
+        24.0,
+        25.0
+      ],
+      "y_%": [
+        0.0,
+        4.39,
+        1.83,
+        -5.02,
+        -13.86,
+        -23.08,
+        -31.78,
+        -39.51,
+        -46.17,
+        -51.78,
+        -56.47,
+        -60.37,
+        -63.61,
+        -66.33,
+        -68.62,
+        -70.59,
+        -72.3,
+        -73.82,
+        -75.21,
+        -76.51,
+        -77.75,
+        -78.97,
+        -80.17,
+        -81.39,
+        -82.62,
+        -83.86
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1.0Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1.0Vrms, typical): -65 % at 12.5 V, -83.9 % at the rated 25 V.",
+    "Soft termination (board-flex tolerant), AEC-Q200.",
+    "model.fit: ESR from the maker |Z| minimum (8.69 MHz, 16.1 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+    "SPICE: Murata's own netlist (murata.com netlist library v79), 25 °C and 0 V DC bias; it does not follow DC bias. Sim.Library links the DC-bias fit instead (spice\\GCJ188R71E105KA01D.lib, fitted to the maker bias points, same pins); the maker's netlist is staged beside it, unlinked, in spice\\GCJ188R71E105KA01D\\ for 0 V work.",
+    "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+    "Old Datasheet field (https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCJ188R71E105KA01-01.pdf) replaced by the datasheet read here (https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188R71E105KA01-02B-EN_PDF_CERAMICCAPACITORSMD).",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "12-25: combined model: maker network + DC bias from Murata SimSurfing (measured, simsurfing_c_dcbias_capchange.json): Sim.Library links spice/GCJ188R71E105KA01D_bias.lib (subckt GCJ188R71E105KA01, pins Port1 Port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/9.274 V)^1.76) (pad/fringe C13 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 8.4 % of the 200 maker points, 9.4 % of nominal at the rated 25 V. The simple fit spice/GCJ188R71E105KA01D.lib stays, unlinked."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GCJ188R71E105KA01D_bias.lib",
+    "maker_file": "spice/GCJ188R71E105KA01D/GCJ188R71E105KA01.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (gcj-n-v79 archive)",
+    "why": "",
+    "fitted_file": "spice/GCJ188R71E105KA01D.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:2b27d49b12a862925a15bdf0642ac9f088c748f1612885be43497ed686a33d31",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4783f3937a5247494b351ff04448e6fc8caa7d0b6237610f0f0243225cb5aa56",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "mpn": "293D107X0020E2TE3",
+  "symbol": "293D107X0020E2TE3",
+  "part_type": "Capacitor Electrolytic",
+  "datasheet": {
+    "file": "datasheets/293D107X0020E2TE3.pdf",
+    "url": "https://www.vishay.com/docs/40002/293d.pdf"
+  },
+  "sources": {
+    "Capacitance": "p8 Standard Ratings, 20 V row 293D107(1)020E(2)",
+    "Tolerance": "p1 ordering (X0 = ±20 %)",
+    "Voltage Rating": "p8 \"20 VDC at +85 °C; 13 VDC at +125 °C\"",
+    "ESR": "p8 max ESR at +25 °C, 100 kHz",
+    "Ripple Current": "p8 max ripple 100 kHz IRMS",
+    "Leakage Current": "p8 max DCL at +25 °C",
+    "Lifetime @ Temperature": "no lifetime rating for solid tantalum in the datasheet",
+    "Min Operating Temperature": "p1",
+    "Max Operating Temperature": "p1 (above 85 °C voltage derating is required)",
+    "Case/Package": "p2 Dimensions, case E: EIA 7343-43, H 4.0 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Solid tantalum (MnO2): voltage derating needed above 85 °C (13 V max at 125 °C); Vishay recommends further derating in low-impedance circuits (see doc 40192). Not short-circuit safe: limit inrush.",
+    "Part Type \"Capacitor Electrolytic\" is the list's nearest type for a solid tantalum.",
+    "Max DF 8 % at 120 Hz. ESR and DCL are maximum values; the fit uses them.",
+    "No plain SPICE file from Vishay: their 293D page points at the VITA_SPICE simulation program, not a netlist. Fitted."
+  ],
+  "unsure": [
+    "Lifetime @ Temperature: no rating in the datasheet, \"-\".",
+    "model.fit ESR/I_leak: datasheet maximums."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/293D107X0020E2TE3.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e471f933c97582482056488abc64a0e738c7c8f50f9e63c138acd361cd7489e9",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:451ef7c56f5fb46bd9f83a8a41d53134d9b55b910e532519ea6bf853c8fdc31e",
+      "committed": false
+    }
+  ]
+}

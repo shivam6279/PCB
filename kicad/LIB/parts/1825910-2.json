@@ -1,0 +1,59 @@
+{
+  "mpn": "1825910-2",
+  "symbol": "1825910-2",
+  "part_type": "Switch",
+  "datasheet": {
+    "file": "datasheets/1825910-2.pdf",
+    "url": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8-1773450-9_SECTION_C_TACTILE_SWITCHES&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=1825910-2"
+  },
+  "sources": {
+    "Current Rating": "distributors (Farnell, RS) and TE FSM family: 50 mA @ 24 V DC",
+    "Operating Force": "old description 160 gf; distributors 1.57-1.6 N",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "WRONG DATASHEET: the linked RS sheet is for 3-1825910-2 (260 gf, red round actuator, -40 to 105 °C), not 1825910-2. TE's own sheet could not be downloaded (te.com refuses scripts). Get the TE drawing for 1825910-2 and recheck force and temperature.",
+    "4 pins are two pairs connected inside (1-2 and 3-4 typical for 6 x 6 tactile switches); check against the TE drawing.",
+    "fixed 12-25: datasheet link and file now TE tactile switches section C, lists 1825910-2 as FSM2JAH (was an RS Components copy)",
+    "12-26: TE tactile switches catalog, FSMJ 6x6 THT drawing p12; PN list p13: 1825910-2 is FSM2JH (4.3 mm actuator, 1.6 N); the 12-25 note said FSM2JAH (that is 1825910-3)"
+  ],
+  "unsure": [
+    "Operating Force: 1.57 N (160 gf) from the old description and distributors, not from a TE sheet.",
+    "Min/Max Operating Temperature: -20/70 °C is the old field; one distributor gives -35/85 °C. Not confirmed by TE.",
+    "Case/Package: 6 x 6 mm from distributors."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:887125a4a5fad904741be5c4e28eda1510df26e5f666c826a40ea1028d9269a8",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:606cff0e1499ff94f2d11dfbd71255752dcd1bce163f5bfa3dd2d89c85fbbaea",
+      "committed": false
+    }
+  ]
+}

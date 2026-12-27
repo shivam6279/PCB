@@ -1,0 +1,127 @@
+{
+  "mpn": "CL21A226MOQNNNE",
+  "symbol": "CL21A226MOQNNNE",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/CL21A226MOQNNNE.pdf",
+    "url": "https://product.samsungsem.com/mlcc/CL21A226MOQNNN.do"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "spec sheet",
+    "Tolerance": "spec sheet",
+    "Voltage Rating": "spec sheet",
+    "Capacitance": "spec sheet",
+    "Min Operating Temperature": "spec sheet -55 to 85 °C",
+    "Case/Package": "spec sheet",
+    "Max Operating Temperature": "spec sheet -55 to 85 °C",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "Samsung EM weblib DC bias characteristic (25 °C, 120 Hz, 0.5 Vrms), typical",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        0.64,
+        1.28,
+        1.92,
+        2.56,
+        3.2,
+        3.84,
+        4.48,
+        5.12,
+        5.76,
+        6.4,
+        7.04,
+        7.68,
+        8.32,
+        8.96,
+        9.6,
+        10.24,
+        10.88,
+        11.52,
+        12.16,
+        12.8,
+        13.44,
+        14.08,
+        14.72,
+        15.36,
+        16.0
+      ],
+      "y_%": [
+        0.0,
+        0.01,
+        -8.89,
+        -21.03,
+        -32.4,
+        -42.99,
+        -51.39,
+        -58.12,
+        -63.55,
+        -68.04,
+        -71.72,
+        -74.78,
+        -77.4,
+        -79.76,
+        -81.96,
+        -83.36,
+        -84.42,
+        -85.36,
+        -86.25,
+        -87.09,
+        -87.9,
+        -88.68,
+        -89.44,
+        -90.17,
+        -90.86,
+        -91.51
+      ],
+      "source": "Samsung EM weblib DC bias characteristic (25 °C, 120 Hz, 0.5 Vrms) (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "Very strong DC bias (Samsung data): -63 % at 5 V, -84 % at 10 V, -91.5 % at the rated 16 V: under 2 µF left at 16 V.",
+    "model.fit: ESR from the maker |Z| minimum (1.53 MHz, 3.8 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+    "SPICE: Samsung's own netlist (weblib \"Static Precise\" model, HSPICE format, plain SPICE), 25 °C and 0 V DC bias; it does not follow DC bias. Sim.Library links the DC-bias fit instead (spice\\CL21A226MOQNNNE.lib, fitted to the maker bias points, same pins); the maker's netlist is staged beside it, unlinked, in spice\\CL21A226MOQNNNE\\ for 0 V work.",
+    "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+    "Old Datasheet field (http://www.samsungsem.com/kr/support/product-search/mlcc/CL21A226MOQNNNE.jsp) replaced by the datasheet read here (https://product.samsungsem.com/mlcc/CL21A226MOQNNN.do).",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "12-25: combined model: maker network + DC bias from Samsung EM (measured, sem_dcbias.json): Sim.Library links spice/CL21A226MOQNNNE_bias.lib (subckt CL21A226MOQNNN_Precise_DC0V_25degC, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/3.737 V)^1.68) (pad/fringe C8, C26, C27 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 6.1 % of the 100 maker points, 6.2 % of nominal at the rated 16 V. The simple fit spice/CL21A226MOQNNNE.lib stays, unlinked."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/CL21A226MOQNNNE_bias.lib",
+    "maker_file": "spice/CL21A226MOQNNNE/CL21A226MOQNNN_Precise_DC0V_25degC_H.lib",
+    "url": "https://weblib.samsungsem.com/mlcc/mlcc-ec.do?partNumber=CL21A226MOQNNN (Static, Precise, HSPICE .lib, DC 0 V, 25 °C; POST /mlcc/download.do)",
+    "why": "",
+    "fitted_file": "spice/CL21A226MOQNNNE.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d8b6350e2704ea22c5f090c3fcc4a9b1de9a057df51808558332b4ad37515266",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a2e4fda550c50ec0164212f3c67f696d04f87e24923bb86740ae150bd55ee642",
+      "committed": false
+    }
+  ]
+}

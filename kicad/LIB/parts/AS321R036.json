@@ -1,0 +1,63 @@
+{
+  "mpn": "AS321R036",
+  "symbol": "AS321R036",
+  "part_type": "Thermistor",
+  "datasheet": {
+    "file": "datasheets/AS321R036.pdf",
+    "url": "https://www.vishay.com/docs/24511/as.pdf"
+  },
+  "sources": {
+    "Case/Package": "Vishay Ametherm AS (doc 24511) p1 quick reference data, p2 electrical specifications, p3 mechanical (D 30 mm max)",
+    "Min Operating Temperature": "Vishay Ametherm AS (doc 24511) p1 quick reference data, p2 electrical specifications, p3 mechanical (D 30 mm max)",
+    "Max Operating Temperature": "Vishay Ametherm AS (doc 24511) p1 quick reference data, p2 electrical specifications, p3 mechanical (D 30 mm max)",
+    "Mounting Technology": "Vishay Ametherm AS (doc 24511) p1 quick reference data, p2 electrical specifications, p3 mechanical (D 30 mm max)",
+    "Resistance @ 25 °C": "Vishay Ametherm AS (doc 24511) p1 quick reference data, p2 electrical specifications, p3 mechanical (D 30 mm max)",
+    "Tolerance": "Vishay Ametherm AS (doc 24511) p1 quick reference data, p2 electrical specifications, p3 mechanical (D 30 mm max)",
+    "B Value (25/85)": "Vishay Ametherm AS (doc 24511) p1 quick reference data, p2 electrical specifications, p3 mechanical (D 30 mm max)",
+    "Power": "Vishay Ametherm AS (doc 24511) p1 quick reference data, p2 electrical specifications, p3 mechanical (D 30 mm max)",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "NTC inrush current limiter: max steady-state current 36 A up to 65 °C, max energy 300 J, max 480 VAC, max capacitance 20 700 µF at 120 VAC; R at 100 % current 0.007 Ω (p1–p2). Dissipation factor 78.5 mW/°C, thermal time constant 55 s, material B.",
+    "No B value is printed: the datasheet only names material type \"B\" for the beta and R/T curve. No operating temperature range or power rating is printed either; it is rated by steady-state current."
+  ],
+  "unsure": [
+    "B Value (25/85): not printed, only a material letter",
+    "Min/Max Operating Temperature: not printed in this datasheet",
+    "Power: not printed; rated by max steady-state current"
+  ],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:babc815aafa0ffc7c666eb5d49b6d3aa8909c13c026383d3e109952919259d68",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:72aaebc8ff9dc0c07aa760f934781fdefb074c83a0bf1893b74b2b3c32883e4c",
+      "committed": false
+    }
+  ]
+}

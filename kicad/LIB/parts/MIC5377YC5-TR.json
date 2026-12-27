@@ -1,0 +1,63 @@
+{
+  "mpn": "MIC5377YC5-TR",
+  "symbol": "MIC5377YC5-TR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/MIC5377YC5-TR.pdf",
+    "url": "https://docs.rs-online.com/a311/A700000014315668.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p3 operating ratings",
+    "Input Voltage Abs Max": "p3",
+    "Output Voltage": "p4 VREF 0.97-1.03 V; p10 section 4.5",
+    "Dropout": "p4 typ (max 200 mV)",
+    "Quiescent Current": "p4 IGND typ (max 45 µA)",
+    "PSRR": "p4, COUT 1 µF",
+    "Output Capacitor Required": "p10 section 4.2",
+    "Min Operating Temperature": "p3 junction temperature",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Many old fields were copied from a TI TPS763 part and are WRONG for this Microchip part: Voltage - Input (Max) 10 V (6 V abs max), Voltage - Output range 1.5-6.5 V, Iq 100 µA (29 µA), Package SC-74A/SOT-753/SOT-23-5 (it is SC-70-5), reverse-polarity protection (none), and Supplier Part Number 1 \"296-11014-1-ND\" is the DigiKey number of TI TPS76301DBVR. The list fields replace or drop the duplicates; the supplier fields are order data and were kept: correct them.",
+    "Old \"Output Voltage: Adjustable (1V min)\" agrees; the 5.3 V upper limit in the old Description is not in the datasheet (Vout max follows from Vin 5.5 V minus dropout).",
+    "Current limit 200-550 mA; output noise 200 µVrms.",
+    "fixed 12-25: distributor order-number fields removed (order by MPN; numbers come live from Digi-Key/Mouser).",
+    "fixed 12-25: fields trimmed to the Part Type list; removed Control Features, Current - Supply (Max), LastUpdated, Lifecycle Status, Minimum Order, Number of Regulators, Output Configuration, Output Type, Packaging, Part Status, Protection Features, Series, Pins, RoHS Compliant",
+    "12-26 (short fields): PSRR was \"60 dB @ 1 kHz; 50 dB @ 10 kHz\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "no plain SPICE model published (Microchip offers MPLAB Mindi simulator models only)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1cf70ad1505f45c8cdf400b38357fe521f28cc29a076f4d94e923cbc97d0e728",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:e822a6a166dcfb25ca5919bd6e8aee593b18af0cfdacbc01d6644913f3e494f2",
+      "committed": false
+    }
+  ]
+}

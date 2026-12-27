@@ -1,0 +1,8 @@
+* CC0805MKX5R8BB226: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-05 F, ESR 0.0026 Ω, ESL 2.1e-09 H, DC bias C/(1+(V/4.02717 V)^1.55).
+* Terminals: 1 2. Datasheet: https://www.mouser.com/datasheet/2/447/yago_s_a0000439884_1-2286515.pdf
+.subckt CC0805MKX5R8BB226 1 2
+R1 1 a 0.0026
+L1 a b 2.1e-09
+C1 b 2 C='2.2e-05/(1+pow(abs(v(b,2))/4.02717,1.55))'
+.ends

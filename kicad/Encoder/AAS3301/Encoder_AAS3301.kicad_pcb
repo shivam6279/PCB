@@ -40,12 +40,14 @@
 		(stackup
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
+				(color "White")
 			)
 			(layer "F.Paste"
 				(type "Top Solder Paste")
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
+				(color "Black")
 				(thickness 0.01)
 				(material "Solder Resist")
 				(epsilon_r 3.5)
@@ -66,6 +68,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
+				(color "Black")
 				(thickness 0.01)
 				(material "Solder Resist")
 				(epsilon_r 3.5)
@@ -75,6 +78,7 @@
 			)
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
+				(color "White")
 			)
 			(copper_finish "None")
 			(dielectric_constraints no)
@@ -1621,7 +1625,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -2127,7 +2131,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)

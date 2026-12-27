@@ -1,0 +1,66 @@
+{
+  "mpn": "Q0.032768-JTX310-7-10-T3-HMR-LF",
+  "symbol": "Q0.032768-JTX310-7-10-T3-HMR-LF",
+  "part_type": "Crystal",
+  "datasheet": {
+    "file": "datasheets/Q0.032768-JTX310-7-10-T3-HMR-LF.pdf",
+    "url": "https://www.jauch.com/downloadfile/57fdee275913a_20d22ff4fb2819939c7d/jtx310.pdf"
+  },
+  "sources": {
+    "Frequency": "p1 general data",
+    "Frequency Tolerance": "p1 order information, 10 = ±10 ppm at 25 ± 5 °C",
+    "Frequency Stability": "p1 table 1, T3 row: -400 ppm column; TC -0.034 typ / -0.04 max ppm/°C², turning point 25 ± 5 °C",
+    "Load Capacitance": "p1 order information, 7 pF",
+    "ESR": "p1, series resistance max 80 kΩ for T2 and T3 (option 3 none)",
+    "Drive Level": "p1, drive level max 0.5 µW",
+    "Min Operating Temperature": "p1 option 1, T3 = -40 to +125 °C",
+    "Max Operating Temperature": "p1 option 1, T3",
+    "Case/Package": "p1 dimensions 3.2 ± 0.1 × 1.5 ± 0.1 × 0.9 max mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old field Frequency \"32.769kHz\" is a typo: the crystal is 32.768 kHz.",
+    "Old ESR \"80k\" had no unit; datasheet: 80 kΩ max for T3 without the 70K option. Old Case/Package \"3.2.x1.5\" corrected.",
+    "Frequency stability is a parabola: Δf = TC·(T - 25 °C)², so it is 0 ppm near 25 °C and down to -400 ppm at the ends of -40–125 °C (T3 is only \"available\", not standard).",
+    "HMR = high mechanical reliability, 3000 g half sine 0.3 ms. Drive level max 0.5 µW: check the RTC/MCU oscillator does not overdrive it.",
+    "Fitted model: ESR is the max, C0 1.15 pF typical from the datasheet; C1 is not given so the template's 10 fF is used, far larger than a real tuning fork (a few fF): the motional values are not reliable, only F, ESR and C0."
+  ],
+  "unsure": [
+    "ESR, Drive Level: field holds the datasheet max",
+    "model C1: not in the datasheet"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/Q0_032768_JTX310_7_10_T3_HMR_LF.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:bc4994d58698577b1b16169c7d1bc790356f47bbf182fa996f69bbafd0b01ece",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4d9dc9024e292f57ce9018ddc5ae0bc3e7addcda0faff60e35a3a8f72657053d",
+      "committed": false
+    }
+  ]
+}

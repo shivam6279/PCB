@@ -1,0 +1,334 @@
+{
+  "title": "Solder tool",
+  "summary": "Solder paste tool board: plunger and auger steppers on TMC2209 drivers and two load cells on one ADS1220, controlled by an STM32G431 over CAN-FD.",
+  "requirements": [
+    {
+      "name": "Supply",
+      "value": "24 V on the same 4-pin connector as CAN",
+      "assumed": false
+    },
+    {
+      "name": "Connector",
+      "value": "JST SH 4-pin, placeholder until a higher-current one is picked",
+      "assumed": false
+    },
+    {
+      "name": "Motors",
+      "value": "Plunger and auger, NEMA8 or NEMA11, within the TMC2209 limit",
+      "assumed": false
+    },
+    {
+      "name": "Load cells",
+      "value": "2, smallest footprint: one two-channel ADC",
+      "assumed": false
+    },
+    {
+      "name": "Load cell type",
+      "value": "4-wire, 350 Ohm bridge",
+      "assumed": true
+    },
+    {
+      "name": "Average 24 V motor input current",
+      "value": "0.25 A each",
+      "assumed": true
+    }
+  ],
+  "blocks": [
+    {
+      "id": "conn",
+      "name": "24V \u002B CAN connector",
+      "kind": "",
+      "part": "BM04B-SRSS-TB(LF)(SN)"
+    },
+    {
+      "id": "prot",
+      "name": "Input protection",
+      "kind": "",
+      "part": "LTC4368CDD-2#PBF"
+    },
+    {
+      "id": "buck",
+      "name": "5V buck",
+      "kind": "",
+      "part": "AP63205WU-7"
+    },
+    {
+      "id": "ldo",
+      "name": "3V3 LDO",
+      "kind": "",
+      "part": "TLV77733PDBVR"
+    },
+    {
+      "id": "can",
+      "name": "CAN-FD PHY",
+      "kind": "",
+      "part": "TJA1051TK/3/1J"
+    },
+    {
+      "id": "mcu",
+      "name": "MCU",
+      "kind": "",
+      "part": "STM32G431KBU3"
+    },
+    {
+      "id": "pl",
+      "name": "Plunger stepper driver",
+      "kind": "",
+      "part": "TMC2209-LA"
+    },
+    {
+      "id": "au",
+      "name": "Auger stepper driver",
+      "kind": "",
+      "part": "TMC2209-LA"
+    },
+    {
+      "id": "adc",
+      "name": "Load cell ADC",
+      "kind": "",
+      "part": "ADS1220IRVAR"
+    },
+    {
+      "id": "lc1",
+      "name": "Load cell 1",
+      "kind": "",
+      "part": ""
+    },
+    {
+      "id": "lc2",
+      "name": "Load cell 2",
+      "kind": "",
+      "part": ""
+    },
+    {
+      "id": "swd",
+      "name": "SWD header",
+      "kind": "",
+      "part": "FTSH-107-01-L-DV-K"
+    }
+  ],
+  "links": [
+    {
+      "from": "conn",
+      "to": "prot",
+      "label": "24V_IN"
+    },
+    {
+      "from": "prot",
+      "to": "buck",
+      "label": "24V_MAIN"
+    },
+    {
+      "from": "buck",
+      "to": "ldo",
+      "label": "5V0"
+    },
+    {
+      "from": "conn",
+      "to": "can",
+      "label": "CAN_H, CAN_L"
+    },
+    {
+      "from": "can",
+      "to": "mcu",
+      "label": "FDCAN1 TX, RX"
+    },
+    {
+      "from": "mcu",
+      "to": "pl",
+      "label": "STEP, DIR, DIAG, UART addr 0"
+    },
+    {
+      "from": "mcu",
+      "to": "au",
+      "label": "STEP, DIR, DIAG, UART addr 1"
+    },
+    {
+      "from": "mcu",
+      "to": "adc",
+      "label": "SPI1, CS, DRDY"
+    },
+    {
+      "from": "lc1",
+      "to": "adc",
+      "label": "AIN0, AIN1"
+    },
+    {
+      "from": "lc2",
+      "to": "adc",
+      "label": "AIN2, AIN3"
+    },
+    {
+      "from": "swd",
+      "to": "mcu",
+      "label": "SWDIO, SWCLK, NRST"
+    }
+  ],
+  "rails": [
+    {
+      "name": "24V_IN",
+      "volts": 24,
+      "from": "",
+      "kind": "input",
+      "part": "BM04B-SRSS-TB(LF)(SN)",
+      "maxAmps": 1,
+      "loads": []
+    },
+    {
+      "name": "24V_MAIN",
+      "volts": 24,
+      "from": "24V_IN",
+      "kind": "switch",
+      "part": "LTC4368CDD-2#PBF",
+      "maxAmps": 2.5,
+      "loads": [
+        {
+          "name": "Plunger motor",
+          "amps": 0.25
+        },
+        {
+          "name": "Auger motor",
+          "amps": 0.25
+        }
+      ]
+    },
+    {
+      "name": "5V0",
+      "volts": 5,
+      "from": "24V_MAIN",
+      "kind": "buck",
+      "part": "AP63205WU-7",
+      "efficiency": 0.85,
+      "maxAmps": 2,
+      "loads": [
+        {
+          "name": "CAN transceiver",
+          "amps": 0.07
+        },
+        {
+          "name": "2 load cell bridges",
+          "amps": 0.029
+        },
+        {
+          "name": "ADS1220 analog",
+          "amps": 0.001
+        }
+      ]
+    },
+    {
+      "name": "3V3",
+      "volts": 3.3,
+      "from": "5V0",
+      "kind": "ldo",
+      "part": "TLV77733PDBVR",
+      "dropoutVolts": 0.585,
+      "maxAmps": 1,
+      "loads": [
+        {
+          "name": "MCU",
+          "amps": 0.06
+        },
+        {
+          "name": "LEDs, ADC digital, driver logic",
+          "amps": 0.02
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "mpn": "STM32G431KBU3",
+      "manufacturer": "STMicroelectronics",
+      "block": "mcu",
+      "function": "MCU",
+      "reason": "Same as the gantry board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": "https://www.st.com/resource/en/datasheet/stm32g431kb.pdf"
+    },
+    {
+      "mpn": "TMC2209-LA",
+      "manufacturer": "Trinamic",
+      "block": "pl",
+      "function": "Stepper driver",
+      "reason": "Same circuit as the main PnP board",
+      "quantity": 2,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "ADS1220IRVAR",
+      "manufacturer": "Texas Instruments",
+      "block": "adc",
+      "function": "24-bit ADC for both load cells",
+      "reason": "Two differential inputs, gain 128 and a ratiometric reference in one 3.5 x 3.5 mm package",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": "https://www.ti.com/lit/ds/symlink/ads1220.pdf"
+    },
+    {
+      "mpn": "TJA1051TK/3/1J",
+      "manufacturer": "NXP",
+      "block": "can",
+      "function": "CAN-FD transceiver",
+      "reason": "Same circuit as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "LTC4368CDD-2#PBF",
+      "manufacturer": "Analog Devices",
+      "block": "prot",
+      "function": "Input protection",
+      "reason": "Same circuit as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "AP63205WU-7",
+      "manufacturer": "Diodes Incorporated",
+      "block": "buck",
+      "function": "5 V buck",
+      "reason": "Same circuit as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
+    },
+    {
+      "mpn": "TLV77733PDBVR",
+      "manufacturer": "Texas Instruments",
+      "block": "ldo",
+      "function": "3.3 V LDO",
+      "reason": "Same circuit as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "ECS-250-12-33B2Q-JES-TR3",
+      "manufacturer": "ECS",
+      "block": "mcu",
+      "function": "25 MHz crystal",
+      "reason": "Same part as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    }
+  ],
+  "open": [
+    "Final 24 V \u002B CAN connector.",
+    "Load cell part numbers and their connector.",
+    "Motor part numbers, to set the run currents."
+  ],
+  "watch": [
+    "One ADS1220 reads the two load cells in turn, not at the same moment.",
+    "The bridges run from the 5 V buck output, which is also the ADC reference (REFP0, REFN0), so supply drift cancels. Filter it at the ADC.",
+    "Stepper sense resistors: use 110 mOhm instead of the main board\u0027s 2 mOhm, which gives 1.77 A RMS full scale.",
+    "Input protection sense resistor changes from 2 mOhm (25 A trip) to 20 mOhm (2.5 A trip).",
+    "The JST SH placeholder is rated 1.0 A, less than the 2.5 A protection trip current.",
+    "The LTC4368-2 disconnects at 3 mV reverse, so energy from a braking motor stays on this board\u0027s 24 V bus.",
+    "The overvoltage trip of the reused protection circuit is 31.9 V, above the 29 V maximum supply of the TMC2209 listed in the library."
+  ]
+}

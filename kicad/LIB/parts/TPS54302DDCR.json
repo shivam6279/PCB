@@ -1,0 +1,64 @@
+{
+  "mpn": "TPS54302DDCR",
+  "symbol": "TPS54302DDCR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/TPS54302DDCR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps54302.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4 ROC",
+    "Input Voltage Abs Max": "p4",
+    "Output Current Max": "p1",
+    "Current Limit": "p5 typ",
+    "Switching Frequency": "p5 fSW typ (290–510 kHz)",
+    "Feedback Voltage": "p5 VFB (0.581–0.611 V)",
+    "Quiescent Current": "p1, p5",
+    "Max Operating Temperature": "p4 ROC junction",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Frequency 510kHz is the maximum of the 290–510 kHz window; typical 400 kHz.",
+    "Old Temperature Grade AUTOMOTIVE: this datasheet claims no AEC-Q100 qualification.",
+    "Temperatures are junction (ROC).",
+    "12-26 (short fields): Current Limit was \"5 A @ high side, peak; 4 A @ low side, valley\"; the field keeps the first rating only.",
+    "12-26 (short fields): Quiescent Current was \"45 µA @ non-switching; 2 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Output Voltage Range: the datasheet gives no explicit maximum; it is limited by the maximum duty cycle."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/slvmbl9a, subckt TPS54302_TRANS), but plain ngspice refuses it: PSpice syntax, ngspice: no such function 'if'. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d0d7442fb76567795d4a542b5006b565e4bc623f12bb217da5104ca865be56ef",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0b60da0773541dbf7b4e51c95562b732b826143d4fa82974edb8a50c6f1ce1f4",
+      "committed": false
+    }
+  ]
+}

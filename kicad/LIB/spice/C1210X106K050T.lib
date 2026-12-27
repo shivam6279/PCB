@@ -1,0 +1,8 @@
+* C1210X106K050T: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias ESTIMATED from Samsung CL31A106MBHNNN (no maker data); ESR 5 mΩ and ESL by case are defaults), not the maker's model.
+* C 1e-05 F, ESR 0.005 Ω, ESL 1e-09 H, DC bias C/(1+(V/8.41395 V)^1.65).
+* Terminals: 1 2. Datasheet: https://www.holystonecaps.com/PDF/201612051328350.2017%20HCC%20Series.pdf
+.subckt C1210X106K050T 1 2
+R1 1 a 0.005
+L1 a b 1e-09
+C1 b 2 C='1e-05/(1+pow(abs(v(b,2))/8.41395,1.65))'
+.ends

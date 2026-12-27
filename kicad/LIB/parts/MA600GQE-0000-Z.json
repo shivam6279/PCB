@@ -1,0 +1,62 @@
+{
+  "mpn": "MA600GQE-0000-Z",
+  "symbol": "MA600GQE-0000-Z",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/MA600GQE-0000-Z.pdf",
+    "url": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MA600GQ/document_id/10535/"
+  },
+  "sources": {
+    "Accuracy": "p7 general characteristics, INL typ 0.2 / max 0.6 deg; after calibration 0.06 / 0.1 deg",
+    "Resolution": "p7, 12–15 bit (±3σ noise); p2 filter window table, FW 5 default 12.5 bit, 12 kHz",
+    "Interface": "p1 features; p13 SPI max clock 25 MHz, mode 0 and 3",
+    "Supply Voltage Range": "p6, VAVDD / VDVDD 3–3.6 V",
+    "Supply Current": "p6, IAVDD + IDVDD 5.5 / 7.5 / 9.5 mA at 25 °C",
+    "Min Operating Temperature": "p7, TOP -40 to +125 °C",
+    "Max Operating Temperature": "p7",
+    "Case/Package": "p3 ordering information",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "NOT RECOMMENDED FOR NEW DESIGNS: MPS refers to the MA600A (every datasheet page). -0000 = factory default register configuration, -Z = tape and reel (p3).",
+    "Magnet field 20–80 mT for best linearity (10–150 mT functional, 200 mT abs max) (p7).",
+    "Symbol pins 4 MOSI and 7 MISO are the datasheet's COPI and CIPO. Pin 17 (exposed pad) is No connection: float it, do not tie it to GND (p4). TEST (pin 10) must go to GND.",
+    "Footprint is LIB:IC_MA702GQ-Z (MA702 also QFN-16 3 x 3 mm); check that the pad layout matches the MA600 drawing.",
+    "Old Min Supply Voltage \"3.0V\" / Max \"3.6V\" agree and are dropped in favour of Supply Voltage Range."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "NRND",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Not For New Designs",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:64a8fa934ef6c202d0de37a474204b05185cc98c2b820b217351bcead6029298",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:71792cd6821dd2e5af33a3be46f2ba701b75e024a961407a78409d9c9b381784",
+      "committed": false
+    }
+  ]
+}

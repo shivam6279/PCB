@@ -1,0 +1,7 @@
+* STL220N6F7: FITTED by Kiluminium from datasheet values, not the maker's model.
+* VDMOS from Vgs(th) 3 V, Rds(on) 0.0012 Ω at Vgs 10 V, Ciss/Coss/Crss, body diode 0.78 V at 40 A.
+* Terminals: D G S. Datasheet: https://www.st.com/resource/en/datasheet/stl220n6f7.pdf
+.subckt STL220N6F7 D G S
+M1 D G S S STL220N6F7_M
+.model STL220N6F7_M VDMOS(VTO=3 KP=148.81 RD=0.000192 RS=4.8e-05 LAMBDA=0.01 CGDMAX=9.2e-10 CGDMIN=6.9e-11 CGS=6.27e-09 CJO=2.97e-09 IS=4.80503e-10 N=1.2 RB=0.0006 BV=60 TT=4.79167e-08)
+.ends

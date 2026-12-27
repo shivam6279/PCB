@@ -1,0 +1,49 @@
+{
+  "mpn": "BH401",
+  "symbol": "BH401",
+  "part_type": "Mechanical",
+  "datasheet": {
+    "file": "datasheets/BH401.pdf",
+    "url": "https://www.memoryprotectiondevices.com/datasheets/BH401/BH401-datasheet.pdf"
+  },
+  "sources": {
+    "Case/Package": "MPD drawing BH401 rev F (08/22/24): ø10.29 pocket, ø12.83 body, 18.77 mm long, PCB layout 2 × ø1.07 mm holes 10.74 mm apart",
+    "Mounting Technology": "drawing PCB layout (plated holes)",
+    "Manufacturer": "drawing title block",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The drawing gives no operating temperature: Min/Max Operating Temperature set to \"-\". Holder is PBT (UL94V-0) with nickel-plated phosphor bronze contacts.",
+    "Old Voltage Rating \"3V\" kept (it is the cell, not the holder). Old Datasheet field was empty; set to datasheet_url.",
+    "Which pin is + is not marked by number on the drawing (it shows the NEG contact and a + mark at the centre contact): check the footprint against the drawing."
+  ],
+  "unsure": [
+    "Cell size: the drawing names no cell, only the ø10.29 mm pocket, so \"10 mm coin cell\" is inferred; confirm on MPD's product page."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d13f6990302339ee50f482250bc2d17d68c1461d729ce998cd67846359f0bad9",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:f868cddd2785700307d6770369104a5b055ecd08d70069c5762475e48c207e83",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "mpn": "CL10B334KP8NNNC",
+  "symbol": "CL10B334KP8NNNC",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/CL10B334KP8NNNC.pdf",
+    "url": "https://product.samsungsem.com/mlcc/CL10B334KP8NNN.do"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "spec sheet part number table",
+    "Tolerance": "spec sheet part number table",
+    "Voltage Rating": "spec sheet part number table",
+    "Capacitance": "spec sheet part number table",
+    "Min Operating Temperature": "spec sheet temperature characteristics -55 to 125 °C",
+    "Case/Package": "spec sheet B. Structure & Dimension",
+    "Max Operating Temperature": "spec sheet temperature characteristics -55 to 125 °C",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "Samsung EM weblib DC bias characteristic (25 °C, 1000 Hz, 1.0 Vrms), typical",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        2.0,
+        2.4,
+        2.8,
+        3.2,
+        3.6,
+        4.0,
+        4.4,
+        4.8,
+        5.2,
+        5.6,
+        6.0,
+        6.4,
+        6.8,
+        7.2,
+        7.6,
+        8.0,
+        8.4,
+        8.8,
+        9.2,
+        9.6,
+        10.0
+      ],
+      "y_%": [
+        0.0,
+        0.21,
+        0.4,
+        0.4,
+        0.25,
+        -0.07,
+        -0.63,
+        -1.34,
+        -2.09,
+        -2.88,
+        -3.74,
+        -4.69,
+        -5.71,
+        -6.76,
+        -7.84,
+        -8.95,
+        -10.09,
+        -11.26,
+        -12.44,
+        -13.64,
+        -14.84,
+        -16.07,
+        -17.32,
+        -18.56,
+        -19.77,
+        -20.97
+      ],
+      "source": "Samsung EM weblib DC bias characteristic (25 °C, 1000 Hz, 1.0 Vrms) (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (Samsung EM weblib DC bias characteristic, typical): -6.23 % at 5 V, -21 % at the rated 10 V.",
+    "model.fit: ESR from the maker |Z| minimum (15.3 MHz, 14.5 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+    "SPICE: Samsung's own netlist (weblib \"Static Precise\" model, HSPICE format, plain SPICE), 25 °C and 0 V DC bias; it does not follow DC bias. Sim.Library links the DC-bias fit instead (spice\\CL10B334KP8NNNC.lib, fitted to the maker bias points, same pins); the maker's netlist is staged beside it, unlinked, in spice\\CL10B334KP8NNNC\\ for 0 V work.",
+    "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+    "Old Datasheet field (http://www.samsungsem.com/kr/support/product-search/mlcc/CL10B334KP8NNNC.jsp) replaced by the datasheet read here (https://product.samsungsem.com/mlcc/CL10B334KP8NNN.do).",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "12-25: combined model: maker network + DC bias from Samsung EM (measured, sem_dcbias.json): Sim.Library links spice/CL10B334KP8NNNC_bias.lib (subckt CL10B334KP8NNN_Precise_DC0V_25degC, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/18.01 V)^2.18) (pad/fringe C26, C27 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 0.8 % of the 80 maker points, 75.2 % of nominal at the rated 10 V. The simple fit spice/CL10B334KP8NNNC.lib stays, unlinked."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/CL10B334KP8NNNC_bias.lib",
+    "maker_file": "spice/CL10B334KP8NNNC/CL10B334KP8NNN_Precise_DC0V_25degC_H.lib",
+    "url": "https://weblib.samsungsem.com/mlcc/mlcc-ec.do?partNumber=CL10B334KP8NNN (Static, Precise, HSPICE .lib, DC 0 V, 25 °C; POST /mlcc/download.do)",
+    "why": "",
+    "fitted_file": "spice/CL10B334KP8NNNC.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": "Restricted Availability",
+      "maker": "Samsung Electro-Mechanics product page: Status \"Mass Production\" (CL10B334KP8NNN, packaging code C)",
+      "maker_url": "https://product.samsungsem.com/mlcc/CL10B334KP8NNN.do"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f0da59c0bc1570a58bafe1398d29c09c6f2720684071ab865f09826f93b0c476",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b085366d354a3490281acb3fe64f332193fef55938a897bc775699491031c961",
+      "committed": false
+    }
+  ]
+}

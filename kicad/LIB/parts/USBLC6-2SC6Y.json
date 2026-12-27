@@ -1,0 +1,83 @@
+{
+  "mpn": "USBLC6-2SC6",
+  "symbol": "USBLC6-2SC6Y",
+  "part_type": "TVS",
+  "datasheet": {
+    "file": "datasheets/USBLC6-2SC6.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+  },
+  "sources": {
+    "Standoff Voltage": "usblc6-2.pdf (DS4260 rev 7) p2, VRM",
+    "Breakdown Voltage Min": "p2, VBR VBUS to GND, min",
+    "Clamping Voltage": "p2, VCL max, any I/O to GND, 8/20 µs",
+    "Peak Pulse Current": "p2, highest IPP test point of VCL",
+    "Capacitance": "p2, Ci/o-GND typ (max 3.5 pF)",
+    "Min Operating Temperature": "p2, Tj",
+    "Max Operating Temperature": "p2, Tj",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "WRONG DATASHEET IN THE LIBRARY: the stored PDF is USBLC6-2SC6Y (automotive, Doc ID 023201). For USBLC6-2SC6 the sheet is DS4260 usblc6-2.pdf, downloaded to out\\_datasheets\\usblc6-2.pdf; values are the same. If the board really uses the AEC-Q101 part (old field AECQ = Yes), the MPN should be USBLC6-2SC6Y.",
+    "Old Max Operating Temperature 125 °C disagrees: both sheets give Tj -40 to +150 °C.",
+    "Old field \"Forward Voltage = 1.1V\" is the VF max at 10 mA (p2), kept.",
+    "fixed 12-25: now USBLC6-2SC6Y, the AEC-Q101 part (AECQ Yes); its sheet is Doc ID 023201.",
+    "12-26 (short fields): Clamping Voltage was \"17 V @ Ipp 5 A; 12 V @ Ipp 1 A\"; the field keeps the first rating only.",
+    "12-26: ST's own model of USBLC6-2SC6 (user download; ST gives the same model for the -Y automotive grade). All six pins modelled, terminals = package pins: 1/6 I/O1 and 3/4 I/O2 pass through (750 pH each), steering diodes to 5 VBUS and 2 GND, the TVS VBUS-GND. In ngspice: I/O1 to GND clamps at 8.1 V at 1 mA, 9.5 V at 1 A; GND to I/O 0.96 V at 10 mA. The old fitted model (VBUS clamp only) stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Peak Pulse Current: the datasheet gives no IPP rating; 5 A is the highest clamping test current."
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/USBLC6_2SC6Y/USBLC6-2SC6.lib",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (ST usblc6-2sc6_pspice.zip, USBLC6-2SC6.lib, Oct 2014)",
+    "why": "",
+    "subckt": "USBLC6-2SC6",
+    "terminals": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "pins": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6"
+    },
+    "fitted_file": "spice/USBLC6_2SC6.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:bdedb120301b77e2cccc43b5bef9829e3f11d7dc6bb4671cfe214b40fc2efe13",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0ec746fd75c137ae1581957132f576bbdd4e87b31476f4bca568ab5151e2533c",
+      "committed": false
+    }
+  ]
+}

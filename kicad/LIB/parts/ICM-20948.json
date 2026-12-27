@@ -1,0 +1,60 @@
+{
+  "mpn": "ICM-20948",
+  "symbol": "ICM-20948",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/ICM-20948.pdf",
+    "url": "https://cdn.sparkfun.com/assets/7/f/e/c/d/DS-000189-ICM-20948-v1.3.pdf"
+  },
+  "sources": {
+    "Range": "p11-13",
+    "Accuracy": "p11 gyro, p12 accel, component level",
+    "Supply Voltage Range": "p13 table 4",
+    "Supply Current": "p13 table 4",
+    "Case/Package": "p1",
+    "Min Operating Temperature": "p13 specified temperature range",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "VDDIO is 1.71-1.95 V only (abs max 2.5 V, p18), unlike the ICM-20649: the old Max Supply Voltage 3.6 V applies to VDD only. Do not run the I/O at 3.3 V.",
+    "Magnetometer zero-field calibration tolerance ±2000 LSB (0.15 µT/LSB): calibrate in the product.",
+    "Pin 19 (RESV, do not connect) is not on the symbol; pin 20 is RESV to GND (named GND on the symbol).",
+    "12-26 (short fields): Supply Voltage Range was \"1.71–3.6 V @ VDD; 1.71–1.95 V @ VDDIO\"; the field keeps the first rating only.",
+    "12-26 (short fields): Supply Current was \"3.11 mA @ 9-axis low-noise; 8 µA @ sleep\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": "Obsolete"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:af251e8940b1ef2d6ac4f8867efdc192b6f38fca278fa43e6e6594d85d34b3fb",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:6d547a02f65cd6f6a2d68602c76c76254d1a4e3904c0382faa3bf646ef8d4788",
+      "committed": false
+    }
+  ]
+}

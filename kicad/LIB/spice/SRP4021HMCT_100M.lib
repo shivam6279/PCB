@@ -1,0 +1,12 @@
+* SRP4021HMCT-100M: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 1e-05 H, DCR 0.126 Ω, SRF 1.7e+07 Hz (Cp 8.76481e-12 F); saturates: L(I) = L0*(0.91996/(1+(|I|/4.799 A)^2.15)+0.08004), fitted to the L vs I chart, p2.
+* Terminals: 1 2. Datasheet: https://www.bourns.com/docs/Product-Datasheets/SRP4021HMCT.pdf
+.subckt SRP4021HMCT_100M 1 2
+R1 1 a 0.126
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=1e-05*(0.91996/(1+pow(abs(i(VL1s))/4.799,2.15))+0.08004)*v(L1x)
+C1 1 2 8.76481e-12
+R2 1 2 32044.2
+.ends

@@ -1,0 +1,57 @@
+{
+  "mpn": "MCP47CVB02T-E/MF",
+  "symbol": "MCP47CVB02T-E_MF",
+  "part_type": "ADC/DAC",
+  "datasheet": {
+    "file": "datasheets/MCP47CVB02T-E_MF.pdf",
+    "url": "https://www.farnell.com/datasheets/2851478.pdf"
+  },
+  "sources": {
+    "Resolution": "datasheet DS20006089B p1 (MCP47CXB0X = 8-bit)",
+    "Interface": "p1",
+    "Reference": "p1; band gap 1.180-1.260 V (p11 of DS)",
+    "Min Operating Temperature": "DS p23 temperature ranges",
+    "Sample Rate": "not given; settling time 16 µs typ (RL 2 kΩ)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Datasheet PDF is a PCN wrapper around the MCP47CXBXX datasheet DS20006089B (pages start at PDF p5).",
+    "Full specifications for VDD 2.7-5.5 V, reduced from 1.8 V. INL/DNL ±0.1 LSb (8-bit). ESD ±6 kV HBM.",
+    "Pin 6 is LAT/HVC; with LAT tied high the outputs update only on a latch edge."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:51bd339d2da14c67ed6e2e60a4a872c9008dae2e703ff4037b831b613fd534ae",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a4dcb411f8bd7ce69cd210639eb8893ab7ac80aa2d7919aa327fd3a2823fdfba",
+      "committed": false
+    }
+  ]
+}

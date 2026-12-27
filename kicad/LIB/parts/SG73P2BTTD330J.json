@@ -1,0 +1,55 @@
+{
+  "mpn": "SG73P2BTTD330J",
+  "symbol": "SG73P2BTTD330J",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/SG73P2BTTD330J.pdf",
+    "url": "https://www.koaspeer.com/pdfs/SG73P.pdf"
+  },
+  "sources": {
+    "Power": "p2 ratings table 2B 1 W, rated ambient 70 °C, rated terminal 105 °C",
+    "Temperature Coefficient": "p2 2B J ±5 % 1–270 Ω ±200 ppm/°C",
+    "Voltage Rating": "rated voltage √(P × R) = √(1 × 33) = 5.7 V; absolute max working voltage 200 V, overload 400 V (p2)",
+    "Min Operating Temperature": "p2 -55 to +155 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Power 750 mW (and the old Description \"0.75W\") disagreed with the current datasheet: SG73P 2B (1206) is rated 1 W at 70 °C. Datasheet wins; check the old value was not from an older revision of the reel.",
+    "Code: 2B = 1206, T = Sn termination, TD = 4 mm pitch punched paper, 330 = 33 Ω, J = ±5 %."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:c609f966c6a5e446cdd10ac5513e41fa5d91a229de7e6643f5919ceb52bf56a7",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:918a8d0508ff104e5a6c5d5f18f0f055f22d94649215c5ebce86b99df742e6c5",
+      "committed": false
+    }
+  ]
+}

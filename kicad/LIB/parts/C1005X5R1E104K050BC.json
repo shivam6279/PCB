@@ -1,0 +1,81 @@
+{
+  "mpn": "C1005X5R1E104K050BC",
+  "symbol": "C1005X5R1E104K050BC",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/TDK_mlcc_commercial_general.pdf",
+    "url": "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "catalog p21 X5R table, C1005X5R1E104K050BC (25 V, ±10 %)",
+    "Tolerance": "catalog p21 X5R table, C1005X5R1E104K050BC (25 V, ±10 %)",
+    "Voltage Rating": "catalog p21 X5R table, C1005X5R1E104K050BC (25 V, ±10 %)",
+    "Capacitance": "catalog p21 X5R table, C1005X5R1E104K050BC (25 V, ±10 %)",
+    "Min Operating Temperature": "catalog X5R -55 to +85 °C",
+    "Case/Package": "catalog thickness code 050 = 0.50 mm",
+    "Max Operating Temperature": "catalog X5R -55 to +85 °C",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "no maker data available",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Features \"Low ESL\" is DigiKey text, not in the TDK catalog for this plain C series part.",
+    "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+    "Old Datasheet field (https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_general_en.pdf?ref_disty=digikey) replaced by the datasheet read here (https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf).",
+    "12-25: DC bias fitted from TDK measured data (product page characteristics, read 12-25): 11 bias points; ESR 18.56 mΩ = measured at the self-resonance 21.8 MHz, ESL 0.533 nH from that SRF (|Z|/2πf at the top of the sweep gives 0.515 nH). Supersedes the no-DC-bias note above.",
+    "12-26: TDK's own precision model (c1005x5r1e104k050bc_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 100 nF, worst bias error +2.8 % at 16 V, C at rated voltage 19.9 % of C0. The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: TDK gives DC-bias curves only on its product page, which refused the download."
+  ],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/C1005X5R1E104K050BC_bias.lib",
+    "maker_file": "spice/C1005X5R1E104K050BC/c1005x5r1e104k050bc_p.mod",
+    "url": "",
+    "source": "user download 12-26 (TDK product page, c1005x5r1e104k050bc_p.mod, precision netlist, 0 V, 25 °C)",
+    "why": "",
+    "subckt": "C1005X5R1E104K050BC_p",
+    "terminals": [
+      "n1",
+      "n2"
+    ],
+    "pins": {
+      "1": "n1",
+      "2": "n2"
+    },
+    "fitted_file": "spice/C1005X5R1E104K050BC.lib",
+    "fit": {
+      "V0": "11.5 V",
+      "n": 1.82
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:eacc365baa9aa17070916e6afc8c9eef65b7316f23e888dd1f5bf8bf8f637455",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:169197402837bd9092fef96defdaf4847e29adba30647b55f22706786b7ddf2b",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "mpn": "TPS16412DRCR",
+  "symbol": "TPS16412DRCR",
+  "part_type": "Power Switch",
+  "datasheet": {
+    "file": "datasheets/TPS16412DRCR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps1641.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p6 ROC (TPS16412)",
+    "Input Voltage Abs Max": "p6",
+    "On Resistance": "p7 typ (96–260 mΩ over TJ)",
+    "Current Limit": "p1; p7 IOUT",
+    "Quiescent Current": "p7 IQ, IQSD",
+    "Max Operating Temperature": "p6 junction",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "TPS16412 = current-limit version, auto-retry, with IN-OUT short detection (p4). Vcc may run to 60 V for OVP with an external FET.",
+    "Temperatures are junction (ROC gives TJ only).",
+    "Old Description said \"output power limiting\": that is the TPS16410/11; the TPS16412 limits current. Replaced.",
+    "12-26 (short fields): Input Voltage Abs Max was \"42 V @ IN, OUT; 67 V @ Vcc\"; the field keeps the first rating only.",
+    "12-26 (short fields): Current Limit was \"0.03–1.8 A (set by RILIM 348–5.1 kΩ); 1.77 A @ RILIM 5.49 kΩ\"; the field keeps the first rating only.",
+    "12-26 (short fields): Quiescent Current was \"1.2 mA @ Vcc, enabled; 14 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes only an encrypted PSpice model (https://www.ti.com/lit/zip/slvme00, TPS1641_TOP, CDNENC blocks). Not usable."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f4aa62ab02fd5e13177d49f77f538bd0f9cfe3ce0fa06f1126d9054e1f1b06bd",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b216063f5fd8ae2ead692f2e0a0bbf44a23f1765b66fc9b5baebce449e9e285a",
+      "committed": false
+    }
+  ]
+}

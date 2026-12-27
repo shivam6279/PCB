@@ -1,0 +1,71 @@
+{
+  "mpn": "C1210X106K050T",
+  "symbol": "C1210X106K050T",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/C1210X106K050T.pdf",
+    "url": "https://www.holystonecaps.com/PDF/201612051328350.2017%20HCC%20Series.pdf"
+  },
+  "sources": {
+    "Capacitance": "p1 How To Order (capacitance code)",
+    "Tolerance": "p1 How To Order",
+    "Voltage Rating": "p1 How To Order (voltage code)",
+    "Dielectric": "p1 How To Order (dielectric code)",
+    "Min Operating Temperature": "p1 Operation Temperature (X7R)",
+    "Max Operating Temperature": "p1 Operation Temperature",
+    "Case/Package": "p1 Dimensions",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "No DC-bias data from Holy Stone (the HCC datasheet has none, no characteristic data or SPICE model found online). A 10 µF 50 V X7R 1210 loses a large part of its capacitance toward 50 V: measure or ask Holy Stone. The fitted model has no DC bias (C constant).",
+    "Part number decoded from the HCC \"How To Order\" table: 1210 size, X = X7R, 106, K = ±10 %, 050 = 50 V, T = 7\" reel.",
+    "12-25: DC bias fitted from Samsung CL31A106MBHNNN (10 µF 50 V X5R 1206, Samsung EM): DC bias ESTIMATED from a similar part (no maker data: none in the datasheet, none found online), its relative curve times 10 µF at 10 points to 50 V. ESR (5 mΩ) and ESL (by case) are still defaults. Supersedes the no-DC-bias note above.",
+    "12-25 (libfix2): Footprint: CAP 1210_3225 - 2.8MM, whose 3D model is 2.8 mm high (the part: 2.2 mm max); was CAP 1210_3225 - 1MM with a 1.0 mm model. The pads of the two footprints are the same (sweep, like card 5)"
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: no maker data, left \"-\".",
+    "Selection chart (p2) came out garbled in the text: could not confirm the thickness code for this value."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/C1210X106K050T.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a686d7048ef4a67a9c359d4b058682119d0bfc4aa3cb3ac00ae85062e037471e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0c465b0e4c159cb6acfa5280533e92460b004fd74580d45e7c2ea3c415d0b879",
+      "committed": false
+    },
+    {
+      "rev": 3,
+      "date": "2026-12-25 23:40",
+      "message": "Footprint: CAP 1210_3225 - 2.8MM, whose 3D model is 2.8 mm high (the part: 2.2 mm max); was CAP 1210_3225 - 1MM with a 1.0 mm model. The pads of the two footprints are the same (sweep, like card 5)",
+      "what": "Footprint \"LIB:CAP 1210_3225 - 1MM\" → \"LIB:CAP 1210_3225 - 2.8MM\"",
+      "fingerprint": "v1:e0a2339826508bdb6848c719dd58e32017dd273e1ae99064ce77ca333e11ef46",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "mpn": "GRM1555C2A102JE01D",
+  "symbol": "GRM1555C2A102JE01D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRM1555C2A102JE01D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM1555C2A102JE01-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Tolerance": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Voltage Rating": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Dielectric": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Min Operating Temperature": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Max Operating Temperature": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Case/Package": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Mounting Technology": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Manufacturer": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "MPN": "Murata reference sheet GRM1555C2A102JE01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Size / Dimension": "Digi-Key product data",
+    "Thickness (Max)": "Digi-Key product data",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1Vrms), typical",
+    "Lifecycle": "Digi-Key Active (GRM1555C2A102JE01D, stock 95248), Mouser no status (stock 357299), 2026-12-25"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        4.0,
+        8.0,
+        12.0,
+        16.0,
+        20.0,
+        24.0,
+        28.0,
+        32.0,
+        36.0,
+        40.0,
+        44.0,
+        48.0,
+        52.0,
+        56.0,
+        60.0,
+        64.0,
+        68.0,
+        72.0,
+        76.0,
+        80.0,
+        84.0,
+        88.0,
+        92.0,
+        96.0,
+        100.0
+      ],
+      "y_%": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "C0G (Murata 5C, 0 ±30 ppm/°C): no DC-bias change, so Sim.Library links the maker's 0 V network as it is.",
+    "LM25085 CADJ (ADJ to VIN, 1000 pF recommended): 100 V so the part is rated for the whole VBAT range of the board.",
+    "SPICE: Murata's own netlist (GRM1555C2A102JE01.mod, murata.com netlist library v79, 0 V, 25 °C), linked as it is; C at 1 MHz in ngspice 992 pF.",
+    "2026-12-25: new part for placed stand-ins whose typed value is the intent: ESC PIC32MK C40."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/GRM1555C2A102JE01D/GRM1555C2A102JE01.mod",
+    "maker_file": "spice/GRM1555C2A102JE01D/GRM1555C2A102JE01.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grm-n-v79 archive)",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 00:04",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:198899bbc82be4b88f199c58948ddacac0170920adaa2231ca096da2512bd84c",
+      "committed": false
+    }
+  ]
+}

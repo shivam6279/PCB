@@ -1,0 +1,81 @@
+{
+  "mpn": "CGA2B2X7R1H222K050BA",
+  "symbol": "CGA2B2X7R1H222K050BA",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/TDK_mlcc_automotive_general.pdf",
+    "url": "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "automotive catalog p22 X7R table, CGA2B2X7R1H222K050BA",
+    "Tolerance": "automotive catalog p22 X7R table, CGA2B2X7R1H222K050BA",
+    "Voltage Rating": "automotive catalog p22 X7R table, CGA2B2X7R1H222K050BA",
+    "Capacitance": "automotive catalog p22 X7R table, CGA2B2X7R1H222K050BA",
+    "Min Operating Temperature": "catalog X7R -55 to +125 °C",
+    "Max Operating Temperature": "catalog X7R -55 to +125 °C",
+    "Case/Package": "automotive catalog p22 X7R table, CGA2B2X7R1H222K050BA",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "no maker data available",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Max Operating Temperature 150 °C is wrong: X7R is -55 to +125 °C (catalog).",
+    "Old Description had a broken ± (\"卤10%\"); replaced.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-25: DC bias fitted from TDK measured data (product page characteristics, read 12-25): 14 bias points; ESR 141.6 mΩ = measured at the self-resonance 137.4 MHz, ESL 0.61 nH from that SRF (|Z|/2πf at the top of the sweep gives 0.611 nH). Supersedes the no-DC-bias note above.",
+    "12-26: TDK's own precision model (cga2b2x7r1h222k050ba_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 2.2 nF, worst bias error +1.3 % at 30 V, C at rated voltage 65.7 % of C0. The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: TDK gives DC-bias curves only on its product page, which refused the download."
+  ],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/CGA2B2X7R1H222K050BA_bias.lib",
+    "maker_file": "spice/CGA2B2X7R1H222K050BA/cga2b2x7r1h222k050ba_p.mod",
+    "url": "",
+    "source": "user download 12-26 (TDK product page, cga2b2x7r1h222k050ba_p.mod, precision netlist, 0 V, 25 °C)",
+    "why": "",
+    "subckt": "CGA2B2X7R1H222K050BA_p",
+    "terminals": [
+      "n1",
+      "n2"
+    ],
+    "pins": {
+      "1": "n1",
+      "2": "n2"
+    },
+    "fitted_file": "spice/CGA2B2X7R1H222K050BA.lib",
+    "fit": {
+      "V0": "63.92 V",
+      "n": 2.35
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ca3d7b05dcaf730b74dfb0fcef9221d5cdbb8a09b4eae59e9d94ec4ed7bf82fd",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:5f18c23781425213d440c82d626f3b1b8aa4ec863e39d896d8dbcdae1e238958",
+      "committed": false
+    }
+  ]
+}

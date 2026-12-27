@@ -1,0 +1,64 @@
+{
+  "mpn": "TPS62151RGTR",
+  "symbol": "TPS62151RGTR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/tps62151.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps62151.pdf?ts=1798098519473"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Input Voltage Range": "p4 ROC, p5 EC",
+    "Input Voltage Abs Max": "p4 abs max AVIN/PVIN",
+    "Output Voltage Range": "p3 device table, pin DEF",
+    "Output Current Max": "p1 features",
+    "Current Limit": "p5 EC ILIMF, TA 25 °C",
+    "Switching Frequency": "p3 pin FSW",
+    "Quiescent Current": "p5 EC IQ",
+    "Min Operating Temperature": "p4 ROC, junction",
+    "Max Operating Temperature": "p4 ROC, junction",
+    "Case/Package": "p32 addendum",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Frequency 1.7 MHz is not in the datasheet: FSW pin selects about 2.5 MHz (low) or 1.25 MHz (high).",
+    "Fixed 1.8 V version: the internal divider senses VOS; FB should be tied to AGND (p3). The 800 mV reference applies to the adjustable TPS62150, so Feedback Voltage is '-'.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default).",
+    "12-26 (short fields): Switching Frequency was \"2.5 MHz @ FSW low; 1.25 MHz @ FSW high (approx.)\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/TPS62151RGTR/TPS62151_TRANS.lib",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/SLVM445",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:126411e83b115cf5078e7a9a98ab69d6841d27be72dce2b1ba25c0d7f88f7703",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:3f7ed9a395281fcc25e2de3c600c52554a6a17ccd797f54e0113443c1fd3095d",
+      "committed": false
+    }
+  ]
+}

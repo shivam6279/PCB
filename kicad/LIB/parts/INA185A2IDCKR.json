@@ -1,0 +1,60 @@
+{
+  "mpn": "INA185A2IDCKR",
+  "symbol": "INA185A2IDCKR",
+  "part_type": "Current Sense Amplifier",
+  "datasheet": {
+    "file": "datasheets/INA185A2IDCKR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ina185.pdf"
+  },
+  "sources": {
+    "Gain": "p5, A2 devices",
+    "Bandwidth": "p5, A2",
+    "Common-Mode Range": "p4 ROC",
+    "Offset Voltage": "p5 typ, A2 (max ±130 µV)",
+    "Gain Error": "p5 typ (max ±0.2 %), -40–125 °C",
+    "Supply Voltage Range": "p4 ROC",
+    "Output Swing": "p5 VSP/VSN typ",
+    "Capacitive Load Max": "p5",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "SC70 (DCK) pinout differs from the SOT-563 version: REF 1, GND 2, VS 3, IN+ 4, IN- 5, OUT 6 (p3); the symbol matches DCK.",
+    "Quiescent current 200 µA typ, 260 µA max (p5).",
+    "Old Description said 350 kHz: that is the A1 (20 V/V) bandwidth; A2 is 210 kHz."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/sbombf1, subckt INA185A2), but plain ngspice refuses it: PSpice syntax, ngspice: undefined parameter [temp] and switch model type mismatches. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8192f76c24ce0ee8e703cdf4b96a98b76ef5ca96f548eabb729a65b6004a5343",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c54bd3847c0197a3829a578c56dc15c70c3451f5d92ea09cb6c029c0d14d7781",
+      "committed": false
+    }
+  ]
+}

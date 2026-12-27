@@ -1,0 +1,60 @@
+{
+  "mpn": "HDC3020DEFR",
+  "symbol": "HDC3020DEFR",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/HDC3020DEFR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/hdc3020.pdf"
+  },
+  "sources": {
+    "Range": "p5 ROC; p1",
+    "Accuracy": "p6 typ (max ±2 %RH, ±0.2 °C)",
+    "Resolution": "p13, 16-bit result registers",
+    "Supply Voltage Range": "p5 ROC",
+    "Supply Current": "p8 IDD_AVG, p7 IDD_ACTIVE",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "The RH sensor is specified -20–80 °C only (p5); temperature sensor -40–125 °C. The integrated heater -40–60 °C.",
+    "Open cavity: keep the sensor opening free of conformal coat and solder flux; HDC3021 (tape) and HDC3022 (IP67 filter) are the protected versions.",
+    "Old field AECQ = Yes: this datasheet (HDC302x) does not claim AEC-Q100; that is the separate HDC302x-Q1. Check before relying on it.",
+    "12-26 (short fields): Supply Current was \"0.4 µA @ average, 1 sample per 5 s; 99 µA @ active, low power mode 3\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Resolution: the datasheet only says results are 16-bit values (p13); it gives no resolution spec as such."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:be670aa78b3b496d564ca8ba55f4ff73a7b17ac0ec0675ba8da7368f2346968f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0c2dfd6b778c73485983bb86a475da40af478da8355033337619c1bc0f152c16",
+      "committed": false
+    }
+  ]
+}

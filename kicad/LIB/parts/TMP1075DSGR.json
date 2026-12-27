@@ -1,0 +1,57 @@
+{
+  "mpn": "TMP1075DSGR",
+  "symbol": "TMP1075DSGR",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/TMP1075DSGR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tmp1075.pdf"
+  },
+  "sources": {
+    "Range": "p5 ROC TA",
+    "Accuracy": "p6, DSG package max (typ ±0.25 °C)",
+    "Resolution": "p1",
+    "Supply Voltage Range": "p5 ROC (TMP1075; the N version is 1.62–3.6 V)",
+    "Supply Current": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "DSG (WSON) package: ±1 °C only from -40–75 °C (p6); the SOIC/VSSOP versions hold ±1 °C to 110 °C. The old Description's \"±1°C\" needs that condition.",
+    "Old Min Supply 1.62V is the TMP1075N; TMP1075 is 1.7–5.5 V (p5).",
+    "12-26 (short fields): Supply Current was \"2.7 µA @ average; 0.37 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:9f33c0b2be0a450db89a17c20a27f6802ed7dbb0b685ba1e30fe5bb7c66af852",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:7acdfebc40320485645ea340410f14ac9edbc49aa8cc3b21ac5ac98ea15b94b5",
+      "committed": false
+    }
+  ]
+}

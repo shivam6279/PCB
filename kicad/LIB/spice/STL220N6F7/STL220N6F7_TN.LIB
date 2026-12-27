@@ -1,0 +1,44 @@
+
+*****************************************************************
+******STMicroelectronics MOSFET, IGBT and Bipolar Library *******
+*****************************************************************
+*								*									
+* Models provided by STMicroelectronics are not guaranteed to   *
+* fully represent all the specifications and operating	        *
+* characteristics of the product behavior that they reproduce.  *
+* The model describes the characteristics of a typical device.  *
+* In all cases, the current product data sheet contains all     *
+* information to be used like final design guidelines and the   *
+* only actual performance specification.                        *
+* Altough models can be a useful tool in evaluating device      *
+* performance, they cannot model exact device performance under *
+* all conditions.					        *										
+* STMicroelectronics therefore does not assume any              *
+* responsibility arising from their use.                        *
+* STMicroelectronics reserves the right to change models        *									
+* without prior notice.                                         *
+*                                                               *
+*****************************************************************
+
+
+.SUBCKT STL220N6F7_TN Tj Tcase
+*******************************************
+*******************************************
+******    Thermal Net Junction Case  ******
+*******************************************
+
+.param Kth=1.6
+
+Rth1 Tj Th1		{6.4m*Kth}
+Rth2 Th1 Th2	{30m*Kth}
+Rth3 Th2 Th3	{160m*Kth}
+Rth4 Th3 Tcase	{305m*Kth}
+
+Cth1 Tj 0		{14u/Kth}
+Cth2 Th1 0		{2.0m/Kth}
+Cth3 Th2 0		{9m/Kth}
+Cth4 Th3 0		{20m/Kth}
+Cth5 Tcase 0	{20m/Kth}
+
+.ENDS STL220N6F7_TN
+

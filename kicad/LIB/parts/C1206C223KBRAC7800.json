@@ -1,0 +1,129 @@
+{
+  "mpn": "C1206C223KBRAC7800",
+  "symbol": "C1206C223KBRAC7800",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/C1206C223KBRAC7800.pdf",
+    "url": "https://content.kemet.com/datasheets/KEM_C1010_X7R_HV_SMD.pdf"
+  },
+  "sources": {
+    "Capacitance": "C1010 p2 Ordering Information (code 223); KEMET K-SIM part data",
+    "Tolerance": "C1010 p2 Ordering Information (K)",
+    "Voltage Rating": "C1010 Ordering Information (voltage code B); K-SIM voltageRating 630 V",
+    "Dielectric": "C1010 Ordering Information (R = X7R)",
+    "Min Operating Temperature": "C1010 p1 Benefits",
+    "Max Operating Temperature": "C1010 p1 Benefits",
+    "Capacitance @ Rated Voltage": "KEMET K-SIM \"Capacitance vs. Vbias (DC)\", 25 °C, typical",
+    "Case/Package": "C1010 Ordering Information",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0,
+        25.2,
+        50.4,
+        75.6,
+        100.8,
+        126,
+        151.2,
+        176.4,
+        201.6,
+        226.8,
+        252,
+        277.2,
+        302.4,
+        327.6,
+        352.8,
+        378,
+        403.2,
+        428.4,
+        453.6,
+        478.8,
+        504,
+        529.2,
+        554.4,
+        579.6,
+        604.8,
+        623.7
+      ],
+      "y_%": [
+        0,
+        -0.62,
+        -2.47,
+        -5.55,
+        -9.87,
+        -15.42,
+        -24.07,
+        -34.92,
+        -43.06,
+        -49.38,
+        -54.44,
+        -58.59,
+        -62.04,
+        -64.96,
+        -67.46,
+        -69.63,
+        -71.53,
+        -73.2,
+        -74.69,
+        -76.02,
+        -77.22,
+        -78.31,
+        -79.29,
+        -80.19,
+        -81.02,
+        -81.59
+      ],
+      "source": "KEMET K-SIM Vbias, 25 °C (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (KEMET K-SIM, 25 °C, typical): -63.6 % at 315 V, -81.8 % at the rated 630 V.",
+    "SPICE: KEMET K-SIM export (RLC \"Cerm\" model, 25 °C, 0 V DC bias, fitted by K-SIM around a 1 MHz centre frequency); the netlist is kept unchanged, only a .subckt wrapper (C1206C223KBRAC7800_KSIM, terminals 1 6) was added so ngspice can load it. It does not follow DC bias or the low-frequency ESR rise: for DC-bias work use out\\spice\\C1206C223KBRAC7800_bias_fit.lib (fitted with the K-SIM bias points).",
+    "Packaging C-spec \"7800\" is not in the C1010 datasheet C-spec table; KEMET K-SIM knows the full part number. Check the reel type with the distributor.",
+    "High-voltage X7R: KEMET K-SIM gives about -54 % at 250 V and the fit cannot follow above 200 V (models.py searches its knee only up to 200 V); see unsure.",
+    "model.fit: ESR/ESL from the K-SIM |Z| minimum (38 MHz, 51.2 mΩ), bias points from K-SIM.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "Sim.Library links the DC-bias fit (spice\\C1206C223KBRAC7800.lib, fitted to the maker bias points); the maker's 0 V netlist (C1206C223KBRAC7800_KSIM.lib) is staged beside it, unlinked, in spice\\C1206C223KBRAC7800\\.",
+    "12-25: combined model: maker network + DC bias from KEMET K-SIM (measured, ksim_vbias.json): Sim.Library links spice/C1206C223KBRAC7800_bias.lib (subckt C1206C223KBRAC7800_KSIM, pins 1 6), the maker's 0 V network with every capacitor times 1/(1+(|V|/251.1 V)^1.76) (pad/fringe C2 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 10.4 % of the 99 maker points, 15.0 % of nominal at the rated 630 V. The simple fit spice/C1206C223KBRAC7800.lib stays, unlinked."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: K-SIM data stops at 624 V; the value at 630 V is continued from the last two points.",
+    "Fitted DC-bias model: misses the capacitance at the rated voltage by 24.6 % (models.py fixes the exponent at 1.6 and its knee voltage to at most 200 V)."
+  ],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/C1206C223KBRAC7800_bias.lib",
+    "maker_file": "spice/C1206C223KBRAC7800/C1206C223KBRAC7800_KSIM.lib",
+    "url": "https://ksim3.kemet.com (SPICE Model export, CIR, 1 MHz centre, 0 V bias)",
+    "why": "",
+    "fitted_file": "spice/C1206C223KBRAC7800.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:4e556228e5b367a876108116c8cc80e9c5a3bda77ab3e78b34b2869cc4f9bffe",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4486d0dcfa87b043e179ea449a47d6ab5bb9cebcf1c84aa8292133f8f98bc1e1",
+      "committed": false
+    }
+  ]
+}

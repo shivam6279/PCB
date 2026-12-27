@@ -1,0 +1,60 @@
+{
+  "mpn": "PMEG4010EPK-QYL",
+  "symbol": "PMEG4010EPK-QYL",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/PMEG4010EPK-QYL.pdf",
+    "url": "https://assets.nexperia.com/documents/data-sheet/PMEG4010EPK-Q.pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "Nexperia PMEG4010EPK-Q datasheet p3 Table 5, VR",
+    "Forward Current": "Nexperia PMEG4010EPK-Q datasheet p3 Table 5, IF(AV) (δ 0.5, 20kHz, Tamb ≤ 90°C on ceramic PCB / Tsp ≤ 135°C); IF DC 1.4A @ Tsp ≤ 130°C",
+    "Forward Voltage": "Nexperia PMEG4010EPK-Q datasheet p5 Table 7, max (typ 540mV), Tj 25°C, pulsed",
+    "Reverse Leakage": "Nexperia PMEG4010EPK-Q datasheet p5 Table 7, max (typ 3µA), Tj 25°C",
+    "Surge Current": "Nexperia PMEG4010EPK-Q datasheet p3 Table 5, IFSM, square wave, Tj(init) 25°C",
+    "Reverse Recovery Time": "Nexperia PMEG4010EPK-Q datasheet p5 Table 7, typ only (IF 0.5A, IR 0.5A, IR(meas) 0.1A)",
+    "Junction Capacitance": "Nexperia PMEG4010EPK-Q datasheet p5 Table 7, max (typ 50pF), 1MHz",
+    "Min Operating Temperature": "Nexperia PMEG4010EPK-Q datasheet p3 Table 5, Tamb min",
+    "Max Operating Temperature": "Nexperia PMEG4010EPK-Q datasheet p3 Table 5, Tj max (Tamb max 150°C too)",
+    "Case/Package": "Nexperia PMEG4010EPK-Q datasheet p2 Table 3, DFN1608D-2 (SOD1608)",
+    "Manufacturer Series": "Nexperia PMEG4010EPK-Q datasheet p1 and p9, AEC-Q101",
+    "Assembly": "Nexperia PMEG4010EPK-Q datasheet p3 note [3]: reflow soldering is the only recommended method",
+    "Pins": "Nexperia PMEG4010EPK-Q datasheet p2 Table 2: pin 1 K (cathode, marking bar), pin 2 A; p9 Fig. 17: terminal 1 the large one (0.72-0.80mm)",
+    "Footprint": "Nexperia PMEG4010EPK-Q datasheet p9 Fig. 18: lands 1.05x0.8 and 0.65x0.8mm, 0.2mm gap, 1.9mm span = LIB.pretty \"Diode DFN1608D-2 (SOD1608)\" pads 1, 2; resist 1.15x0.9 / 0.75x0.9 (the footprint uses the board mask margin), paste 0.95x0.7 / 0.55x0.7 (the footprint pastes the whole pad)",
+    "Lifecycle": "Digi-Key Active (PMEG4010EPK-QYL), Mouser no status, 2026-12-26"
+  },
+  "curves": {},
+  "notes": [
+    "AEC-Q101 version of PMEG4010EPK (PMEG4010EPK,315, also Active, same ratings); chosen 2026-12-26 with the user (\"sure thats fine\") for the placed DFN1608D-2 diodes the Altium import left without a part.",
+    "Symbol drawn as the placed Altium import (vertical; pin 1 at 0,2.54 on top, the bar side; pin 2 at 0,-7.62) so the placed copies keep their wires. Pin names by the datasheet: pin 1 = K (cathode, pad 1), pin 2 = A (anode, pad 2); the import named them \"A\" and \"BLUE(C)\" although its drawing put the bar at pin 1. Netlist and pad numbers unchanged.",
+    "No SPICE model yet (Nexperia publishes one; not fetched).",
+    "Datasheet: assets.nexperia.com answers automated downloads with a bot check (403); the PDF is the user's download (PMEG4010EPK-Q, 23 June 2023, v.1).",
+    "2026-12-26: new part for ESC_4in1\\Rev2 D1, D2, D3 (4 copies of Half_Bridge_Driver) and LCD_Controller D2."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "not fetched yet"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 16:11",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:aef8923a90995707a8495b5dfaa53d5a27299c87a1fc8f62eb609c40914fab02",
+      "committed": false
+    }
+  ]
+}

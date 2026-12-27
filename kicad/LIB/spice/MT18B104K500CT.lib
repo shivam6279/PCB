@@ -1,0 +1,8 @@
+* MT18B104K500CT: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias ESTIMATED from Taiyo Yuden HMK107B7104MA (no maker data); ESR 5 mΩ and ESL by case are defaults), not the maker's model.
+* C 1e-07 F, ESR 0.005 Ω, ESL 6e-10 H, DC bias C/(1+(V/32.3594 V)^1.8).
+* Terminals: 1 2. Datasheet: https://www.mouser.com/datasheet/2/210/WTC_MLCC_Automotive_MT-3081537.pdf
+.subckt MT18B104K500CT 1 2
+R1 1 a 0.005
+L1 a b 6e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/32.3594,1.8))'
+.ends

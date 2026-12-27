@@ -2,122 +2,13 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "4e26e1ad-ada0-4fba-b1e4-fbe146406653")
+	(uuid "5eebebbe-c161-4a32-b634-c610fc50c8dc")
 	(paper "User" 431.8 279.4)
 	(title_block
 		(title "Top")
 		(comment 1 "1")
 	)
 	(lib_symbols
-		(symbol "IC:root_0_TP 0.8mm_IC.IntLib"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*TP{space}{space}0.8mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "root_0_TP 0.8mm_IC.IntLib_1_0"
-				(circle
-					(center 0 -1.27)
-					(radius 1.27)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.54)
-					(name "TP"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LIB:C0402C104K3RAC7867"
 			(pin_numbers
 				(hide yes)
@@ -141,7 +32,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "0.1 µF"
+			(property "Value" "100nF"
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -164,7 +55,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://api.kemet.com/component-edge/download/datasheet/C0402C104K3RAC7867.pdf"
+			(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -175,7 +66,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 0.1UF 25V X7R 0402"
+			(property "Description" "Ceramic capacitor 100 nF ±10 % 25 V X7R 0402, KEMET C1002 X7R commercial"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -184,17 +75,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "C0402C104K3RAC7867"
@@ -219,7 +99,7 @@
 					)
 				)
 			)
-			(property "Capacitance" "0.1 µF"
+			(property "Capacitance" "100nF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -230,29 +110,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0402 (1005 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Device Package" "0402 (1005 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "399-14148-1-ND"
+			(property "Case/Package" "0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -307,7 +165,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -329,7 +198,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -351,7 +220,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "±10%"
+			(property "Tolerance" "10%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -384,11 +253,87 @@
 					)
 				)
 			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "27.2nF @ 25V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K3RAC7867_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "C0402C104K3RAC7867_KSIM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "C0402C104K3RAC7867_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -400,8 +345,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -413,8 +357,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -426,8 +369,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -495,7 +437,7 @@
 					)
 				)
 			)
-			(property "Value" "SM05B-SRSS-TB(LF)(SN)"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -516,7 +458,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+			(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -539,10 +481,9 @@
 				)
 			)
 			(property "MPN" "SM05B-SRSS-TB(LF)(SN)"
-				(at 0 0 0)
+				(at 0 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -615,17 +556,6 @@
 					)
 				)
 			)
-			(property "DigiKey Part Number" "455-1805-1-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Fastening Type" "Push-Pull"
 				(at 0 0 0)
 				(show_name no)
@@ -681,7 +611,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "JST Sales America Inc."
+			(property "Manufacturer" "JST"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -714,17 +644,6 @@
 					)
 				)
 			)
-			(property "Max Current Rating" "0.7A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Max Operating Temperature" "85°C"
 				(at 0 0 0)
 				(show_name no)
@@ -747,7 +666,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -769,40 +699,7 @@
 					)
 				)
 			)
-			(property "Number of Rows" "1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Packaging" "TapeAndReel"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pins" "5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pitch - Mating" "0.039\" (1.00mm)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -846,7 +743,7 @@
 					)
 				)
 			)
-			(property "Voltage Rating" "50V"
+			(property "Voltage Rating" "50V AC/DC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -858,6 +755,116 @@
 				)
 			)
 			(property "ki_fp_filters" "*JST{space}SM05B-SRSS-TB*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "JST SH 5p"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Positions" "5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rows" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pitch" "1mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Gender" "Male"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current Rating per Contact" "1A @ AWG 28"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mating Part" "SHR-05V-S-B + SSH-003T-P0.2-H"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -991,7 +998,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "AAS33001LLEATR"
+			(property "Value" ""
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1013,7 +1020,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.allegromicro.com/~/media/files/datasheets/aas33001-datasheet.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1024,7 +1031,7 @@
 					)
 				)
 			)
-			(property "Description" "360° circular vertical Hall angle sensor, SPI / PWM / ABI / UVW outputs, single die, TSSOP-14"
+			(property "Description" "360° circular vertical Hall (CVH) angle sensor, SPI / PWM / ABI / UVW outputs, 3.3 V interface, single die, TSSOP-14"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1036,13 +1043,12 @@
 				)
 			)
 			(property "MPN" "AAS33001LLEATR"
-				(at 0 0 0)
+				(at 1.27 -14.605 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
@@ -1090,7 +1096,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1123,7 +1140,7 @@
 					)
 				)
 			)
-			(property "Sensor Type" "Magnetic angle"
+			(property "Sensor Type" "Magnetic angle (circular vertical Hall)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1146,6 +1163,105 @@
 				)
 			)
 			(property "ki_fp_filters" "*TSSOP14*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Sensor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Range" "0–360°"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Accuracy" "±1° max @ 25°C, ±1.3° max @ 150°C (300G, before linearization)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resolution" "12- or 15-bit SPI output; 12.47-bit effective @ 300G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Interface" "SPI (10 MHz, 3.3 V), PWM, ABI or UVW, Manchester"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "3.7–18V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Current" "15mA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1503,11 +1619,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Ground_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -1519,8 +1645,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
 					)
 					(stroke
 						(width 0.254)
@@ -1532,8 +1657,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
 					)
 					(stroke
 						(width 0.254)
@@ -1545,8 +1669,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
 					)
 					(stroke
 						(width 0.254)
@@ -1558,8 +1681,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
+						(xy 0 0) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -1672,13 +1794,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Arrow_0_1"
 				(polyline
 					(pts
-						(xy -0.635 1.27)
-						(xy 0.635 1.27)
-						(xy 0 2.54)
-						(xy -0.635 1.27)
+						(xy -0.635 1.27) (xy 0.635 1.27) (xy 0 2.54) (xy -0.635 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1690,8 +1820,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 1.27)
+						(xy 0 0) (xy 0 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1708,6 +1837,184 @@
 					(length 0)
 					(hide yes)
 					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LIB:TP 0.8mm"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 1.778 -1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 2.1844 2.1844)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 1.778 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 2.1844 2.1844)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "LIB:TP  0.8mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "0.8mm circular test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TP 0.8mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Size" "0.8mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Test Points"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Mechanical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "Test pad Ø0.8mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "n/a"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TP 0.8mm_1_0"
+				(circle
+					(center 0 -1.27)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "TP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2256,7 +2563,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 164.084 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2278,7 +2585,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://api.kemet.com/component-edge/download/datasheet/C0402C104K3RAC7867.pdf"
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
 			(at 165.1 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2289,7 +2596,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 25V X7R 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 25 V X7R 0402, KEMET C1002 X7R commercial"
 			(at 165.1 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2314,15 +2621,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 165.1 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "25V"
 			(at 165.1 124.46 0)
 			(effects
@@ -2332,7 +2630,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 165.1 124.46 0)
 			(effects
 				(font
@@ -2341,7 +2639,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 165.1 124.46 0)
 			(effects
 				(font
@@ -2368,25 +2666,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
-			(at 165.1 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 165.1 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-14148-1-ND"
+		(property "Capacitance" "100nF"
 			(at 165.1 124.46 0)
 			(effects
 				(font
@@ -2431,7 +2711,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 165.1 124.46 0)
 			(effects
 				(font
@@ -2458,7 +2738,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 165.1 124.46 0)
 			(effects
 				(font
@@ -2474,6 +2754,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "27.2nF @ 25V DC, 25°C"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K3RAC7867_bias.lib"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0402C104K3RAC7867_KSIM"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 165.1 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -2539,6 +2918,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 248.92 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "56999673-e060-4fda-bdc3-f4b52636a9f7")
 		)
@@ -2552,7 +2942,7 @@
 		)
 	)
 	(symbol
-		(lib_id "IC:root_0_TP 0.8mm_IC.IntLib")
+		(lib_id "LIB:TP 0.8mm")
 		(at 220.98 116.84 90)
 		(unit 1)
 		(body_style 1)
@@ -2573,7 +2963,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.8mm"
+		(property "Value" ""
 			(at 219.71 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -2607,11 +2997,77 @@
 				)
 			)
 		)
-		(property "Description" "Test point"
+		(property "Description" "0.8mm circular test point"
 			(at 220.98 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TP 0.8mm"
+			(at 220.98 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Size" "0.8mm"
+			(at 220.98 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Mechanical"
+			(at 220.98 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "Test pad Ø0.8mm"
+			(at 220.98 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "n/a"
+			(at 220.98 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 220.98 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2692,6 +3148,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 175.26 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "66ae6347-8308-4bd5-97a0-78dea3bb47a5")
 		)
@@ -2766,6 +3233,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 154.94 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d1a2f5bf-e67d-4dc3-bd73-3b2927c0ba0b")
 		)
@@ -2801,7 +3279,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "SM05B-SRSS-TB(LF)(SN)"
+		(property "Value" ""
 			(at 259.08 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2823,7 +3301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
 			(at 256.54 127 0)
 			(hide yes)
 			(show_name no)
@@ -2869,12 +3347,14 @@
 			)
 		)
 		(property "MPN" "SM05B-SRSS-TB(LF)(SN)"
-			(at 256.54 127 0)
+			(at 259.08 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left top)
 			)
 		)
 		(property "Connector Type" "Header"
@@ -2931,15 +3411,6 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey Part Number" "455-1805-1-ND"
-			(at 256.54 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Fastening Type" "Push-Pull"
 			(at 256.54 127 0)
 			(effects
@@ -2985,7 +3456,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "JST Sales America Inc."
+		(property "Manufacturer" "JST"
 			(at 256.54 127 0)
 			(effects
 				(font
@@ -3012,15 +3483,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Current Rating" "0.7A"
-			(at 256.54 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Max Operating Temperature" "85°C"
 			(at 256.54 127 0)
 			(effects
@@ -3039,7 +3501,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 256.54 127 0)
 			(effects
 				(font
@@ -3057,34 +3519,7 @@
 				(hide yes)
 			)
 		)
-		(property "Number of Rows" "1"
-			(at 256.54 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Packaging" "TapeAndReel"
-			(at 256.54 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "5"
-			(at 256.54 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pitch - Mating" "0.039\" (1.00mm)"
 			(at 256.54 127 0)
 			(effects
 				(font
@@ -3120,13 +3555,134 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "50V"
+		(property "Voltage Rating" "50V AC/DC"
 			(at 256.54 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "JST SH 5p"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Positions" "5"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch" "1mm"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gender" "Male"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "1A @ AWG 28"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "SHR-05V-S-B + SSH-003T-P0.2-H"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 256.54 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3152,7 +3708,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "AAS33001LLEATR"
+		(property "Value" ""
 			(at 182.88 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3174,7 +3730,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.allegromicro.com/~/media/files/datasheets/aas33001-datasheet.pdf"
 			(at 190.5 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3185,7 +3741,7 @@
 				)
 			)
 		)
-		(property "Description" "360° circular vertical Hall angle sensor, SPI / PWM / ABI / UVW outputs, single die, TSSOP-14"
+		(property "Description" "360° circular vertical Hall (CVH) angle sensor, SPI / PWM / ABI / UVW outputs, 3.3 V interface, single die, TSSOP-14"
 			(at 190.5 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3247,12 +3803,14 @@
 			)
 		)
 		(property "MPN" "AAS33001LLEATR"
-			(at 190.5 129.54 0)
+			(at 182.88 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
 		(property "Case/Package" "TSSOP-14"
@@ -3291,7 +3849,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 190.5 129.54 0)
 			(effects
 				(font
@@ -3318,13 +3876,123 @@
 				(hide yes)
 			)
 		)
-		(property "Sensor Type" "Magnetic angle"
+		(property "Sensor Type" "Magnetic angle (circular vertical Hall)"
 			(at 190.5 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Sensor"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Range" "0–360°"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Accuracy" "±1° max @ 25°C, ±1.3° max @ 150°C (300G, before linearization)"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resolution" "12- or 15-bit SPI output; 12.47-bit effective @ 300G"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Interface" "SPI (10 MHz, 3.3 V), PWM, ABI or UVW, Manchester"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "3.7–18V"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Current" "15mA"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 190.5 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3390,6 +4058,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 246.38 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8c4ad714-0154-4be1-8aa9-fba74f53449e")
 		)
@@ -3424,7 +4103,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 153.924 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3446,7 +4125,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://api.kemet.com/component-edge/download/datasheet/C0402C104K3RAC7867.pdf"
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
 			(at 154.94 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3457,7 +4136,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 25V X7R 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 25 V X7R 0402, KEMET C1002 X7R commercial"
 			(at 154.94 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3482,15 +4161,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 154.94 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "25V"
 			(at 154.94 124.46 0)
 			(effects
@@ -3500,7 +4170,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 154.94 124.46 0)
 			(effects
 				(font
@@ -3509,7 +4179,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 154.94 124.46 0)
 			(effects
 				(font
@@ -3536,25 +4206,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
-			(at 154.94 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 154.94 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-14148-1-ND"
+		(property "Capacitance" "100nF"
 			(at 154.94 124.46 0)
 			(effects
 				(font
@@ -3599,7 +4251,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 154.94 124.46 0)
 			(effects
 				(font
@@ -3626,7 +4278,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 154.94 124.46 0)
 			(effects
 				(font
@@ -3642,6 +4294,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "27.2nF @ 25V DC, 25°C"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K3RAC7867_bias.lib"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0402C104K3RAC7867_KSIM"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 154.94 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)

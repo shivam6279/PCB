@@ -1,0 +1,66 @@
+{
+  "mpn": "DRV8837CDSGR",
+  "symbol": "DRV8837CDSGR",
+  "part_type": "Motor Driver",
+  "datasheet": {
+    "file": "datasheets/DRV8837CDSGR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/drv8837c.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4 ROC",
+    "Input Voltage Abs Max": "p4",
+    "On Resistance": "p5, TJ 25 °C",
+    "Current Limit": "p5 IOCP",
+    "Quiescent Current": "p5 IVM, IVMQ (VCC adds 300 µA)",
+    "Max Operating Temperature": "p4 TA",
+    "Motor Type": "p1 Features (drives a DC motor), p14 (brushed-DC motor)",
+    "Supply Voltage Range": "p4 Recommended Operating Conditions",
+    "Output Current (RMS)": "p1 Features (1-A maximum drive current)",
+    "Peak Current": "p4 Recommended Operating Conditions, IOUT motor peak current",
+    "Interface": "p1 Features, p9 7.3.1",
+    "Microstepping": "not applicable (DC motor H-bridge)",
+    "Rds(on)": "p5 Electrical Characteristics, RDS(ON)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Motor driver: no matching Part Type, Power Switch (integrated FETs) is the closest.",
+    "Old Description said 1.8 A peak: the datasheet says 1 A maximum drive current (p1, p4 IOUT); OCP trips at 1.2 A.",
+    "12-25: Part Type Power Switch -> Motor Driver; fields filled from the datasheet",
+    "12-26 (short fields): Supply Voltage Range was \"0–11 V @ VM; 1.8–7 V @ VCC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "No PSpice or TINA-TI model found on the TI product page."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:30eb0511e170d92403a3db8b7a671ffcb13d2143b2939e161e1dd273239eaea5",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c0b0e5f4a87c2ff3241dfc6ec171ff577bc16692c7aa2d09ca28d61d67a40dbc",
+      "committed": false
+    }
+  ]
+}

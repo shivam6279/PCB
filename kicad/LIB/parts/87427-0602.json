@@ -1,0 +1,64 @@
+{
+  "mpn": "87427-0602",
+  "symbol": "87427-0602",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/87427-0602.pdf",
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/874/87427/874270602_sd.pdf"
+  },
+  "sources": {
+    "Mating Part": "p1 note 5: mates with Mini-Fit Jr. receptacle series 5557",
+    "Positions": "p2 table: 87427-0602 = 6 ckt, beige, tray, plating 2 (matte tin over nickel)",
+    "Case/Package": "p1 title: 4.2MM W-T-B, right angle header without mounting flanges",
+    "Max Operating Temperature": "Molex 87427-0602 product sheet (LIB\\datasheets\\87427-0602_product.pdf, Waldom copy of the Molex part page) p4 \"Temperature Range - Operating -40° to +105°C\"; Digi-Key parametrics agree (-40 to 105 °C)",
+    "Min Operating Temperature": "Molex 87427-0602 product sheet (LIB\\datasheets\\87427-0602_product.pdf, Waldom copy of the Molex part page) p4 \"Temperature Range - Operating -40° to +105°C\"",
+    "Current Rating per Contact": "Molex 87427-0602 product sheet (LIB\\datasheets\\87427-0602_product.pdf, Waldom copy of the Molex part page) p3 \"Current - Maximum per Contact 13.0A\"; p2 comment: 13 A max per circuit when mated to a receptacle loaded with 45750 Mini-Fit Plus HCS terminals on 16 AWG, see PS-45750-001 for derating",
+    "Voltage Rating": "Molex 87427-0602 product sheet (LIB\\datasheets\\87427-0602_product.pdf, Waldom copy of the Molex part page) p3 \"Voltage - Maximum 600V\"",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The sales drawing gives no current, voltage or temperature rating; they are in product spec PS-87427-0001 (not in hand). Left \"-\".",
+    "Old Max Current Rating 13 A is doubtful: 13 A is the Mini-Fit Plus HCS rating; standard Mini-Fit Jr. brass pins are usually rated lower. Check PS-87427-0001 before relying on any value.",
+    "Old Max/Min Operating Temperature (-40/105 °C) replaced by \"-\": the drawing does not give them (their source is unknown; Mini-Fit Jr. is commonly -40 to +105 °C).",
+    "Drawing note 10: parts are not designed for current sharing; note 11: do not mate/unmate live.",
+    "Old Datasheet field was empty; set to datasheet_url (Molex sales drawing).",
+    "12-25 (fixes33, required fields): Max Operating Temperature = 105 °C (Molex 87427-0602 product sheet (LIB\\datasheets\\87427-0602_product.pdf, Waldom copy of the Molex part page) p4 \"Temperature Range - Operating -40° to +105°C\"; Digi-Key parametrics agree (-40 to 105 °C)); Min Operating Temperature = -40 °C (Molex 87427-0602 product sheet (LIB\\datasheets\\87427-0602_product.pdf, Waldom copy of the Molex part page) p4 \"Temperature Range - Operating -40° to +105°C\"); Current Rating per Contact = 13 A @ mated with 45750 HCS terminals on 16 AWG (Molex 87427-0602 product sheet (LIB\\datasheets\\87427-0602_product.pdf, Waldom copy of the Molex part page) p3 \"Current - Maximum per Contact 13.0A\"; p2 comment: 13 A max per circuit when mated to a receptacle loaded with 45750 Mini-Fit Plus HCS terminals on 16 AWG, see PS-45750-001 for derating); Voltage Rating = 600 V (Molex 87427-0602 product sheet (LIB\\datasheets\\87427-0602_product.pdf, Waldom copy of the Molex part page) p3 \"Voltage - Maximum 600V\")"
+  ],
+  "unsure": [
+    "Current Rating per Contact, Voltage Rating, Min/Max Operating Temperature: not in the sales drawing."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d943510556700746695a00821e87560c4b503d4b8bd67b6c89f81eb26eb72a3f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:f2e2ffbd46092db067a20ee22824308a1a185c95d24049732b100799cfcb58c6",
+      "committed": false
+    }
+  ]
+}

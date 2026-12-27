@@ -1,0 +1,62 @@
+{
+  "mpn": "INA210AIDCKR",
+  "symbol": "INA210AIDCKR",
+  "part_type": "Current Sense Amplifier",
+  "datasheet": {
+    "file": "datasheets/INA210AIDCKR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ina210.pdf?ts=1798090617479"
+  },
+  "sources": {
+    "Gain": "p6 G INA210 200 V/V",
+    "Bandwidth": "p6 BW INA210 14 kHz typ, CLOAD 10 pF",
+    "Common-Mode Range": "p6 VCM Version A -0.3 to 26 V, TA -40 to 125 °C",
+    "Offset Voltage": "p6 VOS RTI INA210 ±0.55 µV typ, ±35 µV max (max given)",
+    "Gain Error": "p6 EG versions A and B ±0.02 % typ, ±1 % max over -40 to 125 °C (max given)",
+    "Supply Voltage Range": "p7 VS 2.7-26 V over -40 to 125 °C",
+    "Output Swing": "p6 swing to V+ (V+)-0.05 typ/-0.2 max, swing to GND +5 mV typ/+50 mV max, RL 10 kΩ",
+    "Capacitive Load Max": "p6 no sustained oscillation 1 nF",
+    "Min Operating Temperature": "p4/p7 specified range, free-air TA (operating range -55 to 150 °C)",
+    "Max Operating Temperature": "p4/p7 specified range, free-air TA",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Version A (the 'A' in INA210A): common mode down to -0.3 V, gain error ±1 % max; versions B/C differ.",
+    "Quiescent current 65 µA typ, 100 µA max (p7). Input bias current 28 µA typ per input (p6): it flows through the shunt filter resistors.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/INA210AIDCKR/INA210.LIB",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/sbom316",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:c292dc55191d78d4fd179666988c436f67a1f686175f8637abdf58b441098fab",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b383f33a3617a57c4e242ab00fcb0476977d9f5a34e1839f657d6fb2d851d194",
+      "committed": false
+    }
+  ]
+}

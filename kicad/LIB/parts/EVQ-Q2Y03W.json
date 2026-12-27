@@ -1,0 +1,64 @@
+{
+  "mpn": "EVQ-Q2Y03W",
+  "symbol": "EVQ-Q2Y03W",
+  "part_type": "Switch",
+  "datasheet": {
+    "file": "datasheets/EVQ-Q2Y03W.pdf",
+    "url": "https://industrial.panasonic.com/ac/cdn/e/control/switch/light-touch/catalog/sw_lt_eng_6s_th.pdf"
+  },
+  "sources": {
+    "Function": "p3 characteristics: snap action / push-on type SPST",
+    "Current Rating": "p3 rating: 10 µA 2 V DC to 20 mA 15 V DC (resistive load)",
+    "Voltage Rating": "p3 rating",
+    "Operating Force": "p4 table, EVQQ2Y03W: 3.5 N, H 3.1 mm, 100,000 cycles",
+    "Case/Package": "p4 EVQQ2 drawing: 6.5 × 6.0 mm, H = 3.1 mm",
+    "Min Operating Temperature": "p3 operating temperature -40 to +85 °C",
+    "Max Operating Temperature": "p3 operating temperature -40 to +85 °C",
+    "Mounting Technology": "p4, J-bent SMD terminals",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Catalog writes the part number EVQQ2Y03W (no hyphen); same part. Short travel 0.25 mm, operating life min 100,000 cycles at 3.5 N (the lowest of the series), contact resistance max 100 mΩ, bounce max 10 ms (p3).",
+    "Old field Operating Force \"350gf\" (3.43 N) is close; the catalog value is 3.5 N. Old Mounting Technology \"SMD\" becomes \"Surface Mount\".",
+    "No ground terminal on this version; pins 1-2 and 3-4 are the internally joined A/A' and B/B' pairs (p4 circuit diagram).",
+    "Non washable (p3): no water wash after soldering.",
+    "12-26 (short fields): Current Rating was \"20 mA @ 15 V DC (resistive); min 10 µA @ 2 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Pins: the symbol numbers 1-4 were not checked against the catalog's A/A'/B/B' letters; check the footprint pairing."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1180c798b6a33b7c535125eeee318b0f07d6c654bffdf279bcc0d2c70cad51f9",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:305fb0d0d5f1e2325174d7cf5e89a454b701e90b975e2b94f7b060290bd0ac66",
+      "committed": false
+    }
+  ]
+}

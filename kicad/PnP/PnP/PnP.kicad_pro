@@ -188,8 +188,9 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_height_ratio": 1.0,
-          "td_length_ratio": 0.5,
+          "td_enabled": false,
+          "td_height_ratio": 0.7,
+          "td_length_ratio": 0.3,
           "td_maxheight": 2.0,
           "td_maxlen": 1.0,
           "td_on_pad_in_zone": false,
@@ -199,6 +200,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -210,8 +212,9 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
-          "td_length_ratio": 0.5,
+          "td_length_ratio": 1.0,
           "td_maxheight": 2.0,
           "td_maxlen": 1.0,
           "td_on_pad_in_zone": false,
@@ -286,7 +289,7 @@
   "erc": {
     "erc_exclusions": [
       [
-        "unconnected_wire_endpoint|1397000|711200|ef2b8d52-1774-41fb-b8a3-5a82f0305815|00000000-0000-0000-0000-000000000000|/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e|/3bfe33ef-7cf1-4aea-9423-72cf9dc79b7b/2090ed2c-fb8e-44c5-bb8f-cc0173c0845e|",
+        "unconnected_wire_endpoint|1397000|711200|ef2b8d52-1774-41fb-b8a3-5a82f0305815|00000000-0000-0000-0000-000000000000|||",
         "Altium No-ERC directive"
       ]
     ],
@@ -498,6 +501,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "warning",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -580,6 +584,41 @@
         "wire_width": 6
       },
       {
+        "name": "Net colour #006BFF",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgb(0, 107, 255)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "Net colour #6E6EFF",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgb(110, 110, 255)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "Net colour #6EFF6E",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgb(110, 255, 110)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "Net colour #FF6E6E",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 7,
+        "schematic_color": "rgb(255, 110, 110)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "Net colour #FFFF00",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 8,
+        "schematic_color": "rgb(255, 255, 0)",
+        "tuning_profile": ""
+      },
+      {
         "bus_width": 12,
         "clearance": 0.127,
         "diff_pair_gap": 0.25,
@@ -593,7 +632,7 @@
         "priority": -1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.244445,
-        "tuning_profile": "",
+        "tuning_profile": "S50",
         "via_diameter": 0.55,
         "via_drill": 0.4,
         "wire_width": 6
@@ -602,8 +641,15 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {
+      "24V_IN": [
+        "HV_24V"
+      ],
+      "24V_MAIN": [
+        "HV_24V"
+      ]
+    },
     "netclass_patterns": [
       {
         "netclass": "HV_24V",
@@ -668,6 +714,74 @@
       {
         "netclass": "S50",
         "pattern": "/ENET/RMII_PHY_TO_MAC_DV_R"
+      },
+      {
+        "netclass": "Net colour #FF6E6E",
+        "pattern": "24V_IN"
+      },
+      {
+        "netclass": "Net colour #FF6E6E",
+        "pattern": "24V_MAIN"
+      },
+      {
+        "netclass": "Net colour #6E6EFF",
+        "pattern": "3V3_LOGIC"
+      },
+      {
+        "netclass": "Net colour #006BFF",
+        "pattern": "3V3_MCU"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "5V0_LOGIC"
+      },
+      {
+        "netclass": "Net colour #FFFF00",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/PWR/5V0_BUCK"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/STP/STP1/5VOUT"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/STP/STP2/5VOUT"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/STP/STP3/5VOUT"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/STP/STP4/5VOUT"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/STP/STP5/5VOUT"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/STP/STP6/5VOUT"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/STP/STP7/5VOUT"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "/STP/STP8/5VOUT"
+      },
+      {
+        "netclass": "Net colour #6EFF6E",
+        "pattern": "5V0_USB"
+      },
+      {
+        "netclass": "Net colour #FFFF00",
+        "pattern": "unconnected-(U1_T1-GNDPAD-Pad37)"
       }
     ]
   },
@@ -677,6 +791,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -690,13 +805,13 @@
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [
       {
-        "name": "CSV (Altium BOM)",
         "field_delimiter": ",",
-        "string_delimiter": "\"",
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "name": "CSV (Altium BOM)",
         "ref_delimiter": ", ",
         "ref_range_delimiter": "",
-        "keep_tabs": false,
-        "keep_line_breaks": false
+        "string_delimiter": "\""
       }
     ],
     "bom_fmt_settings": {
@@ -710,63 +825,63 @@
     },
     "bom_presets": [
       {
-        "name": "Altium ActiveBOM BOM",
-        "sort_field": "Reference",
-        "sort_asc": true,
-        "filter_string": "",
-        "group_symbols": true,
         "exclude_dnp": true,
-        "include_excluded_from_bom": false,
         "fields_ordered": [
           {
-            "name": "${ITEM_NUMBER}",
+            "group_by": false,
             "label": "Line #",
-            "show": true,
-            "group_by": false
+            "name": "${ITEM_NUMBER}",
+            "show": true
           },
           {
-            "name": "Value",
+            "group_by": true,
             "label": "Name",
-            "show": true,
-            "group_by": true
+            "name": "Value",
+            "show": true
           },
           {
-            "name": "Description",
+            "group_by": false,
             "label": "Description",
-            "show": true,
-            "group_by": false
+            "name": "Description",
+            "show": true
           },
           {
-            "name": "Reference",
+            "group_by": false,
             "label": "Designator",
-            "show": true,
-            "group_by": false
+            "name": "Reference",
+            "show": true
           },
           {
-            "name": "${QUANTITY}",
+            "group_by": false,
             "label": "Quantity",
-            "show": true,
-            "group_by": false
+            "name": "${QUANTITY}",
+            "show": true
           },
           {
-            "name": "Manufacturer",
+            "group_by": false,
             "label": "Manufacturer 1",
-            "show": true,
-            "group_by": false
+            "name": "Manufacturer",
+            "show": true
           },
           {
-            "name": "MPN",
+            "group_by": true,
             "label": "Manufacturer Part Number 1",
-            "show": true,
-            "group_by": true
+            "name": "MPN",
+            "show": true
           },
           {
-            "name": "Footprint",
+            "group_by": false,
             "label": "Footprint",
-            "show": false,
-            "group_by": false
+            "name": "Footprint",
+            "show": false
           }
-        ]
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": false,
+        "name": "Altium ActiveBOM BOM",
+        "sort_asc": true,
+        "sort_field": "Reference"
       }
     ],
     "bom_settings": {
@@ -861,6 +976,18 @@
       "intersheets_ref_show": false,
       "intersheets_ref_suffix": "",
       "junction_size_choice": 3,
+      "kilu_xref_auto_update": true,
+      "kilu_xref_entries": true,
+      "kilu_xref_every_copy": true,
+      "kilu_xref_ground": false,
+      "kilu_xref_labels": true,
+      "kilu_xref_off_sheet": true,
+      "kilu_xref_ports": true,
+      "kilu_xref_power": true,
+      "kilu_xref_prefix": "[",
+      "kilu_xref_ranges": true,
+      "kilu_xref_show": true,
+      "kilu_xref_suffix": "]",
       "label_size_ratio": 0.375,
       "operating_point_overlay_i_precision": 3,
       "operating_point_overlay_i_range": "~A",
@@ -896,16 +1023,20 @@
   },
   "sheets": [
     [
+      "38e0c384-5fea-4a07-8e90-1306ffb3d323",
+      "Top"
+    ],
+    [
       "2090ed2c-fb8e-44c5-bb8f-cc0173c0845e",
       "PWR"
     ],
     [
-      "beafedc2-784a-49e4-b82a-0aed8df7b2c9",
-      "LDO1"
-    ],
-    [
       "081bca39-9bb1-45c6-8570-656f055bebe4",
       "LDO2"
+    ],
+    [
+      "beafedc2-784a-49e4-b82a-0aed8df7b2c9",
+      "LDO1"
     ],
     [
       "7567d38c-2262-4493-b7c2-dfd1c9eb80fe",
@@ -924,12 +1055,12 @@
       "ESP"
     ],
     [
-      "c9cce30a-436a-4e11-8ef7-36ab6031f427",
-      "CAN0"
-    ],
-    [
       "89c559ed-7f45-45c8-a776-7e52f98b4dcf",
       "CAN1"
+    ],
+    [
+      "c9cce30a-436a-4e11-8ef7-36ab6031f427",
+      "CAN0"
     ],
     [
       "da72b16f-4c51-435f-b462-f48a1ac92aa5",
@@ -937,39 +1068,71 @@
     ],
     [
       "caced205-4fd3-4ae4-98b2-b903c844a31e",
-      "REPEAT(COIL, 1, 8)"
+      "COIL1"
+    ],
+    [
+      "eef98427-f2fb-4a57-a5c1-7dd364259a7c",
+      "COIL2"
+    ],
+    [
+      "a1dda79e-c7c5-44f4-aa79-ea4bdf0b6963",
+      "COIL3"
+    ],
+    [
+      "3251b0d6-ba9b-4ec2-8015-2c425894ef8c",
+      "COIL4"
+    ],
+    [
+      "b933fcfa-f95e-4b61-9c19-e0ce9bfea97c",
+      "COIL5"
+    ],
+    [
+      "e8b86d18-c11f-4841-8262-ecbf132605b5",
+      "COIL6"
+    ],
+    [
+      "e5a2f399-0a54-4b48-84ab-3cb21576b7c8",
+      "COIL7"
+    ],
+    [
+      "0ede914e-0fe0-4e94-a048-a19d9a3a96b7",
+      "COIL8"
     ],
     [
       "ef5f4457-3d9a-432e-bce6-a11721ca9086",
-      "REPEAT(BTN, 1, 8)"
+      "BTN1"
+    ],
+    [
+      "baf111a7-0645-4be8-b99b-ab77fbdb7713",
+      "BTN2"
+    ],
+    [
+      "ccf9532d-640b-4fad-9db5-f8cc4966368a",
+      "BTN3"
+    ],
+    [
+      "10837e8d-985a-41c7-9b0f-7b496d4246f0",
+      "BTN4"
+    ],
+    [
+      "b0ba5a3a-70ba-4f85-9af4-a91f64817249",
+      "BTN5"
+    ],
+    [
+      "027786d1-bf32-4c27-9043-bebabe9a12c4",
+      "BTN6"
+    ],
+    [
+      "bdecd2e3-7f52-4b06-b6b8-db6ec740decc",
+      "BTN7"
+    ],
+    [
+      "7273afff-06ea-47cb-ae3a-1b70e503d7ff",
+      "BTN8"
     ],
     [
       "b5dc8236-58dd-4ada-95f1-2de351836078",
       "STP"
-    ],
-    [
-      "fd9fb0ee-b61e-43b7-8da1-5ee48423cdda",
-      "STP1"
-    ],
-    [
-      "a60dc97e-f9be-48bb-8336-afedb968e4f8",
-      "STP2"
-    ],
-    [
-      "fa8dd4e7-3dba-4d85-ae5a-4014fa768b82",
-      "STP3"
-    ],
-    [
-      "bfb2e1d6-6156-4350-8c7e-7918b7d3a645",
-      "STP4"
-    ],
-    [
-      "b1f60121-0c1a-4027-b543-9680f568e4c6",
-      "STP5"
-    ],
-    [
-      "a7ac6c3a-435c-4dcd-b31e-0d578223db6c",
-      "STP6"
     ],
     [
       "374b6331-35df-4ed9-8bab-c310ee84847f",
@@ -980,8 +1143,28 @@
       "STP8"
     ],
     [
-      "38e0c384-5fea-4a07-8e90-1306ffb3d323",
-      "Top"
+      "a60dc97e-f9be-48bb-8336-afedb968e4f8",
+      "STP2"
+    ],
+    [
+      "a7ac6c3a-435c-4dcd-b31e-0d578223db6c",
+      "STP6"
+    ],
+    [
+      "b1f60121-0c1a-4027-b543-9680f568e4c6",
+      "STP5"
+    ],
+    [
+      "bfb2e1d6-6156-4350-8c7e-7918b7d3a645",
+      "STP4"
+    ],
+    [
+      "fa8dd4e7-3dba-4d85-ae5a-4014fa768b82",
+      "STP3"
+    ],
+    [
+      "fd9fb0ee-b61e-43b7-8da1-5ee48423cdda",
+      "STP1"
     ],
     [
       "7532e20a-61d3-4242-93c3-5b87fd684378",
@@ -990,13 +1173,182 @@
   ],
   "text_variables": {
     "AUTHOR": "Shivam Sharma",
-    "REV": "1.0",
-    "PLACENEAR": "[{\"paramVis\":true,\"a\":{\"refdes\":\"C7_MCU\",\"srcUid\":\"MKZOVQBG\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"73\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C8_MCU\",\"srcUid\":\"ILMRNPTO\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"48\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C13_MCU\",\"srcUid\":\"YBZUFTTK\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"100\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C14_MCU\",\"srcUid\":\"XZGWUZUA\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"11\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C15_MCU\",\"srcUid\":\"LAALGSAD\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"27\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C16_MCU\",\"srcUid\":\"AYAAMLSY\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"50\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C17_MCU\",\"srcUid\":\"DWRWYZPW\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"75\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C18_MCU\",\"srcUid\":\"ULGSEDIV\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"21\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C11\",\"srcUid\":\"LQYWUTNS\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U3\",\"srcUid\":\"LYMWEWDD\",\"pin\":\"3\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C12\",\"srcUid\":\"FWSVPKWT\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U3\",\"srcUid\":\"LYMWEWDD\",\"pin\":\"3\"},\"mm\":5}]"
+    "PLACENEAR": "[{\"paramVis\":true,\"a\":{\"refdes\":\"C7_MCU\",\"srcUid\":\"MKZOVQBG\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"73\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C8_MCU\",\"srcUid\":\"ILMRNPTO\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"48\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C13_MCU\",\"srcUid\":\"YBZUFTTK\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"100\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C14_MCU\",\"srcUid\":\"XZGWUZUA\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"11\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C15_MCU\",\"srcUid\":\"LAALGSAD\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"27\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C16_MCU\",\"srcUid\":\"AYAAMLSY\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"50\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C17_MCU\",\"srcUid\":\"DWRWYZPW\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"75\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C18_MCU\",\"srcUid\":\"ULGSEDIV\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U1_MCU\",\"srcUid\":\"YJUBBWJW\",\"pin\":\"21\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C11\",\"srcUid\":\"LQYWUTNS\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U3\",\"srcUid\":\"LYMWEWDD\",\"pin\":\"3\"},\"mm\":5},{\"paramVis\":true,\"a\":{\"refdes\":\"C12\",\"srcUid\":\"FWSVPKWT\",\"pin\":\"2\"},\"b\":{\"refdes\":\"U3\",\"srcUid\":\"LYMWEWDD\",\"pin\":\"3\"},\"mm\":5}]",
+    "REV": "1.0"
   },
   "tuning_profiles": {
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "profile_name": "S50",
+        "type": 0,
+        "target_impedance": 50.0,
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "In1.Cu",
+            "width": 244445,
+            "diff_pair_gap": 0,
+            "delay": 6731106
+          },
+          {
+            "signal_layer": "In1.Cu",
+            "top_reference_layer": "F.Cu",
+            "bottom_reference_layer": "In2.Cu",
+            "width": 153561,
+            "diff_pair_gap": 0,
+            "delay": 5639776
+          },
+          {
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "bottom_reference_layer": "B.Cu",
+            "width": 153561,
+            "diff_pair_gap": 0,
+            "delay": 5639776
+          },
+          {
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In2.Cu",
+            "bottom_reference_layer": "",
+            "width": 244445,
+            "diff_pair_gap": 0,
+            "delay": 6731106
+          }
+        ],
+        "via_prop_delay": 0,
+        "via_overrides": []
+      },
+      {
+        "profile_name": "CAN",
+        "type": 1,
+        "target_impedance": 120.0,
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "In1.Cu",
+            "width": 81458,
+            "diff_pair_gap": 127000,
+            "delay": 6864973
+          },
+          {
+            "signal_layer": "In1.Cu",
+            "top_reference_layer": "F.Cu",
+            "bottom_reference_layer": "In2.Cu",
+            "width": 36116,
+            "diff_pair_gap": 127000,
+            "delay": 5608934
+          },
+          {
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "bottom_reference_layer": "B.Cu",
+            "width": 36116,
+            "diff_pair_gap": 127000,
+            "delay": 5608934
+          },
+          {
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In2.Cu",
+            "bottom_reference_layer": "",
+            "width": 81458,
+            "diff_pair_gap": 127000,
+            "delay": 6864973
+          }
+        ],
+        "via_prop_delay": 0,
+        "via_overrides": []
+      },
+      {
+        "profile_name": "ENET",
+        "type": 1,
+        "target_impedance": 100.0,
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "In1.Cu",
+            "width": 131161,
+            "diff_pair_gap": 127000,
+            "delay": 6899026
+          },
+          {
+            "signal_layer": "In1.Cu",
+            "top_reference_layer": "F.Cu",
+            "bottom_reference_layer": "In2.Cu",
+            "width": 66332,
+            "diff_pair_gap": 127000,
+            "delay": 5618104
+          },
+          {
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "bottom_reference_layer": "B.Cu",
+            "width": 66332,
+            "diff_pair_gap": 127000,
+            "delay": 5618104
+          },
+          {
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In2.Cu",
+            "bottom_reference_layer": "",
+            "width": 131161,
+            "diff_pair_gap": 127000,
+            "delay": 6899026
+          }
+        ],
+        "via_prop_delay": 0,
+        "via_overrides": []
+      },
+      {
+        "profile_name": "USB",
+        "type": 1,
+        "target_impedance": 90.0,
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "In1.Cu",
+            "width": 219837,
+            "diff_pair_gap": 127000,
+            "delay": 6836719
+          },
+          {
+            "signal_layer": "In1.Cu",
+            "top_reference_layer": "F.Cu",
+            "bottom_reference_layer": "In2.Cu",
+            "width": 124882,
+            "diff_pair_gap": 127000,
+            "delay": 5635136
+          },
+          {
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "bottom_reference_layer": "B.Cu",
+            "width": 124882,
+            "diff_pair_gap": 127000,
+            "delay": 5635136
+          },
+          {
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In2.Cu",
+            "bottom_reference_layer": "",
+            "width": 219837,
+            "diff_pair_gap": 127000,
+            "delay": 6836719
+          }
+        ],
+        "via_prop_delay": 0,
+        "via_overrides": []
+      }
+    ]
   }
 }

@@ -1,0 +1,64 @@
+{
+  "mpn": "INA4290",
+  "symbol": "INA4290A2IRGVR",
+  "part_type": "Current Sense Amplifier",
+  "datasheet": {
+    "file": "datasheets/INA4290.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ina4290.pdf"
+  },
+  "sources": {
+    "Gain": "p6",
+    "Bandwidth": "p6, CLOAD 5 pF",
+    "Common-Mode Range": "p5 ROC (min = VS)",
+    "Offset Voltage": "p6 typ (max ±32 µV A1 INA4290, ±12 µV A4/A5)",
+    "Gain Error": "p6 typ (max ±0.1 % A1–A3, ±0.15 % A4–A5)",
+    "Supply Voltage Range": "p5, p7",
+    "Output Swing": "p6 typ",
+    "Capacitive Load Max": "p6, no isolation resistor",
+    "Case/Package": "p1 device information, RGV",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "MPN is incomplete: gain variant not chosen; orderables are INA4290A1IRGVR ... A5 (p28).",
+    "FOOTPRINT WRONG: INA4290 comes only in RGV, a 4 × 4 mm VQFN-16 with 0.65 mm pitch and a thermal pad (p1, p35). The library footprint VQFN50P300X300X100-16N is 3 × 3 mm, 0.5 mm pitch. The symbol also has no thermal-pad pin (pad may float or go to GND).",
+    "Common-mode range minimum is VS, not 0 V (p5). Survives -20–122 V. Quiescent 1.25 mA typ for four channels (p7).",
+    "Pin numbers of the symbol match the RGV pinout (p4).",
+    "made 12-25 from INA4290: gain 50 V/V (datasheet ordering list).",
+    "12-25: Thermal pad: footprint renamed VQFN-16_4x4x1.0mm_P0.65mm_EP2.16mm (was VQFN50P300X300X100-16N, a 3 x 3 name) with pad 17, the 2.16 mm exposed pad of TI RGV0016A (p43, paste p44); GND pin 17 added, stacked on GND pin 6 with its name hidden like pin 7 (card 6)"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes PSpice models only for the single INA290A1..A5 (e.g. https://www.ti.com/lit/zip/sbomc22), not the quad; not downloaded, and the MPN (gain grade) is incomplete anyway."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f1fddcfbf1beff8c58706dfc4d4b40f6d89b93a261ad92a841967b2ee854662d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Thermal pad: footprint renamed VQFN-16_4x4x1.0mm_P0.65mm_EP2.16mm (was VQFN50P300X300X100-16N, a 3 x 3 name) with pad 17, the 2.16 mm exposed pad of TI RGV0016A (p43, paste p44); GND pin 17 added, stacked on GND pin 6 with its name hidden like pin 7 (card 6); Assembly field: Reflow (card 39)",
+      "what": "Footprint \"LIB:VQFN50P300X300X100-16N\" → \"LIB:VQFN-16_4x4x1.0mm_P0.65mm_EP2.16mm\"; pins added 17; Assembly added \"Reflow\"",
+      "fingerprint": "v1:dd9ad351fc8df1080db05bd52863d46e7c545501ccdfbf41e76724b36d474a9a",
+      "committed": false
+    }
+  ]
+}

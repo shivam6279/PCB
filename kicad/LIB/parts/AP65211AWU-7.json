@@ -1,0 +1,63 @@
+{
+  "mpn": "AP65211AWU-7",
+  "symbol": "AP65211AWU-7",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/AP65211AWU-7.pdf",
+    "url": "https://www.diodes.com/datasheet/download/AP65211A.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p3, recommended operating conditions",
+    "Input Voltage Abs Max": "p3, absolute maximum ratings",
+    "Min Operating Temperature": "p3, operating AMBIENT temperature -40 to +85 °C",
+    "Max Operating Temperature": "p3, operating AMBIENT temperature",
+    "Output Voltage Range": "p1, VOUT adjustable from 0.8 V; upper end set by 92 % typ max duty (p4)",
+    "Current Limit": "p4, ILIMIT_PEAK 3.0 min / 3.5 typ",
+    "Switching Frequency": "p4, fSW 400/500/600 kHz",
+    "Feedback Voltage": "p4, VFB 776/800/824 mV",
+    "Quiescent Current": "p4, IQ VEN 2 V, VFB 0.85 V, 25 °C typ",
+    "Output Current Max": "p1, 2 A continuous",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Datasheet p1 marks the AP65211A NOT RECOMMENDED FOR NEW DESIGN.",
+    "Quiescent current is 0.8 mA (not a low-IQ part)."
+  ],
+  "unsure": [
+    "Output Voltage Range: the datasheet gives only the 0.8 V minimum; the maximum follows from the 92 % typ duty cycle"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Diodes Incorporated publishes SPICE models only for discretes (its SPICE model library lists bipolar, MOSFET and diode models); no regulator model is listed, and the product page is behind a Cloudflare check that refuses automated access"
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": "End of Life"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1f9b08a4fc78b01b398a768606517cb7879ff35ff3de0dd9fb0dd3295917a535",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:bc54c569263c8733260221ee55d8c05cfb34e5becd31521e4af4a3bbcc377cbc",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "mpn": "DS90UB954TRGZTQ1",
+  "symbol": "DS90UB954TRGZTQ1",
+  "part_type": "Interface",
+  "datasheet": {
+    "file": "datasheets/DS90UB954TRGZTQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ds90ub954-q1.pdf"
+  },
+  "sources": {
+    "Data Rate": "p1 title; p10 MIPI data rate",
+    "Supply Voltage Range": "p10 ROC",
+    "Bus Fault Voltage": "p9 abs max",
+    "ESD Rating": "p9 ESD ratings (other pins ±4.5 kV HBM)",
+    "Max Operating Temperature": "p10 TA, AEC-Q100 grade 2",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old fields were from a different part: Sensor Type \"Current shunt amp\", Output Current 6A, Nominal Supply Current 370µA, Nominal Supply Voltage 5.7V, Max/Min Supply Voltage 3.6/1.71 V. Dropped.",
+    "Reference clock 23–26 MHz (25 MHz nominal) on XIN/REFCLK (p10).",
+    "12-26 (short fields): Data Rate was \"4.16 Gbps @ FPD-Link III per input; 368–1664 Mbps @ CSI-2 per lane\"; the field keeps the first rating only.",
+    "12-26 (short fields): Supply Voltage Range was \"1.71–1.89 V @ VDD18; 1.045–1.155 V @ VDD11 (VDD_SEL high); 1.71–1.89 V or 3–3.6 V @ VDDIO\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:041619fd3ccbe68440ee546f223d87aaeffe0fa4dff4b820c59c452e8c5654e7",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:47a2c1351fcfb4f30cc2604a2cbeff184367707b5b810b27adadabd9f29644b7",
+      "committed": false
+    }
+  ]
+}

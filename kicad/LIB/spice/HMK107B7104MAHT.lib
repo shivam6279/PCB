@@ -1,0 +1,8 @@
+* HMK107B7104MAHT: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-07 F, ESR 0.0272 Ω, ESL 4.64e-10 H, DC bias C/(1+(V/31.989 V)^1.65).
+* Terminals: 1 2. Datasheet: https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MCASH168SB7104MTNA01
+.subckt HMK107B7104MAHT 1 2
+R1 1 a 0.0272
+L1 a b 4.64e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/31.989,1.65))'
+.ends

@@ -1,0 +1,62 @@
+{
+  "mpn": "MP9486GN-Z",
+  "symbol": "MP9486GN-Z",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/MP9486GN-Z.pdf",
+    "url": "https://docs.rs-online.com/2ee4/A700000013717022.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p3 recommended operating conditions VIN 4.5–95 V",
+    "Input Voltage Abs Max": "p3 absolute maximum VIN 100 V",
+    "Output Current Max": "p1 description: up to 1 A continuous",
+    "Current Limit": "p4 IPK at VFB 0.15 V",
+    "Feedback Voltage": "p4 VFBH 215 mV / VFBL 185 mV; p10/p13 average 0.2 V",
+    "Quiescent Current": "p4 no load, DIM low, typ (240 µA max)",
+    "Switching Frequency": "p3 max switching frequency 1 MHz; p13",
+    "Min Operating Temperature": "p3 operating junction temperature -40 to +125 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old \"Output Current\" 3.5 A disagreed with the datasheet: the MP9486 delivers up to 1 A continuous and its switch current limit is 2.5 A typ (1.7 A min) - 3.5 A belongs to the MP9486A. Datasheet wins.",
+    "Old Min Supply Voltage 6 V disagreed: VIN range is 4.5–95 V (abs max 100 V).",
+    "Hysteretic control needs ESR ripple at FB: tantalum/electrolytic output capacitor or a feed-forward capacitor across R1.",
+    "Temperatures are junction (TJ). EN and DIM pins max 6 V. Upper switch Rds(on) 500 mΩ.",
+    "Switching frequency: up to 1 MHz (set by output capacitor ESR / feed-forward capacitor)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "No SPICE model published by MPS for this part (datasheet and product page list symbols/footprints/3D only; none found)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:095d3d50365531df86d73032ceb400b0a88437ce3c3875e1cc275f84d1fb1abb",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:09bb0e0644130ab79bd9b5244949ca2711c806d11dc0178ef34f321e9af9e6c0",
+      "committed": false
+    }
+  ]
+}

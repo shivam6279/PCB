@@ -1,0 +1,63 @@
+{
+  "mpn": "TLV1851QDBVRQ1",
+  "symbol": "TLV1851QDBVRQ1",
+  "part_type": "Comparator",
+  "datasheet": {
+    "file": "datasheets/TLV1851QDBVRQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv1851-q1.pdf?ts=1798092591897"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Supply Voltage Range": "p7 6.4 ROC",
+    "Propagation Delay": "p9 6.6, VS 12 V, CL 10/25 pF",
+    "Input Offset Voltage": "p8 6.5 VOS",
+    "Input Bias Current": "p8 6.5 IB (by design)",
+    "Output Swing": "p8 6.5 VOL/VOH",
+    "Quiescent Current": "p8 6.5 IQ push-pull, output high",
+    "Min Operating Temperature": "p7 6.4, ambient",
+    "Max Operating Temperature": "p7 6.4, ambient",
+    "Case/Package": "p3, p29 addendum",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Min/Max/Nominal Supply Voltage 1.65 V / 5.5 V / 3.3 V disagreed: this is a 40 V comparator, 1.8–40 V supply (42 V abs max).",
+    "Old Case/Package 'TSSOP' was wrong: TLV1851QDBVRQ1 is SOT-23-5 (DBV).",
+    "Inputs can go 40 V above V- independent of V+; built-in hysteresis 2.8 mV typ.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/TLV1851QDBVRQ1/TLV1851.LIB",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/SNOM782",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f8f0240c34a12ea2a1060350a9d55a70182a028fa1fd014fc43d46d629726d4e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4bb6bcb54088b577a08c3f848e71d9c64c1a35ff365a5494f48f0c9358c817f8",
+      "committed": false
+    }
+  ]
+}

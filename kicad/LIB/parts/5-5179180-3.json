@@ -1,0 +1,60 @@
+{
+  "mpn": "5-5179180-3",
+  "symbol": "5-5179180-3",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/5-5179180-3.pdf",
+    "url": "https://www.zoro.com/static/cms/enhanced_pdf/Waldom%20Electronics_productxx5xx5179180xx3.datasheetxx5c6ea2.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p2 Contact Current Rating (Max) .5 A",
+    "Voltage Rating": "p1 operating voltage",
+    "Min Operating Temperature": "p3",
+    "Pitch": "p1",
+    "Positions": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Max Current Rating 12 A is wrong: TE gives 0.5 A per contact. Datasheet wins.",
+    "Old Pitch \"0.8\" had no unit. Stack heights 9, 10, 11, 12 mm depending on the plug.",
+    "Old Datasheet field was empty; set to datasheet_url. Old Mounting Technology \"Board\" replaced."
+  ],
+  "unsure": [
+    "Rows: 2 from the old description; the TE sheet says only \"inline\" contact layout.",
+    "Mating Part: plug part number not given on the sheet (lists \"0.8 FH PLUG ASSY 80P\"); pick it by stack height."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a106c6bb5c449ca08e4563c2354d39f200d33146622e78ddc61b7e613f21587a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:bfcc1371e91634732bc0671187b169845b5e2d99c607856392b02ea113ba4f1c",
+      "committed": false
+    }
+  ]
+}

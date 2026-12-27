@@ -178,8 +178,8 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_height_ratio": 1.0,
-          "td_length_ratio": 0.5,
+          "td_height_ratio": 0.7,
+          "td_length_ratio": 0.3,
           "td_maxheight": 2.0,
           "td_maxlen": 1.0,
           "td_on_pad_in_zone": false,
@@ -201,7 +201,7 @@
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
           "td_height_ratio": 1.0,
-          "td_length_ratio": 0.5,
+          "td_length_ratio": 1.0,
           "td_maxheight": 2.0,
           "td_maxlen": 1.0,
           "td_on_pad_in_zone": false,
@@ -564,10 +564,25 @@
         "priority": -1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.388943,
-        "tuning_profile": "",
+        "tuning_profile": "S50",
         "via_diameter": 0.45,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "Net colour #3366FF",
+        "priority": 3,
+        "schematic_color": "rgba(51, 102, 255, 1.000)"
+      },
+      {
+        "name": "Net colour #99FF99",
+        "priority": 4,
+        "schematic_color": "rgba(153, 255, 153, 1.000)"
+      },
+      {
+        "name": "Net colour #FFFF00",
+        "priority": 5,
+        "schematic_color": "rgba(255, 255, 0, 1.000)"
       }
     ],
     "meta": {
@@ -591,6 +606,18 @@
       {
         "netclass": "S50",
         "pattern": "/FPD1_DOUT_C_N"
+      },
+      {
+        "netclass": "Net colour #99FF99",
+        "pattern": "1V8"
+      },
+      {
+        "netclass": "Net colour #3366FF",
+        "pattern": "3V3"
+      },
+      {
+        "netclass": "Net colour #FFFF00",
+        "pattern": "GND"
       }
     ]
   },
@@ -849,6 +876,155 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "profile_name": "100 ohm diff - CPWG",
+        "type": 1,
+        "target_impedance": 100.0,
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "In1.Cu",
+            "width": 136609,
+            "diff_pair_gap": 186261,
+            "delay": 6793155
+          },
+          {
+            "signal_layer": "In1.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "",
+            "width": 0,
+            "diff_pair_gap": 0,
+            "delay": 0
+          },
+          {
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "bottom_reference_layer": "In3.Cu",
+            "width": 127533,
+            "diff_pair_gap": 170000,
+            "delay": 5794045
+          },
+          {
+            "signal_layer": "In3.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "",
+            "width": 0,
+            "diff_pair_gap": 0,
+            "delay": 0
+          },
+          {
+            "signal_layer": "In4.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "",
+            "width": 0,
+            "diff_pair_gap": 0,
+            "delay": 0
+          },
+          {
+            "signal_layer": "In5.Cu",
+            "top_reference_layer": "In4.Cu",
+            "bottom_reference_layer": "In6.Cu",
+            "width": 127533,
+            "diff_pair_gap": 170000,
+            "delay": 5794045
+          },
+          {
+            "signal_layer": "In6.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "",
+            "width": 0,
+            "diff_pair_gap": 0,
+            "delay": 0
+          },
+          {
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In6.Cu",
+            "bottom_reference_layer": "",
+            "width": 136609,
+            "diff_pair_gap": 186261,
+            "delay": 6793155
+          }
+        ],
+        "via_prop_delay": 0,
+        "via_overrides": []
+      },
+      {
+        "profile_name": "S50",
+        "type": 0,
+        "target_impedance": 50.0,
+        "enable_time_domain_tuning": false,
+        "layer_entries": [
+          {
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "In1.Cu",
+            "width": 184795,
+            "diff_pair_gap": 0,
+            "delay": 7108634
+          },
+          {
+            "signal_layer": "In1.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "",
+            "width": 0,
+            "diff_pair_gap": 0,
+            "delay": 0
+          },
+          {
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "bottom_reference_layer": "In3.Cu",
+            "width": 150945,
+            "diff_pair_gap": 0,
+            "delay": 5799287
+          },
+          {
+            "signal_layer": "In3.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "",
+            "width": 0,
+            "diff_pair_gap": 0,
+            "delay": 0
+          },
+          {
+            "signal_layer": "In4.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "",
+            "width": 0,
+            "diff_pair_gap": 0,
+            "delay": 0
+          },
+          {
+            "signal_layer": "In5.Cu",
+            "top_reference_layer": "In4.Cu",
+            "bottom_reference_layer": "In6.Cu",
+            "width": 150945,
+            "diff_pair_gap": 0,
+            "delay": 5799287
+          },
+          {
+            "signal_layer": "In6.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "",
+            "width": 0,
+            "diff_pair_gap": 0,
+            "delay": 0
+          },
+          {
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In6.Cu",
+            "bottom_reference_layer": "",
+            "width": 184795,
+            "diff_pair_gap": 0,
+            "delay": 7108634
+          }
+        ],
+        "via_prop_delay": 0,
+        "via_overrides": []
+      }
+    ]
   }
 }

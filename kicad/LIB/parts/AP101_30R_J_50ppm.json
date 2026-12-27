@@ -1,0 +1,73 @@
+{
+  "mpn": "AP101 30R J 50PPM",
+  "symbol": "AP101 30R J 50ppm",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/AP10130RJ.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7182/273_acl-ap101.pdf"
+  },
+  "sources": {
+    "Resistance": "MPN (AP101 series, value code, tolerance code J)",
+    "Tolerance": "p1 tolerance code J = ±5 %",
+    "Power": "p1: 100 W at 25 °C case, heat sink mounted; free air 3.5 W at 25 °C",
+    "Voltage Rating": "p1 operating voltage 700 V max",
+    "Temperature Coefficient": "old Description (100ppm/Cel); p1: >10R–100K ±50, ±100 or ±200 ppm/°C",
+    "Min Operating Temperature": "p1 operating temperature -65 to +175 °C",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p1 TO-247 style; p2 dimensions",
+    "Manufacturer": "p1/p2 ARCOL UK Limited (an Ohmite company)",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Made by Arcol UK (an Ohmite company; the datasheet carries the Arcol name). Manufacturer set to Ohmite, as distributors list it.",
+    "Power derates linearly from 100 % at 25 °C case to 0 at 175 °C case (p1 derating curve); the case temperature is measured at the centre of the part on its heat sink, with thermal grease. Without a heat sink only 3.5 W. Mounting torque 0.9 N·m max.",
+    "Electrically isolated case: 1800 V AC dielectric strength, 10 GΩ insulation (p1).",
+    "MPN written without spaces; the maker's form is \"AP101 30R J\" (series, value, tolerance code). Kept as given.",
+    "The MPN has no TCR code; for >10R the datasheet offers ±50, ±100 or ±200 ppm/°C. ±100 ppm/°C is from the old Description: confirm with the order.",
+    "Old fields had no Voltage Rating: 700 V added from p1. At 30 Ω, 100 W is reached at 55 V (√(P·R)).",
+    "made 12-25 from AP10130RJ: TCR ±50 ppm/°C in the order code (Arcol AP101 p1).",
+    "MPN set 12-25 to \"AP101 30R J 50PPM\": the TCR-suffix form Ohmite variants are listed under (Mouser \"AP101 50R J 100PPM\", \"AP101 100R F 50PPM\"; Arcol sheet example \"AP101 10K J 50ppm\"). Ohmite's older sheet writes the TCR as a letter instead (N = 50 ppm: AP10130RJN). Was \"AP101 30R J 50ppm\"."
+  ],
+  "unsure": [
+    "Temperature Coefficient: MPN gives no TCR code; ±100 ppm/°C from the old Description (datasheet allows ±50, ±100 or ±200)."
+  ],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried (tried 'AP101 30R J 50PPM', AP10130RJ50PPM, AP10130RJ50, 'AP101 30R J 50'); base code 'AP101 30R J' (no TCR suffix) = Active",
+      "mouser": "not carried (tried same variants, exact + keyword); base code 'AP101 30R J' 588-AP10130RJ, 409 in stock, no lifecycle (=Active); sibling 'AP101 56R F 50PPM' = 'Verify Status with Factory'",
+      "maker": "Arcol/Ohmite AP101 datasheet rev 5/20.47 (current copy linked by Digi-Key for Active AP101 parts): 'Ordering Procedure ... Series, Resistance Value, Tolerance Code, TCR eg: AP101 10K J 50ppm'; band '> 10R - 100K': '± 50ppm/°C, ± 100ppm/°C, ± 200ppm/°C' with J (5%) E12/E24; no obsolete notice. ohmite.com product page: HTTP 418 (not worked around); arcolresistors.com: HTTP 522",
+      "maker_url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7182/273_acl-ap101.pdf",
+      "other": "RS/element14 carry many PPM-suffixed AP101 codes (e.g. AP101 50R F 50PPM, AP101 12R J 100PPM); this exact code not found at any distributor"
+    },
+    "basis": "maker's current ordering procedure offers exactly this value/tolerance/TCR combination in an Active series; no exact-code distributor state exists, so this rests on the maker datasheet"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5099e4271cc1f386c63bb320f450cfde40c2510f2326e004cd76308adde57512",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:3dcff19ba166a65e38160e7d95033cc15df9d8e55d6d0e01f5e25e900464c0a8",
+      "committed": false
+    }
+  ]
+}

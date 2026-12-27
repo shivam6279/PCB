@@ -1,0 +1,61 @@
+{
+  "mpn": "MR30PB-FB",
+  "symbol": "MR30PB-FB",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/MR30PB-FB.pdf",
+    "url": "https://www.china-amass.com/public/upload/20260207/7fa24f5a6f35ec66c7a115c07a34ab06.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p12 specifications: Current rating 20 A MAX (ΔT < 85 °C)",
+    "Voltage Rating": "p12 Max Voltage 500 V DC",
+    "Min Operating Temperature": "p12 -20 °C to 120 °C",
+    "Case/Package": "p12 MR30PB-F30.G.Y",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MPN CHECK: Amass lists MR30PB-F30.G.Y (series MR30PB-F), not \"MR30PB-FB\"; \"-FB\" looks like a distributor name. Kept as given; order by the Amass code.",
+    "OLD Max Current Rating 30 A disagrees with the catalog: MR30 PCB parts are rated 20 A max (temperature rise below 85 °C).",
+    "Plug life 100 cycles, IP40, UL94 V-0. Old Datasheet field was empty; set to datasheet_url.",
+    "fixed 12-25: MPN/Value set to the Amass order code MR30PB-F30.G.Y (catalog p12; F30 = 3.0 mm solder legs, .G.Y = gold, yellow). Library name kept so schematics keep their link."
+  ],
+  "unsure": [
+    "Pitch: not given as a number in the catalog text."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": "not carried",
+      "maker": "Amass catalog (file 2026-02-07) p12 lists Item No. MR30PB-F30.G.Y (UL); MR30PB-F/M product page current, no status mark",
+      "maker_url": "https://www.china-amass.com/public/upload/20260207/7fa24f5a6f35ec66c7a115c07a34ab06.pdf"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:0819ca51b3d1b8f4ac47d9d7070ece85c8c9632554b073693ab38f348918fba4",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:18dee4dfd6b24122eadf79b5f359acd1a764761f524196ac5b91b423a7a31b2c",
+      "committed": false
+    }
+  ]
+}

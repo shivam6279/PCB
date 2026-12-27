@@ -1,0 +1,63 @@
+{
+  "mpn": "PIC32MZ0512EFE064-I/MR",
+  "symbol": "PIC32MZ0512EFE064-I_MR",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/Microchip_PIC32MZ_EF_family.pdf",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/PIC32MZ-Embedded-Connectivity-with-Floating-Point-Unit-Family-Data-Sheet-DS60001320H.pdf"
+  },
+  "sources": {
+    "Core": "p1, MIPS M-Class (microAptiv) with FPU, DSP, MMU",
+    "Max Clock": "p626 DC5 / p640 OS51: -40 to +85 °C, 200 MHz (speed blank = up to 200 MHz, p717); the 252 MHz rating is only for the devices marked (3) in tables 1-2",
+    "Supply Voltage Range": "p1 operating conditions; p626 DC5 2.1–3.6 V",
+    "Min Operating Temperature": "p717 product identification, I = -40 to +85 °C",
+    "Max Operating Temperature": "p717",
+    "Flash": "p2 table 1, PIC32MZ0512EFE064 program memory 512 KB",
+    "RAM": "p2 table 1, data memory 128 KB",
+    "Case/Package": "p692 64-lead QFN (MR) 9 x 9 x 0.9 mm; p717 MR",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Max clock is 200 MHz for this part: the 252 MHz on the datasheet front page applies only to the EFH devices marked (3) (p2-3). With USB on, SYSCLK must be 60–200 MHz (p640).",
+    "No CAN and no crypto engine on the EF E/G variants (F/K and H/M have CAN; K/M add crypto) (p2-3 table 1/2).",
+    "Old fields Price, ALTIUM_VALUE, MF, MP, SnapEDA_Link, Availability (Altium/SnapEDA leftovers; MP and SnapEDA_Link pointed to the PIC32MZ2048EFG064T-I/PT) are dropped, as are Clock Frequency, Frequency, RAM Size and Min/Max Supply Voltage that repeat list fields.",
+    "VUSB3V3 must be powered (3.3 V) even when USB is unused; VCAP-less core (internal regulator). Check the 'Guidelines for Getting Started' (p44 onward) for decoupling and MCLR.",
+    "Old field Package \"TQFP-64 Microchip\" was wrong for this part: /MR is the 64-lead QFN 9 x 9 mm (Case/Package \"64-QFN (9x9)\" was right). The exposed pad (symbol pin 65) should go to VSS.",
+    "Symbol pin names agree with the 64-pin table for the QFN."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1df47712b0ee542c31c673c4e27e019a5325f3f1d7e8e523559f8781917bc84d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:cc588d726c54b987e5c0464d2b9de3c67aa6f946fc9f6d3b7fdcd03243f85c97",
+      "committed": false
+    }
+  ]
+}

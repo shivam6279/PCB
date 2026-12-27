@@ -1,0 +1,130 @@
+{
+  "mpn": "GRT155C80J106ME13J",
+  "symbol": "GRT155C80J106ME13J",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRT155C80J106ME13J.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155C80J106ME13-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "p2 Rated Value (GRT155C80J106ME13-01A reference sheet)",
+    "Tolerance": "p2 Rated Value",
+    "Voltage Rating": "p2 Rated Value",
+    "Dielectric": "p2 Temperature Characteristics (Public STD code)",
+    "Min Operating Temperature": "p2 Operating Temp. Range",
+    "Max Operating Temperature": "p2 Operating Temp. Range",
+    "Case/Package": "p2 Type & Dimension (size code)",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC0.5Vrms), typical",
+    "Mounting Technology": "p2 Mounting Method (SMD chip)",
+    "Manufacturer": "p1",
+    "MPN": "p2 part numbering; package code J in the p2 Package table",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        0.252,
+        0.504,
+        0.756,
+        1.008,
+        1.26,
+        1.512,
+        1.764,
+        2.016,
+        2.268,
+        2.52,
+        2.772,
+        3.024,
+        3.276,
+        3.528,
+        3.78,
+        4.032,
+        4.284,
+        4.536,
+        4.788,
+        5.04,
+        5.292,
+        5.544,
+        5.796,
+        6.048,
+        6.3
+      ],
+      "y_%": [
+        0.0,
+        -0.29,
+        -2.74,
+        -6.86,
+        -12.15,
+        -18.13,
+        -24.4,
+        -30.67,
+        -36.69,
+        -42.32,
+        -47.49,
+        -52.15,
+        -56.29,
+        -59.95,
+        -63.16,
+        -65.95,
+        -68.38,
+        -70.5,
+        -72.35,
+        -73.98,
+        -75.43,
+        -76.75,
+        -77.97,
+        -79.14,
+        -80.29,
+        -81.46
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC0.5Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (Murata SimSurfing, 25 °C, typical): -58.2 % at 3.15 V, -81.5 % at the rated 6.3 V. Size the part for the capacitance at the working voltage, not the nominal value.",
+    "SPICE: Murata's own netlist (SimSurfing / murata.com netlist library v79), a broadband 100 Hz-6 GHz equivalent circuit at 25 °C and 0 V DC bias. It does not change with DC bias; Murata's dynamic (DC-bias) model exists only encrypted for LTspice/HSPICE, which ngspice cannot load. For DC-bias work use the fitted model with the bias points out\\spice\\GRT155C80J106ME13J_bias_fit.lib (same pins).",
+    "Old Datasheet field was empty; now the Murata reference sheet address.",
+    "X6S allows ±22 %, -55 to 105 °C capacitance change over temperature (no bias), more than X7R.",
+    "AEC-Q200 series (Murata GRT/GCM, automotive).",
+    "model.fit: ESR and ESL from Murata SimSurfing |Z| minimum (2.37 MHz, 5.88 mΩ), bias points from SimSurfing.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "Sim.Library links the DC-bias fit (spice\\GRT155C80J106ME13J.lib, fitted to the maker bias points); the maker's 0 V netlist (GRT155C80J106ME13.mod) is staged beside it, unlinked, in spice\\GRT155C80J106ME13J\\.",
+    "12-25: combined model: maker network + DC bias from Murata SimSurfing (measured, simsurfing_c_dcbias_capchange.json): Sim.Library links spice/GRT155C80J106ME13J_bias.lib (subckt GRT155C80J106ME13, pins Port1 Port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/2.672 V)^1.78) (pad/fringe C15 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 3.6 % of the 200 maker points, 13.8 % of nominal at the rated 6.3 V. The simple fit spice/GRT155C80J106ME13J.lib stays, unlinked."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GRT155C80J106ME13J_bias.lib",
+    "maker_file": "spice/GRT155C80J106ME13J/GRT155C80J106ME13.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grt-n-v79 archive)",
+    "why": "",
+    "fitted_file": "spice/GRT155C80J106ME13J.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f1322421a6701ca6d8e5845140ac20ac667aba736865cca3472c87bacd72ccf2",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:9c7da132292c2cf5edeb99a5cd674e0d6892879902c8ad7277e8948b478f891a",
+      "committed": false
+    }
+  ]
+}

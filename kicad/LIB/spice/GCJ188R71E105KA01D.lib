@@ -1,0 +1,8 @@
+* GCJ188R71E105KA01D: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-06 F, ESR 0.0161 Ω, ESL 3.35e-10 H, DC bias C/(1+(V/9.33254 V)^1.75).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188R71E105KA01-02B-EN_PDF_CERAMICCAPACITORSMD
+.subckt GCJ188R71E105KA01D 1 2
+R1 1 a 0.0161
+L1 a b 3.35e-10
+C1 b 2 C='1e-06/(1+pow(abs(v(b,2))/9.33254,1.75))'
+.ends

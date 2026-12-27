@@ -1,0 +1,61 @@
+{
+  "mpn": "6-1423008-9",
+  "symbol": "6-1423008-9",
+  "part_type": "Relay",
+  "datasheet": {
+    "file": "datasheets/6-1423008-9.pdf",
+    "url": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1308242_T92&DocType=Data%20Sheet&DocLang=English&PartCntxt=6-1423008-9&DocFormat=pdf"
+  },
+  "sources": {
+    "Coil Resistance": "TE T92 series datasheet (via novapart/Farnell 4658649) coil table 48 VDC, ±10 %",
+    "Contact Form": "T92 ordering table: T92HP7D1X-48 = 6-1423008-9, 2 Form A",
+    "Contact Current": "T92 sheet: 50 A NO for T92H",
+    "Operate Time": "T92 sheet: 25 ms max incl. bounce",
+    "Min Operating Temperature": "T92 sheet DC coil",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "WRONG DATASHEET: the linked sheet is TE's product page for 6-1423008-6 (12 V coil, 86 Ω, 2 Form C). This part is T92HP7D1X-48: 48 V DC coil, 2 Form A. Values taken from the T92 series sheet. Replace the library PDF with the T92 series datasheet.",
+    "Operate Time is the maximum incl. bounce (25 ms); release also 25 ms max. Coil power 1.7 W.",
+    "Old Datasheet field was empty; set to datasheet_url (wrong part, see above).",
+    "fixed 12-25: datasheet link and file now TE T92 series sheet (was an electronshik.ru mirror of the -6 variant)",
+    "12-26: TE T92 series sheet; p5 PCB layout, terminal assignment and part list: 6-1423008-9 is T92HP7D1X-48 (2 form A, 48 VDC)"
+  ],
+  "unsure": [
+    "Contact Current/Operate Time: from the T92 series sheet read through a distributor copy, not from the linked PDF."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:7d9419cec00cee019e1bf478177063683f33e97fd4cd27c10524df8a190e61f1",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:6cee9664e24ace7154af5f595cbb7d558c5465e008422dc3690a99fb71b9fe7e",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "mpn": "STM32F042G6U6TR",
+  "symbol": "STM32F042G6U6TR",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/STM32F042G6U6TR.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stm32f042g6.pdf"
+  },
+  "sources": {
+    "Core": "p1 features",
+    "Max Clock": "p1 features",
+    "Flash": "p113, 6 = 32 KB",
+    "RAM": "p1 features",
+    "Supply Voltage Range": "p1 features",
+    "Max Operating Temperature": "ordering information, temperature code",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old fields wrong: Clock Frequency 32MHz, Frequency 250MHz, RAM Size 640K x 8 (datasheet 48 MHz, 6 KB). Dropped.",
+    "12-26 (short fields): Supply Voltage Range was \"2–3.6 V @ VDD; VDD–3.6 V @ VDDA; 1.65–3.6 V @ VDDIO2\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:45844fa6bc916d0159aea98e7b7acd5ad5088ceae9eb058727ac0ec607f36971",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:874fcecc32921310df4418f07989a16ca0509bbf2e1bfa16daf6f1ebc6d10d08",
+      "committed": false
+    }
+  ]
+}

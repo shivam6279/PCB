@@ -1,0 +1,65 @@
+{
+  "mpn": "XGZP6857A100KPGPN33",
+  "symbol": "XGZP6857A100KPGPN33",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/XGZP6857A100KPGPN33.pdf",
+    "url": "https://cfsensor.com/wp-content/uploads/2026/09/XGZP6857A-Pressure-Sensor-V2.7.pdf"
+  },
+  "sources": {
+    "Range": "p4 order guide / pressure range example, XGZP6857A100KPGPN33",
+    "Interface": "p2 output range 3.3 V supply; p5 vacuum-to-positive formula, K 0.0125 V/kPa at 3.3 V",
+    "Accuracy": "p2 total accuracy (±2 %FSS for 10–200 kPa, ±2.5 %FSS otherwise), long term stability",
+    "Supply Voltage Range": "p2 power supply 3.3 V version",
+    "Supply Current": "p2 current consumption typ",
+    "Min Operating Temperature": "p2 operating temperature -30 to 105 °C",
+    "Max Operating Temperature": "p2",
+    "Case/Package": "p3 dimensions",
+    "Mounting Technology": "p3 dimensions and footprint (through-hole pins, 10.16 mm row spacing)",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old fields disagree with the datasheet: Mounting Technology \"SMD\" (it is a through-hole DIP-6, footprint shows drilled holes), Min/Max Operating Temperature -20/100 °C (datasheet -30 to 105 °C operating; compensated only 0 to 60 °C).",
+    "Accuracy class: the span is 200 kPa (-100 to 100), at the boundary of the ±2 % (≤200 kPa) and ±2.5 % rows; entered ±2.5 % to be safe. Accuracy is only specified over 0–60 °C.",
+    "Output: Pressure (kPa) = (Vout - 1.45) / 0.0125 at 3.3 V. Ratiometric to VDD. Put 100 nF at VDD (p3). Do not connect the N/C pins 1, 4, 5 to anything, not even GND (p3).",
+    "Over pressure 2.5x FSS; keep the atmosphere hole open; light shifts the output (p2, p7).",
+    "Datasheet field is the V2.7 address; the copy read is V2.8 (2026-09-04). Old Nominal Supply Voltage repeats Supply Voltage Range and is dropped."
+  ],
+  "unsure": [
+    "Accuracy: ±2 % or ±2.5 % FSS, the -100–100 kPa part sits at the boundary of the datasheet's rows"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:4c4cbc953cc3b84e5d6550f15947871a58cec896c26a77c4a4394a55056ef19f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:33370bca32ac08b5bde1130b8b25f6c99d33bebbb58067adc3fab4bea1ad265c",
+      "committed": false
+    }
+  ]
+}

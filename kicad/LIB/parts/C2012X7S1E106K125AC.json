@@ -1,0 +1,80 @@
+{
+  "mpn": "C2012X7S1E106K125AC",
+  "symbol": "C2012X7S1E106K125AC",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/TDK_mlcc_commercial_general.pdf",
+    "url": "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "catalog p39 X7S table, C2012X7S1E106K125AC (1.25 +0.25/-0.15 mm)",
+    "Tolerance": "catalog p39 X7S table, C2012X7S1E106K125AC (1.25 +0.25/-0.15 mm)",
+    "Voltage Rating": "catalog p39 X7S table, C2012X7S1E106K125AC (1.25 +0.25/-0.15 mm)",
+    "Capacitance": "catalog p39 X7S table, C2012X7S1E106K125AC (1.25 +0.25/-0.15 mm)",
+    "Min Operating Temperature": "catalog X7S -55 to +125 °C",
+    "Max Operating Temperature": "catalog X7S -55 to +125 °C",
+    "Case/Package": "catalog p39 X7S table, C2012X7S1E106K125AC (1.25 +0.25/-0.15 mm)",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "no maker data available",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+    "Old Datasheet field (https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AC?ref_disty=digikey) replaced by the datasheet read here (https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf).",
+    "12-25: DC bias fitted from TDK measured data (product page characteristics, read 12-25): 5 bias points; ESR 2.016 mΩ = measured at the self-resonance 1.845 MHz, ESL 0.744 nH from that SRF (|Z|/2πf at the top of the sweep gives 0.733 nH). Supersedes the no-DC-bias note above.",
+    "12-26: TDK's own precision model (c2012x7s1e106k125ac_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 9844 nF, worst bias error +2.4 % at 16 V, C at rated voltage 15.4 % of C0. The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: TDK gives DC-bias curves only on its product page, which refused the download."
+  ],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/C2012X7S1E106K125AC_bias.lib",
+    "maker_file": "spice/C2012X7S1E106K125AC/c2012x7s1e106k125ac_p.mod",
+    "url": "",
+    "source": "user download 12-26 (TDK product page, c2012x7s1e106k125ac_p.mod, precision netlist, 0 V, 25 °C)",
+    "why": "",
+    "subckt": "C2012X7S1E106K125AC_p",
+    "terminals": [
+      "n1",
+      "n2"
+    ],
+    "pins": {
+      "1": "n1",
+      "2": "n2"
+    },
+    "fitted_file": "spice/C2012X7S1E106K125AC.lib",
+    "fit": {
+      "V0": "9.828 V",
+      "n": 1.84
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:585c2f327a2029dc4a4c5ffce446f40b8590fe7fd1030fe0b737a358131a5c23",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:59835e3a6ca6e1b28f8af04a8f4e141e773d75a8c2293e0434cb7d8c373aa7f5",
+      "committed": false
+    }
+  ]
+}

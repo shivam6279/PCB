@@ -1,0 +1,58 @@
+{
+  "mpn": "10118194-0001LF",
+  "symbol": "10118194-0001LF",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/10118194-0001LF.pdf",
+    "url": "https://prod-parts-data.s3.amazonaws.com/10118194-0001LF/datasheet/1_10118194-0001LF-Amphenol-Communications-Solutions-datasheet-96019471.pdf"
+  },
+  "sources": {
+    "Min Operating Temperature": "p2 functional temperature range",
+    "Case/Package": "p3 part number table: STD, 4 DIP legs",
+    "Pitch": "USB Micro-B standard (not in the Amphenol brochure)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Contacts are SMT; the shell has 4 through-hole legs (the footprint has both). Mounting Technology set to Surface Mount.",
+    "Dielectric withstanding 100 V AC 1 min; 10,000 mating cycles.",
+    "Old Datasheet field was empty; set to datasheet_url (an Amphenol brochure, not a full drawing). Old Mounting Technology \"Board\" replaced."
+  ],
+  "unsure": [
+    "Current Rating per Contact: the brochure gives no current; 1.8 A is the old field (the USB Micro-B VBUS rating).",
+    "Pitch: 0.65 mm from the USB Micro-B standard, not from this datasheet."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:741447282ad26825ad8cb54e2d4e159dce882defa51f5647e61a02b55509e075",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:78ad8ec47b5c1e8b5ee425a6863841a49d288a6bb239c6fef1b2b2870fee94c9",
+      "committed": false
+    }
+  ]
+}

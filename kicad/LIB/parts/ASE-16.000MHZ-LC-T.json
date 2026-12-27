@@ -1,0 +1,60 @@
+{
+  "mpn": "ASE-16.000MHZ-LC-T",
+  "symbol": "ASE-16.000MHZ-LC-T",
+  "part_type": "Oscillator",
+  "datasheet": {
+    "file": "datasheets/ASE-16.000MHZ-LC-T.pdf",
+    "url": "https://abracon.com/Oscillators/ASEseries.pdf"
+  },
+  "sources": {
+    "Frequency": "part number",
+    "Frequency Stability": "p3, option C: ±50 ppm",
+    "Supply Voltage": "p1, 3.135 / 3.3 / 3.465 V",
+    "Supply Current": "p1, 0.5–20 MHz: 2.5 mA typ, 7 mA max",
+    "Min Operating Temperature": "p3, option L: -40 °C to +85 °C",
+    "Max Operating Temperature": "p3, option L",
+    "Output Type": "p1, CMOS, 15 pF load",
+    "Case/Package": "p1, 3.2 x 2.5 x 1.2 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Supply Current is the max (7 mA); typical 2.5 mA; stand-by 10 µA.",
+    "The old field had no Case/Package; set from the datasheet.",
+    "The old Voltage - Supply field (\"3.3V\") stays; Supply Voltage now carries the range. Drop \"Voltage - Supply\" if you prefer."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:fe98a622234ae8340e0d9956c25a4755c364305826ccf7a39fc9c60265d626dc",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:107d5aa17b38f326f108c5c355ead46829f821c82856a500082e164076e18b10",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+* C0603B476M007T: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias ESTIMATED from Murata GRT155C80J106ME13 (no maker data); ESR 5 mΩ and ESL by case are defaults), not the maker's model.
+* C 4.7e-05 F, ESR 0.005 Ω, ESL 6e-10 H, DC bias C/(1+(V/2.66073 V)^1.75).
+* Terminals: 1 2. Datasheet: https://media.digikey.com/pdf/Data%20Sheets/Holy%20Stone/HCC_Series_DS.pdf
+.subckt C0603B476M007T 1 2
+R1 1 a 0.005
+L1 a b 6e-10
+C1 b 2 C='4.7e-05/(1+pow(abs(v(b,2))/2.66073,1.75))'
+.ends

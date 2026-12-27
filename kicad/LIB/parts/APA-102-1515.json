@@ -1,0 +1,70 @@
+{
+  "mpn": "APA-102-1515",
+  "symbol": "APA-102-1515",
+  "part_type": "Smart LED",
+  "datasheet": {
+    "file": "datasheets/APA-102-1515.pdf",
+    "url": "https://media.ledyi.com/apa102-1515-datasheet_9b8f51787db14658e8fde249e69a44d4a91d89b5b4a54ffd4fbcbd340e51da34.pdf"
+  },
+  "sources": {
+    "Luminous Intensity": "p4/p6, specification range at IC 4.5 V, R/G/B 18 mA, 25 °C (typ R 150, G 260, B 66 mcd, p7)",
+    "Wavelength": "p4/p6, dominant wavelength range at 18 mA (typ λD R 624, G 523, B 470 nm, p7)",
+    "Min Operating Temperature": "p8, recommended working parameters, operating temperature -25 to +80 °C (ambient); the rating table gives -30 to +85 °C",
+    "Max Operating Temperature": "p8, recommended working parameters",
+    "Protocol": "p1 features and p9: 2-wire clock + data, APA102 frame",
+    "Supply Voltage Range": "p8, recommended working parameters, VDD 4.5–5.5 V (abs 2.5–7.5 V)",
+    "Data Rate": "p8, FCLK 0–5 MHz recommended, 15 MHz in the rating table",
+    "Supply Current": "p8, Iomax 18 mA per channel (constant-current outputs); the static IC current is not given",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The datasheet is for APA-102-1515-256 (the 256-grey-level code); the library MPN APA-102-1515 omits the -256 suffix.",
+    "The old MP field and SnapEDA link named the APA-102-2020-256-8, a different part: dropped with the other Altium/SnapEDA leftovers.",
+    "Manufacturer was missing; the datasheet names the maker only as \"APA\".",
+    "Supply VDD 4.5–5.5 V (abs 2.5–7.5 V); LED supply VLED 3–7.5 V; data clock up to 5 MHz recommended (15 MHz max), PWM about 20 kHz.",
+    "Luminous Intensity and Wavelength are written as \"value @ colour\" so they start with a number, as the field check requires.",
+    "Part Type is now Smart LED (approved 2026-12-24): Forward Voltage and Forward Current Max are not on its list; the LEDs run at 18 mA per channel from the built-in driver."
+  ],
+  "unsure": [
+    "Manufacturer: the datasheet (hosted by ledyi.com) only says \"APA\"; no full company name or maker URL",
+    "Datasheet: third-party host (ledyi.com); no maker copy found"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Smart LED (LEDs with a built-in driver): the list gives no model"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "not carried (tried APA-102-1515, APA102-1515, APA1021515, 'APA102 1515')",
+      "mouser": "not carried (same variants)",
+      "maker": "Shenzhen Normand (normandled.com) lists APA-102-1515-256 as a current product (checked 2026-12-26)",
+      "maker_url": "https://www.normandled.com/Product/view/id/873.html",
+      "other": "Pololu forum 2018: staff 'our suppliers are switching over to use the newer SK9822' (about APA102C 5050 strips, not 1515); user claim 'nobody can make APA102C' is hearsay"
+    },
+    "reason": "maker page lists the part as a current product"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:9e2623489b3dfbe552cb0312b98e2210db191f71dd47bd9259a27f10c4edbb8d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0fed82b6aad81cb70ca86d4e621eb88beb0c3349bef2dcee930534941990a9be",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "mpn": "GRM0335C1H100JA01D",
+  "symbol": "GRM0335C1H100JA01D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRM0335C1H100JA01D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM0335C1H100JA01-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Tolerance": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Voltage Rating": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Dielectric": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Min Operating Temperature": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Max Operating Temperature": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Case/Package": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Mounting Technology": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Manufacturer": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "MPN": "Murata reference sheet GRM0335C1H100JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Size / Dimension": "Digi-Key product data",
+    "Thickness (Max)": "Digi-Key product data",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1Vrms), typical",
+    "Lifecycle": "Digi-Key Active (GRM0335C1H100JA01D, stock 1061280), Mouser no status (stock 11125), 2026-12-25"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0,
+        24.0,
+        26.0,
+        28.0,
+        30.0,
+        32.0,
+        34.0,
+        36.0,
+        38.0,
+        40.0,
+        42.0,
+        44.0,
+        46.0,
+        48.0,
+        50.0
+      ],
+      "y_%": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "C0G (Murata 5C): no DC-bias change, so Sim.Library links the maker's 0 V network as it is (Murata fits it over 100 MHz-30 GHz).",
+    "SPICE: Murata's own netlist (GRM0335C1H100JA01.mod, murata.com netlist library v79, 0 V, 25 °C), linked as it is; C at 1 MHz in ngspice 10 pF.",
+    "2026-12-25: new part for placed stand-ins whose typed value is the intent: ESC_4in1 C38 C39 C40 (x4 sheets)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/GRM0335C1H100JA01D/GRM0335C1H100JA01.mod",
+    "maker_file": "spice/GRM0335C1H100JA01D/GRM0335C1H100JA01.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grm-n-v79 archive)",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 00:04",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d736677a237a7d7d95e3051c7bf725f9403b6e7e2db0001055192b292935e2a0",
+      "committed": false
+    }
+  ]
+}

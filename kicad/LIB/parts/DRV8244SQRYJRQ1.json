@@ -1,0 +1,76 @@
+{
+  "mpn": "DRV8244SQRYJRQ1",
+  "symbol": "DRV8244SQRYJRQ1",
+  "part_type": "Motor Driver",
+  "datasheet": {
+    "file": "datasheets/DRV8244SQRYJRQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/drv8244-q1.pdf?ts=1798087030640"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Input Voltage Range": "p13 7.3 VVM",
+    "Input Voltage Abs Max": "p12 7.1 VM",
+    "On Resistance": "p15 7.5.5 RHS_ON + RLS_ON, VQFN-HR, VVM 13.5 V; p1 47 mΩ",
+    "Current Limit": "p18 7.5.9 IOCP_HS/IOCP_LS",
+    "Quiescent Current": "p13 7.5.1 IVMQ, IVMS, VVM 13.5 V",
+    "Min Operating Temperature": "p13 7.3, ambient (Tj -40 to 150 °C)",
+    "Max Operating Temperature": "p13 7.3, ambient (Tj max 150 °C)",
+    "Case/Package": "p4 table 5-1, p69 addendum",
+    "Motor Type": "p1 Applications (automotive brushed DC motors, solenoids)",
+    "Supply Voltage Range": "p13 Recommended Operating Conditions, VVM",
+    "Output Current (RMS)": "TI DRV8244-Q1 p20 Table 7-1 (VQFN-HR): DC current capability 4.8 A without PWM, 4.0 A with PWM, 85 °C ambient, TJ rise to 150 °C, 40×40 mm 4-layer 2 oz board (simulation); IOUT max 21 A (p1, p4) is the peak",
+    "Peak Current": "p1 Features (IOUT Max = 21 A); p4 Table 5-1",
+    "Interface": "p1 Features and Description (SPI (S) variant)",
+    "Microstepping": "not applicable (DC motor H-bridge)",
+    "Rds(on)": "p15 7.5.5 Power FET Parameters, VQFN-HR: RHS_ON 23.1 + RLS_ON 23.1 mΩ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "This is an integrated H-bridge brushed-DC motor/solenoid driver; Power Switch is the closest Part Type in the list.",
+    "On Resistance is high-side + low-side in series (the current path through the bridge), as the datasheet front page gives it; values are the single (typical) column of the FET table.",
+    "IOUT max 21 A (p4); PWM up to 25 kHz; current-sense ratio AIPROPI 4750 A/A for VQFN-HR (p18).",
+    "S variant: SPI control (nSCS/SCLK/SDI/SDO), logic supply derived from VM, nSLEEP available.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default); model terminals with no symbol pin, left open: TJ_HSFET1, TJ_HSFET2, TJ_LSFET1, TJ_LSFET2, TJ_AVG, PWM_EXTEND, CLR_FLT.",
+    "12-25: Part Type Power Switch -> Motor Driver; fields filled from the datasheet",
+    "12-25 (fixes33, required fields): Output Current (RMS) = 4.8 A @ TA 85 °C, DC; 4.0 A @ TA 85 °C, 20 kHz PWM (TI thermal simulation, 4-layer board) (TI DRV8244-Q1 p20 Table 7-1 (VQFN-HR): DC current capability 4.8 A without PWM, 4.0 A with PWM, 85 °C ambient, TJ rise to 150 °C, 40×40 mm 4-layer 2 oz board (simulation); IOUT max 21 A (p1, p4) is the peak)",
+    "12-26 (short fields): Output Current (RMS) was \"4.8 A @ TA 85 °C, DC; 4.0 A @ TA 85 °C, 20 kHz PWM (TI thermal simulation, 4-layer board)\"; the field keeps the first rating only.",
+    "12-26 (short fields): Rds(on) was \"46.2 mΩ @ HS + LS, Tj 25 °C, IOUT 4 A; 89.4 mΩ @ Tj 150 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "On Resistance: the extracted FET table has one value per row; taken as typical (front page quotes the 25 °C sum)"
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/DRV8244SQRYJRQ1/DRV8244SDGQQ1_TRANS.LIB",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/SLVMDW7",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5fdc1d9fe0b9dff7e71478a1329f56112bc573db9d6a06d20a946493950ee13b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:3d85f82ae706f5aa55714b5c604e0baa5f6780166b7cea6ef968736ff417b428",
+      "committed": false
+    }
+  ]
+}

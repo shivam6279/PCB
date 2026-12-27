@@ -32,7 +32,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "BLM18HE152SN1D"
+			(property "Value" "1.5kΩ@100MHz"
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -55,7 +55,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://docs.rs-online.com/b59e/A700000008507985.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -66,7 +66,7 @@
 					)
 				)
 			)
-			(property "Description" "Ferrite Beads Multi-Layer 1.5KOhm 25% 100MHz 500mA 500mOhm DCR 0603 T/R"
+			(property "Description" "Ferrite bead, 1500 Ω ±25 % @ 100 MHz, 500 mA, 500 mΩ, 0603 (1608 metric)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -77,31 +77,7 @@
 					)
 				)
 			)
-			(property "ComponentLink1Description" "New link"
-				(at -8.128 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ComponentLink1URL" "*"
-				(at -8.128 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "DCR" "20.5m"
+			(property "DC Resistance" "500mΩ"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -113,7 +89,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Current Rating" "400mA"
+			(property "Rated Current" "500mA @ 85°C"
 				(at 2.54 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -135,37 +111,13 @@
 					(justify left bottom)
 				)
 			)
-			(property "ALTIUM_VALUE" "xxuH"
-				(at 6.35 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
-				)
-			)
 			(property "MPN" "BLM18HE152SN1D"
-				(at 0 0 0)
+				(at 0 -4.445 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "no"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
@@ -257,14 +209,120 @@
 					)
 				)
 			)
+			(property "Part Type" "Ferrite Bead"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Impedance @ 100 MHz" "1500Ω"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/BLM18HE152SN1D/BLM18HE152SN1.mod"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "BLM18HE152SN1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=port1 2=port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "BLM18HE152SN1D_1_0"
 				(polyline
 					(pts
-						(xy -1.778 -1.27)
-						(xy 0.762 2.54)
-						(xy 2.54 1.27)
-						(xy 0 -2.54)
-						(xy -1.778 -1.27)
+						(xy -1.778 -1.27) (xy 0.762 2.54) (xy 2.54 1.27) (xy 0 -2.54) (xy -1.778 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -359,7 +417,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155C80J106ME13-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -370,7 +428,7 @@
 					)
 				)
 			)
-			(property "Description" "Multilayer Ceramic Capacitors MLCC - SMD/SMT 0402 10uF 6.3VDC 20% X6S AEC-Q200"
+			(property "Description" "Ceramic capacitor 10 µF ±20 % 6.3 V X6S 0402, Murata GRT AEC-Q200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -379,31 +437,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "GRT155C80J106ME13J"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -469,6 +505,17 @@
 					)
 				)
 			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Pins" "2"
 				(at 0 0 0)
 				(show_name no)
@@ -491,7 +538,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X6S"
+			(property "Dielectric" "X6S"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -535,11 +582,109 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "10µF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "1.85µF @ 6.3V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GRT155C80J106ME13J_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GRT155C80J106ME13"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=Port1 2=Port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GRT155C80J106ME13J_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -551,8 +696,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -564,8 +708,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -577,8 +720,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -673,7 +815,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -684,7 +826,7 @@
 					)
 				)
 			)
-			(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+			(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -693,31 +835,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "GRT155R71H104KE01D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -794,6 +914,17 @@
 					)
 				)
 			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Multilayer" "Yes"
 				(at 0 0 0)
 				(show_name no)
@@ -860,7 +991,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -926,11 +1057,109 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "100nF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GRT155R71H104KE01"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=Port1 2=Port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GRT155R71H104KE01D_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -942,8 +1171,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -955,8 +1183,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -968,8 +1195,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1064,7 +1290,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.seielect.com/catalog/sei-rncp.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1075,7 +1301,7 @@
 					)
 				)
 			)
-			(property "Description" "Fixed Resistor, Thin Film, 0.1W, 10000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+			(property "Description" "Thin film chip resistor, 10 kΩ ±1 %, 0.1 W, 0402, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1084,31 +1310,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "RNCP0402FTD10K0"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1152,7 +1356,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1218,17 +1433,77 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Stackpole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "10kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "RNCP0402FTD10K0_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -1294,7 +1569,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "DS90UB953TRHBTQ1"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1317,7 +1592,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ds90ub953-q1.pdf?ts=1798084794115"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1328,7 +1603,7 @@
 					)
 				)
 			)
-			(property "Description" "2 MP MIPI® CSI-2 FPD-Link III serializer for 2MP/60fps cameras & radar 32-VQFN -40 to 105"
+			(property "Description" "Automotive FPD-Link III 4.16 Gbps serializer with MIPI CSI-2 input (4 lanes), 2.3 MP/60 fps cameras and radar, 1.8 V, VQFN-32 5x5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1340,17 +1615,16 @@
 				)
 			)
 			(property "MPN" "DS90UB953TRHBTQ1"
-				(at 0 0 0)
+				(at 0 -29.845 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
-			(property "Case/Package" "32-VQFN (5x5)"
+			(property "Case/Package" "VQFN-32 5x5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1372,17 +1646,6 @@
 					)
 				)
 			)
-			(property "Max Supply Voltage" "3.6V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Min Operating Temperature" "-40°C"
 				(at 0 0 0)
 				(show_name no)
@@ -1394,7 +1657,7 @@
 					)
 				)
 			)
-			(property "Min Supply Voltage" "800mV"
+			(property "Mounting Technology" "Surface Mount"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1405,40 +1668,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Nominal Supply Current" "370µA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Nominal Supply Voltage" "5.7V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Output Current" "6A"
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1460,7 +1690,7 @@
 					)
 				)
 			)
-			(property "Sensor Type" "Current shunt amp"
+			(property "ki_keywords" "ICs"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1471,7 +1701,95 @@
 					)
 				)
 			)
-			(property "ki_keywords" "ICs"
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Interface"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Standard" "FPD-Link III / MIPI CSI-2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Data Rate" "4.16Gbps forward channel"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "1.71–1.89V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Bus Fault Voltage" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ESD Rating" "±4kV HBM, ±1.5kV CDM; DOUT± ±8kV contact / ±18kV air (IEC 61000-4-2, ISO 10605)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2138,7 +2456,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASL105CD7105MFCA01"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2149,7 +2467,7 @@
 					)
 				)
 			)
-			(property "Description" "Cap Cer 1UF 20V X7T 0402"
+			(property "Description" "Ceramic capacitor 1 µF ±20 % 10 V X7T 0402, Taiyo Yuden automotive, Cu external electrode (AEC-Q200)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2158,31 +2476,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "MAASL105CD7105MFCA01"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2248,6 +2544,17 @@
 					)
 				)
 			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Pins" "2"
 				(at 0 0 0)
 				(show_name no)
@@ -2270,7 +2577,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7T"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2314,11 +2621,109 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Taiyo Yuden"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "1µF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "435nF @ 10V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/MAASL105CD7105MFCA01_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "MAASL105CD7105_FCA01"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "MAASL105CD7105MFCA01_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -2330,8 +2735,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -2343,8 +2747,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -2356,8 +2759,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -2452,7 +2854,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R72A472KA37-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2463,7 +2865,7 @@
 					)
 				)
 			)
-			(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 100V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.0047uF, Surface Mount, 0402"
+			(property "Description" "Ceramic capacitor 4.7 nF ±10 % 100 V X7R 0402, Murata GCM AEC-Q200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2472,31 +2874,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "GCM155R72A472KA37D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2551,7 +2931,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2584,7 +2975,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2628,11 +3019,109 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "4.7nF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "1.25nF @ 100V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GCM155R72A472KA37D_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GCM155R72A472KA37"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=Port1 2=Port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GCM155R72A472KA37D_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -2644,8 +3133,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -2657,8 +3145,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -2670,8 +3157,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -2766,7 +3252,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2777,7 +3263,7 @@
 					)
 				)
 			)
-			(property "Description" "Res Thick Film 0402 1.5K Ohm 5% 0.063W ±100ppm/°C Molded SMD Paper T/R"
+			(property "Description" "Thick film chip resistor, 1.5 kΩ ±5 %, 0.063 W, 0402, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2786,31 +3272,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "RMCF0402JT1K50"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2855,6 +3319,17 @@
 				)
 			)
 			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2920,17 +3395,88 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Stackpole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "1.5kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "RMCF0402JT1K50_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -3025,7 +3571,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-AC_51_ROHS_P.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3036,7 +3582,7 @@
 					)
 				)
 			)
-			(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 36000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+			(property "Description" "Thick film chip resistor, 36 kΩ ±1 %, 0.0625 W, 0402, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3045,31 +3591,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "AC0402FR-0736KL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3113,7 +3637,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3168,17 +3703,88 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Yageo"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "36kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "AC0402FR-0736KL_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -3306,11 +3912,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Ground_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -3322,8 +3938,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
 					)
 					(stroke
 						(width 0.254)
@@ -3335,8 +3950,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
 					)
 					(stroke
 						(width 0.254)
@@ -3348,8 +3962,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
 					)
 					(stroke
 						(width 0.254)
@@ -3361,8 +3974,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
+						(xy 0 0) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -6319,7 +6931,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BLM18HE152SN1D"
+		(property "Value" "1.5kΩ@100MHz"
 			(at 135.128 211.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6341,7 +6953,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://docs.rs-online.com/b59e/A700000008507985.pdf"
 			(at 142.24 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -6352,7 +6964,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite Beads Multi-Layer 1.5KOhm 25% 100MHz 500mA 500mOhm DCR 0603 T/R"
+		(property "Description" "Ferrite bead, 1500 Ω ±25 % @ 100 MHz, 500 mA, 500 mΩ, 0603 (1608 metric)"
 			(at 142.24 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -6377,42 +6989,6 @@
 				)
 			)
 		)
-		(property "ComponentLink1Description" "New link"
-			(at 142.24 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ComponentLink1URL" "*"
-			(at 142.24 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DCR" "20.5m"
-			(at 142.24 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Current Rating" "400mA"
-			(at 135.128 214.122 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Case/Package" "0603"
 			(at 135.128 216.662 0)
 			(effects
@@ -6422,31 +6998,15 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xxuH"
-			(at 142.24 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "MPN" "BLM18HE152SN1D"
-			(at 142.24 205.74 0)
+			(at 136.144 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "no"
-			(at 142.24 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+				(justify right)
 			)
 		)
 		(property "Current - Saturation" "13.3A"
@@ -6512,6 +7072,139 @@
 				(hide yes)
 			)
 		)
+		(property "DC Resistance" "500mΩ"
+			(at 142.24 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.8288 1.8288)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Rated Current" "500mA @ 85°C"
+			(at 144.78 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8288 1.8288)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Part Type" "Ferrite Bead"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance @ 100 MHz" "1500Ω"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/BLM18HE152SN1D/BLM18HE152SN1.mod"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "BLM18HE152SN1"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=port1 2=port2"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 142.24 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:GRT155C80J106ME13J")
@@ -6557,7 +7250,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155C80J106ME13-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 236.22 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6568,7 +7261,7 @@
 				)
 			)
 		)
-		(property "Description" "Multilayer Ceramic Capacitors MLCC - SMD/SMT 0402 10uF 6.3VDC 20% X6S AEC-Q200"
+		(property "Description" "Ceramic capacitor 10 µF ±20 % 6.3 V X6S 0402, Murata GRT AEC-Q200"
 			(at 236.22 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6593,15 +7286,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X6S"
-			(at 238.506 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "6.3V"
 			(at 238.506 178.562 0)
 			(effects
@@ -6620,7 +7304,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "10µF"
 			(at 236.22 172.72 0)
 			(effects
 				(font
@@ -6630,15 +7314,6 @@
 			)
 		)
 		(property "MPN" "GRT155C80J106ME13J"
-			(at 236.22 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 236.22 172.72 0)
 			(effects
 				(font
@@ -6719,6 +7394,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X6S"
+			(at 238.506 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "10µF"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.85µF @ 6.3V DC, 25°C"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155C80J106ME13J_bias.lib"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155C80J106ME13"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 236.22 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Power_Ground")
@@ -6782,6 +7576,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 190.5 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "50e6db89-0af1-4639-989c-2a9f827d8305")
 		)
@@ -6838,7 +7643,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 172.72 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6849,7 +7654,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 172.72 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6874,15 +7679,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 175.006 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "50V"
 			(at 175.006 178.562 0)
 			(effects
@@ -6901,7 +7697,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 172.72 172.72 0)
 			(effects
 				(font
@@ -6911,15 +7707,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 172.72 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 172.72 172.72 0)
 			(effects
 				(font
@@ -7063,6 +7850,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 175.006 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 172.72 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:RNCP0402FTD10K0")
@@ -7108,7 +8014,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rncp.pdf"
 			(at 279.4 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7119,7 +8025,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Thin Film, 0.1W, 10000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+		(property "Description" "Thin film chip resistor, 10 kΩ ±1 %, 0.1 W, 0402, power @ 70°C"
 			(at 279.4 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7171,7 +8077,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10k"
 			(at 279.4 71.12 0)
 			(effects
 				(font
@@ -7181,15 +8087,6 @@
 			)
 		)
 		(property "MPN" "RNCP0402FTD10K0"
-			(at 279.4 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 279.4 71.12 0)
 			(effects
 				(font
@@ -7216,7 +8113,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 279.4 71.12 0)
 			(effects
 				(font
@@ -7241,6 +8138,83 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 279.4 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 279.4 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 279.4 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 279.4 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 279.4 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 279.4 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 279.4 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -7288,7 +8262,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rncp.pdf"
 			(at 350.52 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7299,7 +8273,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Thin Film, 0.1W, 10000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+		(property "Description" "Thin film chip resistor, 10 kΩ ±1 %, 0.1 W, 0402, power @ 70°C"
 			(at 350.52 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7357,7 +8331,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10k"
 			(at 350.52 144.78 0)
 			(effects
 				(font
@@ -7367,15 +8341,6 @@
 			)
 		)
 		(property "MPN" "RNCP0402FTD10K0"
-			(at 350.52 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 350.52 144.78 0)
 			(effects
 				(font
@@ -7402,7 +8367,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 350.52 144.78 0)
 			(effects
 				(font
@@ -7427,6 +8392,83 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 350.52 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 350.52 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 350.52 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 350.52 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 350.52 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 350.52 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 350.52 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -7474,7 +8516,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155C80J106ME13-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 160.02 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7485,7 +8527,7 @@
 				)
 			)
 		)
-		(property "Description" "Multilayer Ceramic Capacitors MLCC - SMD/SMT 0402 10uF 6.3VDC 20% X6S AEC-Q200"
+		(property "Description" "Ceramic capacitor 10 µF ±20 % 6.3 V X6S 0402, Murata GRT AEC-Q200"
 			(at 160.02 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -7510,15 +8552,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X6S"
-			(at 162.306 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "6.3V"
 			(at 162.306 178.562 0)
 			(effects
@@ -7537,7 +8570,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "10µF"
 			(at 160.02 172.72 0)
 			(effects
 				(font
@@ -7547,15 +8580,6 @@
 			)
 		)
 		(property "MPN" "GRT155C80J106ME13J"
-			(at 160.02 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 160.02 172.72 0)
 			(effects
 				(font
@@ -7636,6 +8660,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X6S"
+			(at 162.306 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "10µF"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.85µF @ 6.3V DC, 25°C"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155C80J106ME13J_bias.lib"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155C80J106ME13"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 160.02 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Power_Ground")
@@ -7699,6 +8842,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 198.12 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5a7bd713-ec1a-4c63-8357-ad2ed0143958")
 		)
@@ -7755,7 +8909,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 350.52 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7766,7 +8920,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 350.52 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7791,15 +8945,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 353.06 111.76 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "50V"
 			(at 353.06 114.3 90)
 			(effects
@@ -7818,7 +8963,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 350.52 109.22 0)
 			(effects
 				(font
@@ -7828,15 +8973,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 350.52 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 350.52 109.22 0)
 			(effects
 				(font
@@ -7971,6 +9107,125 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 353.06 111.76 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 350.52 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:BLM18HE152SN1D")
@@ -7994,7 +9249,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BLM18HE152SN1D"
+		(property "Value" "1.5kΩ@100MHz"
 			(at 193.548 211.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8016,7 +9271,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://docs.rs-online.com/b59e/A700000008507985.pdf"
 			(at 200.66 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -8027,7 +9282,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite Beads Multi-Layer 1.5KOhm 25% 100MHz 500mA 500mOhm DCR 0603 T/R"
+		(property "Description" "Ferrite bead, 1500 Ω ±25 % @ 100 MHz, 500 mA, 500 mΩ, 0603 (1608 metric)"
 			(at 200.66 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -8052,42 +9307,6 @@
 				)
 			)
 		)
-		(property "ComponentLink1Description" "New link"
-			(at 200.66 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ComponentLink1URL" "*"
-			(at 200.66 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DCR" "20.5m"
-			(at 200.66 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Current Rating" "400mA"
-			(at 193.548 214.122 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Case/Package" "0603"
 			(at 193.548 216.662 0)
 			(effects
@@ -8097,31 +9316,15 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xxuH"
-			(at 200.66 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "MPN" "BLM18HE152SN1D"
-			(at 200.66 205.74 0)
+			(at 194.564 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "no"
-			(at 200.66 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+				(justify right)
 			)
 		)
 		(property "Current - Saturation" "13.3A"
@@ -8187,6 +9390,139 @@
 				(hide yes)
 			)
 		)
+		(property "DC Resistance" "500mΩ"
+			(at 200.66 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.8288 1.8288)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Rated Current" "500mA @ 85°C"
+			(at 203.2 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8288 1.8288)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Part Type" "Ferrite Bead"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance @ 100 MHz" "1500Ω"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/BLM18HE152SN1D/BLM18HE152SN1.mod"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "BLM18HE152SN1"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=port1 2=port2"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 200.66 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Power_Ground")
@@ -8250,6 +9586,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 215.9 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b25da9c7-c3b0-4a65-8182-9bfb3477d58f")
 		)
@@ -8284,7 +9631,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DS90UB953TRHBTQ1"
+		(property "Value" ""
 			(at 200.66 127.508 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8306,7 +9653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ds90ub953-q1.pdf?ts=1798084794115"
 			(at 215.9 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8317,7 +9664,7 @@
 				)
 			)
 		)
-		(property "Description" "2 MP MIPI® CSI-2 FPD-Link III serializer for 2MP/60fps cameras & radar 32-VQFN -40 to 105"
+		(property "Description" "Automotive FPD-Link III 4.16 Gbps serializer with MIPI CSI-2 input (4 lanes), 2.3 MP/60 fps cameras and radar, 1.8 V, VQFN-32 5x5"
 			(at 215.9 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8436,15 +9783,17 @@
 			)
 		)
 		(property "MPN" "DS90UB953TRHBTQ1"
-			(at 215.9 96.52 0)
+			(at 200.66 127.508 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
-		(property "Case/Package" "32-VQFN (5x5)"
+		(property "Case/Package" "VQFN-32 5x5"
 			(at 200.66 129.54 0)
 			(effects
 				(font
@@ -8462,15 +9811,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Supply Voltage" "3.6V"
-			(at 215.9 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Min Operating Temperature" "-40°C"
 			(at 215.9 96.52 0)
 			(effects
@@ -8480,43 +9820,7 @@
 				(hide yes)
 			)
 		)
-		(property "Min Supply Voltage" "800mV"
-			(at 215.9 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
-			(at 215.9 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Nominal Supply Current" "370µA"
-			(at 215.9 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Nominal Supply Voltage" "5.7V"
-			(at 215.9 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Output Current" "6A"
+		(property "Mounting Technology" "Surface Mount"
 			(at 215.9 96.52 0)
 			(effects
 				(font
@@ -8534,13 +9838,114 @@
 				(hide yes)
 			)
 		)
-		(property "Sensor Type" "Current shunt amp"
+		(property "Assembly" "Reflow"
 			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Interface"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Standard" "FPD-Link III / MIPI CSI-2"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Data Rate" "4.16Gbps forward channel"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "1.71–1.89V"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Bus Fault Voltage" "-"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ESD Rating" "±4kV HBM, ±1.5kV CDM; DOUT± ±8kV contact / ±18kV air (IEC 61000-4-2, ISO 10605)"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 215.9 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -8588,7 +9993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 350.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8599,7 +10004,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 350.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8624,15 +10029,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 353.06 104.14 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "50V"
 			(at 353.06 106.68 90)
 			(effects
@@ -8651,7 +10047,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 350.52 101.6 0)
 			(effects
 				(font
@@ -8661,15 +10057,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 350.52 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 350.52 101.6 0)
 			(effects
 				(font
@@ -8813,6 +10200,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 353.06 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 350.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Power_Ground")
@@ -8876,6 +10382,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 274.32 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92cdf7d7-961a-49e8-a0a6-7c540a9dfdc3")
 		)
@@ -8932,7 +10449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASL105CD7105MFCA01"
 			(at 215.9 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -8943,7 +10460,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Cer 1UF 20V X7T 0402"
+		(property "Description" "Ceramic capacitor 1 µF ±20 % 10 V X7T 0402, Taiyo Yuden automotive, Cu external electrode (AEC-Q200)"
 			(at 215.9 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -8968,15 +10485,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 218.186 216.662 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "10V"
 			(at 218.186 219.202 0)
 			(effects
@@ -8995,7 +10503,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 215.9 213.36 0)
 			(effects
 				(font
@@ -9005,15 +10513,6 @@
 			)
 		)
 		(property "MPN" "MAASL105CD7105MFCA01"
-			(at 215.9 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 215.9 213.36 0)
 			(effects
 				(font
@@ -9094,6 +10593,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7T"
+			(at 218.186 216.662 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Taiyo Yuden"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1µF"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "435nF @ 10V DC, 25°C"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/MAASL105CD7105MFCA01_bias.lib"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MAASL105CD7105_FCA01"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 215.9 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:GCM155R72A472KA37D")
@@ -9139,7 +10757,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R72A472KA37-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 170.18 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9150,7 +10768,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 100V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.0047uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 4.7 nF ±10 % 100 V X7R 0402, Murata GCM AEC-Q200"
 			(at 170.18 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9175,15 +10793,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 172.466 216.662 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 172.466 219.202 0)
 			(effects
@@ -9202,7 +10811,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "4.7nF"
 			(at 170.18 213.36 0)
 			(effects
 				(font
@@ -9212,15 +10821,6 @@
 			)
 		)
 		(property "MPN" "GCM155R72A472KA37D"
-			(at 170.18 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 170.18 213.36 0)
 			(effects
 				(font
@@ -9256,7 +10856,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 170.18 213.36 0)
 			(effects
 				(font
@@ -9299,6 +10899,125 @@
 					(size 1.016 1.016)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 172.466 216.662 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7nF"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.25nF @ 100V DC, 25°C"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM155R72A472KA37D_bias.lib"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM155R72A472KA37"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 170.18 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -9346,7 +11065,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R72A472KA37-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 185.42 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9357,7 +11076,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 100V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.0047uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 4.7 nF ±10 % 100 V X7R 0402, Murata GCM AEC-Q200"
 			(at 185.42 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -9382,15 +11101,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 187.706 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 187.706 178.562 0)
 			(effects
@@ -9409,7 +11119,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "4.7nF"
 			(at 185.42 172.72 0)
 			(effects
 				(font
@@ -9419,15 +11129,6 @@
 			)
 		)
 		(property "MPN" "GCM155R72A472KA37D"
-			(at 185.42 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 185.42 172.72 0)
 			(effects
 				(font
@@ -9463,7 +11164,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 185.42 172.72 0)
 			(effects
 				(font
@@ -9506,6 +11207,125 @@
 					(size 1.016 1.016)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 187.706 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7nF"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.25nF @ 100V DC, 25°C"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM155R72A472KA37D_bias.lib"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM155R72A472KA37"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 185.42 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -9553,7 +11373,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 			(at 378.46 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9564,7 +11384,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 1.5K Ohm 5% 0.063W ±100ppm/°C Molded SMD Paper T/R"
+		(property "Description" "Thick film chip resistor, 1.5 kΩ ±5 %, 0.063 W, 0402, power @ 70°C"
 			(at 378.46 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9616,7 +11436,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1.5k"
 			(at 378.46 60.96 0)
 			(effects
 				(font
@@ -9626,15 +11446,6 @@
 			)
 		)
 		(property "MPN" "RMCF0402JT1K50"
-			(at 378.46 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 378.46 60.96 0)
 			(effects
 				(font
@@ -9686,6 +11497,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "1.5kΩ"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 378.46 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -9745,6 +11644,17 @@
 			(at 238.76 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 238.76 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9825,6 +11735,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 350.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a32a586-68c9-4e77-a22d-f4fbf0e432cc")
 		)
@@ -9881,7 +11802,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-AC_51_ROHS_P.pdf"
 			(at 350.52 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -9892,7 +11813,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 36000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+		(property "Description" "Thick film chip resistor, 36 kΩ ±1 %, 0.0625 W, 0402, power @ 70°C"
 			(at 350.52 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -9944,7 +11865,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "36k"
 			(at 350.52 218.44 0)
 			(effects
 				(font
@@ -9954,15 +11875,6 @@
 			)
 		)
 		(property "MPN" "AC0402FR-0736KL"
-			(at 350.52 218.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 350.52 218.44 0)
 			(effects
 				(font
@@ -9989,7 +11901,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 350.52 218.44 0)
 			(effects
 				(font
@@ -10005,6 +11917,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 350.52 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 350.52 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 350.52 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "36kΩ"
+			(at 350.52 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 350.52 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 350.52 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 350.52 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 350.52 218.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -10052,7 +12052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R72A472KA37-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 223.52 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10063,7 +12063,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 100V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.0047uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 4.7 nF ±10 % 100 V X7R 0402, Murata GCM AEC-Q200"
 			(at 223.52 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10088,15 +12088,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 225.806 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 225.806 178.562 0)
 			(effects
@@ -10115,7 +12106,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "4.7nF"
 			(at 223.52 172.72 0)
 			(effects
 				(font
@@ -10125,15 +12116,6 @@
 			)
 		)
 		(property "MPN" "GCM155R72A472KA37D"
-			(at 223.52 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 223.52 172.72 0)
 			(effects
 				(font
@@ -10169,7 +12151,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 223.52 172.72 0)
 			(effects
 				(font
@@ -10212,6 +12194,125 @@
 					(size 1.016 1.016)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 225.806 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7nF"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.25nF @ 100V DC, 25°C"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM155R72A472KA37D_bias.lib"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM155R72A472KA37"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 223.52 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -10277,6 +12378,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 279.4 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c545f69e-aa43-4f62-baad-3ff0a39ec5b5")
 		)
@@ -10333,7 +12445,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-AC_51_ROHS_P.pdf"
 			(at 350.52 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10344,7 +12456,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 36000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+		(property "Description" "Thick film chip resistor, 36 kΩ ±1 %, 0.0625 W, 0402, power @ 70°C"
 			(at 350.52 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10402,7 +12514,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "36k"
 			(at 350.52 200.66 0)
 			(effects
 				(font
@@ -10412,15 +12524,6 @@
 			)
 		)
 		(property "MPN" "AC0402FR-0736KL"
-			(at 350.52 200.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 350.52 200.66 0)
 			(effects
 				(font
@@ -10447,7 +12550,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 350.52 200.66 0)
 			(effects
 				(font
@@ -10463,6 +12566,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 350.52 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 350.52 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 350.52 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "36kΩ"
+			(at 350.52 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 350.52 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 350.52 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 350.52 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 350.52 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -10510,7 +12701,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R72A472KA37-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 228.6 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -10521,7 +12712,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 100V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.0047uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 4.7 nF ±10 % 100 V X7R 0402, Murata GCM AEC-Q200"
 			(at 228.6 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -10546,15 +12737,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 230.886 216.662 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 230.886 219.202 0)
 			(effects
@@ -10573,7 +12755,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "4.7nF"
 			(at 228.6 213.36 0)
 			(effects
 				(font
@@ -10583,15 +12765,6 @@
 			)
 		)
 		(property "MPN" "GCM155R72A472KA37D"
-			(at 228.6 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 228.6 213.36 0)
 			(effects
 				(font
@@ -10627,7 +12800,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 228.6 213.36 0)
 			(effects
 				(font
@@ -10670,6 +12843,125 @@
 					(size 1.016 1.016)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 230.886 216.662 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7nF"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.25nF @ 100V DC, 25°C"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM155R72A472KA37D_bias.lib"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM155R72A472KA37"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 228.6 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -10735,6 +13027,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 350.52 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "08dec30d-b9d0-4c80-839b-c2f7742d2026")
 		)
@@ -10791,7 +13094,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASL105CD7105MFCA01"
 			(at 274.32 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -10802,7 +13105,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Cer 1UF 20V X7T 0402"
+		(property "Description" "Ceramic capacitor 1 µF ±20 % 10 V X7T 0402, Taiyo Yuden automotive, Cu external electrode (AEC-Q200)"
 			(at 274.32 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -10827,15 +13130,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 276.606 216.662 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "10V"
 			(at 276.606 219.202 0)
 			(effects
@@ -10854,7 +13148,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 274.32 213.36 0)
 			(effects
 				(font
@@ -10864,15 +13158,6 @@
 			)
 		)
 		(property "MPN" "MAASL105CD7105MFCA01"
-			(at 274.32 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 274.32 213.36 0)
 			(effects
 				(font
@@ -10953,6 +13238,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7T"
+			(at 276.606 216.662 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Taiyo Yuden"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1µF"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "435nF @ 10V DC, 25°C"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/MAASL105CD7105MFCA01_bias.lib"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MAASL105CD7105_FCA01"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 274.32 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:GRT155R71H104KE01D")
@@ -10998,7 +13402,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 210.82 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -11009,7 +13413,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 210.82 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -11034,15 +13438,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 213.106 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "50V"
 			(at 213.106 178.562 0)
 			(effects
@@ -11061,7 +13456,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 210.82 172.72 0)
 			(effects
 				(font
@@ -11071,15 +13466,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 210.82 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 210.82 172.72 0)
 			(effects
 				(font
@@ -11223,6 +13609,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 213.106 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 210.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:GRT155R71H104KE01D")
@@ -11268,7 +13773,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 279.4 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11279,7 +13784,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 279.4 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11304,15 +13809,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 281.686 89.662 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right top)
-			)
-		)
 		(property "Voltage Rating" "50V"
 			(at 281.686 92.202 0)
 			(effects
@@ -11331,7 +13827,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 279.4 86.36 0)
 			(effects
 				(font
@@ -11341,15 +13837,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 279.4 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 279.4 86.36 0)
 			(effects
 				(font
@@ -11484,6 +13971,125 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 281.686 89.662 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right top)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 279.4 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Power_Ground")
@@ -11547,6 +14153,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 157.48 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "98109c33-9ff6-4f75-93e0-8b2914c5d694")
 		)
@@ -11603,7 +14220,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 			(at 365.76 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -11614,7 +14231,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 1.5K Ohm 5% 0.063W ±100ppm/°C Molded SMD Paper T/R"
+		(property "Description" "Thick film chip resistor, 1.5 kΩ ±5 %, 0.063 W, 0402, power @ 70°C"
 			(at 365.76 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -11666,7 +14283,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1.5k"
 			(at 365.76 60.96 0)
 			(effects
 				(font
@@ -11676,15 +14293,6 @@
 			)
 		)
 		(property "MPN" "RMCF0402JT1K50"
-			(at 365.76 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 365.76 60.96 0)
 			(effects
 				(font
@@ -11736,6 +14344,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "1.5kΩ"
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -11802,6 +14498,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 363.22 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c81efc48-f00e-4346-8ca1-cff1b2a26c5f")
 		)
@@ -11858,7 +14565,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R72A472KA37-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 287.02 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -11869,7 +14576,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 100V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.0047uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 4.7 nF ±10 % 100 V X7R 0402, Murata GCM AEC-Q200"
 			(at 287.02 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -11894,15 +14601,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 289.306 216.662 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 289.306 219.202 0)
 			(effects
@@ -11921,7 +14619,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "4.7nF"
 			(at 287.02 213.36 0)
 			(effects
 				(font
@@ -11931,15 +14629,6 @@
 			)
 		)
 		(property "MPN" "GCM155R72A472KA37D"
-			(at 287.02 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 287.02 213.36 0)
 			(effects
 				(font
@@ -11975,7 +14664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 287.02 213.36 0)
 			(effects
 				(font
@@ -12018,6 +14707,125 @@
 					(size 1.016 1.016)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 289.306 216.662 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7nF"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.25nF @ 100V DC, 25°C"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM155R72A472KA37D_bias.lib"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM155R72A472KA37"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 287.02 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -12083,6 +14891,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 160.02 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "31e39573-89e2-4774-ac38-7adb9d655ea1")
 		)
@@ -12139,7 +14958,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASL105CD7105MFCA01"
 			(at 157.48 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -12150,7 +14969,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Cer 1UF 20V X7T 0402"
+		(property "Description" "Ceramic capacitor 1 µF ±20 % 10 V X7T 0402, Taiyo Yuden automotive, Cu external electrode (AEC-Q200)"
 			(at 157.48 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -12175,15 +14994,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 159.766 216.662 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "10V"
 			(at 159.766 219.202 0)
 			(effects
@@ -12202,7 +15012,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 157.48 213.36 0)
 			(effects
 				(font
@@ -12212,15 +15022,6 @@
 			)
 		)
 		(property "MPN" "MAASL105CD7105MFCA01"
-			(at 157.48 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 157.48 213.36 0)
 			(effects
 				(font
@@ -12301,6 +15102,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7T"
+			(at 159.766 216.662 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Taiyo Yuden"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1µF"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "435nF @ 10V DC, 25°C"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/MAASL105CD7105MFCA01_bias.lib"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MAASL105CD7105_FCA01"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 157.48 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:GRT155C80J106ME13J")
@@ -12346,7 +15266,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155C80J106ME13-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 198.12 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -12357,7 +15277,7 @@
 				)
 			)
 		)
-		(property "Description" "Multilayer Ceramic Capacitors MLCC - SMD/SMT 0402 10uF 6.3VDC 20% X6S AEC-Q200"
+		(property "Description" "Ceramic capacitor 10 µF ±20 % 6.3 V X6S 0402, Murata GRT AEC-Q200"
 			(at 198.12 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -12382,15 +15302,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X6S"
-			(at 200.406 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "6.3V"
 			(at 200.406 178.562 0)
 			(effects
@@ -12409,7 +15320,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "10µF"
 			(at 198.12 172.72 0)
 			(effects
 				(font
@@ -12419,15 +15330,6 @@
 			)
 		)
 		(property "MPN" "GRT155C80J106ME13J"
-			(at 198.12 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 198.12 172.72 0)
 			(effects
 				(font
@@ -12508,6 +15410,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X6S"
+			(at 200.406 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "10µF"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.85µF @ 6.3V DC, 25°C"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155C80J106ME13J_bias.lib"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155C80J106ME13"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:RNCP0402FTD10K0")
@@ -12553,7 +15574,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rncp.pdf"
 			(at 350.52 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -12564,7 +15585,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Thin Film, 0.1W, 10000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+		(property "Description" "Thin film chip resistor, 10 kΩ ±1 %, 0.1 W, 0402, power @ 70°C"
 			(at 350.52 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -12616,7 +15637,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10k"
 			(at 350.52 162.56 0)
 			(effects
 				(font
@@ -12626,15 +15647,6 @@
 			)
 		)
 		(property "MPN" "RNCP0402FTD10K0"
-			(at 350.52 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 350.52 162.56 0)
 			(effects
 				(font
@@ -12661,7 +15673,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 350.52 162.56 0)
 			(effects
 				(font
@@ -12686,6 +15698,83 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 350.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 350.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 350.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 350.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 350.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 350.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 350.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -12733,7 +15822,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 248.92 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -12744,7 +15833,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 248.92 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -12769,15 +15858,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 251.206 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "50V"
 			(at 251.206 178.562 0)
 			(effects
@@ -12796,7 +15876,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 248.92 172.72 0)
 			(effects
 				(font
@@ -12806,15 +15886,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 248.92 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 248.92 172.72 0)
 			(effects
 				(font
@@ -12958,6 +16029,125 @@
 				(justify left bottom)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 251.206 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 248.92 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:BLM18HE152SN1D")
@@ -12981,7 +16171,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BLM18HE152SN1D"
+		(property "Value" "1.5kΩ@100MHz"
 			(at 251.968 211.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13003,7 +16193,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://docs.rs-online.com/b59e/A700000008507985.pdf"
 			(at 259.08 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13014,7 +16204,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite Beads Multi-Layer 1.5KOhm 25% 100MHz 500mA 500mOhm DCR 0603 T/R"
+		(property "Description" "Ferrite bead, 1500 Ω ±25 % @ 100 MHz, 500 mA, 500 mΩ, 0603 (1608 metric)"
 			(at 259.08 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13039,42 +16229,6 @@
 				)
 			)
 		)
-		(property "ComponentLink1Description" "New link"
-			(at 259.08 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ComponentLink1URL" "*"
-			(at 259.08 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DCR" "20.5m"
-			(at 259.08 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Current Rating" "400mA"
-			(at 251.968 214.122 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Case/Package" "0603"
 			(at 251.968 216.662 0)
 			(effects
@@ -13084,31 +16238,15 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xxuH"
-			(at 259.08 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "MPN" "BLM18HE152SN1D"
-			(at 259.08 205.74 0)
+			(at 252.984 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "no"
-			(at 259.08 205.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
+				(justify right)
 			)
 		)
 		(property "Current - Saturation" "13.3A"
@@ -13174,6 +16312,139 @@
 				(hide yes)
 			)
 		)
+		(property "DC Resistance" "500mΩ"
+			(at 259.08 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.8288 1.8288)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Rated Current" "500mA @ 85°C"
+			(at 261.62 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8288 1.8288)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Part Type" "Ferrite Bead"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Impedance @ 100 MHz" "1500Ω"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/BLM18HE152SN1D/BLM18HE152SN1.mod"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "BLM18HE152SN1"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=port1 2=port2"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 259.08 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:GCM155R72A472KA37D")
@@ -13219,7 +16490,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R72A472KA37-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 261.62 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -13230,7 +16501,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 100V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.0047uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 4.7 nF ±10 % 100 V X7R 0402, Murata GCM AEC-Q200"
 			(at 261.62 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -13255,15 +16526,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 263.906 176.022 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 263.906 178.562 0)
 			(effects
@@ -13282,7 +16544,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "4.7nF"
 			(at 261.62 172.72 0)
 			(effects
 				(font
@@ -13292,15 +16554,6 @@
 			)
 		)
 		(property "MPN" "GCM155R72A472KA37D"
-			(at 261.62 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 261.62 172.72 0)
 			(effects
 				(font
@@ -13336,7 +16589,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 261.62 172.72 0)
 			(effects
 				(font
@@ -13379,6 +16632,125 @@
 					(size 1.016 1.016)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 263.906 176.022 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "4.7nF"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.25nF @ 100V DC, 25°C"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM155R72A472KA37D_bias.lib"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM155R72A472KA37"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 261.62 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -13438,6 +16810,17 @@
 			(at 236.22 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 236.22 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -1,0 +1,51 @@
+{
+  "mpn": "CLA020-PC",
+  "symbol": "CLA020-PC",
+  "part_type": "Mechanical",
+  "datasheet": {
+    "file": "datasheets/CLA020-PC.pdf",
+    "url": "https://commonlands.com/products/m12-lens-mount-20mm-spacing"
+  },
+  "sources": {
+    "Case/Package": "Commonlands drawing CLA020-PCG rev 1 (11/7/2023): (24.0) overall, 16.0 x 16.0 body, 13.2 x 13.2 sensor opening, height 10.0, (Ø15.0) boss, M12x0.5 thread, 2 x Ø1.5 holes on (20.0), use M1.6 self tapping",
+    "Manufacturer": "drawing title block, Commonlands LLC, San Diego",
+    "Assembly": "lens holder, screwed to the board"
+  },
+  "curves": {},
+  "notes": [
+    "DRAWING IS TITLED CLA020-PCG, not CLA020-PC: check which part number is ordered (the G variant may differ in material or finish); the drawing is the only datasheet.",
+    "The drawing gives no material or temperature: Min/Max Operating Temperature \"-\".",
+    "Footprint LIB:M12_lens_holder_20mm_PnP_Camera: 2 non-plated Ø2.0 mm holes at ±10.0 mm, which matches the 20.0 mm spacing; the screws (M1.6 self tapping into the holder's Ø1.5 holes) go up through the board. The 13.2 x 13.2 mm opening must clear the image sensor.",
+    "Mounting Technology set to Through Hole (held by screws through the board).",
+    "Old Datasheet field was empty; set to datasheet_url (the product page; commonlands.com refuses automated downloads, HTTP 403, so the page was not checked).",
+    "fixed 12-25: MPN and Value CLA020-PC -> CLA020-PCG, the part number on the Commonlands drawing (symbol name kept: PnP/Camera uses it; its 2 instances updated)"
+  ],
+  "unsure": [
+    "MPN: drawing says CLA020-PCG."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:4d08bff62e929d31fa2414d1f5d6d75b6c80405db18fab87f0822e10d6a3e997",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Mechanical (card 39)",
+      "what": "Assembly added \"Mechanical\"",
+      "fingerprint": "v1:2f2a7ce0ce52276c57f414dd9edb5d209864b6c50752686cb99ea9189ac9a337",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "mpn": "DS90UB953TRHBTQ1",
+  "symbol": "DS90UB953TRHBTQ1",
+  "part_type": "Interface",
+  "datasheet": {
+    "file": "datasheets/DS90UB953TRHBTQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ds90ub953-q1.pdf?ts=1798084794115"
+  },
+  "sources": {
+    "Data Rate": "p1 Features/Description: 4.16 Gbps forward channel, up to 4 data lanes at 832 Mbps, 50 Mbps bidirectional control channel; p6 MIPI data rate 80-832 Mbps per lane",
+    "Supply Voltage Range": "p6 Recommended Operating Conditions VDD (VDDD, VDDDRV, VDDPLL) 1.71/1.8/1.89 V; abs max 2.16 V (p5)",
+    "Bus Fault Voltage": "p5 abs max DOUT+/DOUT- -0.3 to 1.21 V, I2C open-drain -0.3 to 3.96 V: no bus-fault rating",
+    "ESD Rating": "p5 ESD Ratings table",
+    "Min Operating Temperature": "p6 Recommended Operating Conditions, free-air TA; AEC-Q100 Grade 2",
+    "Max Operating Temperature": "p6 Recommended Operating Conditions, free-air TA 105 °C; p88 orderable -40 to 105",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "The old fields were copied from a current-sense amplifier and are wrong for this part; dropped: Sensor Type 'Current shunt amp', Output Current 6A, Nominal Supply Voltage 5.7V, Nominal Supply Current 370µA, Min Supply Voltage 800mV, Max Supply Voltage 3.6V. The datasheet gives a single 1.8 V supply (1.71-1.89 V), and 3.6 V is only the I2C pull-up limit.",
+    "The old Description said '2 MP'; the datasheet says 2.3 MP/60 fps (also 4 MP/30 fps). Description rewritten.",
+    "AEC-Q100 Grade 2 (-40 to +105 °C ambient). I2C pulls up to 1.8 V or 3.3 V depending on the IDX setting (p3).",
+    "Power-over-Coax capable; single-ended coax or STP cable.",
+    "12-26 (short fields): Data Rate was \"4.16 Gbps forward channel; 832 Mbps per CSI-2 lane (4 lanes); 50 Mbps back channel\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Bus Fault Voltage: the datasheet gives no bus-fault (short-to-battery) rating; DOUT± abs max is 1.21 V"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a6e7b8cf38424192bb265b4a297aeb616f121f459b8bc3b6808cdac7fe43bc2d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:786e7d2324b24ca5d8e073a4a789ab660236354074d3e0cadf06167b90c10ff6",
+      "committed": false
+    }
+  ]
+}

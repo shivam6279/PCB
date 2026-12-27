@@ -1,0 +1,61 @@
+{
+  "mpn": "TJA1051TK/3/1J",
+  "symbol": "TJA1051TK_3_1J",
+  "part_type": "Interface",
+  "datasheet": {
+    "file": "datasheets/TJA1051TK_3_1J.pdf",
+    "url": "https://mouser.com/datasheet/2/302/TJA1051-119511.pdf"
+  },
+  "sources": {
+    "Data Rate": "p1",
+    "Supply Voltage Range": "p8 table 7 VCC, VIO",
+    "Bus Fault Voltage": "p7 table 5 CANH/CANL DC -58 to +58 V",
+    "ESD Rating": "p7 table 5",
+    "Min Operating Temperature": "p7 table 5 virtual junction temperature -40 to +150 °C",
+    "Case/Package": "p2 ordering: TJA1051TK/3 HVSON8",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The temperature range is the virtual junction temperature (Tvj -40..150 °C); the datasheet gives no separate ambient range. Rth(vj-a) HVSON8 55 K/W.",
+    "TXD dominant time-out sets the minimum bit rate to 40 kbit/s (p6).",
+    "VIO (pin 5) sets the I/O levels for 3.3 V or 5 V MCUs; pin 8 S = silent mode.",
+    "AEC-Q100 qualified (p12).",
+    "Footprint name \"TJA1044xxK_ESC_STM32\" refers to another part; HVSON8 pinout is the same family footprint - check.",
+    "12-26 (short fields): Supply Voltage Range was \"4.5–5.5 V @ VCC; 2.8–5.5 V @ VIO\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Interface: IBIS if needed; no SPICE expected"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:dc37664600f7bbdaa56fb4ff2b324355cf2ff1ce6042d7e60a39a01cb9eb09dc",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:5bc3d20c3578663c238368b5f4b6a35c573e53618f01e1f96563631ee7e4dccb",
+      "committed": false
+    }
+  ]
+}

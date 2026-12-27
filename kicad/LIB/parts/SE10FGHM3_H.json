@@ -1,0 +1,60 @@
+{
+  "mpn": "SE10FGHM3/H",
+  "symbol": "SE10FGHM3_H",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/SE10FGHM3_H.pdf",
+    "url": "https://www.vishay.com/docs/87722/se10fd-se10fg-se10fj.pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "p1, VRRM SE10FG",
+    "Forward Current": "p1, IF(AV)",
+    "Forward Voltage": "p2, max, 25 °C (typ 0.95 V)",
+    "Reverse Leakage": "p2, max at rated VR, 25 °C",
+    "Surge Current": "p1, IFSM 10 ms half sine",
+    "Reverse Recovery Time": "p2, typ (IF 0.5 A, IR 1 A, Irr 0.25 A)",
+    "Junction Capacitance": "p2, typ, 1 MHz",
+    "Min Operating Temperature": "p1, TJ",
+    "Max Operating Temperature": "p1, TJ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Vishay maker model _p_se10fg.txt is a plain .MODEL (diode D, no .subckt): use it as Sim.Device D with Sim.Name se10fg; terminals A K are the diode's own.",
+    "Symbol pin 1 = anode, pin 2 = cathode (cathode bar of footprint SMF DO-219AB at pad 2)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/SE10FGHM3_H/_p_se10fg.txt",
+    "maker_file": "",
+    "url": "https://www.vishay.com/docs/87334/_p_se10fg.txt",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d13f8750c51fea37ad4e19152c8fd548c6d705a93bfa3a9aaa3b6d2a3c34b61e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:754fbc175dcf048550c5f5ca59c06ae6f5fb8062ed8b124215d0c310c1a03e8c",
+      "committed": false
+    }
+  ]
+}

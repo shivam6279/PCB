@@ -43,12 +43,14 @@
 		(stackup
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
+				(color "White")
 			)
 			(layer "F.Paste"
 				(type "Top Solder Paste")
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
+				(color "Black")
 				(thickness 0.01)
 				(material "Solder Resist")
 				(epsilon_r 3.5)
@@ -91,6 +93,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
+				(color "Black")
 				(thickness 0.01)
 				(material "Solder Resist")
 				(epsilon_r 3.5)
@@ -100,6 +103,7 @@
 			)
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
+				(color "White")
 			)
 			(copper_finish "None")
 			(dielectric_constraints no)
@@ -1299,7 +1303,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "2.55 Ohms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2731,7 +2735,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "40.2 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3267,7 +3271,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "100 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3807,7 +3811,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "500 Ohms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -4358,7 +4362,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.01µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5540,7 +5544,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "220 Ohms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6078,7 +6082,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7408,7 +7412,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "13 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9269,7 +9273,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "2.55 Ohms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -9810,17 +9814,6 @@
 				)
 			)
 		)
-		(property "AECQ" "Yes"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "55ff900f-1c87-56c5-89b0-95b0da093801")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Case/Package" "WDFN-8 (3.3x3.3)"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -10215,12 +10208,12 @@
 		(embedded_fonts no)
 		(embedded_files
 			(file
-				(name "NVTFS015N04CTAG_body.step")
+				(name "NVTFS015N04CTAG_Cubli_MotorBoard.step")
 				(type other)
 				(checksum "414980D4804CE4F3F246038D980657CE")
 			)
 		)
-		(model "kicad-embed://NVTFS015N04CTAG_body.step"
+		(model "kicad-embed://NVTFS015N04CTAG_Cubli_MotorBoard.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10317,7 +10310,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "3 mOhms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11425,7 +11418,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -11968,7 +11961,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12464,17 +12457,6 @@
 				)
 			)
 		)
-		(property "AECQ" "Yes"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "291625bf-2472-5a24-ae12-a48f0536c802")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Case/Package" "WDFN-8 (3.3x3.3)"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -12869,12 +12851,12 @@
 		(embedded_fonts no)
 		(embedded_files
 			(file
-				(name "NVTFS015N04CTAG_body.step")
+				(name "NVTFS015N04CTAG_Cubli_MotorBoard.step")
 				(type other)
 				(checksum "414980D4804CE4F3F246038D980657CE")
 			)
 		)
-		(model "kicad-embed://NVTFS015N04CTAG_body.step"
+		(model "kicad-embed://NVTFS015N04CTAG_Cubli_MotorBoard.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12943,17 +12925,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "61a4a1e9-193b-543d-8513-bc9c90f396f9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "AECQ" "Yes"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "32239e8e-a29c-5359-ab73-a9683bc527b9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13354,12 +13325,12 @@
 		(embedded_fonts no)
 		(embedded_files
 			(file
-				(name "NVTFS015N04CTAG_body.step")
+				(name "NVTFS015N04CTAG_Cubli_MotorBoard.step")
 				(type other)
 				(checksum "414980D4804CE4F3F246038D980657CE")
 			)
 		)
-		(model "kicad-embed://NVTFS015N04CTAG_body.step"
+		(model "kicad-embed://NVTFS015N04CTAG_Cubli_MotorBoard.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13456,7 +13427,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "2.55 Ohms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -14620,17 +14591,6 @@
 				)
 			)
 		)
-		(property "AECQ" "Yes"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "146694c4-f8e6-5c42-b6e4-464107b17b20")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Case/Package" "WDFN-8 (3.3x3.3)"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -15025,12 +14985,12 @@
 		(embedded_fonts no)
 		(embedded_files
 			(file
-				(name "NVTFS015N04CTAG_body.step")
+				(name "NVTFS015N04CTAG_Cubli_MotorBoard.step")
 				(type other)
 				(checksum "414980D4804CE4F3F246038D980657CE")
 			)
 		)
-		(model "kicad-embed://NVTFS015N04CTAG_body.step"
+		(model "kicad-embed://NVTFS015N04CTAG_Cubli_MotorBoard.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15127,7 +15087,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "2.55 Ohms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -15682,7 +15642,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16133,17 +16093,6 @@
 				)
 			)
 		)
-		(property "AECQ" "Yes"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "926da96d-81ff-5979-b3fb-b2cf1b2293bd")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Case/Package" "WDFN-8 (3.3x3.3)"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -16538,12 +16487,12 @@
 		(embedded_fonts no)
 		(embedded_files
 			(file
-				(name "NVTFS015N04CTAG_body.step")
+				(name "NVTFS015N04CTAG_Cubli_MotorBoard.step")
 				(type other)
 				(checksum "414980D4804CE4F3F246038D980657CE")
 			)
 		)
-		(model "kicad-embed://NVTFS015N04CTAG_body.step"
+		(model "kicad-embed://NVTFS015N04CTAG_Cubli_MotorBoard.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16640,7 +16589,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "4.7 kOhms"
 			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
@@ -17632,7 +17581,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "3 mOhms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18716,7 +18665,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -20331,7 +20280,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21259,7 +21208,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "100 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21780,17 +21729,6 @@
 				)
 			)
 		)
-		(property "AECQ" "Yes"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f1fa6a4f-a79c-59ac-a4de-ca7fa5b89269")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Case/Package" "WDFN-8 (3.3x3.3)"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -22185,12 +22123,12 @@
 		(embedded_fonts no)
 		(embedded_files
 			(file
-				(name "NVTFS015N04CTAG_body.step")
+				(name "NVTFS015N04CTAG_Cubli_MotorBoard.step")
 				(type other)
 				(checksum "414980D4804CE4F3F246038D980657CE")
 			)
 		)
-		(model "kicad-embed://NVTFS015N04CTAG_body.step"
+		(model "kicad-embed://NVTFS015N04CTAG_Cubli_MotorBoard.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22309,7 +22247,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xxuH"
+		(property "ALTIUM_VALUE" "4.7µH"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22886,7 +22824,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "75 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23492,7 +23430,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -24029,7 +23967,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "500 Ohms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -24560,7 +24498,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "2.55 Ohms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -25654,7 +25592,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -26592,7 +26530,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "4.7 kOhms"
 			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
@@ -27125,7 +27063,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "4.7 kOhms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29068,7 +29006,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -29600,7 +29538,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30142,7 +30080,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -30608,7 +30546,7 @@
 			(at 0.65 0)
 			(size 0.95 0.85)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-Pad1)")
+			(net "Net-(D1-Pad2)")
 			(uuid "c13ebfb0-10cf-4526-bb7f-642fcbcf9bf2")
 		)
 		(embedded_fonts no)
@@ -30709,7 +30647,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -31250,7 +31188,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -31848,7 +31786,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -32382,7 +32320,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -32933,7 +32871,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -33465,7 +33403,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "21.5 Ohms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34014,7 +33952,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "47pF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -34576,7 +34514,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "21.5 Ohms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35117,7 +35055,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -35612,7 +35550,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "3 mOhms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36157,7 +36095,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36740,7 +36678,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "2.55 Ohms"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -37303,7 +37241,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -37861,7 +37799,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -38398,7 +38336,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -38989,7 +38927,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -40110,7 +40048,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -41244,7 +41182,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "4.7 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -42341,14 +42279,14 @@
 				(justify left bottom)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D2-Pad1)")
+			(net "Net-(D2-Pad2)")
 			(uuid "43d7552c-21b5-4def-96d7-257b46a4e282")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -42409,7 +42347,7 @@
 				)
 			)
 		)
-		(property "Value" "Blue"
+		(property "Value" "Green"
 			(at 2.33664 3.102802 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -43016,14 +42954,14 @@
 				(justify left bottom)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-Pad1)")
+			(net "Net-(D1-Pad2)")
 			(uuid "2b9d29cf-af81-4b5b-b548-47a9f6d7cf4a")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -43270,7 +43208,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -43743,7 +43681,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -44274,7 +44212,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "22µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -45813,7 +45751,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "4.7 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -46363,7 +46301,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.01µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -47506,7 +47444,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -48040,7 +47978,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -48645,7 +48583,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -49194,7 +49132,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49734,7 +49672,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -50292,7 +50230,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "2200pF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -50834,7 +50772,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -51283,7 +51221,7 @@
 			(at 0.65 0 90)
 			(size 0.95 0.85)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D2-Pad1)")
+			(net "Net-(D2-Pad2)")
 			(uuid "31fff228-fadd-4a2c-a43f-05762da548b3")
 		)
 		(embedded_fonts no)
@@ -51384,7 +51322,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "22µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52503,7 +52441,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "220 Ohms"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -53694,7 +53632,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -54238,7 +54176,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -54740,7 +54678,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "500 Ohms"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -55315,7 +55253,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -56525,7 +56463,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "500 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -57116,7 +57054,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -57681,7 +57619,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -58841,7 +58779,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -59393,7 +59331,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10 kOhms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -59968,7 +59906,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10 kOhms"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -60543,7 +60481,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "100 kOhms"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -61126,7 +61064,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "220 Ohms"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -61682,7 +61620,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "47 kOhms"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -62678,7 +62616,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.01µF"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -63248,7 +63186,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "100 kOhms"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -64258,7 +64196,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.01µF"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -64793,7 +64731,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -65353,7 +65291,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -72726,7 +72664,7 @@
 		(end 137.751098 100.683602)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D2-Pad1)")
+		(net "Net-(D2-Pad2)")
 		(uuid "b6af7097-3388-4720-9147-d6dbb941575d")
 	)
 	(segment
@@ -77435,7 +77373,7 @@
 		(end 158.951098 106.383602)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D1-Pad1)")
+		(net "Net-(D1-Pad2)")
 		(uuid "13803fdc-690a-43e5-a7c2-1bd66f7e6a4d")
 	)
 	(segment
@@ -77443,7 +77381,7 @@
 		(end 158.801098 106.233602)
 		(width 0.254)
 		(layer "F.Cu")
-		(net "Net-(D1-Pad1)")
+		(net "Net-(D1-Pad2)")
 		(uuid "ee173559-893b-46a9-ace0-9988632f189a")
 	)
 	(segment
@@ -99779,136 +99717,7 @@
 				eBDpTUFroZxeLAPkH8nieKuGmAskea6SALaR+AI=|
 			)
 			(checksum "5C2F691943B40E6ED9DDA5DFD4A5C8B9")
-		)
-		(file
-			(name "NVTFS015N04CTAG_body.step")
-			(type model)
-			(data |KLUv/eA+GwAAAAAAAPHZAElTTy0xMDMwMy0yMTsKSEVBREVSOwpGSUxFX0RFU0NSSVBUSU9OKCgn
-				RXh0cnVkZWQgY29tcG9uZW50IGJvZHknKSwnMjsxJyk7CkZJTEVfTkFNRSgnTlZURlMwMTVOMDRD
-				VEFHX2JvZHknLCcyMDI2LTAxLTAxVDAwOjAwOjAwJywoJycpLCgnJyksJ2JvZGllczNkLnB5Jywn
-				Ym9kaWVzM2QucHknLCcnKTsKRklMRV9TQ0hFTUEoKCdBVVRPTU9USVZFX0RFU0lHTiB7IDEgMCAx
-				MDMwMyAyMTQgMSAxIDEgMSB9JykpOwpFTkRTRUM7CkRBVEE7CiMxPUFQUExJQ0FUSU9OX0NPTlRF
-				WFQoJ2NvcmUgZGF0YSBmb3IgYXV0b21vdGl2ZSBtZWNoYW5pY2FsIGRlc2lnbiBwcm9jZXNzZXMn
-				KTsKIzI9QVBQTElDQVRJT05fUFJPVE9DT0xfREVGSU5JVElPTignaW50ZXJuYXRpb25hbCBzdGFu
-				ZGFyZCcsJ2F1dG9tb3RpdmVfZGVzaWduJywyMDAwLCMxKTsKIzM9UFJPRFVDVF9DT05URVhUKCcn
-				LCMxLCdtZWNoYW5pY2FsJyk7CiM0PVBST0RVQ1QoJ05WVEZTMDE1TjA0Q1RBR19ib2R5JywnTlZU
-				RlMwMTVOMDRDVEFHX2JvZHknLCcnLCgjMykpOwojNT1QUk9EVUNUX1JFTEFURURfUFJPRFVDVF9D
-				QVRFR09SWSgncGFydCcsJCwoIzQpKTsKIzY9UFJPRFVDVF9ERUZJTklUSU9OX0ZPUk1BVElPTign
-				JywnJywjNCk7CiM3PVBST0RVQ1RfREVGSU5JVElPTl9DT05URVhUKCdwYXJ0IGRlZmluaXRpb24n
-				LCMxLCdkZXNpZ24nKTsKIzg9UFJPRFVDVF9ERUZJTklUSU9OKCdkZXNpZ24nLCcnLCM2LCM3KTsK
-				Izk9UFJPRFVDVF9ERUZJTklUSU9OX1NIQVBFKCcnLCcnLCM4KTsKIzEwPShMRU5HVEhfVU5JVCgp
-				TkFNRURfVU5JVCgqKVNJX1VOSVQoLk1JTExJLiwuTUVUUkUuKSk7CiMxMT0oTkFNRURfVU5JVCgq
-				KVBMQU5FX0FOR0xFX1VOSVQoKVNJX1VOSVQoJCwuUkFESUFOLikpOwojMTI9KE5BTUVEX1VOSVQo
-				KilTSV9VTklUKCQsLlNURVJBRElBTi4pU09MSURfQU5HTEVfVU5JVCgpKTsKIzEzPVVOQ0VSVEFJ
-				TlRZX01FQVNVUkVfV0lUSF9VTklUKExFTkdUSF9NRUFTVVJFKDEuRS0wNyksIzEwLCdkaXN0YW5j
-				ZV9hY2N1cmFjeV92YWx1ZScsJ2NvbmZ1c2lvbiBhY2N1cmFjeScpOwojMTQ9KEdFT01FVFJJQ19S
-				RVBSRVNFTlRBVElPTl9DT05URVhUKDMpR0xPQkFMX1VOQ0VSVEFJTlRZX0FTU0lHTkVEX0NPTlRF
-				WFQoKCMxMykpR0xPQkFMX1VOSVRfQVNTSUdORURfQ09OVEVYVCgoIzEwLCMxMSwjMTIpKVJFUFJF
-				U0VOVEFUSU9OX0NPTlRFWFQoJ0NvbnRleHQgIzEnLCczRCBDb250ZXh0IHdpdGggVU5JVCBhbmQg
-				VU5DRVJUQUlOVFknKSk7CiMxNT1DQVJURVNJQU5fUE9JTlQoJycsKDAuLDAuLDAuKSk7CiMxNj1E
-				SVJFQ1RJT04oJycsKDAuLDAuLDEuKSk7CiMxNz1ESVJFQ1RJT04oJycsKDEuLDAuLDAuKSk7CiMx
-				OD1BWElTMl9QTEFDRU1FTlRfM0QoJycsIzE1LCMxNiwjMTcpOwojMTk9Q0FSVEVTSUFOX1BPSU5U
-				KCcnLCgtMS43LC0xLjcsMC4wMSkpOwojMjA9VkVSVEVYX1BPSU5UKCcnLCMxOSk7CiMyMT1DQVJU
-				RVNJQU5fUE9JTlQoJycsKDEuNywtMS43LDAuMDEpKTsKIzIyPVZFUlRFWF9QT0lOVCgnJywjMjEp
-				OwojMjM9Q0FSVEVTSUFOX1BPSU5UKCcnLCgxLjcsMS43LDAuMDEpKTsKIzI0PVZFUlRFWF9QT0lO
-				VCgnJywjMjMpOwojMjU9Q0FSVEVTSUFOX1BPSU5UKCcnLCgtMS43LDEuNywwLjAxKSk7CiMyNj1W
-				RVJURVhfUE9JTlQoJycsIzI1KTsKIzI3PUNBUlRFU0lBTl9QT0lOVCgnJywoLTEuNywtMS43LDEu
-				MSkpOwojMjg9VkVSVEVYX1BPSU5UKCcnLCMyNyk7CiMyOT1DQVJURVNJQU5fUE9JTlQoJycsKDEu
-				NywtMS43LDEuMSkpOwojMzA9VkVSVEVYX1BPSU5UKCcnLCMyOSk7CiMzMT1DQVJURVNJQU5fUE9J
-				TlQoJycsKDEuNywxLjcsMS4xKSk7CiMzMj1WRVJURVhfUE9JTlQoJycsIzMxKTsKIzMzPUNBUlRF
-				U0lBTl9QT0lOVCgnJywoLTEuNywxLjcsMS4xKSk7CiMzND1WRVJURVhfUE9JTlQoJycsIzMzKTsK
-				IzM1PURJUkVDVElPTignJywoMS4sMC4sMC4pKTsKIzM2PVZFQ1RPUignJywjMzUsMy40KTsKIzM3
-				PUNBUlRFU0lBTl9QT0lOVCgnJywoLTEuNywtMS43LDAuMDEpKTsKIzM4PUxJTkUoJycsIzM3LCMz
-				Nik7CiMzOT1FREdFX0NVUlZFKCcnLCMyMCwjMjIsIzM4LC5ULik7CiM0MD1ESVJFQ1RJT04oJycs
-				KDEuLDAuLDAuKSk7CiM0MT1WRUNUT1IoJycsIzQwLDMuNCk7CiM0Mj1DQVJURVNJQU5fUE9JTlQo
-				JycsKC0xLjcsLTEuNywxLjEpKTsKIzQzPUxJTkUoJycsIzQyLCM0MSk7CiM0ND1FREdFX0NVUlZF
-				KCcnLCMyOCwjMzAsIzQzLC5ULik7CiM0NT1ESVJFQ1RJT04oJycsKDAuLDAuLDEuKSk7CiM0Nj1W
-				RUNUT1IoJycsIzQ1LDEuMDkpOwojNDc9Q0FSVEVTSUFOX1BPSU5UKCcnLCgtMS43LC0xLjcsMC4w
-				MSkpOwojNDg9TElORSgnJywjNDcsIzQ2KTsKIzQ5PUVER0VfQ1VSVkUoJycsIzIwLCMyOCwjNDgs
-				LlQuKTsKIzUwPURJUkVDVElPTignJywoMC4sMS4sMC4pKTsKIzUxPVZFQ1RPUignJywjNTAsMy40
-				KTsKIzUyPUNBUlRFU0lBTl9QT0lOVCgnJywoMS43LC0xLjcsMC4wMSkpOwojNTM9TElORSgnJywj
-				NTIsIzUxKTsKIzU0PUVER0VfQ1VSVkUoJycsIzIyLCMyNCwjNTMsLlQuKTsKIzU1PURJUkVDVElP
-				TignJywoMC4sMS4sMC4pKTsKIzU2PVZFQ1RPUignJywjNTUsMy40KTsKIzU3PUNBUlRFU0lBTl9Q
-				T0lOVCgnJywoMS43LC0xLjcsMS4xKSk7CiM1OD1MSU5FKCcnLCM1NywjNTYpOwojNTk9RURHRV9D
-				VVJWRSgnJywjMzAsIzMyLCM1OCwuVC4pOwojNjA9RElSRUNUSU9OKCcnLCgwLiwwLiwxLikpOwoj
-				NjE9VkVDVE9SKCcnLCM2MCwxLjA5KTsKIzYyPUNBUlRFU0lBTl9QT0lOVCgnJywoMS43LC0xLjcs
-				MC4wMSkpOwojNjM9TElORSgnJywjNjIsIzYxKTsKIzY0PUVER0VfQ1VSVkUoJycsIzIyLCMzMCwj
-				NjMsLlQuKTsKIzY1PURJUkVDVElPTignJywoLTEuLDAuLDAuKSk7CiM2Nj1WRUNUT1IoJycsIzY1
-				LDMuNCk7CiM2Nz1DQVJURVNJQU5fUE9JTlQoJycsKDEuNywxLjcsMC4wMSkpOwojNjg9TElORSgn
-				JywjNjcsIzY2KTsKIzY5PUVER0VfQ1VSVkUoJycsIzI0LCMyNiwjNjgsLlQuKTsKIzcwPURJUkVD
-				VElPTignJywoLTEuLDAuLDAuKSk7CiM3MT1WRUNUT1IoJycsIzcwLDMuNCk7CiM3Mj1DQVJURVNJ
-				QU5fUE9JTlQoJycsKDEuNywxLjcsMS4xKSk7CiM3Mz1MSU5FKCcnLCM3MiwjNzEpOwojNzQ9RURH
-				RV9DVVJWRSgnJywjMzIsIzM0LCM3MywuVC4pOwojNzU9RElSRUNUSU9OKCcnLCgwLiwwLiwxLikp
-				OwojNzY9VkVDVE9SKCcnLCM3NSwxLjA5KTsKIzc3PUNBUlRFU0lBTl9QT0lOVCgnJywoMS43LDEu
-				NywwLjAxKSk7CiM3OD1MSU5FKCcnLCM3NywjNzYpOwojNzk9RURHRV9DVVJWRSgnJywjMjQsIzMy
-				LCM3OCwuVC4pOwojODA9RElSRUNUSU9OKCcnLCgwLiwtMS4sMC4pKTsKIzgxPVZFQ1RPUignJywj
-				ODAsMy40KTsKIzgyPUNBUlRFU0lBTl9QT0lOVCgnJywoLTEuNywxLjcsMC4wMSkpOwojODM9TElO
-				RSgnJywjODIsIzgxKTsKIzg0PUVER0VfQ1VSVkUoJycsIzI2LCMyMCwjODMsLlQuKTsKIzg1PURJ
-				UkVDVElPTignJywoMC4sLTEuLDAuKSk7CiM4Nj1WRUNUT1IoJycsIzg1LDMuNCk7CiM4Nz1DQVJU
-				RVNJQU5fUE9JTlQoJycsKC0xLjcsMS43LDEuMSkpOwojODg9TElORSgnJywjODcsIzg2KTsKIzg5
-				PUVER0VfQ1VSVkUoJycsIzM0LCMyOCwjODgsLlQuKTsKIzkwPURJUkVDVElPTignJywoMC4sMC4s
-				MS4pKTsKIzkxPVZFQ1RPUignJywjOTAsMS4wOSk7CiM5Mj1DQVJURVNJQU5fUE9JTlQoJycsKC0x
-				LjcsMS43LDAuMDEpKTsKIzkzPUxJTkUoJycsIzkyLCM5MSk7CiM5ND1FREdFX0NVUlZFKCcnLCMy
-				NiwjMzQsIzkzLC5ULik7CiM5NT1PUklFTlRFRF9FREdFKCcnLCosKiwjODQsLkYuKTsKIzk2PU9S
-				SUVOVEVEX0VER0UoJycsKiwqLCM2OSwuRi4pOwojOTc9T1JJRU5URURfRURHRSgnJywqLCosIzU0
-				LC5GLik7CiM5OD1PUklFTlRFRF9FREdFKCcnLCosKiwjMzksLkYuKTsKIzk5PUVER0VfTE9PUCgn
-				JywoIzk1LCM5NiwjOTcsIzk4KSk7CiMxMDA9RkFDRV9PVVRFUl9CT1VORCgnJywjOTksLlQuKTsK
-				IzEwMT1DQVJURVNJQU5fUE9JTlQoJycsKC0xLjcsLTEuNywwLjAxKSk7CiMxMDI9RElSRUNUSU9O
-				KCcnLCgwLiwwLiwtMS4pKTsKIzEwMz1ESVJFQ1RJT04oJycsKDEuLDAuLDAuKSk7CiMxMDQ9QVhJ
-				UzJfUExBQ0VNRU5UXzNEKCcnLCMxMDEsIzEwMiwjMTAzKTsKIzEwNT1QTEFORSgnJywjMTA0KTsK
-				IzEwNj1BRFZBTkNFRF9GQUNFKCcnLCgjMTAwKSwjMTA1LC5ULik7CiMxMDc9T1JJRU5URURfRURH
-				RSgnJywqLCosIzQ0LC5ULik7CiMxMDg9T1JJRU5URURfRURHRSgnJywqLCosIzU5LC5ULik7CiMx
-				MDk9T1JJRU5URURfRURHRSgnJywqLCosIzc0LC5ULik7CiMxMTA9T1JJRU5URURfRURHRSgnJywq
-				LCosIzg5LC5ULik7CiMxMTE9RURHRV9MT09QKCcnLCgjMTA3LCMxMDgsIzEwOSwjMTEwKSk7CiMx
-				MTI9RkFDRV9PVVRFUl9CT1VORCgnJywjMTExLC5ULik7CiMxMTM9Q0FSVEVTSUFOX1BPSU5UKCcn
-				LCgtMS43LC0xLjcsMS4xKSk7CiMxMTQ9RElSRUNUSU9OKCcnLCgwLiwwLiwxLikpOwojMTE1PURJ
-				UkVDVElPTignJywoMS4sMC4sMC4pKTsKIzExNj1BWElTMl9QTEFDRU1FTlRfM0QoJycsIzExMywj
-				MTE0LCMxMTUpOwojMTE3PVBMQU5FKCcnLCMxMTYpOwojMTE4PUFEVkFOQ0VEX0ZBQ0UoJycsKCMx
-				MTIpLCMxMTcsLlQuKTsKIzExOT1PUklFTlRFRF9FREdFKCcnLCosKiwjMzksLlQuKTsKIzEyMD1P
-				UklFTlRFRF9FREdFKCcnLCosKiwjNjQsLlQuKTsKIzEyMT1PUklFTlRFRF9FREdFKCcnLCosKiwj
-				NDQsLkYuKTsKIzEyMj1PUklFTlRFRF9FREdFKCcnLCosKiwjNDksLkYuKTsKIzEyMz1FREdFX0xP
-				T1AoJycsKCMxMTksIzEyMCwjMTIxLCMxMjIpKTsKIzEyND1GQUNFX09VVEVSX0JPVU5EKCcnLCMx
-				MjMsLlQuKTsKIzEyNT1DQVJURVNJQU5fUE9JTlQoJycsKC0xLjcsLTEuNywwLjAxKSk7CiMxMjY9
-				RElSRUNUSU9OKCcnLCgwLiwtMS4sMC4pKTsKIzEyNz1ESVJFQ1RJT04oJycsKDEuLDAuLDAuKSk7
-				CiMxMjg9QVhJUzJfUExBQ0VNRU5UXzNEKCcnLCMxMjUsIzEyNiwjMTI3KTsKIzEyOT1QTEFORSgn
-				JywjMTI4KTsKIzEzMD1BRFZBTkNFRF9GQUNFKCcnLCgjMTI0KSwjMTI5LC5ULik7CiMxMzE9T1JJ
-				RU5URURfRURHRSgnJywqLCosIzU0LC5ULik7CiMxMzI9T1JJRU5URURfRURHRSgnJywqLCosIzc5
-				LC5ULik7CiMxMzM9T1JJRU5URURfRURHRSgnJywqLCosIzU5LC5GLik7CiMxMzQ9T1JJRU5URURf
-				RURHRSgnJywqLCosIzY0LC5GLik7CiMxMzU9RURHRV9MT09QKCcnLCgjMTMxLCMxMzIsIzEzMywj
-				MTM0KSk7CiMxMzY9RkFDRV9PVVRFUl9CT1VORCgnJywjMTM1LC5ULik7CiMxMzc9Q0FSVEVTSUFO
-				X1BPSU5UKCcnLCgxLjcsLTEuNywwLjAxKSk7CiMxMzg9RElSRUNUSU9OKCcnLCgxLiwwLiwwLikp
-				OwojMTM5PURJUkVDVElPTignJywoMC4sMS4sMC4pKTsKIzE0MD1BWElTMl9QTEFDRU1FTlRfM0Qo
-				JycsIzEzNywjMTM4LCMxMzkpOwojMTQxPVBMQU5FKCcnLCMxNDApOwojMTQyPUFEVkFOQ0VEX0ZB
-				Q0UoJycsKCMxMzYpLCMxNDEsLlQuKTsKIzE0Mz1PUklFTlRFRF9FREdFKCcnLCosKiwjNjksLlQu
-				KTsKIzE0ND1PUklFTlRFRF9FREdFKCcnLCosKiwjOTQsLlQuKTsKIzE0NT1PUklFTlRFRF9FREdF
-				KCcnLCosKiwjNzQsLkYuKTsKIzE0Nj1PUklFTlRFRF9FREdFKCcnLCosKiwjNzksLkYuKTsKIzE0
-				Nz1FREdFX0xPT1AoJycsKCMxNDMsIzE0NCwjMTQ1LCMxNDYpKTsKIzE0OD1GQUNFX09VVEVSX0JP
-				VU5EKCcnLCMxNDcsLlQuKTsKIzE0OT1DQVJURVNJQU5fUE9JTlQoJycsKDEuNywxLjcsMC4wMSkp
-				OwojMTUwPURJUkVDVElPTignJywoMC4sMS4sMC4pKTsKIzE1MT1ESVJFQ1RJT04oJycsKC0xLiww
-				LiwwLikpOwojMTUyPUFYSVMyX1BMQUNFTUVOVF8zRCgnJywjMTQ5LCMxNTAsIzE1MSk7CiMxNTM9
-				UExBTkUoJycsIzE1Mik7CiMxNTQ9QURWQU5DRURfRkFDRSgnJywoIzE0OCksIzE1MywuVC4pOwoj
-				MTU1PU9SSUVOVEVEX0VER0UoJycsKiwqLCM4NCwuVC4pOwojMTU2PU9SSUVOVEVEX0VER0UoJycs
-				KiwqLCM0OSwuVC4pOwojMTU3PU9SSUVOVEVEX0VER0UoJycsKiwqLCM4OSwuRi4pOwojMTU4PU9S
-				SUVOVEVEX0VER0UoJycsKiwqLCM5NCwuRi4pOwojMTU5PUVER0VfTE9PUCgnJywoIzE1NSwjMTU2
-				LCMxNTcsIzE1OCkpOwojMTYwPUZBQ0VfT1VURVJfQk9VTkQoJycsIzE1OSwuVC4pOwojMTYxPUNB
-				UlRFU0lBTl9QT0lOVCgnJywoLTEuNywxLjcsMC4wMSkpOwojMTYyPURJUkVDVElPTignJywoLTEu
-				LDAuLDAuKSk7CiMxNjM9RElSRUNUSU9OKCcnLCgwLiwtMS4sMC4pKTsKIzE2ND1BWElTMl9QTEFD
-				RU1FTlRfM0QoJycsIzE2MSwjMTYyLCMxNjMpOwojMTY1PVBMQU5FKCcnLCMxNjQpOwojMTY2PUFE
-				VkFOQ0VEX0ZBQ0UoJycsKCMxNjApLCMxNjUsLlQuKTsKIzE2Nz1DTE9TRURfU0hFTEwoJycsKCMx
-				MDYsIzExOCwjMTMwLCMxNDIsIzE1NCwjMTY2KSk7CiMxNjg9TUFOSUZPTERfU09MSURfQlJFUCgn
-				JywjMTY3KTsKIzE2OT1DT0xPVVJfUkdCKCcnLDAuMTI1NDksMC4xMjU0OSwwLjEyNTQ5KTsKIzE3
-				MD1GSUxMX0FSRUFfU1RZTEVfQ09MT1VSKCcnLCMxNjkpOwojMTcxPUZJTExfQVJFQV9TVFlMRSgn
-				JywoIzE3MCkpOwojMTcyPVNVUkZBQ0VfU1RZTEVfRklMTF9BUkVBKCMxNzEpOwojMTczPVNVUkZB
-				Q0VfU0lERV9TVFlMRSgnJywoIzE3MikpOwojMTc0PVNVUkZBQ0VfU1RZTEVfVVNBR0UoLkJPVEgu
-				LCMxNzMpOwojMTc1PVBSRVNFTlRBVElPTl9TVFlMRV9BU1NJR05NRU5UKCgjMTc0KSk7CiMxNzY9
-				U1RZTEVEX0lURU0oJ2NvbG9yJywoIzE3NSksIzE2OCk7CiMxNzc9QURWQU5DRURfQlJFUF9TSEFQ
-				RV9SRVBSRVNFTlRBVElPTignTlZURlMwMTVOMDRDVEFHX2JvZHknLCgjMTgsIzE2OCksIzE0KTsK
-				IzE3OD1TSEFQRV9ERUZJTklUSU9OX1JFUFJFU0VOVEFUSU9OKCM5LCMxNzcpOwojMTc5PU1FQ0hB
-				TklDQUxfREVTSUdOX0dFT01FVFJJQ19QUkVTRU5UQVRJT05fUkVQUkVTRU5UQVRJT04oJycsKCMx
-				NzYpLCMxNCk7CkVORFNFQzsKRU5ELUlTTy0xMDMwMy0yMTsK|
-			)
-			(checksum "414980D4804CE4F3F246038D980657CE")
-		)
+		)
 		(file
 			(name "VSON-10_body.step")
 			(type model)
@@ -100036,7 +99845,7 @@
 				LTIxOwo=|
 			)
 			(checksum "4E29E414F9B82A7611538DB005C5CA6C")
-		)
+		)
 		(file
 			(name "consolab.ttf")
 			(type font)
@@ -106916,6 +106725,135 @@
 				IEN5cmwsIEdyZWssIExhdG4=|
 			)
 			(checksum "65F0720DF45DC965E94BC3CF5DE72869")
+		)
+		(file
+			(name "NVTFS015N04CTAG_Cubli_MotorBoard.step")
+			(type model)
+			(data |KLUv/eA+GwAAAAAAAPHZAElTTy0xMDMwMy0yMTsKSEVBREVSOwpGSUxFX0RFU0NSSVBUSU9OKCgn
+				RXh0cnVkZWQgY29tcG9uZW50IGJvZHknKSwnMjsxJyk7CkZJTEVfTkFNRSgnTlZURlMwMTVOMDRD
+				VEFHX2JvZHknLCcyMDI2LTAxLTAxVDAwOjAwOjAwJywoJycpLCgnJyksJ2JvZGllczNkLnB5Jywn
+				Ym9kaWVzM2QucHknLCcnKTsKRklMRV9TQ0hFTUEoKCdBVVRPTU9USVZFX0RFU0lHTiB7IDEgMCAx
+				MDMwMyAyMTQgMSAxIDEgMSB9JykpOwpFTkRTRUM7CkRBVEE7CiMxPUFQUExJQ0FUSU9OX0NPTlRF
+				WFQoJ2NvcmUgZGF0YSBmb3IgYXV0b21vdGl2ZSBtZWNoYW5pY2FsIGRlc2lnbiBwcm9jZXNzZXMn
+				KTsKIzI9QVBQTElDQVRJT05fUFJPVE9DT0xfREVGSU5JVElPTignaW50ZXJuYXRpb25hbCBzdGFu
+				ZGFyZCcsJ2F1dG9tb3RpdmVfZGVzaWduJywyMDAwLCMxKTsKIzM9UFJPRFVDVF9DT05URVhUKCcn
+				LCMxLCdtZWNoYW5pY2FsJyk7CiM0PVBST0RVQ1QoJ05WVEZTMDE1TjA0Q1RBR19ib2R5JywnTlZU
+				RlMwMTVOMDRDVEFHX2JvZHknLCcnLCgjMykpOwojNT1QUk9EVUNUX1JFTEFURURfUFJPRFVDVF9D
+				QVRFR09SWSgncGFydCcsJCwoIzQpKTsKIzY9UFJPRFVDVF9ERUZJTklUSU9OX0ZPUk1BVElPTign
+				JywnJywjNCk7CiM3PVBST0RVQ1RfREVGSU5JVElPTl9DT05URVhUKCdwYXJ0IGRlZmluaXRpb24n
+				LCMxLCdkZXNpZ24nKTsKIzg9UFJPRFVDVF9ERUZJTklUSU9OKCdkZXNpZ24nLCcnLCM2LCM3KTsK
+				Izk9UFJPRFVDVF9ERUZJTklUSU9OX1NIQVBFKCcnLCcnLCM4KTsKIzEwPShMRU5HVEhfVU5JVCgp
+				TkFNRURfVU5JVCgqKVNJX1VOSVQoLk1JTExJLiwuTUVUUkUuKSk7CiMxMT0oTkFNRURfVU5JVCgq
+				KVBMQU5FX0FOR0xFX1VOSVQoKVNJX1VOSVQoJCwuUkFESUFOLikpOwojMTI9KE5BTUVEX1VOSVQo
+				KilTSV9VTklUKCQsLlNURVJBRElBTi4pU09MSURfQU5HTEVfVU5JVCgpKTsKIzEzPVVOQ0VSVEFJ
+				TlRZX01FQVNVUkVfV0lUSF9VTklUKExFTkdUSF9NRUFTVVJFKDEuRS0wNyksIzEwLCdkaXN0YW5j
+				ZV9hY2N1cmFjeV92YWx1ZScsJ2NvbmZ1c2lvbiBhY2N1cmFjeScpOwojMTQ9KEdFT01FVFJJQ19S
+				RVBSRVNFTlRBVElPTl9DT05URVhUKDMpR0xPQkFMX1VOQ0VSVEFJTlRZX0FTU0lHTkVEX0NPTlRF
+				WFQoKCMxMykpR0xPQkFMX1VOSVRfQVNTSUdORURfQ09OVEVYVCgoIzEwLCMxMSwjMTIpKVJFUFJF
+				U0VOVEFUSU9OX0NPTlRFWFQoJ0NvbnRleHQgIzEnLCczRCBDb250ZXh0IHdpdGggVU5JVCBhbmQg
+				VU5DRVJUQUlOVFknKSk7CiMxNT1DQVJURVNJQU5fUE9JTlQoJycsKDAuLDAuLDAuKSk7CiMxNj1E
+				SVJFQ1RJT04oJycsKDAuLDAuLDEuKSk7CiMxNz1ESVJFQ1RJT04oJycsKDEuLDAuLDAuKSk7CiMx
+				OD1BWElTMl9QTEFDRU1FTlRfM0QoJycsIzE1LCMxNiwjMTcpOwojMTk9Q0FSVEVTSUFOX1BPSU5U
+				KCcnLCgtMS43LC0xLjcsMC4wMSkpOwojMjA9VkVSVEVYX1BPSU5UKCcnLCMxOSk7CiMyMT1DQVJU
+				RVNJQU5fUE9JTlQoJycsKDEuNywtMS43LDAuMDEpKTsKIzIyPVZFUlRFWF9QT0lOVCgnJywjMjEp
+				OwojMjM9Q0FSVEVTSUFOX1BPSU5UKCcnLCgxLjcsMS43LDAuMDEpKTsKIzI0PVZFUlRFWF9QT0lO
+				VCgnJywjMjMpOwojMjU9Q0FSVEVTSUFOX1BPSU5UKCcnLCgtMS43LDEuNywwLjAxKSk7CiMyNj1W
+				RVJURVhfUE9JTlQoJycsIzI1KTsKIzI3PUNBUlRFU0lBTl9QT0lOVCgnJywoLTEuNywtMS43LDEu
+				MSkpOwojMjg9VkVSVEVYX1BPSU5UKCcnLCMyNyk7CiMyOT1DQVJURVNJQU5fUE9JTlQoJycsKDEu
+				NywtMS43LDEuMSkpOwojMzA9VkVSVEVYX1BPSU5UKCcnLCMyOSk7CiMzMT1DQVJURVNJQU5fUE9J
+				TlQoJycsKDEuNywxLjcsMS4xKSk7CiMzMj1WRVJURVhfUE9JTlQoJycsIzMxKTsKIzMzPUNBUlRF
+				U0lBTl9QT0lOVCgnJywoLTEuNywxLjcsMS4xKSk7CiMzND1WRVJURVhfUE9JTlQoJycsIzMzKTsK
+				IzM1PURJUkVDVElPTignJywoMS4sMC4sMC4pKTsKIzM2PVZFQ1RPUignJywjMzUsMy40KTsKIzM3
+				PUNBUlRFU0lBTl9QT0lOVCgnJywoLTEuNywtMS43LDAuMDEpKTsKIzM4PUxJTkUoJycsIzM3LCMz
+				Nik7CiMzOT1FREdFX0NVUlZFKCcnLCMyMCwjMjIsIzM4LC5ULik7CiM0MD1ESVJFQ1RJT04oJycs
+				KDEuLDAuLDAuKSk7CiM0MT1WRUNUT1IoJycsIzQwLDMuNCk7CiM0Mj1DQVJURVNJQU5fUE9JTlQo
+				JycsKC0xLjcsLTEuNywxLjEpKTsKIzQzPUxJTkUoJycsIzQyLCM0MSk7CiM0ND1FREdFX0NVUlZF
+				KCcnLCMyOCwjMzAsIzQzLC5ULik7CiM0NT1ESVJFQ1RJT04oJycsKDAuLDAuLDEuKSk7CiM0Nj1W
+				RUNUT1IoJycsIzQ1LDEuMDkpOwojNDc9Q0FSVEVTSUFOX1BPSU5UKCcnLCgtMS43LC0xLjcsMC4w
+				MSkpOwojNDg9TElORSgnJywjNDcsIzQ2KTsKIzQ5PUVER0VfQ1VSVkUoJycsIzIwLCMyOCwjNDgs
+				LlQuKTsKIzUwPURJUkVDVElPTignJywoMC4sMS4sMC4pKTsKIzUxPVZFQ1RPUignJywjNTAsMy40
+				KTsKIzUyPUNBUlRFU0lBTl9QT0lOVCgnJywoMS43LC0xLjcsMC4wMSkpOwojNTM9TElORSgnJywj
+				NTIsIzUxKTsKIzU0PUVER0VfQ1VSVkUoJycsIzIyLCMyNCwjNTMsLlQuKTsKIzU1PURJUkVDVElP
+				TignJywoMC4sMS4sMC4pKTsKIzU2PVZFQ1RPUignJywjNTUsMy40KTsKIzU3PUNBUlRFU0lBTl9Q
+				T0lOVCgnJywoMS43LC0xLjcsMS4xKSk7CiM1OD1MSU5FKCcnLCM1NywjNTYpOwojNTk9RURHRV9D
+				VVJWRSgnJywjMzAsIzMyLCM1OCwuVC4pOwojNjA9RElSRUNUSU9OKCcnLCgwLiwwLiwxLikpOwoj
+				NjE9VkVDVE9SKCcnLCM2MCwxLjA5KTsKIzYyPUNBUlRFU0lBTl9QT0lOVCgnJywoMS43LC0xLjcs
+				MC4wMSkpOwojNjM9TElORSgnJywjNjIsIzYxKTsKIzY0PUVER0VfQ1VSVkUoJycsIzIyLCMzMCwj
+				NjMsLlQuKTsKIzY1PURJUkVDVElPTignJywoLTEuLDAuLDAuKSk7CiM2Nj1WRUNUT1IoJycsIzY1
+				LDMuNCk7CiM2Nz1DQVJURVNJQU5fUE9JTlQoJycsKDEuNywxLjcsMC4wMSkpOwojNjg9TElORSgn
+				JywjNjcsIzY2KTsKIzY5PUVER0VfQ1VSVkUoJycsIzI0LCMyNiwjNjgsLlQuKTsKIzcwPURJUkVD
+				VElPTignJywoLTEuLDAuLDAuKSk7CiM3MT1WRUNUT1IoJycsIzcwLDMuNCk7CiM3Mj1DQVJURVNJ
+				QU5fUE9JTlQoJycsKDEuNywxLjcsMS4xKSk7CiM3Mz1MSU5FKCcnLCM3MiwjNzEpOwojNzQ9RURH
+				RV9DVVJWRSgnJywjMzIsIzM0LCM3MywuVC4pOwojNzU9RElSRUNUSU9OKCcnLCgwLiwwLiwxLikp
+				OwojNzY9VkVDVE9SKCcnLCM3NSwxLjA5KTsKIzc3PUNBUlRFU0lBTl9QT0lOVCgnJywoMS43LDEu
+				NywwLjAxKSk7CiM3OD1MSU5FKCcnLCM3NywjNzYpOwojNzk9RURHRV9DVVJWRSgnJywjMjQsIzMy
+				LCM3OCwuVC4pOwojODA9RElSRUNUSU9OKCcnLCgwLiwtMS4sMC4pKTsKIzgxPVZFQ1RPUignJywj
+				ODAsMy40KTsKIzgyPUNBUlRFU0lBTl9QT0lOVCgnJywoLTEuNywxLjcsMC4wMSkpOwojODM9TElO
+				RSgnJywjODIsIzgxKTsKIzg0PUVER0VfQ1VSVkUoJycsIzI2LCMyMCwjODMsLlQuKTsKIzg1PURJ
+				UkVDVElPTignJywoMC4sLTEuLDAuKSk7CiM4Nj1WRUNUT1IoJycsIzg1LDMuNCk7CiM4Nz1DQVJU
+				RVNJQU5fUE9JTlQoJycsKC0xLjcsMS43LDEuMSkpOwojODg9TElORSgnJywjODcsIzg2KTsKIzg5
+				PUVER0VfQ1VSVkUoJycsIzM0LCMyOCwjODgsLlQuKTsKIzkwPURJUkVDVElPTignJywoMC4sMC4s
+				MS4pKTsKIzkxPVZFQ1RPUignJywjOTAsMS4wOSk7CiM5Mj1DQVJURVNJQU5fUE9JTlQoJycsKC0x
+				LjcsMS43LDAuMDEpKTsKIzkzPUxJTkUoJycsIzkyLCM5MSk7CiM5ND1FREdFX0NVUlZFKCcnLCMy
+				NiwjMzQsIzkzLC5ULik7CiM5NT1PUklFTlRFRF9FREdFKCcnLCosKiwjODQsLkYuKTsKIzk2PU9S
+				SUVOVEVEX0VER0UoJycsKiwqLCM2OSwuRi4pOwojOTc9T1JJRU5URURfRURHRSgnJywqLCosIzU0
+				LC5GLik7CiM5OD1PUklFTlRFRF9FREdFKCcnLCosKiwjMzksLkYuKTsKIzk5PUVER0VfTE9PUCgn
+				JywoIzk1LCM5NiwjOTcsIzk4KSk7CiMxMDA9RkFDRV9PVVRFUl9CT1VORCgnJywjOTksLlQuKTsK
+				IzEwMT1DQVJURVNJQU5fUE9JTlQoJycsKC0xLjcsLTEuNywwLjAxKSk7CiMxMDI9RElSRUNUSU9O
+				KCcnLCgwLiwwLiwtMS4pKTsKIzEwMz1ESVJFQ1RJT04oJycsKDEuLDAuLDAuKSk7CiMxMDQ9QVhJ
+				UzJfUExBQ0VNRU5UXzNEKCcnLCMxMDEsIzEwMiwjMTAzKTsKIzEwNT1QTEFORSgnJywjMTA0KTsK
+				IzEwNj1BRFZBTkNFRF9GQUNFKCcnLCgjMTAwKSwjMTA1LC5ULik7CiMxMDc9T1JJRU5URURfRURH
+				RSgnJywqLCosIzQ0LC5ULik7CiMxMDg9T1JJRU5URURfRURHRSgnJywqLCosIzU5LC5ULik7CiMx
+				MDk9T1JJRU5URURfRURHRSgnJywqLCosIzc0LC5ULik7CiMxMTA9T1JJRU5URURfRURHRSgnJywq
+				LCosIzg5LC5ULik7CiMxMTE9RURHRV9MT09QKCcnLCgjMTA3LCMxMDgsIzEwOSwjMTEwKSk7CiMx
+				MTI9RkFDRV9PVVRFUl9CT1VORCgnJywjMTExLC5ULik7CiMxMTM9Q0FSVEVTSUFOX1BPSU5UKCcn
+				LCgtMS43LC0xLjcsMS4xKSk7CiMxMTQ9RElSRUNUSU9OKCcnLCgwLiwwLiwxLikpOwojMTE1PURJ
+				UkVDVElPTignJywoMS4sMC4sMC4pKTsKIzExNj1BWElTMl9QTEFDRU1FTlRfM0QoJycsIzExMywj
+				MTE0LCMxMTUpOwojMTE3PVBMQU5FKCcnLCMxMTYpOwojMTE4PUFEVkFOQ0VEX0ZBQ0UoJycsKCMx
+				MTIpLCMxMTcsLlQuKTsKIzExOT1PUklFTlRFRF9FREdFKCcnLCosKiwjMzksLlQuKTsKIzEyMD1P
+				UklFTlRFRF9FREdFKCcnLCosKiwjNjQsLlQuKTsKIzEyMT1PUklFTlRFRF9FREdFKCcnLCosKiwj
+				NDQsLkYuKTsKIzEyMj1PUklFTlRFRF9FREdFKCcnLCosKiwjNDksLkYuKTsKIzEyMz1FREdFX0xP
+				T1AoJycsKCMxMTksIzEyMCwjMTIxLCMxMjIpKTsKIzEyND1GQUNFX09VVEVSX0JPVU5EKCcnLCMx
+				MjMsLlQuKTsKIzEyNT1DQVJURVNJQU5fUE9JTlQoJycsKC0xLjcsLTEuNywwLjAxKSk7CiMxMjY9
+				RElSRUNUSU9OKCcnLCgwLiwtMS4sMC4pKTsKIzEyNz1ESVJFQ1RJT04oJycsKDEuLDAuLDAuKSk7
+				CiMxMjg9QVhJUzJfUExBQ0VNRU5UXzNEKCcnLCMxMjUsIzEyNiwjMTI3KTsKIzEyOT1QTEFORSgn
+				JywjMTI4KTsKIzEzMD1BRFZBTkNFRF9GQUNFKCcnLCgjMTI0KSwjMTI5LC5ULik7CiMxMzE9T1JJ
+				RU5URURfRURHRSgnJywqLCosIzU0LC5ULik7CiMxMzI9T1JJRU5URURfRURHRSgnJywqLCosIzc5
+				LC5ULik7CiMxMzM9T1JJRU5URURfRURHRSgnJywqLCosIzU5LC5GLik7CiMxMzQ9T1JJRU5URURf
+				RURHRSgnJywqLCosIzY0LC5GLik7CiMxMzU9RURHRV9MT09QKCcnLCgjMTMxLCMxMzIsIzEzMywj
+				MTM0KSk7CiMxMzY9RkFDRV9PVVRFUl9CT1VORCgnJywjMTM1LC5ULik7CiMxMzc9Q0FSVEVTSUFO
+				X1BPSU5UKCcnLCgxLjcsLTEuNywwLjAxKSk7CiMxMzg9RElSRUNUSU9OKCcnLCgxLiwwLiwwLikp
+				OwojMTM5PURJUkVDVElPTignJywoMC4sMS4sMC4pKTsKIzE0MD1BWElTMl9QTEFDRU1FTlRfM0Qo
+				JycsIzEzNywjMTM4LCMxMzkpOwojMTQxPVBMQU5FKCcnLCMxNDApOwojMTQyPUFEVkFOQ0VEX0ZB
+				Q0UoJycsKCMxMzYpLCMxNDEsLlQuKTsKIzE0Mz1PUklFTlRFRF9FREdFKCcnLCosKiwjNjksLlQu
+				KTsKIzE0ND1PUklFTlRFRF9FREdFKCcnLCosKiwjOTQsLlQuKTsKIzE0NT1PUklFTlRFRF9FREdF
+				KCcnLCosKiwjNzQsLkYuKTsKIzE0Nj1PUklFTlRFRF9FREdFKCcnLCosKiwjNzksLkYuKTsKIzE0
+				Nz1FREdFX0xPT1AoJycsKCMxNDMsIzE0NCwjMTQ1LCMxNDYpKTsKIzE0OD1GQUNFX09VVEVSX0JP
+				VU5EKCcnLCMxNDcsLlQuKTsKIzE0OT1DQVJURVNJQU5fUE9JTlQoJycsKDEuNywxLjcsMC4wMSkp
+				OwojMTUwPURJUkVDVElPTignJywoMC4sMS4sMC4pKTsKIzE1MT1ESVJFQ1RJT04oJycsKC0xLiww
+				LiwwLikpOwojMTUyPUFYSVMyX1BMQUNFTUVOVF8zRCgnJywjMTQ5LCMxNTAsIzE1MSk7CiMxNTM9
+				UExBTkUoJycsIzE1Mik7CiMxNTQ9QURWQU5DRURfRkFDRSgnJywoIzE0OCksIzE1MywuVC4pOwoj
+				MTU1PU9SSUVOVEVEX0VER0UoJycsKiwqLCM4NCwuVC4pOwojMTU2PU9SSUVOVEVEX0VER0UoJycs
+				KiwqLCM0OSwuVC4pOwojMTU3PU9SSUVOVEVEX0VER0UoJycsKiwqLCM4OSwuRi4pOwojMTU4PU9S
+				SUVOVEVEX0VER0UoJycsKiwqLCM5NCwuRi4pOwojMTU5PUVER0VfTE9PUCgnJywoIzE1NSwjMTU2
+				LCMxNTcsIzE1OCkpOwojMTYwPUZBQ0VfT1VURVJfQk9VTkQoJycsIzE1OSwuVC4pOwojMTYxPUNB
+				UlRFU0lBTl9QT0lOVCgnJywoLTEuNywxLjcsMC4wMSkpOwojMTYyPURJUkVDVElPTignJywoLTEu
+				LDAuLDAuKSk7CiMxNjM9RElSRUNUSU9OKCcnLCgwLiwtMS4sMC4pKTsKIzE2ND1BWElTMl9QTEFD
+				RU1FTlRfM0QoJycsIzE2MSwjMTYyLCMxNjMpOwojMTY1PVBMQU5FKCcnLCMxNjQpOwojMTY2PUFE
+				VkFOQ0VEX0ZBQ0UoJycsKCMxNjApLCMxNjUsLlQuKTsKIzE2Nz1DTE9TRURfU0hFTEwoJycsKCMx
+				MDYsIzExOCwjMTMwLCMxNDIsIzE1NCwjMTY2KSk7CiMxNjg9TUFOSUZPTERfU09MSURfQlJFUCgn
+				JywjMTY3KTsKIzE2OT1DT0xPVVJfUkdCKCcnLDAuMTI1NDksMC4xMjU0OSwwLjEyNTQ5KTsKIzE3
+				MD1GSUxMX0FSRUFfU1RZTEVfQ09MT1VSKCcnLCMxNjkpOwojMTcxPUZJTExfQVJFQV9TVFlMRSgn
+				JywoIzE3MCkpOwojMTcyPVNVUkZBQ0VfU1RZTEVfRklMTF9BUkVBKCMxNzEpOwojMTczPVNVUkZB
+				Q0VfU0lERV9TVFlMRSgnJywoIzE3MikpOwojMTc0PVNVUkZBQ0VfU1RZTEVfVVNBR0UoLkJPVEgu
+				LCMxNzMpOwojMTc1PVBSRVNFTlRBVElPTl9TVFlMRV9BU1NJR05NRU5UKCgjMTc0KSk7CiMxNzY9
+				U1RZTEVEX0lURU0oJ2NvbG9yJywoIzE3NSksIzE2OCk7CiMxNzc9QURWQU5DRURfQlJFUF9TSEFQ
+				RV9SRVBSRVNFTlRBVElPTignTlZURlMwMTVOMDRDVEFHX2JvZHknLCgjMTgsIzE2OCksIzE0KTsK
+				IzE3OD1TSEFQRV9ERUZJTklUSU9OX1JFUFJFU0VOVEFUSU9OKCM5LCMxNzcpOwojMTc5PU1FQ0hB
+				TklDQUxfREVTSUdOX0dFT01FVFJJQ19QUkVTRU5UQVRJT05fUkVQUkVTRU5UQVRJT04oJycsKCMx
+				NzYpLCMxNCk7CkVORFNFQzsKRU5ELUlTTy0xMDMwMy0yMTsK|
+			)
+			(checksum "414980D4804CE4F3F246038D980657CE")
 		)
 	)
 )

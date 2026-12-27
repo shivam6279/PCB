@@ -1,0 +1,59 @@
+{
+  "mpn": "SML-D12V8WT86C",
+  "symbol": "SML-D12V8WT86C",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/ROHM_SML-D12_series.pdf",
+    "url": "https://docs.rs-online.com/466b/0900766b816747b3.pdf"
+  },
+  "sources": {
+    "Forward Voltage": "p1 typ",
+    "Forward Current Max": "p1 absolute maximum, Ta 25 °C",
+    "Luminous Intensity": "p1 typ at 20 mA",
+    "Wavelength": "p1 dominant typ",
+    "Min Operating Temperature": "p1 Topr",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Dominant wavelength 625–635 nm; luminous intensity min 16 mcd (p1).",
+    "Forward current derates linearly above 40 °C ambient to about 7.5 mA at 85 °C (p2 fig. 4); peak 100 mA at 1/10 duty, 1 kHz. Reverse voltage 5 V max, IR 10 µA max.",
+    "Fit points read off the Vf-If curve (p2 fig. 1, red curve) at 1 mA and the table typ 2.2 V at 20 mA; Rs chosen so both fit with n ≈ 2.5. No maker SPICE model found for this series."
+  ],
+  "unsure": [
+    "fit vf at 1 mA and Rs: graph readings"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/SML_D12V8WT86C.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:fafcf1b6e995e815cd05029d77575c3e54ebfe23072694d6f75f5a1cd08f66dd",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a56e08f23f6e39f2dabeb2d45d4ea49e56449150382e8379d2c204eb73b48c73",
+      "committed": false
+    }
+  ]
+}

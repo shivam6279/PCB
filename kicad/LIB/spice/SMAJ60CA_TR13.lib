@@ -1,0 +1,9 @@
+* SMAJ60CA/TR13: FITTED by Kiluminium from datasheet values, not the maker's model.
+* bidirectional IS=1e-14 N=1 BV=69.5 IBV=1e-3 CJO=9e-11 RS=6.4878.
+* Terminals: A K. Datasheet: https://www.vishay.com/docs/88390/smaj50a.pdf
+.subckt SMAJ60CA_TR13 A K
+R1 A n1 6.4878
+D1 n1 n2 SMAJ60CA_TR13_D
+D2 K n2 SMAJ60CA_TR13_D
+.model SMAJ60CA_TR13_D D(IS=1e-14 N=1 BV=69.5 IBV=1e-3 CJO=9e-11)
+.ends

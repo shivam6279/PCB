@@ -1,0 +1,59 @@
+{
+  "mpn": "54-00290",
+  "symbol": "54-00290",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/54-00290.pdf",
+    "url": "https://www.tensility.com/pdffiles/54-00290.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p1 Ratings, Current 3 A",
+    "Voltage Rating": "p1 Ratings, Voltage 60 V",
+    "Min Operating Temperature": "p1 -40 ~ 105 °C",
+    "Case/Package": "p1 description and drawing",
+    "Gender": "p1 M8 plug, pins",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Max Current Rating 4 A disagrees with the drawing: Tensility rates it 3 A. 3 A used.",
+    "Solder cup, panel mount from the rear; not a PCB part. Contact resistance 10 mΩ max, 1000 mating cycles, IP67.",
+    "Old Datasheet field was empty; set to datasheet_url. Old Mounting Technology \"Panel\" kept as \"Panel Mount\"."
+  ],
+  "unsure": [
+    "Mounting Technology: a panel/solder-cup part is neither Surface Mount nor Through Hole; \"Panel Mount\" used."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:73b5bd0f5dc5296b45b371230cf52b8aa89e2259412aceb7a074b73f595b45c3",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:82732e88b6e2a495ebff40f2528bc4530b9742fd4a1b04259c3bb4b28e409387",
+      "committed": false
+    }
+  ]
+}

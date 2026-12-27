@@ -1,0 +1,59 @@
+{
+  "mpn": "CRG0201F10R",
+  "symbol": "CRG0201F10R",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/CRG0201F10R.pdf",
+    "url": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocLang=English&DocType=DS&DocNm=1773204"
+  },
+  "sources": {
+    "Power": "p1 electrical characteristics, 0201",
+    "Voltage Rating": "p1, max working voltage 0201 (overload 50 V)",
+    "Tolerance": "p1, code F",
+    "Temperature Coefficient": "p3, 1 Ω–10 Ω: ±400 ppm/°C",
+    "Min Operating Temperature": "p1, -55 to 155 °C",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p2, 0.60 × 0.30 × 0.23 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "10 Ω falls in the 1–10 Ω TCR band: ±400 ppm/°C (p3); 10.1 Ω and up would be ±200.",
+    "RCWV is sqrt(P × R) or 25 V, whichever is lower: at 10 Ω about 0.7 V.",
+    "Old fields agree with the datasheet."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:491504bb5f10bbcec5f1b334f0beae67318bbbe360559fcfccb75c6c019c7219",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:31e8b11a79fd6891b6c2e46ac6ddbe5d9116671a724efbc9242131a12e9dcde3",
+      "committed": false
+    }
+  ]
+}

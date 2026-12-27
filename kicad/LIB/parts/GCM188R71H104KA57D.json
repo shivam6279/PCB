@@ -1,0 +1,128 @@
+{
+  "mpn": "GCM188R71H104KA57D",
+  "symbol": "GCM188R71H104KA57D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GCM188R71H104KA57D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM188R71H104KA57-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Tolerance": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Voltage Rating": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Dielectric": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Min Operating Temperature": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Max Operating Temperature": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Case/Package": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Mounting Technology": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Manufacturer": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "MPN": "Murata reference sheet GCM188R71H104KA57-01A p1-2 (rated value, dimensions, part numbering)",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Size / Dimension": "Digi-Key product data",
+    "Thickness (Max)": "Digi-Key product data",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1.0Vrms), typical",
+    "Lifecycle": "Digi-Key Active (GCM188R71H104KA57D, stock 3124631), Mouser no status (stock 1080000), 2026-12-25"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0,
+        24.0,
+        26.0,
+        28.0,
+        30.0,
+        32.0,
+        34.0,
+        36.0,
+        38.0,
+        40.0,
+        42.0,
+        44.0,
+        46.0,
+        48.0,
+        50.0
+      ],
+      "y_%": [
+        0.0,
+        0.28,
+        0.15,
+        -0.33,
+        -1.09,
+        -2.07,
+        -3.27,
+        -4.69,
+        -6.34,
+        -8.21,
+        -10.29,
+        -12.58,
+        -15.04,
+        -17.65,
+        -20.38,
+        -23.2,
+        -26.08,
+        -28.99,
+        -31.9,
+        -34.79,
+        -37.63,
+        -40.41,
+        -43.11,
+        -45.73,
+        -48.24,
+        -50.64
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1.0Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "GRM188R71H104KA93D (the GRM general-purpose 0603 100 nF 50 V) is Obsolete at Digi-Key and Mouser; the GCM automotive part is the same size and rating.",
+    "DC bias (Murata SimSurfing, 25 °C, typical): +0.2 % at 3.3 V, -0.1 % at 5 V, -16.3 % at 25 V, -50.6 % at 50 V. Size the part for the capacitance at the working voltage, not the nominal value.",
+    "SPICE: combined model, Murata's own netlist (GCM188R71H104KA57.mod, murata.com netlist library v79, 0 V, 25 °C) with every network capacitor times 1/(1+(|V|/49.16 V)^2.38) (pad/fringe C15, C16 kept fixed), fitted to the 200 SimSurfing DC-bias points: 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 0.5 % of the maker points, 47.5 % of nominal at the rated 50 V. Sim.Library links spice/GCM188R71H104KA57D_bias.lib (subckt GCM188R71H104KA57, pins Port1 Port2); the maker's file is in spice/GCM188R71H104KA57D/.",
+    "2026-12-25: new part for placed stand-ins whose typed value is the intent: Cubli Encoder C1 C3."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GCM188R71H104KA57D_bias.lib",
+    "maker_file": "spice/GCM188R71H104KA57D/GCM188R71H104KA57.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (gcm-n-v79 archive)",
+    "why": "",
+    "fit": {
+      "V0": "49.16 V",
+      "n": 2.38,
+      "zmin": [
+        23276858.298725832,
+        0.019462748514046,
+        0.01945329973234304
+      ]
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 00:04",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b68606b749b395ec59bf7cafd7fc0784c9727a13d206aa05b73a674fffa99402",
+      "committed": false
+    }
+  ]
+}

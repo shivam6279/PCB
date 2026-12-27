@@ -1,0 +1,64 @@
+{
+  "mpn": "TVN3V3B1S-DFN1006-2LDG",
+  "symbol": "TVN3V3B1S-DFN1006-2LDG",
+  "part_type": "TVS",
+  "datasheet": {
+    "file": "datasheets/TVN3V3B1S-DFN1006-2LDG.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5383/TVN3V3B1S-DFN1006-2LDG.pdf"
+  },
+  "sources": {
+    "Standoff Voltage": "p3, VRWM max",
+    "Breakdown Voltage Min": "p3, VB min (typ 6.8 V, max 8 V)",
+    "Clamping Voltage": "p3, VTLP typ, 100 ns TLP (5.3 V @ 1 A)",
+    "Peak Pulse Current": "p3, IPP, IEC 61000-4-5",
+    "Capacitance": "p3, CJ typ, 1 MHz",
+    "Direction": "p2, part number code B = bi-directional",
+    "Max Operating Temperature": "p3, TJ",
+    "Min Operating Temperature": "not given (storage -55 °C, p3)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old field \"Voltage - Clamping (Max) @ Ipp = 6.6V (Typ)\" is a TLP typical, not a max at 8/20 µs. Old Description says 14.2 pF; the datasheet says 11.5 pF typ.",
+    "Datasheet text says \"Protects Four Data Lines\": a copy error in the INPAQ sheet, the part is one 2-pin channel.",
+    "No minimum operating temperature in the datasheet (Min Operating Temperature = -); storage is -55 to 150 °C.",
+    "Snapback part: it triggers at the breakdown (6.8 V typ, 4 V min), then holds about 5.2 V and rises 0.087 Ω (TLP, 100 ns): the model does the same.",
+    "12-26 (short fields): Clamping Voltage was \"5.3 V @ Itlp 1 A; 6.6 V @ Itlp 16 A\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Breakdown Voltage Min: 4 V min is far below the 6.8 V typ; check the sheet before relying on 3.3 V rails with margin."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/TVN3V3B1S_DFN1006_2LDG.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f1097da268588e7227b161f01fbc6c53d93d87faa50a0234cd38e54de9e9311e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:f273a0388ee017a6b4a964f940b6c4404367c5271b495e66ca7895dbd813e089",
+      "committed": false
+    }
+  ]
+}

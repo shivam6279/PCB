@@ -1,0 +1,68 @@
+{
+  "mpn": "TPS70933DRVT",
+  "symbol": "TPS70933DRVT",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/TPS70933DRVT.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps709.pdf?ts=1798087790621"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Input Voltage Range": "p4 ROC, p5 EC",
+    "Input Voltage Abs Max": "p4 6.1 VIN",
+    "Output Voltage": "p5 EC accuracy VOUT >= 3.3 V",
+    "Output Current Max": "p1 title/features",
+    "Dropout": "p5 EC TPS70933 max, TA -40 to 85 °C",
+    "Quiescent Current": "p5 EC IGND VOUT <= 3.3 V",
+    "PSRR": "p5 EC typ",
+    "Output Capacitor Required": "p3 pin table OUT",
+    "Min Operating Temperature": "p4 ROC, junction",
+    "Max Operating Temperature": "p4 ROC, junction",
+    "Case/Package": "p22 addendum",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "The old Description was wrong: it described an Intersil DG412DJZ analog switch (SPST, 4 ch, DIP-16). Replaced with the TPS70933 LDO description.",
+    "Old Max Supply Voltage 28 V and Min Supply Voltage 3.66 V disagreed: datasheet input range is 2.7–30 V (32 V abs max).",
+    "Old Nominal Supply Current 2 µA is the max ground current (2.05 µA); typical is 1.3 µA.",
+    "Dropout is measured at VIN = 0.98 x VOUT(nom), TA -40 to 85 °C (max values; typ 295 mV @ 50 mA, 960 mV @ 150 mA).",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default).",
+    "12-26 (short fields): Dropout was \"1400 mV @ 150 mA; 650 mV @ 50 mA\"; the field keeps the first rating only.",
+    "12-26 (short fields): PSRR was \"80 dB @ 10 Hz; 62 dB @ 100 Hz; 52 dB @ 1 kHz\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/TPS70933DRVT/TPS70933_TRANS.LIB",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/SBVM571",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8b1bea9f8ef10b4ad04b1962fc91a40466eaf1aaa1f93647f05d7f82912bc172",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:e97913f2803d2a1d21be0872e541597794e51a08505e8f79ce25502117fa659d",
+      "committed": false
+    }
+  ]
+}

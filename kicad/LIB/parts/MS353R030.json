@@ -1,0 +1,64 @@
+{
+  "mpn": "MS353R030",
+  "symbol": "MS353R030",
+  "part_type": "Thermistor",
+  "datasheet": {
+    "file": "datasheets/MS353R030.pdf",
+    "url": "https://www.vishay.com/docs/24513/ms.pdf"
+  },
+  "sources": {
+    "Case/Package": "Vishay Ametherm MS MegaSurge (doc 24513) p2 quick reference data, p3 electrical specifications, p5 mechanical (D 37 mm max)",
+    "Min Operating Temperature": "Vishay MS p6 derating curve: rated current falls to 0 % at -40 °C",
+    "Max Operating Temperature": "Vishay MS p6 derating curve: rated current falls to 0 % at 150 °C",
+    "Mounting Technology": "Vishay Ametherm MS MegaSurge (doc 24513) p2 quick reference data, p3 electrical specifications, p5 mechanical (D 37 mm max)",
+    "Resistance @ 25 °C": "Vishay Ametherm MS MegaSurge (doc 24513) p2 quick reference data, p3 electrical specifications, p5 mechanical (D 37 mm max)",
+    "Tolerance": "Vishay Ametherm MS MegaSurge (doc 24513) p2 quick reference data, p3 electrical specifications, p5 mechanical (D 37 mm max)",
+    "B Value (25/85)": "Vishay Ametherm MS MegaSurge (doc 24513) p2 quick reference data, p3 electrical specifications, p5 mechanical (D 37 mm max)",
+    "Power": "Vishay Ametherm MS MegaSurge (doc 24513) p2 quick reference data, p3 electrical specifications, p5 mechanical (D 37 mm max)",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "NTC inrush current limiter (MegaSurge): max steady-state current 30 A up to 65 °C, max energy 750 J, max 480 VAC, max capacitance 51 600 µF at 120 VAC; R at 100 % current 0.03 Ω (p2–p3). Dissipation factor 78 mW/°C, thermal time constant 240 s, material C.",
+    "No B value is printed: the datasheet only names material type \"C\". No operating temperature range or power rating is printed either; it is rated by steady-state current.",
+    "12-25 (fixes33, required fields): Max Operating Temperature = 150 °C (Vishay MS p6 derating curve: rated current falls to 0 % at 150 °C); Min Operating Temperature = -40 °C (Vishay MS p6 derating curve: rated current falls to 0 % at -40 °C)"
+  ],
+  "unsure": [
+    "B Value (25/85): not printed, only a material letter",
+    "Min/Max Operating Temperature: not printed in this datasheet",
+    "Power: not printed; rated by max steady-state current"
+  ],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:36f5b9c87d0ca4b7381a5e16044004a5de53bb703c73c7c08daf8f08d7ff47d2",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:515b421738916ddda3a273ccdbfed6bd0b878e55be7aa16394c426ba79d62ea0",
+      "committed": false
+    }
+  ]
+}

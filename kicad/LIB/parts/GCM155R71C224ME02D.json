@@ -1,0 +1,129 @@
+{
+  "mpn": "GCM155R71C224ME02D",
+  "symbol": "GCM155R71C224ME02D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GCM155R71C224ME02D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71C224ME02-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "p2 Rated Value (GCM155R71C224ME02-01A reference sheet)",
+    "Tolerance": "p2 Rated Value",
+    "Voltage Rating": "p2 Rated Value",
+    "Dielectric": "p2 Temperature Characteristics (Public STD code)",
+    "Min Operating Temperature": "p2 Operating Temp. Range",
+    "Max Operating Temperature": "p2 Operating Temp. Range",
+    "Case/Package": "p2 Type & Dimension (size code)",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1.0Vrms), typical",
+    "Mounting Technology": "p2 Mounting Method (SMD chip)",
+    "Manufacturer": "p1",
+    "MPN": "p2 part numbering; package code D in the p2 Package table",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        0.64,
+        1.28,
+        1.92,
+        2.56,
+        3.2,
+        3.84,
+        4.48,
+        5.12,
+        5.76,
+        6.4,
+        7.04,
+        7.68,
+        8.32,
+        8.96,
+        9.6,
+        10.24,
+        10.88,
+        11.52,
+        12.16,
+        12.8,
+        13.44,
+        14.08,
+        14.72,
+        15.36,
+        16.0
+      ],
+      "y_%": [
+        0.0,
+        4.61,
+        3.58,
+        -0.3,
+        -6.16,
+        -13.24,
+        -20.85,
+        -28.41,
+        -35.55,
+        -42.04,
+        -47.82,
+        -52.87,
+        -57.24,
+        -61.0,
+        -64.23,
+        -67.01,
+        -69.4,
+        -71.47,
+        -73.27,
+        -74.84,
+        -76.24,
+        -77.48,
+        -78.6,
+        -79.63,
+        -80.57,
+        -81.45
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1.0Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (Murata SimSurfing, 25 °C, typical): -59.2 % at 8 V, -81.5 % at the rated 16 V. Size the part for the capacitance at the working voltage, not the nominal value.",
+    "SPICE: Murata's own netlist (SimSurfing / murata.com netlist library v79), a broadband 100 Hz-6 GHz equivalent circuit at 25 °C and 0 V DC bias. It does not change with DC bias; Murata's dynamic (DC-bias) model exists only encrypted for LTspice/HSPICE, which ngspice cannot load. For DC-bias work use the fitted model with the bias points out\\spice\\GCM155R71C224ME02D_bias_fit.lib (same pins).",
+    "Old Datasheet field was empty; now the Murata reference sheet address.",
+    "AEC-Q200 series (Murata GRT/GCM, automotive).",
+    "model.fit: ESR and ESL from Murata SimSurfing |Z| minimum (23.3 MHz, 22.8 mΩ), bias points from SimSurfing.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "Sim.Library links the DC-bias fit (spice\\GCM155R71C224ME02D.lib, fitted to the maker bias points); the maker's 0 V netlist (GCM155R71C224ME02.mod) is staged beside it, unlinked, in spice\\GCM155R71C224ME02D\\.",
+    "12-25: combined model: maker network + DC bias from Murata SimSurfing (measured, simsurfing_c_dcbias_capchange.json): Sim.Library links spice/GCM155R71C224ME02D_bias.lib (subckt GCM155R71C224ME02, pins Port1 Port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/6.972 V)^1.92) (pad/fringe C15 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 8.0 % of the 200 maker points, 10.6 % of nominal at the rated 16 V. The simple fit spice/GCM155R71C224ME02D.lib stays, unlinked."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GCM155R71C224ME02D_bias.lib",
+    "maker_file": "spice/GCM155R71C224ME02D/GCM155R71C224ME02.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (gcm-n-v79 archive)",
+    "why": "",
+    "fitted_file": "spice/GCM155R71C224ME02D.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8d8b30272171e86f2429d97a6cc6d7a53d79236c201cf1b24b4a8e460b038d66",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:35c2af093aff7791e4f5382a62752ac94883d99bcbaeb451806707a19f415352",
+      "committed": false
+    }
+  ]
+}

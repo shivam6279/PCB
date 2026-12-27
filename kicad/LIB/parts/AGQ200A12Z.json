@@ -1,0 +1,60 @@
+{
+  "mpn": "AGQ200A12Z",
+  "symbol": "AGQ200A12Z",
+  "part_type": "Relay",
+  "datasheet": {
+    "file": "datasheets/AGQ200A12Z.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/905/AGQ_(GQ)_Relays.pdf"
+  },
+  "sources": {
+    "Coil Resistance": "p2 coil data 12 V DC, 11.7 mA, 1,028 Ω",
+    "Contact Form": "p1 ordering, 2 = 2 Form C",
+    "Contact Current": "p2 max switching current 2 A",
+    "Contact Voltage": "p2 max switching voltage",
+    "Operate Time": "p2 max 4 ms at 20 °C, excl. bounce",
+    "Min Operating Temperature": "p2 single side stable",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Switching capacity 2 A 30 V DC / 0.3 A 125 V AC resistive; max switching power 60 W DC. Contact Voltage is the max switching voltage.",
+    "Old \"Current Rating\" (2 A) dropped: it repeats Contact Current. Operate Time is a maximum.",
+    "Z = tape and reel, picked from the 5/6/7/8-pin side, with humidity indicator (moisture proof bag).",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-26 (short fields): Contact Voltage was \"110 V DC; 125 V AC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:96235aec1f7a2569dde32eb02daa0cd8e9ff5fa23997f2241d3c591fdf78602a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:e3e948ad396cf140c5c19a6b455a510c969245411c0e155e364a21624185363b",
+      "committed": false
+    }
+  ]
+}

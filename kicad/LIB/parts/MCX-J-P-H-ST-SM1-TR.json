@@ -1,0 +1,61 @@
+{
+  "mpn": "MCX-J-P-H-ST-SM1-TR",
+  "symbol": "MCX-J-P-H-ST-SM1-TR",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/MCX-J-P-H-ST-SM1-TR.pdf",
+    "url": "https://suddendocs.samtec.com/prints/mcx-j-p-x-st-sm1-xx-mkt.pdf"
+  },
+  "sources": {
+    "Case/Package": "p1 6.00 square, height 5.88",
+    "Description": "p1 MCX straight SMT jack 50 ohm; -H heavy gold, -TR tape & reel",
+    "Voltage Rating": "Samtec catalog page \"50 Ω MCX Mini Jacks & Plugs\" (MCX Series, catalog RF-18 / F-18, PDF dated 2018-02-15; chipdip.ru copy), \"Specifications\", lists MCX-J-P-H-ST-SM1: \"Dielectric Working Voltage: 335 Vrms max\"; \"Dielectric Withstanding Voltage: 1000 Vrms min, 50 Hz\"",
+    "Min Operating Temperature": "Samtec catalog page \"50 Ω MCX Mini Jacks & Plugs\" (MCX Series, catalog RF-18 / F-18, PDF dated 2018-02-15; chipdip.ru copy), \"Specifications\", lists MCX-J-P-H-ST-SM1: \"Operating Temp Range: -65 °C to +125 °C\"",
+    "Max Operating Temperature": "Samtec catalog page \"50 Ω MCX Mini Jacks & Plugs\" (MCX Series, catalog RF-18 / F-18, PDF dated 2018-02-15; chipdip.ru copy), \"Specifications\", lists MCX-J-P-H-ST-SM1: \"-65 °C to +125 °C\"",
+    "Current Rating per Contact": "no Samtec document rates current (MCX catalog page RF-18 and MCX product spec rev C 2019-01-24 checked); the old 1.5 A had no source",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Connector Type \"Solder\" replaced by Coaxial MCX. Center contact is pin 1; S1–S4 are the four shell legs (ground).",
+    "The Samtec print is a mechanical drawing only: current and temperature are the old fields, not checked. Voltage left \"-\".",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-25 (cards 48/57): Samtec MCX catalog page (RF-18) gives 335 Vrms working voltage, 1000 Vrms withstanding, -65 to +125 °C; no current rating in it nor in Samtec's MCX product specification (mcx_specs.pdf rev C, 2019-01-24), so the old current value has no Samtec source. The samtec.com product page answered HTTP 429."
+  ],
+  "unsure": [
+    "Current Rating per Contact, Min/Max Operating Temperature: old field values, not on the print."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d8247ebb11e009785003fa6e7c131e180b1ed84900c0fa72715f0bfc6244130d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Ratings from the maker's documents: Voltage Rating, Current Rating per Contact (cards 48, 57); Assembly field: Reflow (card 39)",
+      "what": "Voltage Rating \"-\" → \"335 V RMS\"; Current Rating per Contact \"1.5 A\" → \"n/a: Samtec gives none\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:41a3f6805e567d18b895b0c9df08c4902db4c18dc24abed0c8cf52f78b09ae3f",
+      "committed": false
+    }
+  ]
+}

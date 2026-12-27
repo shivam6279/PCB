@@ -2,14 +2,14 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "533bd36f-4e78-40e7-8ce3-13072b157a4a")
+	(uuid "e210ab7d-93f9-4ca6-854d-c2f516ca57a2")
 	(paper "User" 431.8 279.4)
 	(title_block
 		(title "Top")
 		(comment 1 "1")
 	)
 	(lib_symbols
-		(symbol "LIB:Generic 0402 Resistor"
+		(symbol "LIB:AC0402FR-0710KL"
 			(pin_numbers
 				(hide yes)
 			)
@@ -32,7 +32,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "0"
+			(property "Value" "10k"
 				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -44,7 +44,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LIB:RES_0402"
+			(property "Footprint" "LIB:RES_0402_Cubli_PDB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -55,7 +55,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-AC_51_ROHS_P.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -66,7 +66,7 @@
 					)
 				)
 			)
-			(property "Description" "0402 Resistor"
+			(property "Description" "Thick film chip resistor, 10 kΩ ±1 %, 0.0625 W, 0402, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -77,18 +77,7 @@
 					)
 				)
 			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "MPN" ""
+			(property "MPN" "AC0402FR-0710KL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -110,7 +99,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Composition" "Thick Film"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -121,7 +110,7 @@
 					)
 				)
 			)
-			(property "Pins" "2"
+			(property "Features" "Automotive AEC-Q200, Moisture Resistant"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -132,7 +121,7 @@
 					)
 				)
 			)
-			(property "Power" "0W"
+			(property "Height - Seated (Max)" "0.015\" (0.37mm)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -143,7 +132,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "0%"
+			(property "Manufacturer" "Yageo"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -154,7 +143,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Resistors/0402"
+			(property "Manufacturer Series" "AC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -165,17 +154,561 @@
 					)
 				)
 			)
-			(symbol "Generic 0402 Resistor_1_0"
+			(property "Max Operating Temperature" "155°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Operating Temperature" "-55°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Number of Terminations" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Packaging" "TapeAndReel"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" "0.0625W"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Ratings" "AEC-Q200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "10kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AC0402FR-0710KL_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LIB:AC0402FR-074K7L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -7.62 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 2.1844 2.1844)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "4.7k"
+				(at -7.62 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.8288 1.8288)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "LIB:RES_0402_Cubli_PDB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-AC_51_ROHS_P.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Thick film chip resistor, 4.7 kΩ ±1 %, 0.0625 W, 0402, power @ 70°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "AC0402FR-074K7L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "0402"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Composition" "Thick Film"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height - Seated (Max)" "0.015\" (0.37mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Yageo"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Series" "AC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Operating Temperature" "155°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Operating Temperature" "-55°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Number of Terminations" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Packaging" "TapeAndReel"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" "0.0625W"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Ratings" "AEC-Q200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "4.7kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AC0402FR-074K7L_1_0"
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -243,7 +776,7 @@
 					)
 				)
 			)
-			(property "Value" "BM03B-SRSS-TB(LF)(SN)"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -264,7 +797,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eSR.pdf"
+			(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -287,10 +820,9 @@
 				)
 			)
 			(property "MPN" "BM03B-SRSS-TB(LF)(SN)"
-				(at 0 0 0)
+				(at 0 -14.605 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -363,17 +895,6 @@
 					)
 				)
 			)
-			(property "DigiKey Part Number" "455-1789-1-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Fastening Type" "Push-Pull"
 				(at 0 0 0)
 				(show_name no)
@@ -429,7 +950,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "JST Sales America Inc."
+			(property "Manufacturer" "JST"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -462,17 +983,6 @@
 					)
 				)
 			)
-			(property "Max Current Rating" "0.7A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Max Operating Temperature" "85°C"
 				(at 0 0 0)
 				(show_name no)
@@ -495,7 +1005,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -517,40 +1038,7 @@
 					)
 				)
 			)
-			(property "Number of Rows" "1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Packaging" "TapeAndReel"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pins" "3"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pitch - Mating" "0.039\" (1.00mm)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -594,7 +1082,7 @@
 					)
 				)
 			)
-			(property "Voltage Rating" "50V"
+			(property "Voltage Rating" "50V AC/DC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -606,6 +1094,116 @@
 				)
 			)
 			(property "ki_fp_filters" "*JST{space}BM03B-SRSS-TB*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "JST SH 3p"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Positions" "3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rows" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pitch" "1mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Gender" "Male"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current Rating per Contact" "1A @ AWG 28"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mating Part" "SHR-03V-S-B + SSH-003T-P0.2-H"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -706,7 +1304,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "XT30"
+			(property "Value" ""
 				(at -0.254 -12.446 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -728,7 +1326,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/ba32a477f0fac99ad6765808470a63b9.pdf?productCode=C428721"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -739,7 +1337,7 @@
 					)
 				)
 			)
-			(property "Description" "XT30 power connector, 2 position, PCB mount"
+			(property "Description" "XT30 power connector, male, 2 position, vertical PCB mount, 3.0 mm solder legs, gold, yellow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -750,15 +1348,15 @@
 					)
 				)
 			)
-			(property "MPN" "XT30"
-				(at 0 0 0)
+			(property "MPN" "XT30UPB-M30.G.Y"
+				(at -0.254 -12.446 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.4478 1.4478)
 					)
+					(justify left bottom)
 				)
 			)
 			(property "Connector Type" "Power"
@@ -794,7 +1392,7 @@
 					)
 				)
 			)
-			(property "Max Current Rating" "30A"
+			(property "Mounting Technology" "Through Hole"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -805,18 +1403,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "Board"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pins" "2"
+			(property "Assembly" "Wave"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -860,14 +1447,153 @@
 					)
 				)
 			)
+			(property "Case/Package" "XT30"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Operating Temperature" "-20°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Operating Temperature" "120°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Positions" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rows" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pitch" "5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Gender" "Male"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current Rating per Contact" "15A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "500V DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mating Part" "XT30 female (XT30UPB-F / XT30U-F)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "XT30_1_0"
 				(polyline
 					(pts
-						(xy -5.08 7.62)
-						(xy 0 7.62)
-						(xy 0 1.778)
-						(xy -1.27 0)
-						(xy -3.81 0)
+						(xy -5.08 7.62) (xy 0 7.62) (xy 0 1.778) (xy -1.27 0) (xy -3.81 0)
 					)
 					(stroke
 						(width 0)
@@ -901,10 +1627,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 7.62)
-						(xy -5.08 7.62)
-						(xy -5.08 1.778)
-						(xy -3.81 0)
+						(xy 0 7.62) (xy -5.08 7.62) (xy -5.08 1.778) (xy -3.81 0)
 					)
 					(stroke
 						(width 0)
@@ -916,8 +1639,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 5.08)
-						(xy -1.778 5.08)
+						(xy 0 5.08) (xy -1.778 5.08)
 					)
 					(stroke
 						(width 0)
@@ -929,8 +1651,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy -1.778 2.54)
+						(xy 0 2.54) (xy -1.778 2.54)
 					)
 					(stroke
 						(width 0)
@@ -996,7 +1717,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "INA185A2IDCKR"
+			(property "Value" ""
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1018,7 +1739,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina185.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1029,7 +1750,7 @@
 					)
 				)
 			)
-			(property "Description" "Current sense amplifier, 50V/V, -0.2 to 26V common mode, 2.7-5.5V, SC-70-6"
+			(property "Description" "Bidirectional current-sense amplifier, gain 50 V/V, -0.2–26 V common mode, 350 kHz, 2.7–5.5 V, SC-70-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1041,13 +1762,12 @@
 				)
 			)
 			(property "MPN" "INA185A2IDCKR"
-				(at 0 0 0)
+				(at 10.16 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
@@ -1084,17 +1804,6 @@
 					)
 				)
 			)
-			(property "Max Supply Voltage" "5.5V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Min Operating Temperature" "-40°C"
 				(at 0 0 0)
 				(show_name no)
@@ -1106,7 +1815,7 @@
 					)
 				)
 			)
-			(property "Min Supply Voltage" "2.7V"
+			(property "Mounting Technology" "Surface Mount"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1117,7 +1826,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1162,6 +1871,127 @@
 				)
 			)
 			(property "ki_fp_filters" "*TI{space}SC70-6{space}DCK*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Current Sense Amplifier"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Gain" "50V/V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Bandwidth" "210kHz @ CLOAD 10pF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Common-Mode Range" "-0.2–26V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Offset Voltage" "±25µV @ VIN+ 12V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Gain Error" "±0.05%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "2.7–5.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Output Swing" "0.5mV to VS – 0.02V @ RL 10kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitive Load Max" "1nF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1319,7 +2149,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "0.1 µF"
+			(property "Value" "100nF"
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1342,7 +2172,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+			(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1353,7 +2183,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+			(property "Description" "Ceramic capacitor 100 nF ±10 % 16 V X7R 0402, KEMET C1023 X7R automotive (AEC-Q200)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1362,17 +2192,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "C0402C104K4RACAUTO"
@@ -1397,7 +2216,7 @@
 					)
 				)
 			)
-			(property "Capacitance" "0.1 µF"
+			(property "Capacitance" "100nF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1408,29 +2227,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0402 (1005 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Device Package" "0402 (1005 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "399-6828-1-ND"
+			(property "Case/Package" "0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1485,7 +2282,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1518,7 +2326,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1540,7 +2348,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "±10%"
+			(property "Tolerance" "10%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1573,11 +2381,87 @@
 					)
 				)
 			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "38nF @ 16V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K4RACAUTO_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "C0402C104K4RACAUTO_KSIM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "C0402C104K4RACAUTO_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1589,8 +2473,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1602,8 +2485,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1615,8 +2497,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1685,7 +2566,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "B2B-PH-K-S(LF)(SN)"
+			(property "Value" ""
 				(at -0.254 -12.446 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1707,7 +2588,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1730,17 +2611,17 @@
 				)
 			)
 			(property "MPN" "B2B-PH-K-S(LF)(SN)"
-				(at 0 0 0)
+				(at -0.254 -12.446 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.4478 1.4478)
 					)
+					(justify left bottom)
 				)
 			)
-			(property "Connector Type" "Wire to board"
+			(property "Connector Type" "Header"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1784,7 +2665,7 @@
 					)
 				)
 			)
-			(property "Max Current Rating" "2A"
+			(property "Max Operating Temperature" "105°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1795,7 +2676,7 @@
 					)
 				)
 			)
-			(property "Max Operating Temperature" "85°C"
+			(property "Min Operating Temperature" "-40°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1806,7 +2687,7 @@
 					)
 				)
 			)
-			(property "Min Operating Temperature" "-25°C"
+			(property "Mounting Technology" "Through Hole"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1817,18 +2698,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "Board"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pins" "2"
+			(property "Assembly" "Wave"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1883,11 +2753,109 @@
 					)
 				)
 			)
+			(property "Case/Package" "JST PH 2p"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Positions" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rows" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current Rating per Contact" "2A @ AWG 24"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "100V AC/DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mating Part" "PHR-2 + SPH-002T-P0.5S"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "B2B-PH-K-S(LF)(SN)_1_0"
 				(polyline
 					(pts
-						(xy 0 5.08)
-						(xy 1.778 5.08)
+						(xy 0 5.08) (xy 1.778 5.08)
 					)
 					(stroke
 						(width 0)
@@ -1899,8 +2867,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 1.778 2.54)
+						(xy 0 2.54) (xy 1.778 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1934,11 +2901,7 @@
 				)
 				(polyline
 					(pts
-						(xy 5.08 7.62)
-						(xy 0 7.62)
-						(xy 0 0)
-						(xy 5.08 0)
-						(xy 5.08 7.62)
+						(xy 5.08 7.62) (xy 0 7.62) (xy 0 0) (xy 5.08 0) (xy 5.08 7.62)
 					)
 					(stroke
 						(width 0)
@@ -2010,7 +2973,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "39 mOhms"
+			(property "Value" "39m"
 				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2033,7 +2996,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.susumu.co.jp/common/pdf/n_catalog_partition09_en.pdf"
+			(property "Datasheet" "https://www.mouser.com/datasheet/2/392/n_catalog_partition09_en-1957520.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2044,7 +3007,7 @@
 					)
 				)
 			)
-			(property "Description" "RES 0.039 OHM 1% 3/4W 1206"
+			(property "Description" "Metal foil current sense chip resistor, low EMF, 39 mΩ ±1 %, 0.75 W, 50 ppm/°C, 1206 (KRL1632E), power @ 100°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2053,17 +3016,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "KRL1632E-M-R039-F-T5"
@@ -2077,7 +3029,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "1206 (3216 Metric)"
+			(property "Case/Package" "1206"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2089,28 +3041,6 @@
 				)
 			)
 			(property "Composition" "Metal Foil"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Device Package" "1206 (3216 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "408-1577-1-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2209,7 +3139,7 @@
 					)
 				)
 			)
-			(property "Power" "0.75W, 3/4W"
+			(property "Power" "0.75W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2231,7 +3161,7 @@
 					)
 				)
 			)
-			(property "Resistance" "39 mOhms"
+			(property "Resistance" "39mΩ"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2253,17 +3183,6 @@
 					)
 				)
 			)
-			(property "Supplier Device Package" "1206"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Temperature Coefficient" "±50ppm/°C"
 				(at 0 0 0)
 				(show_name no)
@@ -2275,7 +3194,73 @@
 					)
 				)
 			)
-			(property "Tolerance" "±1%"
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "171mV"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2289,14 +3274,8 @@
 			(symbol "KRL1632E-M-R039-F-T5_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -2424,13 +3403,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Arrow_0_1"
 				(polyline
 					(pts
-						(xy -0.635 1.27)
-						(xy 0.635 1.27)
-						(xy 0 2.54)
-						(xy -0.635 1.27)
+						(xy -0.635 1.27) (xy 0.635 1.27) (xy 0 2.54) (xy -0.635 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -2442,8 +3429,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 1.27)
+						(xy 0 0) (xy 0 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -2556,11 +3542,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Ground_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2572,8 +3568,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
 					)
 					(stroke
 						(width 0.254)
@@ -2585,8 +3580,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
 					)
 					(stroke
 						(width 0.254)
@@ -2598,8 +3592,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
 					)
 					(stroke
 						(width 0.254)
@@ -2611,8 +3604,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
+						(xy 0 0) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2725,11 +3717,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Bar_0_1"
 				(polyline
 					(pts
-						(xy -1.27 2.54)
-						(xy 1.27 2.54)
+						(xy -1.27 2.54) (xy 1.27 2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2741,8 +3743,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -3550,6 +4551,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 220.98 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "31fc4597-1bbc-41b4-a8c9-2f5e7d1641c7")
 		)
@@ -3624,6 +4636,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 132.08 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bcac59ac-8076-4095-9cba-b9049293ac37")
 		)
@@ -3637,7 +4660,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:Generic 0402 Resistor")
+		(lib_id "LIB:AC0402FR-0710KL")
 		(at 226.06 167.64 180)
 		(unit 1)
 		(body_style 1)
@@ -3680,7 +4703,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-AC_51_ROHS_P.pdf"
 			(at 226.06 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3691,7 +4714,7 @@
 				)
 			)
 		)
-		(property "Description" "0402 Resistor"
+		(property "Description" "Thick film chip resistor, 10 kΩ ±1 %, 0.0625 W, 0402, power @ 70°C"
 			(at 226.06 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -3716,7 +4739,7 @@
 				)
 			)
 		)
-		(property "Power" "0W"
+		(property "Power" "0.0625W"
 			(at 226.06 167.64 0)
 			(effects
 				(font
@@ -3725,7 +4748,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "0%"
+		(property "Tolerance" "1%"
 			(at 226.06 167.64 0)
 			(effects
 				(font
@@ -3743,7 +4766,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "MPN" "AC0402FR-0710KL"
 			(at 226.06 167.64 0)
 			(effects
 				(font
@@ -3752,7 +4775,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "Mounting Technology" "Surface Mount"
 			(at 226.06 167.64 0)
 			(effects
 				(font
@@ -3761,27 +4784,207 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Revision" "1"
 			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Pins" "2"
+		(property "Composition" "Thick Film"
 			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height - Seated (Max)" "0.015\" (0.37mm)"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Series" "AC"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "155°C"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Terminations" "2"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "TapeAndReel"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ratings" "AEC-Q200"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 226.06 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LIB:Generic 0402 Resistor")
+		(lib_id "LIB:AC0402FR-074K7L")
 		(at 223.52 198.12 270)
 		(unit 1)
 		(body_style 1)
@@ -3824,7 +5027,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-AC_51_ROHS_P.pdf"
 			(at 223.52 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -3835,7 +5038,7 @@
 				)
 			)
 		)
-		(property "Description" "0402 Resistor"
+		(property "Description" "Thick film chip resistor, 4.7 kΩ ±1 %, 0.0625 W, 0402, power @ 70°C"
 			(at 223.52 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -3860,7 +5063,7 @@
 				)
 			)
 		)
-		(property "Power" "0W"
+		(property "Power" "0.0625W"
 			(at 223.52 198.12 0)
 			(effects
 				(font
@@ -3869,7 +5072,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "0%"
+		(property "Tolerance" "1%"
 			(at 223.52 198.12 0)
 			(effects
 				(font
@@ -3887,7 +5090,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "MPN" "AC0402FR-074K7L"
 			(at 223.52 198.12 0)
 			(effects
 				(font
@@ -3896,7 +5099,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "Mounting Technology" "Surface Mount"
 			(at 223.52 198.12 0)
 			(effects
 				(font
@@ -3905,22 +5108,202 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Revision" "1"
 			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Pins" "2"
+		(property "Composition" "Thick Film"
 			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height - Seated (Max)" "0.015\" (0.37mm)"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Series" "AC"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "155°C"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Terminations" "2"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "TapeAndReel"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ratings" "AEC-Q200"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "4.7kΩ"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 223.52 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3947,7 +5330,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "BM03B-SRSS-TB(LF)(SN)"
+		(property "Value" ""
 			(at 284.48 177.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +5352,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eSR.pdf"
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
 			(at 289.56 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -4009,12 +5392,14 @@
 			)
 		)
 		(property "MPN" "BM03B-SRSS-TB(LF)(SN)"
-			(at 289.56 170.18 0)
+			(at 284.48 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left top)
 			)
 		)
 		(property "Connector Type" "Header"
@@ -4071,15 +5456,6 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey Part Number" "455-1789-1-ND"
-			(at 289.56 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Fastening Type" "Push-Pull"
 			(at 289.56 170.18 0)
 			(effects
@@ -4125,7 +5501,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "JST Sales America Inc."
+		(property "Manufacturer" "JST"
 			(at 289.56 170.18 0)
 			(effects
 				(font
@@ -4152,15 +5528,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Current Rating" "0.7A"
-			(at 289.56 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Max Operating Temperature" "85°C"
 			(at 289.56 170.18 0)
 			(effects
@@ -4179,7 +5546,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 289.56 170.18 0)
 			(effects
 				(font
@@ -4197,34 +5564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Number of Rows" "1"
-			(at 289.56 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Packaging" "TapeAndReel"
-			(at 289.56 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "3"
-			(at 289.56 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pitch - Mating" "0.039\" (1.00mm)"
 			(at 289.56 170.18 0)
 			(effects
 				(font
@@ -4260,13 +5600,134 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "50V"
+		(property "Voltage Rating" "50V AC/DC"
 			(at 289.56 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "JST SH 3p"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Positions" "3"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch" "1mm"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gender" "Male"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "1A @ AWG 28"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "SHR-03V-S-B + SSH-003T-P0.2-H"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 289.56 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4332,6 +5793,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 314.96 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f2b2ab5e-0356-4c52-b133-66b5da867171")
 		)
@@ -4345,7 +5817,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LIB:Generic 0402 Resistor")
+		(lib_id "LIB:AC0402FR-0710KL")
 		(at 243.84 190.5 180)
 		(unit 1)
 		(body_style 1)
@@ -4388,7 +5860,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/Resource%20Library/Datasheet/PYU-AC_51_ROHS_P.pdf"
 			(at 243.84 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4399,7 +5871,7 @@
 				)
 			)
 		)
-		(property "Description" "0402 Resistor"
+		(property "Description" "Thick film chip resistor, 10 kΩ ±1 %, 0.0625 W, 0402, power @ 70°C"
 			(at 243.84 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4424,7 +5896,7 @@
 				)
 			)
 		)
-		(property "Power" "0W"
+		(property "Power" "0.0625W"
 			(at 243.84 190.5 0)
 			(effects
 				(font
@@ -4433,7 +5905,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "0%"
+		(property "Tolerance" "1%"
 			(at 243.84 190.5 0)
 			(effects
 				(font
@@ -4451,7 +5923,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "MPN" "AC0402FR-0710KL"
 			(at 243.84 190.5 0)
 			(effects
 				(font
@@ -4460,7 +5932,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
+		(property "Mounting Technology" "Surface Mount"
 			(at 243.84 190.5 0)
 			(effects
 				(font
@@ -4469,22 +5941,202 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Revision" "1"
 			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Pins" "2"
+		(property "Composition" "Thick Film"
 			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Features" "Automotive AEC-Q200, Moisture Resistant"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height - Seated (Max)" "0.015\" (0.37mm)"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Series" "AC"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "155°C"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-55°C"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number of Terminations" "2"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Packaging" "TapeAndReel"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ratings" "AEC-Q200"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "10kΩ"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Size / Dimension" "0.039\" L x 0.020\" W (1.00mm x 0.50mm)"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 243.84 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4510,7 +6162,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "XT30"
+		(property "Value" ""
 			(at 299.466 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4532,7 +6184,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/ba32a477f0fac99ad6765808470a63b9.pdf?productCode=C428721"
 			(at 304.8 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4543,7 +6195,7 @@
 				)
 			)
 		)
-		(property "Description" "XT30 power connector, 2 position, PCB mount"
+		(property "Description" "XT30 power connector, male, 2 position, vertical PCB mount, 3.0 mm solder legs, gold, yellow"
 			(at 304.8 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4568,13 +6220,15 @@
 				)
 			)
 		)
-		(property "MPN" "XT30"
-			(at 304.8 99.06 0)
+		(property "MPN" "XT30UPB-M30.G.Y"
+			(at 304.8 100.076 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(hide yes)
+				(justify right)
 			)
 		)
 		(property "Connector Type" "Power"
@@ -4604,25 +6258,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Current Rating" "30A"
-			(at 304.8 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Board"
-			(at 304.8 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
+		(property "Mounting Technology" "Through Hole"
 			(at 304.8 99.06 0)
 			(effects
 				(font
@@ -4638,6 +6274,160 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Wave"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "XT30"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-20°C"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "120°C"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Positions" "2"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch" "5mm"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gender" "Male"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "15A"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "500V DC"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "XT30 female (XT30UPB-F / XT30U-F)"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 304.8 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4697,6 +6487,17 @@
 			(at 271.78 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 271.78 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4777,6 +6578,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 223.52 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2651f900-2599-477e-99ad-c6689d92abba")
 		)
@@ -4851,6 +6663,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 177.8 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "abbc7884-e21d-40e2-b01d-09a98cd799e1")
 		)
@@ -4885,7 +6708,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "XT30"
+		(property "Value" ""
 			(at 238.506 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4907,7 +6730,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/ba32a477f0fac99ad6765808470a63b9.pdf?productCode=C428721"
 			(at 243.84 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4918,7 +6741,7 @@
 				)
 			)
 		)
-		(property "Description" "XT30 power connector, 2 position, PCB mount"
+		(property "Description" "XT30 power connector, male, 2 position, vertical PCB mount, 3.0 mm solder legs, gold, yellow"
 			(at 243.84 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4943,13 +6766,15 @@
 				)
 			)
 		)
-		(property "MPN" "XT30"
-			(at 243.84 99.06 0)
+		(property "MPN" "XT30UPB-M30.G.Y"
+			(at 243.84 100.076 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(hide yes)
+				(justify right)
 			)
 		)
 		(property "Connector Type" "Power"
@@ -4979,25 +6804,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Current Rating" "30A"
-			(at 243.84 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Board"
-			(at 243.84 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
+		(property "Mounting Technology" "Through Hole"
 			(at 243.84 99.06 0)
 			(effects
 				(font
@@ -5013,6 +6820,160 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Wave"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "XT30"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-20°C"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "120°C"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Positions" "2"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch" "5mm"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gender" "Male"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "15A"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "500V DC"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "XT30 female (XT30UPB-F / XT30U-F)"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 243.84 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -5072,6 +7033,17 @@
 			(at 220.98 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 220.98 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5152,6 +7124,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 177.8 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3eaad4af-7303-4e7a-a3c9-5ab2f9d6ae4e")
 		)
@@ -5226,6 +7209,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 284.48 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1a01784c-6b01-4cd9-b24e-1ffb082a2a8b")
 		)
@@ -5260,7 +7254,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "INA185A2IDCKR"
+		(property "Value" ""
 			(at 200.66 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5282,7 +7276,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina185.pdf"
 			(at 187.96 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -5293,7 +7287,7 @@
 				)
 			)
 		)
-		(property "Description" "Current sense amplifier, 50V/V, -0.2 to 26V common mode, 2.7-5.5V, SC-70-6"
+		(property "Description" "Bidirectional current-sense amplifier, gain 50 V/V, -0.2–26 V common mode, 350 kHz, 2.7–5.5 V, SC-70-6"
 			(at 187.96 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -5331,12 +7325,14 @@
 			)
 		)
 		(property "MPN" "INA185A2IDCKR"
-			(at 187.96 195.58 0)
+			(at 214.376 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
 		(property "Case/Package" "SC-70-6"
@@ -5366,15 +7362,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Supply Voltage" "5.5V"
-			(at 187.96 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Min Operating Temperature" "-40°C"
 			(at 187.96 195.58 0)
 			(effects
@@ -5384,16 +7371,7 @@
 				(hide yes)
 			)
 		)
-		(property "Min Supply Voltage" "2.7V"
-			(at 187.96 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 187.96 195.58 0)
 			(effects
 				(font
@@ -5418,6 +7396,138 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Current Sense Amplifier"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gain" "50V/V"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Bandwidth" "210kHz @ CLOAD 10pF"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Common-Mode Range" "-0.2–26V"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Offset Voltage" "±25µV @ VIN+ 12V"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gain Error" "±0.05%"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "2.7–5.5V"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Output Swing" "0.5mV to VS – 0.02V @ RL 10kΩ"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitive Load Max" "1nF"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 187.96 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -5478,6 +7588,17 @@
 			(at 251.46 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 251.46 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5558,6 +7679,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 314.96 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02f62225-1ebe-484c-8538-10a88af77dd7")
 		)
@@ -5632,6 +7764,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 198.12 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2cbc0a46-84bd-4789-b184-93018ae2ccc4")
 		)
@@ -5666,7 +7809,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 182.626 175.006 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +7831,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf"
 			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -5699,7 +7842,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 16 V X7R 0402, KEMET C1023 X7R automotive (AEC-Q200)"
 			(at 185.42 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -5724,15 +7867,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 185.42 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "16V"
 			(at 185.42 170.18 0)
 			(effects
@@ -5742,7 +7876,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 185.42 170.18 0)
 			(effects
 				(font
@@ -5751,7 +7885,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 185.42 170.18 0)
 			(effects
 				(font
@@ -5778,25 +7912,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
-			(at 185.42 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 185.42 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-6828-1-ND"
+		(property "Capacitance" "100nF"
 			(at 185.42 170.18 0)
 			(effects
 				(font
@@ -5841,7 +7957,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 185.42 170.18 0)
 			(effects
 				(font
@@ -5877,7 +7993,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 185.42 170.18 0)
 			(effects
 				(font
@@ -5893,6 +8009,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "38nF @ 16V DC, 25°C"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K4RACAUTO_bias.lib"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0402C104K4RACAUTO_KSIM"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 185.42 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -5918,7 +8133,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 235.966 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5940,7 +8155,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://api.kemet.com/component-edge/download/specsheet/C0402C104K4RACAUTO.pdf"
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf"
 			(at 233.68 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5951,7 +8166,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V X7R 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 16 V X7R 0402, KEMET C1023 X7R automotive (AEC-Q200)"
 			(at 233.68 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5976,15 +8191,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
-			(at 233.68 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "16V"
 			(at 233.68 177.8 0)
 			(effects
@@ -5994,7 +8200,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0402 (1005 Metric)"
+		(property "Case/Package" "0402"
 			(at 233.68 177.8 0)
 			(effects
 				(font
@@ -6003,7 +8209,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 233.68 177.8 0)
 			(effects
 				(font
@@ -6030,25 +8236,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1 µF"
-			(at 233.68 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0402 (1005 Metric)"
-			(at 233.68 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-6828-1-ND"
+		(property "Capacitance" "100nF"
 			(at 233.68 177.8 0)
 			(effects
 				(font
@@ -6093,7 +8281,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 233.68 177.8 0)
 			(effects
 				(font
@@ -6129,7 +8317,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 233.68 177.8 0)
 			(effects
 				(font
@@ -6145,6 +8333,105 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "38nF @ 16V DC, 25°C"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0402C104K4RACAUTO_bias.lib"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0402C104K4RACAUTO_KSIM"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 233.68 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6170,7 +8457,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "B2B-PH-K-S(LF)(SN)"
+		(property "Value" ""
 			(at 208.026 134.366 90)
 			(hide yes)
 			(show_name no)
@@ -6193,7 +8480,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 			(at 213.36 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6230,15 +8517,17 @@
 			)
 		)
 		(property "MPN" "B2B-PH-K-S(LF)(SN)"
-			(at 213.36 124.46 0)
+			(at 213.36 133.096 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Connector Type" "Wire to board"
+		(property "Connector Type" "Header"
 			(at 213.36 124.46 0)
 			(effects
 				(font
@@ -6274,7 +8563,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Current Rating" "2A"
+		(property "Max Operating Temperature" "105°C"
 			(at 213.36 124.46 0)
 			(effects
 				(font
@@ -6283,7 +8572,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "85°C"
+		(property "Min Operating Temperature" "-40°C"
 			(at 213.36 124.46 0)
 			(effects
 				(font
@@ -6292,25 +8581,7 @@
 				(hide yes)
 			)
 		)
-		(property "Min Operating Temperature" "-25°C"
-			(at 213.36 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Board"
-			(at 213.36 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
+		(property "Mounting Technology" "Through Hole"
 			(at 213.36 124.46 0)
 			(effects
 				(font
@@ -6335,6 +8606,116 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Wave"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "JST PH 2p"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Positions" "2"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "2A @ AWG 24"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "100V AC/DC"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "PHR-2 + SPH-002T-P0.5S"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 213.36 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6394,6 +8775,17 @@
 			(at 284.48 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 284.48 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6474,6 +8866,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 198.12 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea356a18-bbc3-48f3-b2b5-58fdde8db825")
 		)
@@ -6548,6 +8951,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 254 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "195ac19f-a098-43f2-bf07-398814428c74")
 		)
@@ -6582,7 +8996,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "XT30"
+		(property "Value" ""
 			(at 119.126 96.266 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6604,7 +9018,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/ba32a477f0fac99ad6765808470a63b9.pdf?productCode=C428721"
 			(at 124.46 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6615,7 +9029,7 @@
 				)
 			)
 		)
-		(property "Description" "XT30 power connector, 2 position, PCB mount"
+		(property "Description" "XT30 power connector, male, 2 position, vertical PCB mount, 3.0 mm solder legs, gold, yellow"
 			(at 124.46 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6640,13 +9054,15 @@
 				)
 			)
 		)
-		(property "MPN" "XT30"
-			(at 124.46 93.98 0)
+		(property "MPN" "XT30UPB-M30.G.Y"
+			(at 124.46 94.996 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(hide yes)
+				(justify right)
 			)
 		)
 		(property "Connector Type" "Power"
@@ -6676,25 +9092,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Current Rating" "30A"
-			(at 124.46 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Board"
-			(at 124.46 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
+		(property "Mounting Technology" "Through Hole"
 			(at 124.46 93.98 0)
 			(effects
 				(font
@@ -6710,6 +9108,160 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Wave"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "XT30"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-20°C"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "120°C"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Positions" "2"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch" "5mm"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gender" "Male"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "15A"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "500V DC"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "XT30 female (XT30UPB-F / XT30U-F)"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 124.46 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6769,6 +9321,17 @@
 			(at 274.32 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 274.32 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6849,6 +9412,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 254 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "361bebb0-6467-4634-9c9c-efd97321f070")
 		)
@@ -6883,7 +9457,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10 mOhms"
+		(property "Value" "39m"
 			(at 154.94 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6905,7 +9479,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.susumu.co.jp/common/pdf/n_catalog_partition09_en.pdf"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/392/n_catalog_partition09_en-1957520.pdf"
 			(at 152.4 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6916,7 +9490,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 0.039 OHM 1% 3/4W 1206"
+		(property "Description" "Metal foil current sense chip resistor, low EMF, 39 mΩ ±1 %, 0.75 W, 50 ppm/°C, 1206 (KRL1632E), power @ 100°C"
 			(at 152.4 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6941,7 +9515,7 @@
 				)
 			)
 		)
-		(property "Power" "0.75W, 3/4W"
+		(property "Power" "0.75W"
 			(at 152.4 88.9 0)
 			(effects
 				(font
@@ -6950,7 +9524,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 152.4 88.9 0)
 			(effects
 				(font
@@ -6959,7 +9533,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "1206 (3216 Metric)"
+		(property "Case/Package" "1206"
 			(at 152.4 88.9 0)
 			(effects
 				(font
@@ -6968,7 +9542,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "39 mOhms"
 			(at 152.4 88.9 0)
 			(effects
 				(font
@@ -6987,24 +9561,6 @@
 			)
 		)
 		(property "Composition" "Metal Foil"
-			(at 152.4 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "1206 (3216 Metric)"
-			(at 152.4 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "408-1577-1-ND"
 			(at 152.4 88.9 0)
 			(effects
 				(font
@@ -7094,7 +9650,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "39 mOhms"
+		(property "Resistance" "39mΩ"
 			(at 152.4 88.9 0)
 			(effects
 				(font
@@ -7112,7 +9668,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "1206"
+		(property "Temperature Coefficient" "±50ppm/°C"
 			(at 152.4 88.9 0)
 			(effects
 				(font
@@ -7121,13 +9677,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±50ppm/°C"
+		(property "Part Type" "Resistor"
 			(at 152.4 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 152.4 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 152.4 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "171mV"
+			(at 152.4 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 152.4 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 152.4 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -7193,6 +9806,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 233.68 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c8066776-b0bd-46a7-b26b-e272351e169d")
 		)
@@ -7227,7 +9851,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "XT30"
+		(property "Value" ""
 			(at 268.986 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7249,7 +9873,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/ba32a477f0fac99ad6765808470a63b9.pdf?productCode=C428721"
 			(at 274.32 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7260,7 +9884,7 @@
 				)
 			)
 		)
-		(property "Description" "XT30 power connector, 2 position, PCB mount"
+		(property "Description" "XT30 power connector, male, 2 position, vertical PCB mount, 3.0 mm solder legs, gold, yellow"
 			(at 274.32 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7285,13 +9909,15 @@
 				)
 			)
 		)
-		(property "MPN" "XT30"
-			(at 274.32 99.06 0)
+		(property "MPN" "XT30UPB-M30.G.Y"
+			(at 274.32 100.076 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(hide yes)
+				(justify right)
 			)
 		)
 		(property "Connector Type" "Power"
@@ -7321,25 +9947,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Current Rating" "30A"
-			(at 274.32 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "Board"
-			(at 274.32 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "2"
+		(property "Mounting Technology" "Through Hole"
 			(at 274.32 99.06 0)
 			(effects
 				(font
@@ -7355,6 +9963,160 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Wave"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "XT30"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-20°C"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "120°C"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Positions" "2"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch" "5mm"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gender" "Male"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "15A"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "500V DC"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "XT30 female (XT30UPB-F / XT30U-F)"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 274.32 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)

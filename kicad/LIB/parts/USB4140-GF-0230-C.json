@@ -1,0 +1,59 @@
+{
+  "mpn": "USB4140-GF-0230-C",
+  "symbol": "USB4140-GF-0230-C",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/USB4140-GF-0230-C.pdf",
+    "url": "https://gct.co/files/drawings/usb4140.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p1 Electrical: current rating",
+    "Voltage Rating": "p1 Voltage Rating 48 V DC",
+    "Min Operating Temperature": "p1 -25 °C to +85 °C",
+    "Description": "p1 title and ordering grid: GF gold flash, 0230 = 2.30 mm stake, C = tape & reel with cap",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MANUFACTURER WRONG in the library: it says Molex; USB4140 is a GCT part.",
+    "OLD Max Current Rating 5 A disagrees: this power-only receptacle is rated 3 A on VBUS (collectively). Do not plan 5 A PD through it.",
+    "Old Gender \"RCPT\" replaced by Female. Contact resistance 40 mΩ max initial; 20,000 cycles.",
+    "12-26 (short fields): Current Rating per Contact was \"3 A @ VBUS pins together; 4.25 A @ GND pins together; 1.25 A @ A5/B5\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Pitch: the six contacts are not on one pitch; \"-\"."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:3f71c0bdc22247669754d4b5ac9c4b95dbb1724872f1e51a58ec756c3b411a53",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b7370c74fe0f890df8cee560a33375fd5635dd9245a3c38add17202f104d6938",
+      "committed": false
+    }
+  ]
+}

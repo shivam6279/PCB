@@ -1,0 +1,63 @@
+{
+  "mpn": "FT2232HQ-REEL",
+  "symbol": "FT2232HQ-REEL",
+  "part_type": "Interface",
+  "datasheet": {
+    "file": "datasheets/FT2232HQ-REEL.pdf",
+    "url": "https://ftdichip.com/wp-content/uploads/2024/09/DS_FT2232H.pdf"
+  },
+  "sources": {
+    "Supply Voltage Range": "FT2232H DS v2.3 p65 table 5.2 (VCCIO), p67 table 5.4 (VPHY/VPLL), p65 (VREGIN 3.0-3.6 V)",
+    "Bus Fault Voltage": "p64 table 5.1, DC input voltage USBDP/USBDM",
+    "ESD Rating": "p67 table 5.6",
+    "Data Rate": "p1 features (480 Mbit/s, UART 12 Mbaud); p34 (MPSSE up to 30 Mbit/s)",
+    "Min Operating Temperature": "p64, ambient operating -40 to 85 °C",
+    "Case/Package": "p75, 9.000 ± 0.075 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The datasheet in the library (FT2232HQ-REEL.pdf, farnell 3328469) is for the FT2233HP/FT2232HP (USB-C PD variant), NOT the FT2232HQ. The symbol pins (VREGOUT 49, VREGIN 50, VPHY 4, VPLL 9, VCORE 12/37/64) match the FT2232H QFN-64. Values here are from the FT2232H datasheet v2.3 (FT_000061, farnell 2066050.pdf); Datasheet field set to that address: replace the library PDF too.",
+    "VREGOUT is a 1.8 V output (v2.3 datasheet) that must feed VCORE; VCORE abs max 2.0 V, VCCIO abs max 4.0 V; I/O are 5 V tolerant except the USB PHY pins.",
+    "Old field \"Pins\" says 56; this is the 64-pin QFN (+ exposed pad).",
+    "12-26 (short fields): Data Rate was \"480 Mbit/s @ USB; 12 Mbaud @ UART; 30 Mbit/s @ MPSSE\"; the field keeps the first rating only.",
+    "12-26 (short fields): Supply Voltage Range was \"2.97–3.63 V @ VCCIO; 3.0–3.6 V @ VREGIN, VPHY, VPLL\"; the field keeps the first rating only.",
+    "12-26: FTDI DS_FT2232H v2.9 (QFN-64 pinout p8-11, package p57); was the FT2232HP/FT2233HP datasheet"
+  ],
+  "unsure": [
+    "Datasheet: v2.3 is not the newest FT2232H revision (FTDI site blocks downloads; v2.6 exists)"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:9840418a3a9f43f662c8a7bdd01b46e97ecfb11b826ed98d4eeca21bf4c51536",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:63600a88d8e49d0d5595a5b0fcb489b5da8704e2e4ff2a00c2d2fa227610bab2",
+      "committed": false
+    }
+  ]
+}

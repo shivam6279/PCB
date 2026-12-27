@@ -1,0 +1,64 @@
+{
+  "mpn": "C0603B476M007T",
+  "symbol": "C0603B476M007T",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/C0603B476M007T.pdf",
+    "url": "https://media.digikey.com/pdf/Data%20Sheets/Holy%20Stone/HCC_Series_DS.pdf"
+  },
+  "sources": {
+    "Capacitance": "p1 How To Order (capacitance code)",
+    "Tolerance": "p1 How To Order",
+    "Voltage Rating": "p1 How To Order (voltage code)",
+    "Dielectric": "p1 How To Order (dielectric code)",
+    "Min Operating Temperature": "p1 Operation Temperature (X5R)",
+    "Max Operating Temperature": "p1 Operation Temperature",
+    "Case/Package": "p1 Dimensions",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "No DC-bias data from Holy Stone (the HCC datasheet has none, no characteristic data or SPICE model found online). A 47 µF 6.3 V X5R in 0603 typically keeps only a small part of its capacitance at several volts: measure or ask Holy Stone before relying on it. The fitted model has no DC bias (C constant).",
+    "Part number decoded from the HCC \"How To Order\" table: 0603 size, B = X5R, 476, M = ±20 %, 007 = 6.3 V, T = 7\" reel.",
+    "12-25: DC bias fitted from Murata GRT155C80J106ME13 (10 µF 6.3 V X6S 0402, SimSurfing): DC bias ESTIMATED from a similar part (no maker data: none in the datasheet, none found online), its relative curve times 47 µF at 10 points to 6.3 V. ESR (5 mΩ) and ESL (by case) are still defaults. Supersedes the no-DC-bias note above."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: no maker data, left \"-\".",
+    "Selection chart (p2) came out garbled in the text: could not confirm the thickness code for this value."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/C0603B476M007T.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Discontinued at DigiKey",
+      "mouser": "not carried",
+      "maker": "Holy Stone 2026 MLCC catalog (Edition 2025.09), HCC series: 0603 X5R 47 µF (476) 6.3 V (007) offered (thickness B3); order code C 0603 B 476 M 007 T. No EOL notice. \"Discontinued at DigiKey\" is Digi-Key-specific.",
+      "maker_url": "https://www.holystonecaps.com/wp-content/uploads/2026/03/Holy-Stone-MLCC-Catalog_2026.pdf"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:79056838f8e6e48896d30946b58959e4a3fbdbd8d2495ae77637674adab79f61",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:9a2838f2c12c39d1e80126ab1f7c1b2da6ff004d8dec0e902cc93456f0d3a657",
+      "committed": false
+    }
+  ]
+}

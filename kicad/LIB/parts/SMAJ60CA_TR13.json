@@ -1,0 +1,68 @@
+{
+  "mpn": "SMAJ60CA/TR13",
+  "symbol": "SMAJ60CA_TR13",
+  "part_type": "TVS",
+  "datasheet": {
+    "file": "datasheets/Vishay_SMAJ_series.pdf",
+    "url": "https://www.vishay.com/docs/88390/smaj50a.pdf"
+  },
+  "sources": {
+    "Standoff Voltage": "Vishay SMAJ p2, SMAJ60A row, VWM",
+    "Breakdown Voltage Min": "p2, VBR min (max 73.7 V)",
+    "Clamping Voltage": "p2, VC max at IPPM",
+    "Peak Pulse Current": "p2, IPPM",
+    "Peak Pulse Power": "p1",
+    "Capacitance": "p4 Fig. 4, bidirectional curve at VWM, read off the graph",
+    "Min Operating Temperature": "p1, TJ",
+    "Max Operating Temperature": "p1, TJ",
+    "Manufacturer": "LCSC C309901 / DigiKey (Yageo) listing for SMAJ60CA/TR13",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MAKER MISMATCH: \"SMAJ60CA/TR13\" is a Brightking (now Yageo) order code, not Vishay (Vishay codes end -E3/61, -M3/61 ...). The library had no Manufacturer and no Datasheet; the Vishay SMAJ series sheet was matched to it. The JEDEC SMAJ60CA ratings are the same across makers (all values here agree with the old Brightking-style fields: VBR 66.7–73.7 V, 96.8 V clamp, 400 W), but the Datasheet should be Brightking's; please replace the address.",
+    "Model: fitted, because the Vishay maker model (_p_smaj60ca.txt, downloaded and checked: loads in ngspice) is for the Vishay part, not this maker's. It is in maker\\SMAJ60CA_TR13\\ if you prefer it (subckt smaj60ca, terminals 1 2).",
+    "Old field \"Forward Voltage = 780mV\" and \"Forward Current = 1A\" mean nothing for a bidirectional TVS; kept (not list fields) but worth deleting.",
+    "Symbol pins K1 (1) / CC (2); bidirectional, so the A/K mapping is arbitrary.",
+    "fixed 12-25: maker YAGEO (Brightking); datasheet now Yageo SMAJ series V.4 (SMAJ60CA 60 V standoff, 66.7-73.7 V breakdown, 96.8 V clamp, 4.1 A; same as the Vishay stand-in)."
+  ],
+  "unsure": [
+    "Manufacturer: Brightking from distributor listings, no Brightking datasheet read.",
+    "Capacitance: read off a log graph (~45 pF at 60 V).",
+    "Datasheet: Vishay sheet used as a stand-in for the Brightking part.",
+    "model: the bidirectional template of models.py puts the RS of the breakdown diode in BOTH diodes (the forward one too), so the clamp at Ipp comes out at 124 V instead of 96.8 V @ 4.1 A, plus a forward drop (~0.7 V) on top of the breakdown voltage. models.py --verify has no TVS check, so it passes; checked by hand with ngspice. Needs a models.py fix (RS only on the reverse path), then regenerate."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/SMAJ60CA_TR13.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:71db48bb1c536d6ce1cedf56d8d856304bcd24ef306808957a94f08c210bd094",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:1483de19b4843aeb429fdb14a7c5a7aa382145c9e98a758008198359deaedc3c",
+      "committed": false
+    }
+  ]
+}

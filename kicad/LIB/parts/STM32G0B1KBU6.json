@@ -1,0 +1,57 @@
+{
+  "mpn": "STM32G0B1KBU6",
+  "symbol": "STM32G0B1KBU6",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/stm32g0b1cb.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stm32g0b1kb.pdf"
+  },
+  "sources": {
+    "Core": "p1 features",
+    "Max Clock": "p1 features",
+    "Flash": "p161, B = 128 KB",
+    "RAM": "p1 features",
+    "Supply Voltage Range": "p1 features",
+    "Max Operating Temperature": "ordering information, temperature code",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old fields wrong: Pins 28 (32 + pad), Clock Frequency 32MHz / Clock Rate 48MHz (64 MHz max). Fix Pins to 32.",
+    "12-26 (short fields): Supply Voltage Range was \"1.7–3.6 V; 1.65–3.6 V @ VDDIO2\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d7016dd054fc72b49e08751458ea1f2883283bdd38746f2babef23df00fe6d25",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:70f17cfe6bb9f00138276931f63b461968e2f8911677dea5adaaba303dafb055",
+      "committed": false
+    }
+  ]
+}

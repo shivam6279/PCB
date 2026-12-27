@@ -1,0 +1,64 @@
+{
+  "mpn": "AP101 1R J",
+  "symbol": "AP101 1R J",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/AP101_1R_J.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7182/273_acl-ap101.pdf"
+  },
+  "sources": {
+    "Resistance": "MPN (AP101 series, value code, tolerance code J)",
+    "Tolerance": "p1 tolerance code J = ±5 %",
+    "Power": "p1: 100 W at 25 °C case, heat sink mounted; free air 3.5 W at 25 °C",
+    "Voltage Rating": "p1 operating voltage 700 V max",
+    "Temperature Coefficient": "p1 electrical specifications: R05–1R TCR not specified",
+    "Min Operating Temperature": "p1 operating temperature -65 to +175 °C",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p1 TO-247 style; p2 dimensions",
+    "Manufacturer": "p1/p2 ARCOL UK Limited (an Ohmite company)",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Made by Arcol UK (an Ohmite company; the datasheet carries the Arcol name). Manufacturer set to Ohmite, as distributors list it.",
+    "Power derates linearly from 100 % at 25 °C case to 0 at 175 °C case (p1 derating curve); the case temperature is measured at the centre of the part on its heat sink, with thermal grease. Without a heat sink only 3.5 W. Mounting torque 0.9 N·m max.",
+    "Electrically isolated case: 1800 V AC dielectric strength, 10 GΩ insulation (p1).",
+    "Temperature coefficient is not specified for values up to 1 Ω (p1).",
+    "At 1 Ω the 700 V rating never applies: 100 W is reached at 10 V (√(P·R))."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ff7be6fa3b08525d7a782f552d9dac88e20be1105faae0885e57c929be9de443",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:765792a913361561f4bec3694259c433c88778ba606dac470b0da5ad4b08b46c",
+      "committed": false
+    }
+  ]
+}

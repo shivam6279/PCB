@@ -1,0 +1,10 @@
+* CD-MBL206SL: FITTED by Kiluminium from datasheet values, not the maker's model.
+* bridge of four, each IS=9.59227e-09 N=1.89834 CJO=3.5e-11 BV=600.
+* Terminals: P AC1 AC2 N. Datasheet: https://www.bourns.com/docs/product-datasheets/cd-mbl2xxsl.pdf
+.subckt CD_MBL206SL P AC1 AC2 N
+D1 AC1 P CD_MBL206SL_D
+D2 AC2 P CD_MBL206SL_D
+D3 N AC1 CD_MBL206SL_D
+D4 N AC2 CD_MBL206SL_D
+.model CD_MBL206SL_D D(IS=9.59227e-09 N=1.89834 CJO=3.5e-11 BV=600)
+.ends

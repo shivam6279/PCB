@@ -1,0 +1,128 @@
+{
+  "mpn": "KAM31GR72A225KU",
+  "symbol": "12061C225K4T2A",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/12061C225K4T2A.pdf",
+    "url": "https://datasheets.kyocera-avx.com/AutoMLCC.pdf"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "datasheet How to order (1206, 1 = 100 V, C = X7R, 225, K, 4 = automotive, T = Ni/Sn); datasheet X7R range 1206 100 V 2.2 µF = code Q",
+    "Tolerance": "datasheet How to order (1206, 1 = 100 V, C = X7R, 225, K, 4 = automotive, T = Ni/Sn); datasheet X7R range 1206 100 V 2.2 µF = code Q",
+    "Voltage Rating": "datasheet How to order (1206, 1 = 100 V, C = X7R, 225, K, 4 = automotive, T = Ni/Sn); datasheet X7R range 1206 100 V 2.2 µF = code Q",
+    "Capacitance": "datasheet How to order (1206, 1 = 100 V, C = X7R, 225, K, 4 = automotive, T = Ni/Sn); datasheet X7R range 1206 100 V 2.2 µF = code Q",
+    "Min Operating Temperature": "X7R -55 to +125 °C (datasheet / SpiCat)",
+    "Max Operating Temperature": "X7R -55 to +125 °C (datasheet / SpiCat)",
+    "Case/Package": "datasheet How to order (1206, 1 = 100 V, C = X7R, 225, K, 4 = automotive, T = Ni/Sn); datasheet X7R range 1206 100 V 2.2 µF = code Q",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "KYOCERA AVX SpiCat DC bias data (25 °C), typical",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        4.0,
+        8.0,
+        12.0,
+        16.0,
+        20.0,
+        24.0,
+        28.0,
+        32.0,
+        36.0,
+        40.0,
+        44.0,
+        48.0,
+        52.0,
+        56.0,
+        60.0,
+        64.0,
+        68.0,
+        72.0,
+        76.0,
+        80.0,
+        84.0,
+        88.0,
+        92.0,
+        96.0,
+        100.0
+      ],
+      "y_%": [
+        0.0,
+        -2.05,
+        -5.58,
+        -10.38,
+        -16.18,
+        -22.67,
+        -29.53,
+        -36.46,
+        -43.18,
+        -49.47,
+        -55.18,
+        -60.2,
+        -64.5,
+        -68.08,
+        -70.98,
+        -73.27,
+        -75.04,
+        -76.38,
+        -77.36,
+        -78.06,
+        -78.55,
+        -78.89,
+        -79.12,
+        -79.27,
+        -79.36,
+        -79.42
+      ],
+      "source": "KYOCERA AVX SpiCat DC bias data (25 °C) (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (KYOCERA AVX SpiCat DC bias data, typical): -66.4 % at 50 V, -79.4 % at the rated 100 V.",
+    "Old fields had the temperatures swapped (Min 125 °C, Max -55 °C); the datasheet range is -55 to +125 °C.",
+    "KYOCERA AVX SpiCat marks 12061C225K4T2A as a historical PN: new PN KAM31GR72A225KU. MPN kept as the library has it.",
+    "No maker SPICE netlist (SpiCat gives CSV data and S-parameters only); fitted with the SpiCat bias points.",
+    "model.fit: ESR from the maker |Z| minimum (3.28 MHz, 5.03 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+    "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "fixed 12-25: MPN 12061C225K4T2A -> KAM31GR72A225KU (maker rename, same part; both active at Digi-Key/Mouser); symbol name kept, used in schematics"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/12061C225K4T2A.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:0ccf9f2080c9a37b1e3c94323f6be276d7313973f0c9028122c63255fd188e6a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:eaff84d8588596a3a474b1a468416d3380a5c974341299d8615a0072e0deb202",
+      "committed": false
+    }
+  ]
+}

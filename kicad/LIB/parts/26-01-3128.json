@@ -1,0 +1,61 @@
+{
+  "mpn": "26-01-3128",
+  "symbol": "26-01-3128",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/26-01-3128.pdf",
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/556/5569/026013128_sd.pdf"
+  },
+  "sources": {
+    "Positions": "drawing 55690002-SD rev A2 p3 (5569-04A2GS2-210-T)",
+    "Current Rating per Contact": "Molex PS-5556-001 rev G2 (2020-11-12), copy at https://static.chipdip.ru/lib/054/DOC034054920.pdf, table 3 (brass, 4 circuits)",
+    "Voltage Rating": "PS-5556-001 sec 4.1",
+    "Max Operating Temperature": "PS-5556-001 sec 4.4 (solid brass terminals, includes 30 °C rise)",
+    "Min Operating Temperature": "PS-5556-001 sec 4.4",
+    "Mating Part": "drawing note 5",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Drawing 55690002-SD rev A2 p3: 26-01-3128 = 5569-04A2GS2-210-T, 4 circuits, 15 µin select gold (GS2), natural nylon 6/6, UL94 V-0, brass terminals, mounting pegs; hole layout for PCB up to 1.78 mm.",
+    "Current is Molex's guideline for brass terminals, 16–18 AWG wire, 30 °C rise (PS-5556-001 table 3); thinner wire gives less (20 AWG: 7/6/5 A). Not designed for current sharing; do not mate or unmate live.",
+    "molex.com refused every download here (curl timed out, headless browser got HTTP/2 protocol errors), so the product specification came from a third-party copy.",
+    "Old fields are wrong in places: \"Mounting Style\" STRAIGHT (it is a right-angle header, 5569), \"Contact Finish - Mating\" TIN (35) and \"Plating Thickness\" 35uin (it is 15 µin select gold, GS2). Old Max Current Rating 9A: the spec gives 8 A for 4 circuits.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "Old Mounting Technology \"Board\" replaced with \"Through Hole\"."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:dda32efbe49fbf7e8d0d82dc6fdb6687b97ec9202147af21c2a3c88e95e952db",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:d86635b68ba7199bc7f1ba8447443a32369a346db036adf2e31dd0d6f61dbee1",
+      "committed": false
+    }
+  ]
+}

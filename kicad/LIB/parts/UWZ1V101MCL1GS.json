@@ -1,0 +1,67 @@
+{
+  "mpn": "UWZ1V101MCL1GS",
+  "symbol": "UWZ1V101MCL1GS",
+  "part_type": "Capacitor Electrolytic",
+  "datasheet": {
+    "file": "datasheets/UWZ1V101MCL1GS.pdf",
+    "url": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uwz.pdf"
+  },
+  "sources": {
+    "Capacitance": "datasheet table, UWZ1V101MCL1GS",
+    "ESR": "tan δ 0.14 (datasheet) / (2π·120 Hz·100 µF)",
+    "Ripple Current": "datasheet rated ripple (105 °C / 120 Hz)",
+    "Leakage Current": "datasheet leakage current",
+    "Lifetime @ Temperature": "datasheet Endurance 1000 h at 105 °C",
+    "Min Operating Temperature": "datasheet category temperature range -55 to +105 °C",
+    "Max Operating Temperature": "datasheet category temperature range -55 to +105 °C",
+    "Tolerance": "datasheet capacitance tolerance ±20 % (120 Hz, 20 °C)",
+    "Voltage Rating": "datasheet table, UWZ1V101MCL1GS",
+    "Case/Package": "datasheet table, UWZ1V101MCL1GS",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "UWZ is a general-purpose series: no impedance or ESR at 100 kHz in the datasheet. ESR is the 120 Hz value from tan δ, and the fit uses it too (high-frequency ESR is lower; unsure).",
+    "Ripple 84 mA is the 120 Hz rating (the datasheet gives frequency coefficients for higher frequencies).",
+    "Old Case/Package \"6.60mm x 6.60mm\" is the plastic platform; the can is ø6.3 × 7.7 mm. Old fields had no Tolerance.",
+    "No maker SPICE model (Nichicon publishes none). Fitted.",
+    "Symbol pin 1 is + (base symbol \"Polarized Capacitor Pin1+\"); the fitted model is not polarised.",
+    "Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [
+    "ESR: from tan δ at 120 Hz (a maximum), the fit uses it as given."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/UWZ1V101MCL1GS.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:46c91c7f1a2a2bece407fe260f0c2c108af26bf970d3defa78e95fbee89846f0",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:399c6dc10b856e05af7fd3b22c51c3897ad62965e06000f4e4449e55e9cef1f5",
+      "committed": false
+    }
+  ]
+}

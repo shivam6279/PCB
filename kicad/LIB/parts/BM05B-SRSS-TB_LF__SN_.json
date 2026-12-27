@@ -1,0 +1,62 @@
+{
+  "mpn": "BM05B-SRSS-TB(LF)(SN)",
+  "symbol": "BM05B-SRSS-TB(LF)(SN)",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/JST_SH_series.pdf",
+    "url": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "eSH p1, Specifications",
+    "Voltage Rating": "eSH p1",
+    "Min Operating Temperature": "eSH p1 (incl. temperature rise)",
+    "Positions": "eSH p3 header table, BM05B-SRSS-TB",
+    "Pitch": "eSH p1 title",
+    "Mating Part": "eSH p2 housing and contact tables",
+    "Case/Package": "eSH p4 model number allocation (BM = SMT top entry, SM = SMT side entry)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "JST SH datasheet p1: current rating 1.0 A AC/DC with AWG #28 wire; the old Max Current Rating 0.7 A (DigiKey) is lower than the datasheet.",
+    "Manufacturer Series field says \"SR\"; the part is in the JST SH series (eSH.pdf p3). The SR is the IDC socket that also mates with this header.",
+    "Mating: crimp housing SHR-05V-S-B (with protrusions) or SHR-05V-S, contacts SSH-003T-P0.2-H (AWG #32-#28); also mates the SR series IDC socket.",
+    "Old Datasheet field pointed to eSR.pdf; the right sheet is eSH.pdf."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": "Factory Special Order",
+      "maker": "JST SH series page lists BM05B-SRSS-TB as a current product (3D/2D data, no discontinued mark); (LF)(SN) is JST's lead-free/tin suffix. Digi-Key carries BM05B-SRSS-TB as Active.",
+      "maker_url": "https://www.jst-mfg.com/product/detail_e.php?series=231"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:c0d5096d3a745c264c63d8a8d5633ab68cca5f283981d5a9e9017bcd810e9f20",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a68d7d39ce743a2118c063574272c2b7c0fd33126307ea1eecb7bbd7f1e48779",
+      "committed": false
+    }
+  ]
+}

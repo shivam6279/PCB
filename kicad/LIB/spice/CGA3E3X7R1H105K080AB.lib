@@ -1,0 +1,8 @@
+* CGA3E3X7R1H105K080AB: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias, ESR (at SRF) and ESL (from SRF) from TDK measured data (product page)), not the maker's model.
+* C 1e-06 F, ESR 0.005547 Ω, ESL 6.378e-10 H, DC bias C/(1+(V/19.0546 V)^1.8).
+* Terminals: 1 2. Datasheet: https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf
+.subckt CGA3E3X7R1H105K080AB 1 2
+R1 1 a 0.005547
+L1 a b 6.378e-10
+C1 b 2 C='1e-06/(1+pow(abs(v(b,2))/19.0546,1.8))'
+.ends

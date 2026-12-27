@@ -1,0 +1,8 @@
+* MAASJ105CD7225MFCA01: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-06 F, ESR 0.00728 Ω, ESL 3.04e-10 H, DC bias C/(1+(V/5.82103 V)^2.25).
+* Terminals: 1 2. Datasheet: https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASJ105CD7225MFCA01
+.subckt MAASJ105CD7225MFCA01 1 2
+R1 1 a 0.00728
+L1 a b 3.04e-10
+C1 b 2 C='2.2e-06/(1+pow(abs(v(b,2))/5.82103,2.25))'
+.ends

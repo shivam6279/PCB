@@ -1,0 +1,61 @@
+{
+  "mpn": "TMUX1511PWR",
+  "symbol": "TMUX1511PWR",
+  "part_type": "Analog Switch",
+  "datasheet": {
+    "file": "datasheets/TMUX1511PWR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tmux1511.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4 ROC",
+    "Input Voltage Abs Max": "p4 VDD, VS/VD",
+    "On Resistance": "p6 DC Characteristics, RON",
+    "Current Limit": "p4 abs max IS/ID (CONT)",
+    "Quiescent Current": "p6 typ (max 70 µA)",
+    "Channels": "p1 title",
+    "Configuration": "p1 title",
+    "Supply Voltage Range": "p4 Recommended Operating Conditions, VDD",
+    "Bandwidth": "p7 BW",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Signal switch (analog/digital, bidirectional), not a power switch: no Part Type fits, Power Switch is the closest by its fields. There is no current limiting; the number is the abs-max continuous current.",
+    "On-capacitance 3.3 pF, bandwidth 3 GHz (p1). Powered-off (VDD < 1.5 V) signals up to 3.6 V.",
+    "12-25: Part Type Power Switch -> Analog Switch; fields filled from the datasheet"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/scdm236, subckt TMUX1511), but plain ngspice refuses it: PSpice syntax, ngspice: no such function 'if'. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f299ba189b21b3302390fe361e5c916565b73de3962a51cdaf13653d2e12e35d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:dc4ae439825750175815ef446634e379ebc6b5f52a79df371b59b29a3632f4f8",
+      "committed": false
+    }
+  ]
+}

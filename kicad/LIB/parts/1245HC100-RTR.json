@@ -1,0 +1,66 @@
+{
+  "mpn": "1245HC100-RTR",
+  "symbol": "1245HC100-RTR",
+  "part_type": "Fuse",
+  "datasheet": {
+    "file": "datasheets/1245HC100-RTR.pdf",
+    "url": "https://www.farnell.com/datasheets/3195785.pdf"
+  },
+  "sources": {
+    "Rated Current": "p2, product specifications, row 1245HC100A",
+    "Voltage Rating": "p2, 125 V AC; 72 / 63 / 32 V DC",
+    "Breaking Capacity": "p2, interrupting rating at rated voltage: 500 A AC, 1000 A DC",
+    "Speed": "p1, \"fast-acting\"",
+    "Resistance": "p2, typical resistance 0.29 mΩ",
+    "Min Operating Temperature": "p1, -55 °C to +125 °C",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p2, 60–100 A: L 12.30 ±0.40, W 2.70 ±0.20, H 4.50 ±0.20 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MPN: the datasheet (ELX1002, Jan 2021) lists this rating as \"1245HC100A\"; the library has \"1245HC100-RTR\" (likely the newer tape-and-reel ordering code). Confirm with Eaton/DigiKey before ordering.",
+    "Opening time at 300 % In is 3.5 s max (p2); 100 % for 4 h minimum.",
+    "Old Datasheet field was empty; the group address is a Farnell copy.",
+    "checked 12-25: 1245HC100-RTR is the orderable code (Digi-Key, Mouser); the datasheet table lists the 100 A part as 1245HC100A. Kept by the user.",
+    "12-26 (short fields): Voltage Rating was \"125 V AC; 72 V DC\"; the field keeps the first rating only.",
+    "12-26 (short fields): Breaking Capacity was \"500 A @ 125 V AC; 1000 A @ 72 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "MPN: datasheet names 1245HC100A, not 1245HC100-RTR",
+    "Case/Package: \"4818\" is the old field's code; Eaton gives only the mm dimensions"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:75734ed23bdd74966bf96601dc0200f0f67f1fa091136a322ea8e6f52749d807",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:739077c2b3a79ea850040698b7584a3b89fae0cf4c68db058bb2326861446868",
+      "committed": false
+    }
+  ]
+}

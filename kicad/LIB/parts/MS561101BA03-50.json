@@ -1,0 +1,67 @@
+{
+  "mpn": "MS561101BA03-50",
+  "symbol": "MS561101BA03-50",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/MS561101BA03-50.pdf",
+    "url": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocLang=English&DocType=Data+Sheet&DocNm=MS5611-01BA03"
+  },
+  "sources": {
+    "Range": "p2 technical data; p4 operating pressure range",
+    "Accuracy": "p4 total error band, no autozero; temperature absolute accuracy",
+    "Resolution": "p4 resolution RMS vs OSR",
+    "Interface": "p1; p5 SCLK 20 MHz SPI; p15 PS pin",
+    "Supply Voltage Range": "p3 electrical characteristics",
+    "Supply Current": "p3, IDD and peak supply current",
+    "Min Operating Temperature": "p3, operating temperature -40 to +85 °C",
+    "Max Operating Temperature": "p3",
+    "Case/Package": "p1, QFN 5.0 x 3.0 x 1.0 mm",
+    "Sensor Type": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MS561101BA03-50 is TE's article number for MS5611-01BA03 on tape and reel (p22).",
+    "Pins 4 and 5 are both CSB (internally connected, p15); the symbol has both, fine. PS high = I2C, low = SPI. In I2C mode CSB sets the address LSB (0x77 with CSB low, 0x76 high) and must not float (p7, p12).",
+    "Needs a 100 nF capacitor VDD-GND close to the part (p3). Light-sensitive gel and an open port: keep the port clear of conformal coat and direct light; reflow shifts the reading, recovering over about 7 days (p4).",
+    "Old Footprint LIB:\"MS5611 - duplicate\": check the footprint name. Old Min/Max Supply Voltage repeat Supply Voltage Range and are dropped.",
+    "fixed 12-25: footprint renamed MS5611 - duplicate -> MS561101BA03-50",
+    "fixed 12-25: pads set to TE recommended layout p16: 1.10 x 0.60 mm, row centres 2.2 mm (were 1.31 x 0.53, 2.4 mm)",
+    "fixed 12-25: courtyard y +/-2.29 -> +/-2.75 mm (body is 5.0 mm long; sides kept +/-2.01)",
+    "12-26 (short fields): Supply Current was \"12.5 µA @ 1 sample/s, OSR 4096; 1.4 mA peak during conversion\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d2602c67ca6c3098ea86f7851567c252433a1c07eaed31bf0baa94fc26b92afa",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:94222e6da27b88406274e0786f0bddc7f0e4813e13cb7c36ae12307dded92e5b",
+      "committed": false
+    }
+  ]
+}

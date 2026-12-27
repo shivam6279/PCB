@@ -1,0 +1,69 @@
+{
+  "mpn": "AR0234CSSM00SUKA0-CP",
+  "symbol": "AR0234CSSM00SUKA0-CP",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/AR0234CSSM00SUKA0-CP.pdf",
+    "url": "https://sunnywale.com/uploadfile/2022/0222/AR0234CS-D-Awin.PDF"
+  },
+  "sources": {
+    "Sensor Type": "p1, product overview",
+    "Range": "p1, 1920 (H) × 1200 (V) active pixels, 120 fps full resolution",
+    "Resolution": "p2, 2.3 Mp, pixel 3.0 × 3.0 µm",
+    "Case/Package": "p2, ODCSP-83 for the SUKA0-CP parts",
+    "Interface": "p1, programmable through a two-wire serial interface; the image output (MIPI 4-lane DATA0–3/CLK, 10-bit parallel DOUT0–9) is read from the symbol pins, the overview does not list it",
+    "Min Operating Temperature": "old field, not in the product overview",
+    "Max Operating Temperature": "old field, not in the product overview",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The datasheet on file is only onsemi's 2-page product overview (Farnell copy); the full datasheet is under NDA at onsemi (its public URL redirects to the home page). Electrical values (supplies, currents, temperature) are not in it.",
+    "Part: SM00 = mono, 0° CRA; SUKA0-CP = ODCSP-83 package (p2). The old Case/Package \"83-VFBGA\" is replaced by the datasheet's ODCSP-83.",
+    "Old Min/Max Supply Voltage 1.14–1.26 V is kept (not dropped): it can only be one rail (VDD core); the symbol has VAA, VAA_PIX, VDD, VDD_IO, VDD_PHY, VDD_IO_PHY, VDD_DATA rails.",
+    "Old Pins \"8\" is wrong for an 83-ball package (not a list field, kept: correct it by hand).",
+    "Manufacturer was missing; added onsemi.",
+    "Old AECQ \"Yes\" is not confirmed by the overview (order data, kept).",
+    "12-26: onsemi AR0234CS/D full datasheet, third-party host (ball list p8-9, ODCSP83 case 570CK p24); was the 2-page product brief"
+  ],
+  "unsure": [
+    "Min Operating Temperature: kept from the old field, the product overview does not give it",
+    "Max Operating Temperature: kept from the old field, the product overview does not give it",
+    "Supply Voltage Range: not in the product overview (full datasheet under NDA)",
+    "Supply Current: not in the product overview",
+    "Interface: image output read from symbol pin names, not from the datasheet"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "EOL",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Last Time Buy",
+      "mouser": "Factory Special Order"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:074e8f4bcb2d10a23a59af0ca8342b5987cc356585726c844338993ab2886a84",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:448af6ed338fddb2b63d0eceab9339bc66a3c22dfd4bac5b753d1edcde3b1e5d",
+      "committed": false
+    }
+  ]
+}

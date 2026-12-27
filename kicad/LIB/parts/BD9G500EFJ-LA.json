@@ -1,0 +1,66 @@
+{
+  "mpn": "BD9G500EFJ-LAE2",
+  "symbol": "BD9G500EFJ-LA",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/BD9G500EFJ-LA.pdf",
+    "url": "https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/switching_regulator/bd9g500efj-la-e.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p6, recommended operating conditions",
+    "Input Voltage Abs Max": "p5, absolute maximum ratings",
+    "Min Operating Temperature": "p6, Topr -40 to +125 °C (ambient; Tj must stay below 150 °C)",
+    "Max Operating Temperature": "p6, Topr",
+    "Output Voltage Range": "p6, VRANGE 1.0 V to 0.97 × VIN",
+    "Output Current Max": "p6, IOUT 0–5 A",
+    "Current Limit": "p6, ILIMIT 6.4 min / 8.0 typ A, without switching, open loop",
+    "Switching Frequency": "p6, fRTOSC 100–650 kHz set by RT (200 kHz at RT 47 kΩ)",
+    "Feedback Voltage": "p6, VFB 0.99/1.00/1.01 V",
+    "Quiescent Current": "p6, IOPR VFB 3 V (not switching), typ (1.5 mA max)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Frequency \"650kHz\" is only the top of the 100–650 kHz range set by the RT resistor; dropped, Switching Frequency replaces it.",
+    "Orderable part number is BD9G500EFJ-LAE2 (E2 = tape and reel, p34); BD9G500UEFJ-LA is the same part from production line B.",
+    "Needs an external catch diode (non-synchronous) and a BOOT capacitor; do not short VIN to BOOT after power-on (p5 note).",
+    "Symbol pin 9 is the HTSOP-J8 exposed pad.",
+    "12-26 (short fields): Input Voltage Abs Max was \"80 V; 85 V @ 1 ms pulse\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "ROHM's product page lists only a thermal model and its web Solution Simulator for this part; no downloadable SPICE model"
+  },
+  "lifecycle": {
+    "value": "NRND",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": "not carried",
+      "maker": "ROHM product page: \"Not Recommended for New Designs\"; ordering part BD9G500EFJ-LAE2 supply status Not Recommended for New Designs; replacement BD9G500UEFJ-LA (same pinout, package). Digi-Key/Mouser carry BD9G500EFJ-LAE2 as Not For New Designs / NRND.",
+      "maker_url": "https://www.rohm.com/products/power-management/switching-regulators/buck-step-down/integrated-fet-nonsynchronous/bd9g500efj-la-product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a175cce765070e90ab556be546915b4c0cdf865b3ee5fdf4f538bb788aff78cb",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:73a10cbc21c482fcd59e6bf3ef94f1de202d314dd36a656e5f6ea7e0f8e3dbbb",
+      "committed": false
+    }
+  ]
+}

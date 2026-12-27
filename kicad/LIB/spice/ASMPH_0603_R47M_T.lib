@@ -1,0 +1,12 @@
+* ASMPH-0603-R47M-T: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 4.7e-07 H, DCR 0.15 Ω, SRF 1.8e+08 Hz (Cp 1.6634e-12 F); saturates: L(I) = L0*(0.96004/(1+(|I|/1.788 A)^1.976)+0.03996), fitted to Isat 1.2 A typ (L -30 %, p1) with the multilayer-ferrite curve shape of TDK MLP2520S4R7ST0S1 (p9 of its sheet); saturation ESTIMATED from Isat (no curve): multilayer-ferrite shape (TDK MLP2520 4.7 µH fit: n 1.976, floor 0.04) anchored at L -30 % at 1.2 A.
+* Terminals: 1 2. Datasheet: https://www.farnell.com/datasheets/2581450.pdf
+.subckt ASMPH_0603_R47M_T 1 2
+R1 1 a 0.15
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=4.7e-07*(0.96004/(1+pow(abs(i(VL1s))/1.788,1.976))+0.03996)*v(L1x)
+C1 1 2 1.6634e-12
+R2 1 2 15946.7
+.ends

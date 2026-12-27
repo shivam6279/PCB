@@ -42,12 +42,14 @@
 		(stackup
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
+				(color "White")
 			)
 			(layer "F.Paste"
 				(type "Top Solder Paste")
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
+				(color "Black")
 				(thickness 0.01)
 				(material "Solder Resist")
 				(epsilon_r 3.5)
@@ -68,6 +70,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
+				(color "Black")
 				(thickness 0.01)
 				(material "Solder Resist")
 				(epsilon_r 3.5)
@@ -77,6 +80,7 @@
 			)
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
+				(color "White")
 			)
 			(copper_finish "None")
 			(dielectric_constraints no)
@@ -354,7 +358,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -371,18 +375,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "98331ebf-e249-532e-bc7d-4445faf241d6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "AECQ" "Yes"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1600a56f-62de-5b40-a677-000520a1e6cc")
 			(effects
 				(font
 					(size 1 1)
@@ -1515,7 +1507,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1532,18 +1524,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f4b4532d-5894-50d9-9856-597978826883")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "AECQ" "Yes"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c2830cd7-3e75-5a93-a8d4-f96d03232aab")
 			(effects
 				(font
 					(size 1 1)

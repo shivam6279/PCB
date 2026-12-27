@@ -1,0 +1,8 @@
+* GRT21BD71A226ME13L: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-05 F, ESR 0.00311 Ω, ESL 5.99e-10 H, DC bias C/(1+(V/4.73151 V)^1.75).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT21BD71A226ME13-01A-EN_PDF_CERAMICCAPACITORSMD
+.subckt GRT21BD71A226ME13L 1 2
+R1 1 a 0.00311
+L1 a b 5.99e-10
+C1 b 2 C='2.2e-05/(1+pow(abs(v(b,2))/4.73151,1.75))'
+.ends

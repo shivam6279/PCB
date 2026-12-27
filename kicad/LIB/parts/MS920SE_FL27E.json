@@ -1,0 +1,58 @@
+{
+  "mpn": "MS920SE FL27E",
+  "symbol": "MS920SE FL27E",
+  "part_type": "Battery",
+  "datasheet": {
+    "file": "datasheets/MS920SE_FL27E.pdf",
+    "url": "https://www.sii.co.jp/hubfs/40217095/MicroBattery_E_20230330_rev05-security.pdf"
+  },
+  "sources": {
+    "Capacity": "SII MS catalogue table (MS920SE row)",
+    "Nominal Voltage": "same row, nominal 3 V, charge 3.3 V",
+    "Min Operating Temperature": "same row",
+    "Case/Package": "dimensions page, MS920SE FL27E",
+    "Assembly": "SII MS catalog: \"MS Lithium Rechargeable Batteries are not reflowable. Please mount them on PCB by hand soldering.\""
+  },
+  "curves": {},
+  "notes": [
+    "RECHARGEABLE: charge at 3.1-3.3 V through a series resistor; the catalogue table gives at least 620 Ω @ 3.3 V and 330 Ω @ 3.1 V for MS920SE (check the column).",
+    "NOT REFLOWABLE (only the MS-R types are); hand-solder after reflow. Internal impedance 35 Ω; cycle life 100 (100 % DOD).",
+    "Old Voltage Rating 3V dropped: it repeats Nominal Voltage. Manufacturer was empty; Datasheet field was empty, set to datasheet_url."
+  ],
+  "unsure": [
+    "Resistor values: read from a garbled table, check against the catalogue page before use."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a0be14162fbac507ac73ee127bb9084a1d7e163123852be5f0bbf9b30f791bfe",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Hand (card 39)",
+      "what": "Assembly added \"Hand\"",
+      "fingerprint": "v1:ab21f11eb6c5269aa7a4329cb03aadcb145e5fdac8255f079bb61c5027964019",
+      "committed": false
+    }
+  ]
+}

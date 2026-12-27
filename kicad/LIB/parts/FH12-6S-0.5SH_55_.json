@@ -1,0 +1,67 @@
+{
+  "mpn": "FH12-6S-0.5SH(55)",
+  "symbol": "FH12-6S-0.5SH(55)",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/FH12-6S-0.5SH_55_.pdf",
+    "url": "https://www.hirose.com/api/v1/products/CL0586-0582-5-55/documents/drawing_2d/content?lang=EN"
+  },
+  "sources": {
+    "Pitch": "p1 0.5 ±0.1",
+    "Case/Package": "p1 height 2 ±0.2, depth 5.6 ±0.3",
+    "Mating Part": "p1 detail a: FPC t = 0.3",
+    "Description": "p1 detail a: contact point at the bottom of the slot",
+    "Current Rating per Contact": "Hirose FH12 Series catalog (current as of 01/2017; PDF dated 2018-05-02), p2 \"Product Specifications - Rating\": \"Current rating : 0.5A DC (Note 1)\"; Note 1: \"When passing the current through all of the contacts, use 70% of the current rating.\"",
+    "Voltage Rating": "Hirose FH12 Series catalog (current as of 01/2017; PDF dated 2018-05-02), p2 \"Product Specifications - Rating\": \"Voltage rating : 50V AC\"",
+    "Min Operating Temperature": "Hirose FH12 Series catalog (current as of 01/2017; PDF dated 2018-05-02), p2 \"Product Specifications - Rating\": \"Operating Temperature Range : -40 to +85 °C (Note 2)\"; Note 2: \"Includes temperature rise caused by current flow.\"",
+    "Max Operating Temperature": "Hirose FH12 Series catalog (current as of 01/2017; PDF dated 2018-05-02), p2 \"Product Specifications - Rating\": \"Operating Temperature Range : -40 to +85 °C (Note 2)\" (includes temperature rise from current)",
+    "Total Current Rating": "Hirose FH12 series catalog (LIB/datasheets/Hirose_FH12_catalog.pdf; covers FH12 and FH12A), p2 Product Specifications: \"Current rating: 0.5A DC (Note 1)\"; \"Note 1: When passing the current through all of the contacts, use 70% of the current rating.\"",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "OLD DESCRIPTION WRONG: it says top contact; the drawing (detail a) puts the contact point on the bottom, i.e. bottom contact.",
+    "The 2D drawing EDC3-150229 has no ratings; the FH12 catalog is refused by Hirose (HTTP 403). Current, voltage and temperature are the old fields, not checked against a Hirose document.",
+    "Old field MP (FH12A-40S-0.5SH_55_) and the SnapEDA link belong to the 40-pin part; dropped with the other SnapEDA leftovers.",
+    "Old Mounting Technology \"Board\" replaced by Surface Mount.",
+    "12-25 (cards 48/57): Ratings from the Hirose FH12 catalog (01/2017) p2: 0.5 A DC (70 % = 0.35 A with all contacts powered), 50 V AC, -40 to +85 °C including self-heating; the old -55 °C minimum is not Hirose's. The catalog lists FH12-6S-0.5SH(**) on p4.",
+    "12-25 (card 45): Total Current Rating 2.1 A @ all 6 contacts powered (0.35 A each): Hirose FH12 series catalog (LIB/datasheets/Hirose_FH12_catalog.pdf; covers FH12 and FH12A), p2 Product Specifications: \"Current rating: 0.5A DC (Note 1)\"; \"Note 1: When passing the current through all of the contacts, use 70% of the current rating.\"",
+    "12-26 (short fields): Current Rating per Contact was \"0.5 A DC; 0.35 A @ all contacts powered\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Current Rating per Contact, Voltage Rating, Min/Max Operating Temperature: old field values; distributors list 0.5 A / 50 V AC but give -40 °C, not -55 °C, as the minimum. Check the FH12 catalog."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e0d0d0af25dd97521a0d01065c78234bb7957e95bdb3733ceceaa44d913f1832",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Ratings from the maker's documents: Current Rating per Contact, Voltage Rating, Min Operating Temperature (cards 48, 57); Total Current Rating from the maker's document (card 45); Assembly field: Reflow (card 39)",
+      "what": "Current Rating per Contact \"0.5 A\" → \"0.5 A DC; 0.35 A @ all contacts powered\"; Voltage Rating \"50 V\" → \"50 V AC\"; Min Operating Temperature \"-55 °C\" → \"-40 °C\"; Total Current Rating added \"2.1 A @ all 6 contacts powered (0.35 A each)\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:1878cbe8d6c4700170104a817f415f3e5453e89828e90121940e3e05aef2ec36",
+      "committed": false
+    }
+  ]
+}

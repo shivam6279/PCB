@@ -1,0 +1,14 @@
+* TVN3V3B1S-DFN1006-2LDG: FITTED by Kiluminium from datasheet values, not the maker's model.
+* snapback: trigger 6.8 V, holding 5.21333 V, dynamic 0.0866667 Ω bidirectional.
+* Terminals: A K. Datasheet: https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5383/TVN3V3B1S-DFN1006-2LDG.pdf
+.subckt TVN3V3B1S_DFN1006_2LDG A K
+B1 c 0 V=abs(V(A,K))
+S1 A n1 c 0 TVN3V3B1S_DFN1006_2LDG_S
+.model TVN3V3B1S_DFN1006_2LDG_S SW(Vt=5.87633 Vh=0.923667 Ron=1m Roff=1G)
+B2 n1 K I=sgn(V(n1,K))*max(abs(V(n1,K))-5.21333,0)/0.0866667
+R1 A n2 100
+D1 n2 n3 TVN3V3B1S_DFN1006_2LDG_D
+D2 K n3 TVN3V3B1S_DFN1006_2LDG_D
+.model TVN3V3B1S_DFN1006_2LDG_D D(IS=1e-14 N=1 BV=6 IBV=1e-3)
+C1 A K 1.15e-11
+.ends

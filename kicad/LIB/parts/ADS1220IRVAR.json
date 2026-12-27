@@ -1,0 +1,65 @@
+{
+  "mpn": "ADS1220IRVAR",
+  "symbol": "ADS1220IRVAR",
+  "part_type": "ADC/DAC",
+  "datasheet": {
+    "file": "datasheets/ADS1220IRVAR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ads1220.pdf"
+  },
+  "sources": {
+    "Description": "TI ADS1220 datasheet SBAS501D (May 2026) p1 Features/Description: 4 inputs, 2kSPS, PGA 1-128, internal 2.048V reference, two IDACs 10µA-1.5mA, temperature sensor, SPI mode 1",
+    "MPN": "TI ADS1220 datasheet SBAS501D (May 2026) p69 Package Option Addendum: ADS1220IRVAR, VQFN (RVA) 16, 3000 large T&R, Active",
+    "Manufacturer": "TI ADS1220 datasheet SBAS501D (May 2026) p1",
+    "Datasheet": "TI product page symlink, downloaded 2026-12-26",
+    "Part Type": "ADC/DAC (delta-sigma ADC), docs/PART_FIELDS.md",
+    "Case/Package": "TI ADS1220 datasheet SBAS501D (May 2026) p4 Figure 5-1 (RVA, 16-pin VQFN), p74 RVA (S-PVQFN-N16) body 3.40-3.60mm square",
+    "Pins": "TI ADS1220 datasheet SBAS501D (May 2026) p4 Figure 5-1: 16 pins plus the thermal pad (symbol pin 17 \"EP\")",
+    "Min Operating Temperature": "TI ADS1220 datasheet SBAS501D (May 2026) p6 Recommended Operating Conditions, TA min",
+    "Max Operating Temperature": "TI ADS1220 datasheet SBAS501D (May 2026) p6 Recommended Operating Conditions, TA max (TJ abs max 150°C, p5)",
+    "Mounting Technology": "TI ADS1220 datasheet SBAS501D (May 2026) p74, QFN no-lead package (SMD)",
+    "Assembly": "SMD -> Reflow (RequiredFields.json how); p69 MSL Level-2-260C-1 YEAR (ADS1220IRVAR)",
+    "Resolution": "TI ADS1220 datasheet SBAS501D (May 2026) p7 Electrical Characteristics, Resolution (no missing codes) 24 bits",
+    "Sample Rate": "TI ADS1220 datasheet SBAS501D (May 2026) p7 Electrical Characteristics, DR: duty-cycle mode 5-250SPS, normal 20-1000SPS, turbo 40-2000SPS",
+    "Channels": "TI ADS1220 datasheet SBAS501D (May 2026) p1: two differential or four single-ended inputs",
+    "Interface": "TI ADS1220 datasheet SBAS501D (May 2026) p1: SPI-compatible interface (mode 1)",
+    "ENOB": "TI ADS1220 datasheet SBAS501D (May 2026) p16-18 gives effective resolution from RMS noise (up to 20 bits, p1), not ENOB (p67 revision history: \"Changed ENOB to Effective Resolution\")",
+    "Lifecycle": "Digi-Key Active (ADS1220IRVAR, stock 57), Mouser no status (stock 23), 2026-12-26",
+    "Pin names": "TI ADS1220 datasheet SBAS501D (May 2026) p4 Table 5-1, RVA column: 1 CLK, 2 DGND, 3 AVSS, 4 AIN3/REFN1, 5 AIN2, 6 REFN0, 7 REFP0, 8 AIN1, 9 AIN0/REFP1, 10 AVDD, 11 DVDD, 12 DRDY, 13 DOUT/DRDY, 14 DIN, 15 SCLK, 16 CS, Pad = Thermal pad (\"do not connect or only connect to AVSS\")",
+    "Footprint": "TI ADS1220 datasheet SBAS501D (May 2026) p76 RVA Land Pattern Data (4211274/B): pads 0.28 x 0.80mm (4.30 / 2.70mm spans -> centres ±1.75mm), pitch 0.50mm, thermal pad 2.14 x 2.14mm = placed AI_Parts footprint pads 1-16 and 17; stencil 4 x 0.85mm squares 63% (footprint 4 x 0.863mm, 65%), signal apertures 0.23 x 0.75mm (footprint pastes the whole pad); mask 0.07mm all round (footprint uses the board margin); p75 thermal pad 2.14±0.10mm; p74 body 3.40-3.60mm, pitch 0.50mm"
+  },
+  "curves": {},
+  "notes": [
+    "AVDD 2.3-5.5V (or ±2.5V bipolar), DVDD 2.3-5.5V (p6). Internal reference 2.048V; the low-side switch is between AIN3/REFN1 and AVSS (p4).",
+    "Symbol drawn as the AI-tab part it replaces (AI_Parts:ADS1220IRVAR in PnP\\Solder_Tool): pins, numbers, names and places unchanged, so U7 keeps its wires and nets. Pin names match the datasheet (p4); pin 17 \"EP\" is the thermal pad.",
+    "Footprint LIB:VQFN-16_3.5x3.5x1.0mm_P0.5mm_EP2.14mm: the AI-tab footprint AI_Parts:TI_VQFN-16-1EP_3.5x3.5mm_P0.5mm_EP2.14x2.14mm (PnP\\Solder_Tool\\AI_Parts.pretty) copied into LIB.pretty on 2026-12-26, same pads, graphics and embedded 3D model (body 0.9mm). It matches the datasheet land pattern (p76).",
+    "ADS1220IRVAT is the 250-piece reel of the same part.",
+    "No SPICE model fetched.",
+    "2026-12-26: new part for PnP\\Solder_Tool U7 (Load_Cell_ADC)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 16:28",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:01186574bbc7b82cb54c61a5a1d572ef2ad9cf9e2343964428a92d673771e60d",
+      "committed": false
+    }
+  ]
+}

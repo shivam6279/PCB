@@ -1,0 +1,79 @@
+{
+  "mpn": "CGA3E3X7R1H105K080AB",
+  "symbol": "CGA3E3X7R1H105K080AB",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/TDK_mlcc_automotive_general.pdf",
+    "url": "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "automotive catalog p24 X7R table, CGA3E3X7R1H105K080AB",
+    "Tolerance": "automotive catalog p24 X7R table, CGA3E3X7R1H105K080AB",
+    "Voltage Rating": "automotive catalog p24 X7R table, CGA3E3X7R1H105K080AB",
+    "Capacitance": "automotive catalog p24 X7R table, CGA3E3X7R1H105K080AB",
+    "Min Operating Temperature": "catalog X7R -55 to +125 °C",
+    "Max Operating Temperature": "catalog X7R -55 to +125 °C",
+    "Case/Package": "automotive catalog p24 X7R table, CGA3E3X7R1H105K080AB",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "no maker data available",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-25: DC bias fitted from TDK measured data (product page characteristics, read 12-25): 17 bias points; ESR 5.547 mΩ = measured at the self-resonance 6.302 MHz, ESL 0.638 nH from that SRF (|Z|/2πf at the top of the sweep gives 0.564 nH). Supersedes the no-DC-bias note above.",
+    "12-26: TDK's own precision model (cga3e3x7r1h105k080ab_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 1000 nF, worst bias error -4.5 % at 8 V, C at rated voltage 15.0 % of C0. The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: TDK gives DC-bias curves only on its product page, which refused the download."
+  ],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/CGA3E3X7R1H105K080AB_bias.lib",
+    "maker_file": "spice/CGA3E3X7R1H105K080AB/cga3e3x7r1h105k080ab_p.mod",
+    "url": "",
+    "source": "user download 12-26 (TDK product page, cga3e3x7r1h105k080ab_p.mod, precision netlist, 0 V, 25 °C)",
+    "why": "",
+    "subckt": "CGA3E3X7R1H105K080AB_p",
+    "terminals": [
+      "n1",
+      "n2"
+    ],
+    "pins": {
+      "1": "n1",
+      "2": "n2"
+    },
+    "fitted_file": "spice/CGA3E3X7R1H105K080AB.lib",
+    "fit": {
+      "V0": "19.1 V",
+      "n": 1.82
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "New Product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:86195e5d80986916ba1cf5a34093828582e082e832016dc1487abaefac7d73e5",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:7d7c474b4990454e55be4ff77fddc59622d4fcfd5857de2e9e1f571d31747b3a",
+      "committed": false
+    }
+  ]
+}

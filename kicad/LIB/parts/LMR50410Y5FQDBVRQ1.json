@@ -1,0 +1,60 @@
+{
+  "mpn": "LMR50410Y5FQDBVRQ1",
+  "symbol": "LMR50410Y5FQDBVRQ1",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/LMR50410Y5FQDBVRQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/lmr50410-q1.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4 ROC",
+    "Input Voltage Abs Max": "p4",
+    "Output Voltage Range": "p3 device comparison; p5 VOUT-5V-Fixed 4.925–5.075 V",
+    "Output Current Max": "p4 ROC",
+    "Current Limit": "p5 typ, VIN 12 V",
+    "Switching Frequency": "p3",
+    "Quiescent Current": "p5 ISD typ (max 10 µA)",
+    "Max Operating Temperature": "p1 grade 1 ambient",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Y5F = fixed 5 V, FPWM: connect FB (pin 3) straight to VOUT, no divider. The 80 µA non-switching IQ (old Nominal Supply Current) applies to PFM variants only.",
+    "Old Max Operating Temperature 150°C is the junction limit; grade 1 ambient is 125 °C. Old Min Supply 4V / Min Input 4.5V: datasheet 4 V, UVLO rising 3.75 V typ.",
+    "12-26 (short fields): Current Limit was \"1.6 A @ high side, peak; 1.1 A @ low side\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/slum772, subckt LMR50410Y5F-Q1_TRANS), but plain ngspice refuses it: subckt not instantiable (PARAMS: on the .SUBCKT line, PSpice form). Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:9c2c861a14621cdf8c5e618d776799d6f53235162b9f2ad9b78668d9f0631b9b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ab374baeb2812e288ddd10d9ae1a4621c3c1bd1e7dbd017f41ebfb4a79d7695c",
+      "committed": false
+    }
+  ]
+}

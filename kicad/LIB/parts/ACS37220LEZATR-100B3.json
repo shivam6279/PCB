@@ -1,0 +1,61 @@
+{
+  "mpn": "ACS37220LEZATR-100B3",
+  "symbol": "ACS37220LEZATR-100B3",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/ACS37220LEZATR-100B3.pdf",
+    "url": "https://www.allegromicro.com/-/media/files/datasheets/acs37220-ez-datasheet.pdf"
+  },
+  "sources": {
+    "Range": "p2 selection guide / p6, IP ±100 A",
+    "Interface": "p2 selection guide, sensitivity 13.2 mV/A, VQVO 1.65 V; p1 non-ratiometric",
+    "Accuracy": "p6 performance characteristics, ESENS ±2 %, VQVO_E ±10 mV; lifetime drift ESENS_LT, VQVO_LT",
+    "Supply Voltage Range": "p5, 3.3 V variant 3.15–3.45 V",
+    "Supply Current": "p5, IDD max 15.5 mA (no load)",
+    "Min Operating Temperature": "p3 absolute max TA -40 to 150 °C; p2 optimized range",
+    "Max Operating Temperature": "p3",
+    "Case/Package": "p1, 7-pin QFN with wettable flank (EZ), 4 mm × 4 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Bandwidth 150 kHz, response time 4 µs max, noise 4.2 mVrms (150 kHz BW); output load ≥10 kΩ and ≤4.7 nF (p5, p6).",
+    "Overcurrent fault: threshold set by VOC (0.33–1.32 V; 0.661 V or VOC tied low gives 100 A), error ±12 A, response 3 µs; FAULT is open drain, 10 kΩ pull-up (p5, p6).",
+    "Only 100 V RMS functional isolation (no safety isolation), creepage 1 mm (p3). Conductor 100 µΩ, 0.5 nH; current range limited by TJ max 165 °C, so the board copper sets the real continuous current.",
+    "Old Datasheet field was empty; set to the Allegro PDF (rev 8)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:daa3ac145dff6dbb15d6ef60426b02a9f475c40c420758e3a69de7873a054d5d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:fd59d4ed27dee3847d9537dce5aef9200eea5c68e324b50e616ed68342a4f6f7",
+      "committed": false
+    }
+  ]
+}

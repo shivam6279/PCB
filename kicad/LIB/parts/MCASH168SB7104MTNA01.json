@@ -1,0 +1,110 @@
+{
+ "mpn": "MCASH168SB7104MTNA01",
+ "symbol": "HMK107B7104MAHT",
+ "part_type": "Capacitor Ceramic",
+ "datasheet": {
+  "file": "datasheets/HMK107B7104MAHT.pdf",
+  "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MCASH168SB7104MTNA01"
+ },
+ "sources": {
+  "Manufacturer": "datasheet",
+  "Dielectric": "spec sheet (MCASH168SB7104MTNA01) characteristics table",
+  "Tolerance": "spec sheet (MCASH168SB7104MTNA01) characteristics table",
+  "Voltage Rating": "spec sheet (MCASH168SB7104MTNA01) characteristics table",
+  "Capacitance": "spec sheet (MCASH168SB7104MTNA01) characteristics table",
+  "Min Operating Temperature": "spec sheet -55 to +125 °C",
+  "Case/Package": "spec sheet dimensions",
+  "Max Operating Temperature": "spec sheet -55 to +125 °C",
+  "Mounting Technology": "SMD chip (datasheet)",
+  "Capacitance @ Rated Voltage": "Taiyo Yuden TY-COMPAS DC Bias characteristic (25 °C), typical"
+ },
+ "curves": {
+  "Capacitance change vs DC bias": {
+   "x_V": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0,
+    32.0,
+    36.0,
+    40.0,
+    44.0,
+    48.0,
+    52.0,
+    56.0,
+    60.0,
+    64.0,
+    68.0,
+    72.0,
+    76.0,
+    80.0,
+    84.0,
+    88.0,
+    92.0,
+    96.0,
+    100.0
+   ],
+   "y_%": [
+    0.0,
+    -1.62,
+    -6.66,
+    -13.76,
+    -21.39,
+    -29.23,
+    -36.65,
+    -43.57,
+    -49.87,
+    -55.24,
+    -59.84,
+    -63.79,
+    -67.24,
+    -69.97,
+    -72.47,
+    -74.65,
+    -76.54,
+    -78.19,
+    -79.65,
+    -80.95,
+    -82.1,
+    -83.12,
+    -84.03,
+    -84.85,
+    -85.59,
+    -86.27
+   ],
+   "source": "Taiyo Yuden TY-COMPAS DC Bias characteristic (25 °C) (change from the nominal capacitance)"
+  }
+ },
+ "notes": [
+  "Taiyo Yuden renamed the part: HMK107B7104MAHT is now MCASH168SB7104MTNA01 (spec sheet \"Previous PN\"). MPN kept as the library has it; maker files are under the new PN in maker\\HMK107B7104MAHT.",
+  "Strong DC bias for a 100 V part (TY-COMPAS): -38 % at 25 V, -69 % at 50 V, -86 % at 100 V.",
+  "model.fit: ESR from the maker |Z| minimum (23.4 MHz, 27.2 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+  "SPICE: Taiyo Yuden's \"Standard Model\" netlist from TY-COMPAS, 25 °C and 0 V DC bias; it does not follow DC bias. Sim.Library links the DC-bias fit instead (spice\\HMK107B7104MAHT.lib, fitted to the maker bias points, same pins); the maker's netlist is staged beside it, unlinked, in spice\\HMK107B7104MAHT\\ for 0 V work.",
+  "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+  "Old Datasheet field was empty; set to datasheet_url.",
+  "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+  "fixed 12-25: MPN HMK107B7104MAHT -> MCASH168SB7104MTNA01 (maker rename, same part; both active at Digi-Key/Mouser); symbol renamed",
+  "12-25: combined model: maker network + DC bias from Taiyo Yuden TY-COMPAS (measured, ty_CDCBA.json): Sim.Library links spice/MCASH168SB7104MTNA01_bias.lib (subckt MCASH168SB7104_TNA01, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/32.09 V)^1.65) (pad/fringe C27, C28, C29 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 3.8 % of the 45 maker points, 12.5 % of nominal at the rated 100 V. The simple fit spice/HMK107B7104MAHT.lib stays, unlinked."
+ ],
+ "unsure": [],
+ "model": {
+  "origin": "maker + DC bias (combined)",
+  "file": "spice/MCASH168SB7104MTNA01_bias.lib",
+  "maker_file": "spice/HMK107B7104MAHT/MCASH168SB7104MTNA01.cir",
+  "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=MCASH168SB7104MTNA01&fileType=cir_file",
+  "why": "",
+  "fitted_file": "spice/HMK107B7104MAHT.lib"
+ },
+ "lifecycle": {
+  "value": "Active",
+  "checked": "2026-12-25",
+  "sources": {
+   "digikey": "Active",
+   "mouser": null
+  }
+ }
+}

@@ -1,0 +1,10 @@
+* MPL-AL5050-5R6: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 5.6e-06 H, DCR 0.02 Ω; saturates: L(I) = L0*(0.8496/(1+(|I|/10.85 A)^2)+0.1504), fitted to the MPL-AL5050-100 (10 µH) L vs current curve, p2, currents scaled by 8 A / 5.5 A (the two ISAT, p5); saturation ESTIMATED from Isat (no curve of this part): the 10 µH sibling's curve shape (p2) anchored at ISAT 8 A, L0 5.6 µH.
+* Terminals: 1 2. Datasheet: https://docs.rs-online.com/8567/A700000013717719.pdf
+.subckt MPL_AL5050_5R6 1 2
+R1 1 a 0.02
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=5.6e-06*(0.8496/(1+pow(abs(i(VL1s))/10.85,2))+0.1504)*v(L1x)
+.ends

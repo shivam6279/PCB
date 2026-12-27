@@ -1,0 +1,68 @@
+{
+  "mpn": "TPS62152RGTR",
+  "symbol": "TPS62152RGTR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/tps62151.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps62152.pdf?ts=1798096380893"
+  },
+  "sources": {
+    "Input Voltage Range": "p5 Electrical Characteristics VIN 3-17 V; p4 Recommended Operating Conditions",
+    "Input Voltage Abs Max": "p4 Absolute Maximum Ratings AVIN, PVIN -0.3 to 20 V",
+    "Output Voltage Range": "p3 Device Comparison Table TPS62152 = 3.3 V; p3 pin 8 DEF high = nominal +5 %",
+    "Output Current Max": "p1 Features, up to 1 A",
+    "Current Limit": "p5 ILIMF high-side forward current limit 1.4 min / 1.7 typ / 2.2 max A, VIN 12 V, TA 25 °C",
+    "Switching Frequency": "p3 pin 7 FSW (approx. values, typical operation); p1 Description 2.5 MHz typ",
+    "Feedback Voltage": "p5 VFB 800 mV applies to the adjustable TPS62150 only",
+    "Quiescent Current": "p5 IQ 17 µA typ, 30 µA max, EN high, not switching",
+    "Min Operating Temperature": "p4 Recommended Operating Conditions, junction TJ",
+    "Max Operating Temperature": "p4 Recommended Operating Conditions, junction TJ (abs max TJ 150 °C)",
+    "Topology": "p1 Features DCS-Control, synchronous step-down",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Fixed 3.3 V version: the FB pin is not used; TI recommends tying FB to AGND (p3 pin 5). VOS senses the output.",
+    "Old field Frequency 1.7MHz disagrees with the datasheet: FSW selects about 2.5 MHz (low) or 1.25 MHz (high); the datasheet wins.",
+    "Current limit 1.4-2.2 A (min-max) is the static high-side limit; it can be temporarily higher (p5 note 3).",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default).",
+    "12-26 (short fields): Output Voltage Range was \"3.3 V (fixed); 3.465 V @ DEF high\"; the field keeps the first rating only.",
+    "12-26 (short fields): Switching Frequency was \"2.5 MHz @ FSW low; 1.25 MHz @ FSW high\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Feedback Voltage: fixed-output part, the datasheet gives no feedback voltage for it (800 mV is the adjustable TPS62150's reference)"
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/TPS62152RGTR/TPS62152_TRANS.lib",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/slvm446",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ca0231ad0a1eff6d58b26dc507f39f6cebf426258919f789398a323106c2a822",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c0d7d9a16973f20da66e4938344316a8dbe756021d7a574cf769aa566fc67a2e",
+      "committed": false
+    }
+  ]
+}

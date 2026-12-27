@@ -1,0 +1,65 @@
+{
+  "mpn": "PIC32MZ2048EFG064T-I/PT",
+  "symbol": "PIC32MZ2048EFG064T-I_PT",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/Microchip_PIC32MZ_EF_family.pdf",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/PIC32MZ-Embedded-Connectivity-with-Floating-Point-Unit-Family-Data-Sheet-DS60001320H.pdf"
+  },
+  "sources": {
+    "Core": "p1, MIPS M-Class (microAptiv) with FPU, DSP, MMU",
+    "Max Clock": "p626 DC5 / p640 OS51: -40 to +85 °C, 200 MHz (speed blank = up to 200 MHz, p717); the 252 MHz rating is only for the devices marked (3) in tables 1-2",
+    "Supply Voltage Range": "p1 operating conditions; p626 DC5 2.1–3.6 V",
+    "Min Operating Temperature": "p717 product identification, I = -40 to +85 °C",
+    "Max Operating Temperature": "p717",
+    "Flash": "p3 table 2, PIC32MZ2048EFG064 program memory 2048 KB",
+    "RAM": "p3 table 2, data memory 512 KB",
+    "Case/Package": "p717, PT = 64-lead 10 x 10 x 1 mm TQFP",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Max clock is 200 MHz for this part: the 252 MHz on the datasheet front page applies only to the EFH devices marked (3) (p2-3). With USB on, SYSCLK must be 60–200 MHz (p640).",
+    "No CAN and no crypto engine on the EF E/G variants (F/K and H/M have CAN; K/M add crypto) (p2-3 table 1/2).",
+    "Old fields Price, ALTIUM_VALUE, MF, MP, SnapEDA_Link, Availability (Altium/SnapEDA leftovers; MP and SnapEDA_Link pointed to the PIC32MZ2048EFG064T-I/PT) are dropped, as are Clock Frequency, Frequency, RAM Size and Min/Max Supply Voltage that repeat list fields.",
+    "VUSB3V3 must be powered (3.3 V) even when USB is unused; VCAP-less core (internal regulator). Check the 'Guidelines for Getting Started' (p44 onward) for decoupling and MCLR.",
+    "T = tape and reel.",
+    "Symbol pin name typos: pin 24 \"AN6TDO//PMA12/RB11\" should be TDO/AN6/PMA12/RB11; pins 52 and 53 \"~{SQICS0!/RPD4/PMWR/RD4}\" put the overbar over the whole name, it should cover SQICS0 / SQICS1 only (\"~{SQICS0}/RPD4/PMWR/RD4\"). Fix in the symbol.",
+    "fixed 12-25: pin 24 AN6TDO//PMA12/RB11 -> TDO/AN6/PMA12/RB11; overbar on 52/53 now on SQICS0 / SQICS1 only: ~{SQICS0}/RPD4/PMWR/RD4, ~{SQICS1}/RPD5/PMRD/RD5 (datasheet p4 table 2).",
+    "fixed 12-25: pin 23 name order -> TMS/CVREFOUT/AN5/RPB10/PMA13/RB10 (datasheet p4, 64-pin table)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:68bb682c6b9f0f2c9c14064848ba6359bff76e491cb406a5f99812c9a0c7cb69",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:9cdc2f3a60666d0718c97342127ef252cf3f2b21fb8b684e9f05417dfe651c33",
+      "committed": false
+    }
+  ]
+}

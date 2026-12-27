@@ -1,0 +1,62 @@
+{
+  "mpn": "LM5109BSD/NOPB",
+  "symbol": "LM5109BSD_NOPB",
+  "part_type": "Gate Driver",
+  "datasheet": {
+    "file": "datasheets/LM5109BSD_NOPB.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/lm5109b.pdf"
+  },
+  "sources": {
+    "Supply Voltage Range": "p4 ROC",
+    "Supply Voltage Abs Max": "p4 VDD to VSS",
+    "High-Side Voltage Max": "p4 ROC HS, abs max HB",
+    "Peak Source Current": "p5 IOHL/IOHH",
+    "Peak Sink Current": "p5 IOLL/IOLH",
+    "Propagation Delay": "p6 typ (max 56 ns over temperature)",
+    "UVLO": "p5 typ",
+    "Max Operating Temperature": "p4 ROC junction",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Temperatures are junction (the datasheet gives no ambient range).",
+    "Delay matching 2 ns typ, 15 ns max (p6).",
+    "12-26 (short fields): High-Side Voltage Max was \"90 V @ HS; 108 V @ HB (abs max)\"; the field keeps the first rating only.",
+    "12-26 (short fields): Propagation Delay was \"30 ns @ turn-off; 32 ns @ turn-on\"; the field keeps the first rating only.",
+    "12-26 (short fields): UVLO was \"6.7 V @ VDD rising; 6.6 V @ HB rising\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/snvmam8, subckt LM5109B_TRANS), but plain ngspice refuses it: PSpice syntax, ngspice: undefined parameter [temp] and switch model type mismatches. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:4f6a652702e116a15892adbf78903a10e8b6e04a11ee4e3974cd1d9db0c5b0ae",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b909faf45efa0accd79dca452a1085f7755afaec20d67256b36d0b50ae1e3644",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+* HMF316B7103KFHT: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-08 F, ESR 0.0697 Ω, ESL 7.49e-10 H, DC bias C/(1+(V/266.073 V)^3.0).
+* Terminals: 1 2. Datasheet: https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASH31QHB7103KTNA01
+.subckt HMF316B7103KFHT 1 2
+R1 1 a 0.0697
+L1 a b 7.49e-10
+C1 b 2 C='1e-08/(1+pow(abs(v(b,2))/266.073,3.0))'
+.ends

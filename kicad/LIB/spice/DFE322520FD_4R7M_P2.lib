@@ -1,0 +1,10 @@
+* DFE322520FD-4R7M=P2: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 4.7e-06 H, DCR 0.075 Ω; saturates: L(I) = L0*(0.93436/(1+(|I|/5.866 A)^2.411)+0.06564), fitted to Isat 4.3 A typ (L -30 %, p2) with the metal-composite curve shape of Cyntec HTEH20120H-2R2MSR; saturation ESTIMATED from Isat (no curve): metal-composite shape (HTEH20120H-2R2MSR fit: n 2.411, floor 0.066) anchored at L -30 % at 4.3 A typ.
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/inductor/J(E)TE243A-9104_PDF_INDUCTOR
+.subckt DFE322520FD_4R7M_P2 1 2
+R1 1 a 0.075
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=4.7e-06*(0.93436/(1+pow(abs(i(VL1s))/5.866,2.411))+0.06564)*v(L1x)
+.ends

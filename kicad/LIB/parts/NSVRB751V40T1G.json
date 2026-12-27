@@ -1,0 +1,62 @@
+{
+  "mpn": "NSVRB751V40T1G",
+  "symbol": "NSVRB751V40T1G",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/NSVRB751V40T1G.pdf",
+    "url": "https://www.onsemi.com/pdf/datasheet/rb751v40t1-d.pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "p1, maximum ratings, VR (DC); peak VRM 40 V",
+    "Forward Current": "p1, IF",
+    "Forward Voltage": "p2, max (typ 0.28 V)",
+    "Reverse Leakage": "p2, max (typ 300 nA)",
+    "Surge Current": "p1, IFSM",
+    "Junction Capacitance": "p2, typ (max 2.5 pF), 1 MHz",
+    "Reverse Recovery Time": "p2 gives only the test circuit, no value",
+    "Min Operating Temperature": "p1, TJ",
+    "Max Operating Temperature": "p1, TJ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old field \"Voltage - DC Reverse (Vr) (Max) = 40V\" disagrees: the datasheet rates DC reverse voltage VR = 30 V; 40 V is the peak VRM. Reverse Voltage = 30 V here (matches the old Description \"30V\").",
+    "Forward fit from Fig. 2 (25 °C curve): 0.1 mA @ 0.25 V, 10 mA @ 0.40 V. That curve passes ~0.32 V at 1 mA while the table says 0.28 V typ: the datasheet is not self-consistent; the model follows the curve.",
+    "Old Datasheet field used the /pub/Collateral address; datasheet_url (/pdf/datasheet/) is used.",
+    "Symbol pin 1 = anode, pin 2 = cathode; the onsemi pinout numbers the cathode 1. The footprint SOD323 has its cathode bar at pad 2, so the library is consistent with itself."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/NSVRB751V40T1G.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:79bade611fb70c9030c5af56e6a163dd628d3cbaa4ca25e0883002bb05ee9578",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:03cff5b4143ec3e5c6e96ac3180628a764e00fec6a3b5f58a8b2f638bb1585ea",
+      "committed": false
+    }
+  ]
+}

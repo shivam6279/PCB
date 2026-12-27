@@ -1,0 +1,60 @@
+{
+  "mpn": "IMB06ITS",
+  "symbol": "IMB06ITS",
+  "part_type": "Relay",
+  "datasheet": {
+    "file": "datasheets/IMB06ITS.pdf",
+    "url": "https://www.farnell.com/datasheets/3959774.pdf"
+  },
+  "sources": {
+    "Coil Resistance": "p2 coil table, code 06, ±10 %",
+    "Contact Current": "p2, rated current 2 A",
+    "Contact Voltage": "p2, high load (I) version max switching voltage",
+    "Operate Time": "p2, typ 1 ms, max 3 ms",
+    "Min Operating Temperature": "p3 ambient temperature",
+    "MPN": "p6, IMB06ITS = 2-1462041-7",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Coil is polarised: pin 1 = +, pin 8 = - (p3 terminal assignment, top view); contact 3-6.",
+    "High-load version: switching power 60 W / 150 VA; 400 V DC only at 0.15 A (UL ratings p2). Operate voltage 9 V, release 1.2 V.",
+    "Footprint field is \"LIB:Copy of J1071AS48VDC.36\": check it matches the IM-B THT pattern (p4).",
+    "fixed 12-25: footprint renamed Copy of J1071AS48VDC.36 -> IMB06ITS (pads match TE IM-B THT layout p4, unchanged)",
+    "12-26 (short fields): Contact Voltage was \"250 V AC; 400 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:06a6acbf6e6a4ea87f4d161ebe066f963caa6bafafb852f5428cd1e5e8c3d511",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:82251278dd880db06f36e640c2e6a0c8afcbc1681640fc6e21f73c0dcb16cd13",
+      "committed": false
+    }
+  ]
+}

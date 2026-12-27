@@ -1,0 +1,61 @@
+{
+  "mpn": "MIC5504-3.3YM5-TR",
+  "symbol": "MIC5504-3.3YM5-TR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/MIC5504.pdf",
+    "url": "https://www.farnell.com/datasheets/4830128.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "DS p3 operating ratings",
+    "Input Voltage Abs Max": "DS p3",
+    "Dropout": "DS p3 typ (max 380 mV)",
+    "Quiescent Current": "DS p3 IGND typ at 0 mA (max 55 µA)",
+    "PSRR": "DS p3, COUT 1 µF",
+    "Output Capacitor Required": "DS section 4.2",
+    "Min Operating Temperature": "DS p5 operating junction temperature",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Output accuracy ±2 % (±3 % over temperature); current limit 400-900 mA; EN has a 4 MΩ pull-down; output discharged through 25 Ω when disabled.",
+    "Datasheet PDF is a PCN wrapper (Nov 2026) around DS20006006D; the PCN adds a list of obsolete devices to the product identification page: check that this order code is still active.",
+    "SOT23-5 pinout: 1 VIN, 2 GND, 3 EN, 4 NC, 5 VOUT.",
+    "The symbol names pin 4 \"BYP\": on the MIC5504 SOT23-5 pin 4 is NC (no bypass pin). Rename it.",
+    "fixed 12-25: pin 4 BYP -> NC, type no_connect (datasheet table 3-1: SOT23-5 pin 4 NC)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "no plain SPICE model published (Microchip offers MPLAB Mindi simulator models only)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:c2b96bbf0ab1143d81224c4b8eda6805cba19785cbe2b8349fcfd147ac097063",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d996c5d489cd97ce5e8f3db8a94ab6d895d3556ac130e6580990e30e24b27b18",
+      "committed": false
+    }
+  ]
+}

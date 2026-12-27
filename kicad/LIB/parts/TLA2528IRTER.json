@@ -1,0 +1,58 @@
+{
+  "mpn": "TLA2528IRTER",
+  "symbol": "TLA2528IRTER",
+  "part_type": "ADC/DAC",
+  "datasheet": {
+    "file": "datasheets/TLA2528IRTER.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tla2528.pdf"
+  },
+  "sources": {
+    "Resolution": "p1",
+    "Sample Rate": "p16 table 4 (CLK_DIV 0000b)",
+    "Reference": "p3, AVDD is the ADC reference",
+    "ENOB": "p5 SINAD 73.2 dB typ, ENOB = (SINAD – 1.76)/6.02",
+    "Max Operating Temperature": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "AVDD 2.35–5.5 V, DVDD 1.65–5.5 V (p1). AVDD is the reference: its noise goes straight into the result."
+  ],
+  "unsure": [
+    "Sample Rate: 1 MSPS is the internal sampling clock option; reading results over I2C limits the real throughput well below that. The datasheet table gives no single throughput number.",
+    "ENOB: calculated from SINAD, the datasheet only shows ENOB as a curve (p10)."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:58723773bc3570c40742798df06b9a5890627363a9430dc8c4aabec444673d75",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:9722317a66c6d059c8c7b1b1fd28e350eb5f884f6e3fbc1a95bf4d999a104f06",
+      "committed": false
+    }
+  ]
+}

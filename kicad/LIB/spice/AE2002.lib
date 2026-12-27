@@ -1,0 +1,14 @@
+* AE2002: FITTED by Kiluminium from datasheet values, not the maker's model.
+* two windings of L 0.000143 H, DCR 0.005 Ω each, k 0.999444, SRF 3.3e+07 Hz (Cp 1.62658e-13 F, Rp 38600 Ω each); no saturation in the model.
+* Terminals: 1 2 3 4. Datasheet: https://yageogroup.com/content/datasheet/asset/file/DATASHEET_A100-A
+.subckt AE2002 1 2 3 4
+R1 1 a 0.005
+L1 a 2 0.000143
+R2 3 b 0.005
+L2 b 4 0.000143
+K1 L1 L2 0.999444
+C1 a 2 1.62658e-13
+R3 a 2 38600
+C2 b 4 1.62658e-13
+R4 b 4 38600
+.ends

@@ -1,0 +1,8 @@
+* GRT188C71C225KE13D: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-06 F, ESR 0.0064 Ω, ESL 4.46e-10 H, DC bias C/(1+(V/8.31764 V)^1.75).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT188C71C225KE13-01A-EN_PDF_CERAMICCAPACITORSMD
+.subckt GRT188C71C225KE13D 1 2
+R1 1 a 0.0064
+L1 a b 4.46e-10
+C1 b 2 C='2.2e-06/(1+pow(abs(v(b,2))/8.31764,1.75))'
+.ends

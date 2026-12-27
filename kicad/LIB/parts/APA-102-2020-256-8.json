@@ -1,0 +1,79 @@
+{
+  "mpn": "APA-102-2020-256-8",
+  "symbol": "APA-102-2020-256-8",
+  "part_type": "Smart LED",
+  "datasheet": {
+    "file": "datasheets/APA-102-2020-256-8.pdf",
+    "url": "https://cdn-shop.adafruit.com/product-files/3341/APA102-2020-8A+LED+Datasheet.pdf"
+  },
+  "sources": {
+    "Luminous Intensity": "p3, typ at IF 18 mA, VDD 5 V, 25 °C",
+    "Wavelength": "p3, dominant wavelength min–max at IF 18 mA",
+    "Min Operating Temperature": "p2, operating temperature range -40 to +85 °C (ambient)",
+    "Max Operating Temperature": "p2",
+    "Case/Package": "p1 outline, p6 dimensions",
+    "Protocol": "p4/p5: clock + data 2-wire serial, APA102 frame (5-bit global brightness)",
+    "Supply Voltage Range": "p3, electrical characteristics, Vdd 5.0–5.5 V (abs max 5.5 V, p2)",
+    "Data Rate": "p3, FCLK 5 MHz; p2, 15 MHz rating",
+    "Supply Current": "p3, static IDD 0.7 mA; p2, IOMAX 18 mA per channel",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The datasheet is for APA-102-2020-256-8A by Shenzhen Normand Electronic (Adafruit copy); the library MPN has no trailing A and the old Manufacturer/MF said iPixel LED Light Co. (from SnapEDA). The datasheet's maker is used: check which maker's part you actually buy.",
+    "Pin numbering: the datasheet's pin table (p7) numbers 6 functions (1 CO, 2 VDD, 3 CI, 4 DO, 5 GND, 6 DI) on an 8-pad part, while the symbol has 8 pins (1 VDD, 2 CO, 3 DO, 4 DI, 5 CI, 6 GND, 7 GND, 8 VDD). Check the symbol and footprint against the pad drawing (p6/p7) before use.",
+    "Supply VDD 5.0–5.5 V (abs max 5.5 V, lower than the 1515's); data clock 5 MHz recommended (15 MHz max); static current 0.7 mA.",
+    "Part Type is now Smart LED (approved 2026-12-24): Forward Voltage and Forward Current Max are not on its list; the LEDs run at up to 18 mA per channel from the built-in driver.",
+    "confirmed 12-25: Manufacturer Shenzhen Normand Electronic (the datasheet and the -256-8 part number are theirs; SnapEDA had iPixel LED Light)",
+    "12-25 (libfix2): Footprint LED_APA-102-2020-256-8 set to the recommended pad layout of the Normand datasheet p6: the two middle pads (7 GND, 8 VDD) 0.45 → 0.3 mm wide and 0.7 mm long, each flush with the outer edge of its corner pads (centres y ±0.825; were 0.45 x 0.8 at y 0.4 and 0.45 x 0.5 at y -0.575); the six side pads 0.65 x 0.45 → 0.7 x 0.55 mm on the same centres (x ±0.8, rows 0.9 mm apart). Pins unchanged (card 2)"
+  ],
+  "unsure": [
+    "Manufacturer: datasheet says Shenzhen Normand Electronic, the old field iPixel LED Light; the MPN (-8 vs -8A) does not settle it",
+    "Datasheet: third-party host (Adafruit); no maker copy found"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Smart LED (LEDs with a built-in driver): the list gives no model"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "not carried (tried APA-102-2020-256-8, APA102-2020-256-8, APA-102-2020, APA102-2020, APA1022020); only SparkFun 14608 board = Obsolete (not the maker's part)",
+      "mouser": "not carried (same variants); only Adafruit 3341 10-pack (no lifecycle)",
+      "maker": "Shenzhen Normand (normandled.com) lists APA-102-2020-256-6A/8A with datasheets posted (checked 2026-12-26)",
+      "maker_url": "https://www.normandled.com/product/view/id/832.html",
+      "other": "LCSC lists Led-Color 'APA102-2020 SuperLED' (other maker); no Normand notice found"
+    },
+    "reason": "maker page lists the part as a current product"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d9c7bb11bc7ed167e17710ceecc33296bd44d9702d4a99599bf7b4439ef5d540",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:7785b38c9733c7e8aedb7617012b3c96ffd7e5cd45bc6edcfc8033ca37d671b8",
+      "committed": false
+    },
+    {
+      "rev": 3,
+      "date": "2026-12-25 23:40",
+      "message": "Footprint LED_APA-102-2020-256-8 set to the recommended pad layout of the Normand datasheet p6: the two middle pads (7 GND, 8 VDD) 0.45 → 0.3 mm wide and 0.7 mm long, each flush with the outer edge of its corner pads (centres y ±0.825; were 0.45 x 0.8 at y 0.4 and 0.45 x 0.5 at y -0.575); the six side pads 0.65 x 0.45 → 0.7 x 0.55 mm on the same centres (x ±0.8, rows 0.9 mm apart). Pins unchanged (card 2)",
+      "what": "",
+      "fingerprint": "v1:bb182c3611b8690a0f364a973601740872de3b5a3f53ba52451fcd5168d536d6",
+      "committed": false
+    }
+  ]
+}

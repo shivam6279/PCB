@@ -1,0 +1,64 @@
+{
+  "mpn": "LM25085SD/NOPB",
+  "symbol": "LM25085SD_NOPB",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/LM25085SD_NOPB.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/lm25085.pdf?ts=1798100243953"
+  },
+  "sources": {
+    "Input Voltage Range": "p4 Recommended Operating Conditions VIN 4.5-42 V; p3 pin 8",
+    "Input Voltage Abs Max": "p4 Absolute Maximum Ratings VIN to GND -0.3 to 45 V",
+    "Output Voltage Range": "p1 Features adjustable from 1.25 V; PFET allows 100 % duty cycle",
+    "Switching Frequency": "p1 Features programmable switching frequency to 1 MHz; p13 RT equation",
+    "Feedback Voltage": "p5 VREF 1.225/1.25/1.275 V",
+    "Quiescent Current": "p5 IIN operating current non-switching 1.25 mA typ, 1.75 mA max (FB 1.4 V, excludes RT current)",
+    "Current Limit": "p5 IADJ 32/40/48 µA; p3 pin ADJ: threshold set by RADJ with the sense resistor or PFET Rds(on)",
+    "Min Operating Temperature": "p4 operating junction temperature",
+    "Max Operating Temperature": "p4 operating junction temperature",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "This is a CONTROLLER: it drives an external P-channel MOSFET and needs an external diode, so Output Current Max depends on the external FET, diode and inductor.",
+    "Current limit is set externally: RADJ from VIN to ADJ (IADJ 40 µA typ) against the sense resistor or the PFET's Rds(on).",
+    "Gate driver: 1.75 A source / 1.5 A sink peak (p5); VIN-VCC regulator about 7.7 V."
+  ],
+  "unsure": [
+    "Output Current Max: controller, depends on the external PFET",
+    "Current Limit: set by RADJ and the sense element, no fixed value in the datasheet"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice transient model (SNVMAF8.ZIP, https://www.ti.com/lit/zip/snvmaf8), downloaded to maker\\LM25085SD_NOPB\\snvmaf8\\, but it does not load in ngspice with the models.py --check run: PSpice IF() expressions ('no such function if'), circuit not parsed"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:33a1b4e1dfec3740184f2791cf42388a69c3668d13e6755dffc37910929709c2",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:07960e61e2feb833c061f9d9cedae526279eaa61df51c03f267e5a78a4e67f95",
+      "committed": false
+    }
+  ]
+}

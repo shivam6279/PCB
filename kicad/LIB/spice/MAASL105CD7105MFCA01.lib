@@ -1,0 +1,8 @@
+* MAASL105CD7105MFCA01: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-06 F, ESR 0.00899 Ω, ESL 3.17e-10 H, DC bias C/(1+(V/8.70964 V)^2.1).
+* Terminals: 1 2. Datasheet: https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASL105CD7105MFCA01
+.subckt MAASL105CD7105MFCA01 1 2
+R1 1 a 0.00899
+L1 a b 3.17e-10
+C1 b 2 C='1e-06/(1+pow(abs(v(b,2))/8.70964,2.1))'
+.ends

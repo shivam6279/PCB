@@ -1,0 +1,9 @@
+* MAL215099704E3: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 0.00022 F, ESR 0.25 Ω, ESL 1.1e-08 H, leakage 0.000176 A at 80 V.
+* Terminals: 1 2. Datasheet: https://www.vishay.com/docs/28395/150crz.pdf
+.subckt MAL215099704E3 1 2
+R1 1 a 0.25
+L1 a b 1.1e-08
+C1 b 2 0.00022
+R2 b 2 454545
+.ends

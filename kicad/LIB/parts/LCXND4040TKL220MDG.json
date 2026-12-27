@@ -1,0 +1,72 @@
+{
+  "mpn": "LCXND4040TKL220MDG",
+  "symbol": "NRS4018T220MDGJV",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/NRS4018T220MDGJV.pdf",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=LCXND4040TKL220MDG"
+  },
+  "sources": {
+    "Inductance": "p1 22 uH ±20 %, measuring frequency 100 kHz",
+    "Saturation Current": "p1, Saturation Current (max) 0.9 A, (typ) 0.92 A (ΔL 30 %); rated",
+    "Rated Current": "p1 Rated Current (max) 0.72 A = temperature rise current (ΔT = 40 °C)",
+    "DC Resistance": "p1 DC Resistance (max) 0.348 Ω, typ 0.29 Ω",
+    "Self-Resonant Frequency": "p1 SRF (min) 15 MHz",
+    "Min Operating Temperature": "p1 -40 to +125 °C including self heating"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0.01,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2
+      ],
+      "y_µH": [
+        19.27,
+        18.8,
+        18.13,
+        17.33,
+        16.39,
+        15.63,
+        14.59,
+        13.16,
+        10.72
+      ],
+      "page": 2
+    }
+  },
+  "notes": [
+    "PN RENAMED: Taiyo Yuden now calls NRS4018T220MDGJV \"LCXND4040TKL220MDG\" (LCXN series, AEC-Q200).",
+    "OLD FIELD WRONG: Current Rating 900 mA is the saturation current; the rated (temperature rise) current is 720 mA.",
+    "L at 0 A on the curve is about 19 µH (typical, inside -20 %).",
+    "Maker model: Taiyo Yuden TY-COMPAS SPICE (General Type, 25 °C, 0 A bias): small-signal only, no saturation.",
+    "Old Datasheet field was empty; set to datasheet_url. Old Case/Package \"4x4\" made exact.",
+    "fixed 12-25: MPN NRS4018T220MDGJV -> LCXND4040TKL220MDG (maker rename, same part; both active at Digi-Key/Mouser); symbol renamed",
+    "12-25: Saturation Current 900 mA @ ΔL -30 %; 920 mA typ @ ΔL -30 % from p1, Saturation Current (max) 0.9 A, (typ) 0.92 A (ΔL 30 %); model saturates (fitted to the L vs DC bias curve, p2).",
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+  ],
+  "unsure": [
+    "Shielded: the spec sheet does not say (no old field either)."
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/NRS4018T220MDGJV/LCXND4040TKL220MDG.cir",
+    "maker_file": "",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=LCXND4040TKL220MDG&fileType=cir_file",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  }
+}

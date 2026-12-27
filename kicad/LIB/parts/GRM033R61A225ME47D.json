@@ -1,0 +1,129 @@
+{
+  "mpn": "GRM033R61A225ME47D",
+  "symbol": "GRM033R61A225ME47D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRM033R61A225ME47D.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/490_Chip_Multilayer_CAT2021_MLCC.pdf"
+  },
+  "sources": {
+    "Capacitance": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Tolerance": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Voltage Rating": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Dielectric": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Min Operating Temperature": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Max Operating Temperature": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Case/Package": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Mounting Technology": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Manufacturer": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "MPN": "Murata Chip Monolithic Ceramic Capacitors catalog C02E (Digi-Key copy) p102 GRM series part number list (0.6x0.3 mm, 10 Vdc X5R 2.2 µF ±20 %)",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Size / Dimension": "Digi-Key product data",
+    "Thickness (Max)": "Digi-Key product data",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1Vrms), typical",
+    "Lifecycle": "Digi-Key Active (GRM033R61A225ME47D, stock 0), Mouser no status (stock 6757), 2026-12-25"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        0.4,
+        0.8,
+        1.2,
+        1.6,
+        2.0,
+        2.4,
+        2.8,
+        3.2,
+        3.6,
+        4.0,
+        4.4,
+        4.8,
+        5.2,
+        5.6,
+        6.0,
+        6.4,
+        6.8,
+        7.2,
+        7.6,
+        8.0,
+        8.4,
+        8.8,
+        9.2,
+        9.6,
+        10.0
+      ],
+      "y_%": [
+        0.0,
+        -3.35,
+        -10.94,
+        -20.64,
+        -30.79,
+        -40.36,
+        -48.84,
+        -56.05,
+        -62.03,
+        -66.92,
+        -70.89,
+        -74.12,
+        -76.75,
+        -78.91,
+        -80.73,
+        -82.27,
+        -83.62,
+        -84.81,
+        -85.89,
+        -86.88,
+        -87.77,
+        -88.58,
+        -89.28,
+        -89.86,
+        -90.28,
+        -90.5
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "Datasheet: Murata's per-part reference sheet (pim.murata.com) answered with its bot check (HTTP 403), so the file is the Murata catalog as Digi-Key serves it (the API's DatasheetUrl); p102 lists this part.",
+    "TLV74033: 2.2 µF in 0201 keeps little at 5 V / 3.3 V (see the DC-bias curve); the TLV740 needs ≥ 1 µF effective at OUT.",
+    "DC bias (Murata SimSurfing, 25 °C, typical): -63.3 % at 3.3 V, -77.9 % at 5 V, -90.5 % at 10 V. Size the part for the capacitance at the working voltage, not the nominal value.",
+    "SPICE: combined model, Murata's own netlist (GRM033R61A225ME47.mod, murata.com netlist library v79, 0 V, 25 °C) with every network capacitor times 1/(1+(|V|/2.371 V)^1.62), fitted to the 200 SimSurfing DC-bias points: 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 5.3 % of the maker points, 7.0 % of nominal at the rated 10 V. Sim.Library links spice/GRM033R61A225ME47D_bias.lib (subckt GRM033R61A225ME47, pins Port1 Port2); the maker's file is in spice/GRM033R61A225ME47D/.",
+    "2026-12-25: new part for placed stand-ins whose typed value is the intent: ESC_4in1 C6 C7 (both 3V3_LDO copies)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GRM033R61A225ME47D_bias.lib",
+    "maker_file": "spice/GRM033R61A225ME47D/GRM033R61A225ME47.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grm-n-v79 archive)",
+    "why": "",
+    "fit": {
+      "V0": "2.371 V",
+      "n": 1.62,
+      "zmin": [
+        6948629.461456517,
+        0.008386707412226867,
+        0.008318099341259164
+      ]
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 00:04",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b2b768a85314b3d1fab2d87f97a23dc7f9d4249a0cd9c5e57f2f646ca252a35c",
+      "committed": false
+    }
+  ]
+}

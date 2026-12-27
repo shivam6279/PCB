@@ -1,0 +1,49 @@
+{
+  "mpn": "CMT-8504-100-SMT-TR",
+  "symbol": "CMT-8504-100-SMT-TR",
+  "part_type": "Mechanical",
+  "datasheet": {
+    "file": "datasheets/CMT-8504-100-SMT-TR.pdf",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/dbc0db147a7677f989c2018f530410b5.pdf?productCode=C3811795"
+  },
+  "sources": {
+    "Min Operating Temperature": "p1 operating temperature",
+    "Case/Package": "p1 dimensions",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The list has no buzzer/transducer Part Type, so it is Mechanical (common fields only). Its data (p1): rated 5 Vo-p (1-6 Vo-p), 4,000 Hz, 100 dB @ 10 cm, 150 mA, coil 15 Ω (12-18 Ω), externally driven magnetic transducer: needs a square-wave drive and a flyback diode.",
+    "Old Max Operating Temperature 70 °C disagrees: datasheet says 85 °C.",
+    "Old field \"Operate Time\" 5 ms is not in the datasheet (looks copied from a relay); consider deleting it. Old \"Voltage Rating\" 5V is the rated 5 Vo-p.",
+    "Manufacturer was empty; the sheet says CUI Devices (now Same Sky). Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [
+    "Part Type: Mechanical by elimination; add a Buzzer type if you want its fields kept."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:0b70594f6c6a4b8e4a11019b28288bd0cd096139b6cc95b01aea94582989e240",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a2d66d4daf822814662855a44e13816fdbb2edf8eec8c7d04845602d8c1d4678",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "mpn": "FD6288Q",
+  "symbol": "FD6288Q",
+  "part_type": "Gate Driver",
+  "datasheet": {
+    "file": "datasheets/FD6288Q.pdf",
+    "url": "https://www.100y.com.tw/pdf_file/80-Fortior-FD6288Q.pdf"
+  },
+  "sources": {
+    "Supply Voltage Range": "p2 §2 recommended: VCC 5.0..20 V",
+    "Supply Voltage Abs Max": "p2 §1 abs max: VCC -0.3..25 V",
+    "High-Side Voltage Max": "p2 §2 recommended VS max 250 V; §1 abs max VB -0.3..275 V",
+    "Peak Source Current": "p3 §3, IOH typ 1.5 A (1.1–1.9 A), VO 0 V, PW ≤ 10 µs, TA 25 °C, VCC = VBS = 15 V",
+    "Peak Sink Current": "p3 §3, IOL typ 1.8 A (1.3–2.3 A), VO 15 V, PW ≤ 10 µs",
+    "Propagation Delay": "p3 §4, ton typ 300 ns (max 450), toff typ 100 ns (max 160), TA 25 °C",
+    "UVLO": "p3 §3, VCCUV+/VBSUV+ typ 4.6 V, VCCUV-/VBSUV- typ 4.3 V",
+    "Min Operating Temperature": "p2 §2 recommended, ambient TA -40..125 °C",
+    "Max Operating Temperature": "p2 §2, ambient TA",
+    "Case/Package": "p1 (QFN24), p6 §6.2 pinout; 4x4 mm and the EP from the old field / LCSC listing 'QFN-24-EP(4x4)' (the datasheet gives no package drawing)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Dropped SnapEDA leftovers that belong to a different part, TI UCC27282DRCR (MF Texas Instruments, MP UCC27282DRCR, Package 'VSON-10 Texas Instruments', SnapEDA_Link, TI and DigiKey purchase links, Price, Availability, ALTIUM_VALUE).",
+    "Deadtime is fixed at 200 ns typ (100–300 ns) internally; outputs are in phase with the inputs.",
+    "Symbol pin names disagree with the datasheet (p6 Table 6-2), symbol not changed: pin 5 'MODE' and pin 21 'DT' are NC on the FD6288Q (pins 5, 7, 8, 21 are NC); the FD6288Q has no mode or deadtime pin. Pin 4 'GVDD' is VCC and pin 6 'GND' is COM. The other pins (LIN1-3 = 1-3, LO3/LO2/LO1 = 9/10/11, VS/HO/VB, HIN1-3 = 22-24) match.",
+    "The Datasheet link is a distributor mirror (100y.com.tw) of Fortior's Chinese datasheet REV_1.0; Fortior's own site is www.fortiortech.com.",
+    "Old Manufacturer 'Fortior Tech' becomes 'Fortior Technology'; Mounting Technology 'SMD' becomes 'Surface Mount'.",
+    "fixed 12-25: pins 5 MODE and 21 DT removed: on the FD6288Q both are NC (datasheet p6 table 6-2: 5, 7, 8, 21 NC). Pins 4 GVDD / 6 GND left as they are (datasheet VCC / COM).",
+    "12-26 (short fields): High-Side Voltage Max was \"250 V @ VS offset; 275 V @ VB abs max\"; the field keeps the first rating only.",
+    "12-26 (short fields): Propagation Delay was \"300 ns @ turn-on; 100 ns @ turn-off\"; the field keeps the first rating only.",
+    "12-26 (short fields): UVLO was \"4.6 V @ VCC/VBS rising; 4.3 V @ falling\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Case/Package: body size and exposed pad are not in the datasheet (no package drawing); from the old field and the LCSC listing."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Fortior publishes no SPICE model (none found on fortiortech.com or in a web search)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried (tried FD6288Q, FD6288)",
+      "mouser": "not carried (tried FD6288Q, FD6288)",
+      "maker": "Fortior HVIC Product Portfolio lists 'FD6288' among current HVICs, no status/EOL mark; Fortior FD6288 datasheet V1.6 (www.fortiortech.com) defines FD6288Q = QFN24 package of FD6288",
+      "maker_url": "https://www.fortiortech.com/en/product/hvic",
+      "other": "LCSC C328453 'FD6288Q' Fortior Tech, no status text; JLCPCB lists it"
+    },
+    "basis": "maker portfolio lists the device as a current product; FD6288Q is its QFN24 order code per the maker datasheet"
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a0e1cd8e56364a56cb132c7fed1e419aa3bc3653d7cb3b319386898c3c4881b5",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:57002b84e6b451ce5419b1f5e58baccd17c945a7c6f54bc599dce1b9b474b878",
+      "committed": false
+    }
+  ]
+}

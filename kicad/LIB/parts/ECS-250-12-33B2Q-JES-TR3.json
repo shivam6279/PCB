@@ -1,0 +1,66 @@
+{
+  "mpn": "ECS-250-12-33B2Q-JES-TR3",
+  "symbol": "ECS-250-12-33B2Q-JES-TR3",
+  "part_type": "Crystal",
+  "datasheet": {
+    "file": "datasheets/ECS-250-12-33B2Q-JES-TR3.pdf",
+    "url": "https://ecsxtal.com/store/pdf/ECX-33B2Q.pdf"
+  },
+  "sources": {
+    "Frequency": "p1 P/N guide / p2 developed frequencies: 250 = 25.000 MHz",
+    "Frequency Tolerance": "p1 P/N guide, tolerance J = ±20 ppm at +25 °C",
+    "Frequency Stability": "p1 P/N guide, stability E = ±50 ppm",
+    "Min Operating Temperature": "p1 P/N guide, temp range S = -40 to +125 °C",
+    "Max Operating Temperature": "p1 P/N guide, temp range S",
+    "Load Capacitance": "part number -12- = 12 pF (load specified in P/N)",
+    "ESR": "p1 ESR table, 20.000–25.999 MHz: 50 Ω max",
+    "Drive Level": "p1, DL 200 µW max",
+    "Case/Package": "p1, 3.2 x 2.5 mm footprint, pads 1/3 crystal, 2/4 GND",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old ESR field was \"50\" (no unit); the datasheet gives 50 Ω max at 25 MHz. Now written with its unit.",
+    "The P/N guide lists 8, 10, 18 pF and S as load examples; 12 pF is not printed but the load is \"specify in P/N\". Confirm 12 pF is a stocked option.",
+    "Stability option E carries a dagger: \"contact ECS for availability over extended temp range\" (-40 to 125 °C).",
+    "Pads 1 and 3 are the crystal (interchangeable), 2 and 4 GND; the model uses pins 1 and 3 only. TR3 = 3k per reel.",
+    "Fitted model: ESR is the max (no typical given), C0 2 pF from the datasheet, C1 not given so the template uses 5 fF."
+  ],
+  "unsure": [
+    "ESR, Drive Level: field holds the datasheet max",
+    "Load Capacitance: 12 pF not in the printed option list"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/ECS_250_12_33B2Q_JES_TR3.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5cd0c915c4ece7316731430364a25b56972e57baa42dd7483083505b797825de",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:94f74c29d177f4c7c6595caf25564c131b4b86eec0915f020dddbcfe3660075f",
+      "committed": false
+    }
+  ]
+}

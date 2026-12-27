@@ -1,0 +1,66 @@
+{
+  "mpn": "ACZRC5370B-G",
+  "symbol": "ACZRC5370B-G",
+  "part_type": "Zener",
+  "datasheet": {
+    "file": "datasheets/ACZRC5370B-G.pdf",
+    "url": "https://www.comchiptech.com/upload/2026_04_29/12_202604291438412ic0hnaEB0.pdf"
+  },
+  "sources": {
+    "Zener Voltage": "Rev D p3 electrical characteristics, ACZRC5370B-G row: Vz 56.0 V nominal @ Izt 20 mA",
+    "Tolerance": "p3 note 1, ±5 %",
+    "Power": "p1 maximum ratings, PD 5 W at TL 75 °C (5.0 mm² 1 oz land)",
+    "Zener Impedance": "p3, ZZT max 35 Ω @ 20 mA, ZZK max 280 Ω @ 1 mA",
+    "Min Operating Temperature": "p1 TJ -55 to +150 °C",
+    "Max Operating Temperature": "p1 TJ",
+    "Case/Package": "p1 mechanical data",
+    "Datasheet": "maker's product page PDF (Rev E, same values as the user's Rev D copy)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Other ratings (p3, row read off the rendered table: the text layer shifts the VR column by one row): IR max 0.5 µA @ VR 42.6 V; maximum DC Zener current IZM 86 mA; Vf max 1.2 V @ 1 A (p1). Marking 370B; cathode band.",
+    "Pinout: symbol pin 1 = C, pin 2 = A. The footprint LIB:ACZRC5370B-G draws a band line at x = -2.1 mm beside pad 1 (x = -3.24 mm), so pad 1 is the cathode side: agrees.",
+    "Datasheet field set to the maker PDF linked from comchiptech.com/en/product/Zener/ACZRC5370B-G, which is Rev E (2026-04-29); the datasheet in LIB\\datasheets is Rev D. Values for this part are the same in both.",
+    "Old \"Reverse Voltage 56V\" was the Zener voltage (the reverse standoff for leakage is 42.6 V); old Max Power Dissipation, Diode Type and Diode Element Material repeat list fields or the Part Type: dropped. Old Polarity \"Unidirectional\" kept. Old temperature fields read \"150Â°C\" / \"-55Â°C\" (a UTF-8 °C read as Latin-1); the list fields replace them.",
+    "SPICE: no maker model (the Comchip product page has the datasheet only). Fitted: breakdown 56 V at 20 mA, forward 1.2 V at 1 A. The Zener impedance is not in the model: a SPICE diode RS acts in both directions, and 35 Ω would make the forward drop 36 V at 1 A, so the breakdown is sharp (see unsure). Checked in ngspice: reverse 55.9 V at 1 mA, 56.1 V at 20 mA, 56.1 V at 40 mA.",
+    "12-26 (short fields): Zener Impedance was \"35 Ω @ Izt 20 mA; 280 Ω @ Izk 1 mA\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "model.fit vf 1.2 V @ 1 A is the datasheet maximum: no typical forward curve is given.",
+    "model: no Zzt (35 Ω max) in the fit; above 20 mA the model clamps harder than the real part (up to 35 Ω x 20 mA = 0.7 V more at 40 mA on the real one)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/ACZRC5370B_G.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:bd80f7d832fe014a3d10c0e8e8bac2f00ea328bf1f59e6ba41d9cc5eb1ee9680",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:92b415ba412d618fb64291c4b13aa11ce99ad5d337cca1dfd64322e0884d5fc8",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "mpn": "54-00265",
+  "symbol": "54-00265",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/54-00265.pdf",
+    "url": "https://www.tensility.com/pdffiles/54-00265.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "drawing 54-00265 rev A, Ratings",
+    "Voltage Rating": "drawing, Ratings",
+    "Min Operating Temperature": "drawing, Operating Temperature Range",
+    "Max Operating Temperature": "drawing",
+    "Total Current Rating": "LIB/datasheets/54-00265.pdf (Tensility drawing, M12 X-code 8 pos), p1 Ratings: \"Current: 0.5 A (all contacts) / 1 A (single contact)\".",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Pins 9–11 (S1–S3) are the shield legs (1 mm, 3 places); tie to chassis/shield.",
+    "Panel cutout PG9, 5 mm max panel; PCB 2.0 mm max; wave solder 260 °C max. IP67 mated only.",
+    "Contact resistance 10 mΩ max, 500 mating cycles, dielectric 500 V AC 1 min.",
+    "Old Max Current Rating 500mA is the all-contacts figure; a single contact may carry 1 A.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-25 (card 45): Total Current Rating 4 A @ all 8 contacts powered (0.5 A each): LIB/datasheets/54-00265.pdf (Tensility drawing, M12 X-code 8 pos), p1 Ratings: \"Current: 0.5 A (all contacts) / 1 A (single contact)\".",
+    "12-26 (short fields): Current Rating per Contact was \"1 A @ single contact; 0.5 A @ all contacts\"; the field keeps the first rating only.",
+    "12-26 (short fields): Voltage Rating was \"60 V DC; 50 V AC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f0ecd7c5cd255ca7960e098c3e495c4202e0b635a2bde6267c533ebc3c1349d0",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Total Current Rating from the maker's document (card 45); Assembly field: Wave (card 39)",
+      "what": "Total Current Rating added \"4 A @ all 8 contacts powered (0.5 A each)\"; Assembly added \"Wave\"",
+      "fingerprint": "v1:e1fe45f0bb8f20dcb12849ef81c7888b9d7c07d7a9c97c16b441cdd755b575f9",
+      "committed": false
+    }
+  ]
+}

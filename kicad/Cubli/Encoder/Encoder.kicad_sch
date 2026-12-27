@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "eeea1b1a-4e03-46ce-acbf-c37d471802d2")
+	(uuid "4ffac1dd-56b3-4c44-96a7-1b14bca503cb")
 	(paper "User" 431.8 279.4)
 	(title_block
 		(title "Top")
@@ -28,7 +28,7 @@
 					)
 				)
 			)
-			(property "Value" "61300111121"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -60,7 +60,7 @@
 					)
 				)
 			)
-			(property "Description" "WR-PHD Pin Header, THT, pitch 2.54mm, Single Row, Vertical, 1p"
+			(property "Description" "WR-PHD pin header, 1 position, 2.54 mm pitch, single row, vertical, through hole"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -75,7 +75,6 @@
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -93,7 +92,7 @@
 					)
 				)
 			)
-			(property "Gender" "Pin Header"
+			(property "Gender" "Male"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -104,7 +103,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Wurth Elektronik"
+			(property "Manufacturer" "Würth Elektronik"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -115,7 +114,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "THT"
+			(property "Mounting Technology" "Through Hole"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -126,7 +125,7 @@
 					)
 				)
 			)
-			(property "Operating Temperature" "-40 to +105degC"
+			(property "Assembly" "Wave"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -159,7 +158,7 @@
 					)
 				)
 			)
-			(property "Pin Number" "1"
+			(property "Positions" "1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -192,7 +191,7 @@
 					)
 				)
 			)
-			(property "Rated Current" "3A"
+			(property "Current Rating per Contact" "3A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -203,7 +202,7 @@
 					)
 				)
 			)
-			(property "Row Number" "Single"
+			(property "Rows" "1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -225,7 +224,7 @@
 					)
 				)
 			)
-			(property "Working Voltage" "250VAC"
+			(property "Voltage Rating" "250V AC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -247,11 +246,98 @@
 					)
 				)
 			)
+			(property "Part Type" "Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "WR-PHD 1p"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Operating Temperature" "-40°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Operating Temperature" "105°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Connector Type" "Header"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mating Part" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "61300111121_1_0"
 				(polyline
 					(pts
-						(xy -2.54 0)
-						(xy -2.54 -1.778)
+						(xy -2.54 0) (xy -2.54 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -274,11 +360,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -5.08)
-						(xy 0 0)
-						(xy -5.08 0)
-						(xy -5.08 -5.08)
-						(xy 0 -5.08)
+						(xy 0 -5.08) (xy 0 0) (xy -5.08 0) (xy -5.08 -5.08) (xy 0 -5.08)
 					)
 					(stroke
 						(width 0)
@@ -309,7 +391,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LIB:VJ0603V105MXQPW1BC"
+		(symbol "LIB:GCM188R71H104KA57D"
 			(pin_numbers
 				(hide yes)
 			)
@@ -332,7 +414,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "1µF"
+			(property "Value" "100nF"
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -355,7 +437,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf"
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM188R71H104KA57-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -366,7 +448,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 1UF 10V Y5V 0603"
+			(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0603, Murata GCM automotive (AEC-Q200)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -377,29 +459,7 @@
 					)
 				)
 			)
-			(property "Voltage Rating" "00V"
-				(at 2.54 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "MPN" "VJ0603V105MXQPW1BC"
+			(property "MPN" "GCM188R71H104KA57D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -410,7 +470,7 @@
 					)
 				)
 			)
-			(property "Applications" "General Purpose"
+			(property "Applications" "Automotive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -421,7 +481,7 @@
 					)
 				)
 			)
-			(property "Capacitance" "1µF"
+			(property "Capacitance" "100nF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -432,7 +492,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0603 (1608 Metric)"
+			(property "Case/Package" "0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -443,7 +503,7 @@
 					)
 				)
 			)
-			(property "Device Package" "0603 (1608 Metric)"
+			(property "Manufacturer" "Murata"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -454,7 +514,7 @@
 					)
 				)
 			)
-			(property "DigiKey Part Number" "720-1674-1-ND"
+			(property "Manufacturer Series" "GCM"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -465,7 +525,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Vishay Vitramon"
+			(property "Max Operating Temperature" "125°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -476,7 +536,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Series" "VJ"
+			(property "Min Operating Temperature" "-55°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -487,7 +547,7 @@
 					)
 				)
 			)
-			(property "Max Operating Temperature" "85°C"
+			(property "Mounting Technology" "Surface Mount"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -498,18 +558,7 @@
 					)
 				)
 			)
-			(property "Min Operating Temperature" "-25°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Mounting Technology" "SMD"
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -531,6 +580,17 @@
 					)
 				)
 			)
+			(property "Ratings" "AEC-Q200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Size / Dimension" "0.063\" L x 0.031\" W (1.60mm x 0.80mm)"
 				(at 0 0 0)
 				(show_name no)
@@ -542,7 +602,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "Y5V (F)"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -553,7 +613,7 @@
 					)
 				)
 			)
-			(property "Thickness (Max)" "0.034\" (0.87mm)"
+			(property "Thickness (Max)" "0.035\" (0.90mm)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -564,7 +624,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "±20%"
+			(property "Tolerance" "10%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -575,11 +635,98 @@
 					)
 				)
 			)
-			(symbol "VJ0603V105MXQPW1BC_1_0"
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "49.4nF @ 50V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GCM188R71H104KA57D_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GCM188R71H104KA57"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=Port1 2=Port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GCM188R71H104KA57D_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -591,8 +738,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -604,8 +750,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -617,8 +762,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -684,7 +828,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "AAS33001LLEATR"
+			(property "Value" ""
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -706,7 +850,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.allegromicro.com/~/media/files/datasheets/aas33001-datasheet.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -717,7 +861,7 @@
 					)
 				)
 			)
-			(property "Description" "360° circular vertical Hall angle sensor, SPI / PWM / ABI / UVW outputs, single die, TSSOP-14"
+			(property "Description" "360° circular vertical Hall (CVH) angle sensor, SPI / PWM / ABI / UVW outputs, 3.3 V interface, single die, TSSOP-14"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -729,13 +873,12 @@
 				)
 			)
 			(property "MPN" "AAS33001LLEATR"
-				(at 0 0 0)
+				(at 1.27 -14.605 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
@@ -783,7 +926,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -816,7 +970,7 @@
 					)
 				)
 			)
-			(property "Sensor Type" "Magnetic angle"
+			(property "Sensor Type" "Magnetic angle (circular vertical Hall)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -839,6 +993,105 @@
 				)
 			)
 			(property "ki_fp_filters" "*TSSOP14*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Sensor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Range" "0–360°"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Accuracy" "±1° max @ 25°C, ±1.3° max @ 150°C (300G, before linearization)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resolution" "12- or 15-bit SPI output; 12.47-bit effective @ 300G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Interface" "SPI (10 MHz, 3.3 V), PWM, ABI or UVW, Manchester"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "3.7–18V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Current" "15mA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1136,7 +1389,7 @@
 					)
 				)
 			)
-			(property "Value" "62000611121"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1168,7 +1421,7 @@
 					)
 				)
 			)
-			(property "Description" "WR-PHD Pin Header, THT, pitch 2mm, Single Row, Vertical, 6p"
+			(property "Description" "WR-PHD pin header, 6 position, 2 mm pitch, single row, vertical, through hole"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1183,7 +1436,6 @@
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1201,7 +1453,7 @@
 					)
 				)
 			)
-			(property "Gender" "Pin Header"
+			(property "Gender" "Male"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1212,7 +1464,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Wurth Elektronik"
+			(property "Manufacturer" "Würth Elektronik"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1223,7 +1475,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "THT"
+			(property "Mounting Technology" "Through Hole"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1234,7 +1486,7 @@
 					)
 				)
 			)
-			(property "Operating Temperature" "-40 to +105degC"
+			(property "Assembly" "Wave"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1267,7 +1519,7 @@
 					)
 				)
 			)
-			(property "Pin Number" "6"
+			(property "Positions" "6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1300,7 +1552,7 @@
 					)
 				)
 			)
-			(property "Rated Current" "2A"
+			(property "Current Rating per Contact" "2A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1311,7 +1563,7 @@
 					)
 				)
 			)
-			(property "Row Number" "Single"
+			(property "Rows" "1"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1333,7 +1585,7 @@
 					)
 				)
 			)
-			(property "Working Voltage" "200VAC"
+			(property "Voltage Rating" "200V AC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1355,11 +1607,98 @@
 					)
 				)
 			)
+			(property "Part Type" "Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "WR-PHD 6p"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Operating Temperature" "-40°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Operating Temperature" "105°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Connector Type" "Header"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mating Part" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "62000611121_1_0"
 				(polyline
 					(pts
-						(xy -15.24 0)
-						(xy -15.24 -1.778)
+						(xy -15.24 0) (xy -15.24 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -1382,8 +1721,7 @@
 				)
 				(polyline
 					(pts
-						(xy -12.7 0)
-						(xy -12.7 -1.778)
+						(xy -12.7 0) (xy -12.7 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -1406,8 +1744,7 @@
 				)
 				(polyline
 					(pts
-						(xy -10.16 0)
-						(xy -10.16 -1.778)
+						(xy -10.16 0) (xy -10.16 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -1430,8 +1767,7 @@
 				)
 				(polyline
 					(pts
-						(xy -7.62 0)
-						(xy -7.62 -1.778)
+						(xy -7.62 0) (xy -7.62 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -1454,8 +1790,7 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 0)
-						(xy -5.08 -1.778)
+						(xy -5.08 0) (xy -5.08 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -1478,8 +1813,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 0)
-						(xy -2.54 -1.778)
+						(xy -2.54 0) (xy -2.54 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -1502,11 +1836,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -5.08)
-						(xy 0 0)
-						(xy -17.78 0)
-						(xy -17.78 -5.08)
-						(xy 0 -5.08)
+						(xy 0 -5.08) (xy 0 0) (xy -17.78 0) (xy -17.78 -5.08) (xy 0 -5.08)
 					)
 					(stroke
 						(width 0)
@@ -1706,11 +2036,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Ground_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -1722,8 +2062,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
 					)
 					(stroke
 						(width 0.254)
@@ -1735,8 +2074,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
 					)
 					(stroke
 						(width 0.254)
@@ -1748,8 +2086,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
 					)
 					(stroke
 						(width 0.254)
@@ -1761,8 +2098,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
+						(xy 0 0) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -1875,13 +2211,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Arrow_0_1"
 				(polyline
 					(pts
-						(xy -0.635 1.27)
-						(xy 0.635 1.27)
-						(xy 0 2.54)
-						(xy -0.635 1.27)
+						(xy -0.635 1.27) (xy 0.635 1.27) (xy 0 2.54) (xy -0.635 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1893,8 +2237,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 1.27)
+						(xy 0 0) (xy 0 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -2558,6 +2901,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 160.02 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a477516b-49a1-4f6b-94b3-82245c496a0b")
 		)
@@ -2592,7 +2946,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "61300111121"
+		(property "Value" ""
 			(at 157.226 136.652 0)
 			(hide yes)
 			(show_name no)
@@ -2626,7 +2980,7 @@
 				)
 			)
 		)
-		(property "Description" "WR-PHD Pin Header, THT, pitch 2.54mm, Single Row, Vertical, 1p"
+		(property "Description" "WR-PHD pin header, 1 position, 2.54 mm pitch, single row, vertical, through hole"
 			(at 162.56 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -2655,12 +3009,14 @@
 			)
 		)
 		(property "MPN" "61300111121"
-			(at 162.56 142.24 0)
+			(at 157.48 151.003 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
 		(property "Contact Resistance" "20mOhm"
@@ -2672,7 +3028,7 @@
 				(hide yes)
 			)
 		)
-		(property "Gender" "Pin Header"
+		(property "Gender" "Male"
 			(at 162.56 142.24 0)
 			(effects
 				(font
@@ -2681,7 +3037,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 162.56 142.24 0)
 			(effects
 				(font
@@ -2690,16 +3046,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "THT"
-			(at 162.56 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature" "-40 to +105degC"
+		(property "Mounting Technology" "Through Hole"
 			(at 162.56 142.24 0)
 			(effects
 				(font
@@ -2726,15 +3073,6 @@
 				(hide yes)
 			)
 		)
-		(property "Pin Number" "1"
-			(at 162.56 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Pitch" "2.54mm"
 			(at 162.56 142.24 0)
 			(effects
@@ -2753,24 +3091,6 @@
 				(hide yes)
 			)
 		)
-		(property "Rated Current" "3A"
-			(at 162.56 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Row Number" "Single"
-			(at 162.56 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Withstanding Voltage" "500VAC"
 			(at 162.56 142.24 0)
 			(effects
@@ -2780,18 +3100,152 @@
 				(hide yes)
 			)
 		)
-		(property "Working Voltage" "250VAC"
+		(property "Assembly" "Wave"
 			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Positions" "1"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "3A"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "250V AC"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "WR-PHD 1p"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "105°C"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Connector Type" "Header"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "-"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 162.56 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LIB:VJ0603V105MXQPW1BC")
+		(lib_id "LIB:GCM188R71H104KA57D")
 		(at 198.12 147.32 180)
 		(unit 1)
 		(body_style 1)
@@ -2812,7 +3266,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 195.58 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2834,7 +3288,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM188R71H104KA57-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 198.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -2845,7 +3299,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 1UF 10V Y5V 0603"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0603, Murata GCM automotive (AEC-Q200)"
 			(at 198.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -2870,7 +3324,7 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "Y5V (F)"
+		(property "Voltage Rating" "50V"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2879,7 +3333,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "00V"
+		(property "Case/Package" "0603"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2888,7 +3342,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2897,7 +3351,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "Applications" "Automotive"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2906,7 +3360,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "VJ0603V105MXQPW1BC"
+		(property "Capacitance" "100nF"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2915,7 +3369,7 @@
 				(hide yes)
 			)
 		)
-		(property "Applications" "General Purpose"
+		(property "Manufacturer" "Murata"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2924,7 +3378,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "1µF"
+		(property "Manufacturer Series" "GCM"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2933,7 +3387,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
+		(property "Max Operating Temperature" "125°C"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2942,7 +3396,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey Part Number" "720-1674-1-ND"
+		(property "Min Operating Temperature" "-55°C"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -2951,43 +3405,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Vitramon"
-			(at 198.12 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Series" "VJ"
-			(at 198.12 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "85°C"
-			(at 198.12 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-25°C"
-			(at 198.12 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -3014,7 +3432,7 @@
 				(hide yes)
 			)
 		)
-		(property "Thickness (Max)" "0.034\" (0.87mm)"
+		(property "Thickness (Max)" "0.035\" (0.90mm)"
 			(at 198.12 147.32 0)
 			(effects
 				(font
@@ -3023,13 +3441,123 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±20%"
+		(property "Tolerance" "10%"
 			(at 198.12 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ratings" "AEC-Q200"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "49.4nF @ 50V DC, 25°C"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM188R71H104KA57D_bias.lib"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM188R71H104KA57"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 198.12 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3055,7 +3583,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "AAS33001LLEATR"
+		(property "Value" ""
 			(at 208.28 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3077,7 +3605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.allegromicro.com/~/media/files/datasheets/aas33001-datasheet.pdf"
 			(at 215.9 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -3088,7 +3616,7 @@
 				)
 			)
 		)
-		(property "Description" "360° circular vertical Hall angle sensor, SPI / PWM / ABI / UVW outputs, single die, TSSOP-14"
+		(property "Description" "360° circular vertical Hall (CVH) angle sensor, SPI / PWM / ABI / UVW outputs, 3.3 V interface, single die, TSSOP-14"
 			(at 215.9 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -3150,12 +3678,14 @@
 			)
 		)
 		(property "MPN" "AAS33001LLEATR"
-			(at 215.9 152.4 0)
+			(at 208.28 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
 		(property "Case/Package" "TSSOP-14"
@@ -3194,7 +3724,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 215.9 152.4 0)
 			(effects
 				(font
@@ -3221,7 +3751,7 @@
 				(hide yes)
 			)
 		)
-		(property "Sensor Type" "Magnetic angle"
+		(property "Sensor Type" "Magnetic angle (circular vertical Hall)"
 			(at 215.9 152.4 0)
 			(effects
 				(font
@@ -3230,9 +3760,119 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Sensor"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Range" "0–360°"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Accuracy" "±1° max @ 25°C, ±1.3° max @ 150°C (300G, before linearization)"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resolution" "12- or 15-bit SPI output; 12.47-bit effective @ 300G"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Interface" "SPI (10 MHz, 3.3 V), PWM, ABI or UVW, Manchester"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "3.7–18V"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Current" "15mA"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 215.9 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
-		(lib_id "LIB:VJ0603V105MXQPW1BC")
+		(lib_id "LIB:GCM188R71H104KA57D")
 		(at 187.96 147.32 180)
 		(unit 1)
 		(body_style 1)
@@ -3253,7 +3893,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 185.42 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3275,7 +3915,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM188R71H104KA57-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 187.96 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3286,7 +3926,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 1UF 10V Y5V 0603"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0603, Murata GCM automotive (AEC-Q200)"
 			(at 187.96 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -3311,7 +3951,7 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "Y5V (F)"
+		(property "Voltage Rating" "50V"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3320,7 +3960,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "00V"
+		(property "Case/Package" "0603"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3329,7 +3969,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3338,7 +3978,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "Applications" "Automotive"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3347,7 +3987,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "VJ0603V105MXQPW1BC"
+		(property "Capacitance" "100nF"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3356,7 +3996,7 @@
 				(hide yes)
 			)
 		)
-		(property "Applications" "General Purpose"
+		(property "Manufacturer" "Murata"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3365,7 +4005,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "1µF"
+		(property "Manufacturer Series" "GCM"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3374,7 +4014,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
+		(property "Max Operating Temperature" "125°C"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3383,7 +4023,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey Part Number" "720-1674-1-ND"
+		(property "Min Operating Temperature" "-55°C"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3392,43 +4032,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Vitramon"
-			(at 187.96 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Series" "VJ"
-			(at 187.96 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Operating Temperature" "85°C"
-			(at 187.96 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Operating Temperature" "-25°C"
-			(at 187.96 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3455,7 +4059,7 @@
 				(hide yes)
 			)
 		)
-		(property "Thickness (Max)" "0.034\" (0.87mm)"
+		(property "Thickness (Max)" "0.035\" (0.90mm)"
 			(at 187.96 147.32 0)
 			(effects
 				(font
@@ -3464,13 +4068,123 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±20%"
+		(property "Tolerance" "10%"
 			(at 187.96 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ratings" "AEC-Q200"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "49.4nF @ 50V DC, 25°C"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCM188R71H104KA57D_bias.lib"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCM188R71H104KA57"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 187.96 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3496,7 +4210,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "61300111121"
+		(property "Value" ""
 			(at 141.986 136.652 0)
 			(hide yes)
 			(show_name no)
@@ -3530,7 +4244,7 @@
 				)
 			)
 		)
-		(property "Description" "WR-PHD Pin Header, THT, pitch 2.54mm, Single Row, Vertical, 1p"
+		(property "Description" "WR-PHD pin header, 1 position, 2.54 mm pitch, single row, vertical, through hole"
 			(at 147.32 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -3559,12 +4273,14 @@
 			)
 		)
 		(property "MPN" "61300111121"
-			(at 147.32 142.24 0)
+			(at 142.24 151.003 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
 		(property "Contact Resistance" "20mOhm"
@@ -3576,7 +4292,7 @@
 				(hide yes)
 			)
 		)
-		(property "Gender" "Pin Header"
+		(property "Gender" "Male"
 			(at 147.32 142.24 0)
 			(effects
 				(font
@@ -3585,7 +4301,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 147.32 142.24 0)
 			(effects
 				(font
@@ -3594,16 +4310,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "THT"
-			(at 147.32 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature" "-40 to +105degC"
+		(property "Mounting Technology" "Through Hole"
 			(at 147.32 142.24 0)
 			(effects
 				(font
@@ -3630,15 +4337,6 @@
 				(hide yes)
 			)
 		)
-		(property "Pin Number" "1"
-			(at 147.32 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Pitch" "2.54mm"
 			(at 147.32 142.24 0)
 			(effects
@@ -3657,24 +4355,6 @@
 				(hide yes)
 			)
 		)
-		(property "Rated Current" "3A"
-			(at 147.32 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Row Number" "Single"
-			(at 147.32 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Withstanding Voltage" "500VAC"
 			(at 147.32 142.24 0)
 			(effects
@@ -3684,13 +4364,147 @@
 				(hide yes)
 			)
 		)
-		(property "Working Voltage" "250VAC"
+		(property "Assembly" "Wave"
 			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Positions" "1"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "3A"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "250V AC"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "WR-PHD 1p"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "105°C"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Connector Type" "Header"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "-"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 147.32 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3750,6 +4564,17 @@
 			(at 187.96 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 187.96 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3830,6 +4655,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 200.66 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5eb5e07b-49b9-4c9f-8310-ad542dd53b96")
 		)
@@ -3864,7 +4700,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "61300111121"
+		(property "Value" ""
 			(at 157.226 154.686 0)
 			(hide yes)
 			(show_name no)
@@ -3898,7 +4734,7 @@
 				)
 			)
 		)
-		(property "Description" "WR-PHD Pin Header, THT, pitch 2.54mm, Single Row, Vertical, 1p"
+		(property "Description" "WR-PHD pin header, 1 position, 2.54 mm pitch, single row, vertical, through hole"
 			(at 157.48 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -3927,12 +4763,13 @@
 			)
 		)
 		(property "MPN" "61300111121"
-			(at 157.48 160.02 0)
+			(at 164.338 160.02 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Contact Resistance" "20mOhm"
@@ -3944,7 +4781,7 @@
 				(hide yes)
 			)
 		)
-		(property "Gender" "Pin Header"
+		(property "Gender" "Male"
 			(at 157.48 160.02 0)
 			(effects
 				(font
@@ -3953,7 +4790,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 157.48 160.02 0)
 			(effects
 				(font
@@ -3962,16 +4799,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "THT"
-			(at 157.48 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature" "-40 to +105degC"
+		(property "Mounting Technology" "Through Hole"
 			(at 157.48 160.02 0)
 			(effects
 				(font
@@ -3998,15 +4826,6 @@
 				(hide yes)
 			)
 		)
-		(property "Pin Number" "1"
-			(at 157.48 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Pitch" "2.54mm"
 			(at 157.48 160.02 0)
 			(effects
@@ -4025,24 +4844,6 @@
 				(hide yes)
 			)
 		)
-		(property "Rated Current" "3A"
-			(at 157.48 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Row Number" "Single"
-			(at 157.48 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Withstanding Voltage" "500VAC"
 			(at 157.48 160.02 0)
 			(effects
@@ -4052,13 +4853,147 @@
 				(hide yes)
 			)
 		)
-		(property "Working Voltage" "250VAC"
+		(property "Assembly" "Wave"
 			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Positions" "1"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "3A"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "250V AC"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "WR-PHD 1p"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "105°C"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Connector Type" "Header"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "-"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 157.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4084,7 +5019,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "61300111121"
+		(property "Value" ""
 			(at 141.986 154.686 0)
 			(hide yes)
 			(show_name no)
@@ -4118,7 +5053,7 @@
 				)
 			)
 		)
-		(property "Description" "WR-PHD Pin Header, THT, pitch 2.54mm, Single Row, Vertical, 1p"
+		(property "Description" "WR-PHD pin header, 1 position, 2.54 mm pitch, single row, vertical, through hole"
 			(at 142.24 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -4147,12 +5082,13 @@
 			)
 		)
 		(property "MPN" "61300111121"
-			(at 142.24 160.02 0)
+			(at 149.098 160.02 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Contact Resistance" "20mOhm"
@@ -4164,7 +5100,7 @@
 				(hide yes)
 			)
 		)
-		(property "Gender" "Pin Header"
+		(property "Gender" "Male"
 			(at 142.24 160.02 0)
 			(effects
 				(font
@@ -4173,7 +5109,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 142.24 160.02 0)
 			(effects
 				(font
@@ -4182,16 +5118,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "THT"
-			(at 142.24 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature" "-40 to +105degC"
+		(property "Mounting Technology" "Through Hole"
 			(at 142.24 160.02 0)
 			(effects
 				(font
@@ -4218,15 +5145,6 @@
 				(hide yes)
 			)
 		)
-		(property "Pin Number" "1"
-			(at 142.24 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Pitch" "2.54mm"
 			(at 142.24 160.02 0)
 			(effects
@@ -4245,24 +5163,6 @@
 				(hide yes)
 			)
 		)
-		(property "Rated Current" "3A"
-			(at 142.24 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Row Number" "Single"
-			(at 142.24 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Withstanding Voltage" "500VAC"
 			(at 142.24 160.02 0)
 			(effects
@@ -4272,13 +5172,147 @@
 				(hide yes)
 			)
 		)
-		(property "Working Voltage" "250VAC"
+		(property "Assembly" "Wave"
 			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Positions" "1"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "3A"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "250V AC"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "WR-PHD 1p"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "105°C"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Connector Type" "Header"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "-"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 142.24 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4338,6 +5372,17 @@
 			(at 281.94 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 281.94 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4418,6 +5463,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 144.78 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aa731b7b-efc6-414d-be36-90299bf950a2")
 		)
@@ -4492,6 +5548,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 281.94 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9ec6274b-e17d-4a2f-91d9-3c6343cc21ff")
 		)
@@ -4526,7 +5593,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "62000611121"
+		(property "Value" ""
 			(at 268.986 159.766 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4559,7 +5626,7 @@
 				)
 			)
 		)
-		(property "Description" "WR-PHD Pin Header, THT, pitch 2mm, Single Row, Vertical, 6p"
+		(property "Description" "WR-PHD pin header, 6 position, 2 mm pitch, single row, vertical, through hole"
 			(at 274.32 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -4603,12 +5670,14 @@
 			)
 		)
 		(property "MPN" "62000611121"
-			(at 274.32 157.48 0)
+			(at 274.32 158.496 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
 		(property "Contact Resistance" "20mOhm"
@@ -4620,7 +5689,7 @@
 				(hide yes)
 			)
 		)
-		(property "Gender" "Pin Header"
+		(property "Gender" "Male"
 			(at 274.32 157.48 0)
 			(effects
 				(font
@@ -4629,7 +5698,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Wurth Elektronik"
+		(property "Manufacturer" "Würth Elektronik"
 			(at 274.32 157.48 0)
 			(effects
 				(font
@@ -4638,16 +5707,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "THT"
-			(at 274.32 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Operating Temperature" "-40 to +105degC"
+		(property "Mounting Technology" "Through Hole"
 			(at 274.32 157.48 0)
 			(effects
 				(font
@@ -4674,15 +5734,6 @@
 				(hide yes)
 			)
 		)
-		(property "Pin Number" "6"
-			(at 274.32 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Pitch" "2mm"
 			(at 274.32 157.48 0)
 			(effects
@@ -4701,24 +5752,6 @@
 				(hide yes)
 			)
 		)
-		(property "Rated Current" "2A"
-			(at 274.32 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Row Number" "Single"
-			(at 274.32 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Withstanding Voltage" "500VAC"
 			(at 274.32 157.48 0)
 			(effects
@@ -4728,13 +5761,147 @@
 				(hide yes)
 			)
 		)
-		(property "Working Voltage" "200VAC"
+		(property "Assembly" "Wave"
 			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Positions" "6"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "2A"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "200V AC"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "WR-PHD 6p"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "105°C"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Connector Type" "Header"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "-"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 274.32 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)

@@ -1,0 +1,66 @@
+{
+  "mpn": "294648-E",
+  "symbol": "294648-E",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/TE_224993-E-C.pdf",
+    "url": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocLang=English&DocType=Customer+Drawing&DocNm=224993-E-C"
+  },
+  "sources": {
+    "Positions": "drawing C-224993-E rev H",
+    "Pitch": "drawing C-224993-E rev H",
+    "Current Rating per Contact": "TE Connectivity MaxiBridge 2.54 mm Wire-to-Board Connectors catalog (Published 07-26), p7 \"Electrical and mechanical characteristics\": \"Current rating per contact IEC 60512 test 5b up to 12 A (depends on cable)\"; p3 cables AWG 18-26. Part listed p9: 2-pos red, vertical male",
+    "Min Operating Temperature": "TE Connectivity MaxiBridge 2.54 mm Wire-to-Board Connectors catalog (Published 07-26), p7 \"Electrical and mechanical characteristics\": \"Temperature range -55 / 150 °C\"; \"Climate category DIN EN 60068-1 55/150/56\"",
+    "Max Operating Temperature": "TE Connectivity MaxiBridge 2.54 mm Wire-to-Board Connectors catalog (Published 07-26), p7 \"Electrical and mechanical characteristics\": \"Temperature range -55 / 150 °C\"",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Drawing C-224993-E rev H (SRC-P 02p): male straight, 1 × 2, 2.54 mm, SMT with hold-down pads (M pins), red coding (codings of different colours do not mate); gold mating area, 4–6 µm tin terminals; tape and reel.",
+    "The drawing gives no electrical or temperature ratings; 12 A per contact and -55 to +150 °C are ERNI's series figures (te.com refused the download: HTTP 403 bot check). The 12 A is an \"up to\" figure; derate for contact count and ambient.",
+    "Voltage Rating left \"-\": no maker figure obtained (an RS listing for 284052-E says 300 V, max 125 °C).",
+    "The shared drawing 224993-E-C lists 294645-E black, 294646-E blue, 294647-E green, 294648-E red: this part is the red coding.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "Old Mounting Technology \"Board\" replaced with \"Surface Mount\".",
+    "12-25 (cards 48/57): TE MaxiBridge catalog (07-26) p7: up to 12 A per contact (IEC 60512-5b, depends on cable, AWG 18-26), -55/150 °C; no voltage rating (operating voltage left to the application per IEC 60664-1; 1000 Vrms dielectric, 1.2 mm creepage). Product spec 108-160991 with any derating refused by te.com (HTTP 403 bot check, also in the headless browser)."
+  ],
+  "unsure": [
+    "Current Rating per Contact: series \"up to 12 A\" marketing figure, conditions not seen",
+    "Min/Max Operating Temperature: series figure (-55 to +150 °C); a distributor lists 125 °C max",
+    "Voltage Rating: none found from the maker",
+    "Mating Part: the drawing names no counterpart; female MaxiBridge with the same coding assumed"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:24ced1a6d34ec9c9fc0e92af6a0a63f767b67f921a758e56c2fad3d7c3a1c8d6",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Ratings from the maker's documents: Current Rating per Contact (cards 48, 57); Assembly field: Reflow (card 39)",
+      "what": "Current Rating per Contact \"12 A\" → \"12 A @ IEC 60512-5b, depends on cable\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:cd9652a3a41fc25ee47b50f64cb73ea43578b980810332980362278fc7a50c8d",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+* GCM155R72A222KA37D: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-09 F, ESR 0.173 Ω, ESL 3.16e-10 H, DC bias C/(1+(V/59.5662 V)^1.85).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R72A222KA37-01A-EN_PDF_CERAMICCAPACITORSMD
+.subckt GCM155R72A222KA37D 1 2
+R1 1 a 0.173
+L1 a b 3.16e-10
+C1 b 2 C='2.2e-09/(1+pow(abs(v(b,2))/59.5662,1.85))'
+.ends

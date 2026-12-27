@@ -1,0 +1,64 @@
+{
+  "mpn": "LQH2MPN6R8MGRL",
+  "symbol": "LQH2MPN6R8MGRL",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/LQH2MPN6R8MGRL.pdf",
+    "url": "https://pim.murata.com/asset/pim4/inductor/JELF243A-0142_PDF_INDUCTOR"
+  },
+  "sources": {
+    "Inductance": "p1, table 3, row LQH2MPN6R8MGRL",
+    "Tolerance": "p1, M: ±20",
+    "Saturation Current": "p2 table, rated current based on inductance change (L within -30 %): 730 mA; rated",
+    "Rated Current": "p1, based on temperature rise: 530 mA at 85 °C ambient, 310 mA at 105 °C ambient",
+    "DC Resistance": "p1, 0.72 Ω ±20 %",
+    "Self-Resonant Frequency": "p1, 35 MHz min",
+    "Min Operating Temperature": "p1, ambient -40 °C",
+    "Max Operating Temperature": "p1, ambient +105 °C (product incl. self-heating +125 °C)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "DCR 0.72 Ω ±20 %: 864 mΩ max, which is what the old DigiKey field said.",
+    "Rated current falls from 530 mA to 310 mA above 85 °C ambient; self-heating limited to 40 °C rise (20 °C above 85 °C).",
+    "Murata's own model for this part is in its LTspice library (murata-lib-ltspice-d-ind, LQH2MPN6R8MGR_LT.mod) but that file is LTspice-encrypted, so ngspice cannot use it; the model here is fitted. SimSurfing may offer a plain netlist for this part on request in a browser.",
+    "12-25: Saturation Current 730 mA @ ΔL -30 % from p2 table, rated current based on inductance change (L within -30 %): 730 mA; model saturates (fitted to the rated current based on inductance change, 730 mA (L within -30 %, p2), with the wound-ferrite curve shape of TDK VLCF4028T-101MR33-2 (ESTIMATED from Isat (no curve): wound-ferrite shape (VLCF4028T-101M fit: n 4.367, floor 0.063) anchored at L -30 % at 730 mA)).",
+    "12-26 (short fields): Rated Current was \"530 mA @ Ta 85 °C; 310 mA @ Ta 105 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Shielded: the reference spec does not say; kept \"Yes\" from DigiKey (resin-shielded wirewound)"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/LQH2MPN6R8MGRL.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d5c3976805a7f669ea6f295d51693a16f06825009dac526bff189c25b6f0e0ac",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:11d99993b0e60b785669b6aad625ec54097b431941f6d95e460fb84207525872",
+      "committed": false
+    }
+  ]
+}

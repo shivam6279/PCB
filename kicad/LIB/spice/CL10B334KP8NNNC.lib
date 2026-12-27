@@ -1,0 +1,8 @@
+* CL10B334KP8NNNC: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 3.3e-07 F, ESR 0.0145 Ω, ESL 3.28e-10 H, DC bias C/(1+(V/17.9887 V)^2.2).
+* Terminals: 1 2. Datasheet: https://product.samsungsem.com/mlcc/CL10B334KP8NNN.do
+.subckt CL10B334KP8NNNC 1 2
+R1 1 a 0.0145
+L1 a b 3.28e-10
+C1 b 2 C='3.3e-07/(1+pow(abs(v(b,2))/17.9887,2.2))'
+.ends

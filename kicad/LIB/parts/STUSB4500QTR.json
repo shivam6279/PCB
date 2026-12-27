@@ -1,0 +1,59 @@
+{
+  "mpn": "STUSB4500QTR",
+  "symbol": "STUSB4500QTR",
+  "part_type": "Interface",
+  "datasheet": {
+    "file": "datasheets/STUSB4500QTR.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stusb4500.pdf"
+  },
+  "sources": {
+    "Standard": "p1 certified",
+    "Supply Voltage Range": "p1",
+    "Bus Fault Voltage": "p1",
+    "ESD Rating": "p1",
+    "Max Operating Temperature": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "USB-PD sink controller: no matching Part Type, Interface is the closest.",
+    "Old Description (\"Super Speed USB Controller USB 1.2/USB 2.0\") is wrong: it is a Type-C/PD sink controller with no USB data path. Replaced.",
+    "PD BMC data rate is not given in the datasheet; I2C is up to 400 kHz (p17).",
+    "12-26 (short fields): Supply Voltage Range was \"3–5.5 V @ VSYS; 4.1–22 V @ VDD\"; the field keeps the first rating only.",
+    "12-26 (short fields): Bus Fault Voltage was \"22 V @ CC pins (short to VBUS); 28 V @ VBUS pins\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:7f1efda05b3715b29cdbd02b99cb5865c5af2c6e6dccf861eb96af3630ce1f00",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:886926d2049d62d235934df33a57fc1a5d7aa6b625c77a7066b16a457c83b4a3",
+      "committed": false
+    }
+  ]
+}

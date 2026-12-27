@@ -1,0 +1,68 @@
+{
+  "mpn": "MIC5504-1.8YM5-TR",
+  "symbol": "MIC5504-1.8YM5-TR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/MIC5504.pdf",
+    "url": "https://www.farnell.com/datasheets/4830128.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "DS p3 operating ratings",
+    "Input Voltage Abs Max": "DS p3",
+    "Dropout": "DS p3 typ (max 380 mV)",
+    "Quiescent Current": "DS p3 IGND typ at 0 mA (max 55 µA)",
+    "PSRR": "DS p3, COUT 1 µF",
+    "Output Capacitor Required": "DS section 4.2",
+    "Min Operating Temperature": "DS p5 operating junction temperature",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Output accuracy ±2 % (±3 % over temperature); current limit 400-900 mA; EN has a 4 MΩ pull-down; output discharged through 25 Ω when disabled.",
+    "Datasheet PDF is a PCN wrapper (Nov 2026) around DS20006006D; the PCN adds a list of obsolete devices to the product identification page: check that this order code is still active.",
+    "SOT23-5 pinout: 1 VIN, 2 GND, 3 EN, 4 NC, 5 VOUT.",
+    "12-25 (libfix2): Pin 4 NC (no_connect) added, as on MIC5504-3.3YM5-TR: Microchip DS20006006D SOT-23-5 pinout (p1) and Table 3-1 (p9): \"4 NC - No Connection. Pin is not internally connected\""
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "no plain SPICE model published (Microchip offers MPLAB Mindi simulator models only)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1ece8df09041c9671022059c55eee2ce59340ce4aea053043b7cf9cebff53cfe",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:91a0ab8995e7b224eb118c6924a71ad909ab8550540aca0b32d918b405dbbff3",
+      "committed": false
+    },
+    {
+      "rev": 3,
+      "date": "2026-12-25 23:40",
+      "message": "Pin 4 NC (no_connect) added, as on MIC5504-3.3YM5-TR: Microchip DS20006006D SOT-23-5 pinout (p1) and Table 3-1 (p9): \"4 NC - No Connection. Pin is not internally connected\"",
+      "what": "pins added 4",
+      "fingerprint": "v1:c93e4aef9fa587e61cf987a25a6ef4bbb90378817c1e9b9794e89481698dff87",
+      "committed": false
+    }
+  ]
+}

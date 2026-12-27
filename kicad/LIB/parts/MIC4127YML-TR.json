@@ -1,0 +1,65 @@
+{
+  "mpn": "MIC4127YML-TR",
+  "symbol": "MIC4127YML-TR",
+  "part_type": "Gate Driver",
+  "datasheet": {
+    "file": "datasheets/MIC4127YML-TR.pdf",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MIC4126-27-28-Dual-1.5A-Peak-Low-Side-MOSFET-Drivers-in-Advanced-Packaging-DS20006084B.pdf"
+  },
+  "sources": {
+    "Supply Voltage Range": "p3 operating ratings",
+    "Supply Voltage Abs Max": "p3 absolute maximum ratings",
+    "High-Side Voltage Max": "low-side driver only",
+    "Peak Source Current": "p3, IPK 1.5 A typ",
+    "Peak Sink Current": "p3, IPK 1.5 A typ",
+    "Propagation Delay": "p3, tD1 37 / 50 ns, tD2 40 / 60 ns at 25 °C; bold full-range max 60 / 70 ns",
+    "UVLO": "not specified in the datasheet",
+    "Min Operating Temperature": "p5, junction operating range -40 to +125 °C",
+    "Max Operating Temperature": "p5",
+    "Case/Package": "p1 package types, VDFN-8 (ML)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MIC4127 = dual noninverting (MIC4126 inverting, MIC4128 one of each) (p1). Ground unused inputs (p2).",
+    "Temperatures are junction limits. θJA 60 °C/W for the 3 x 3 VDFN (p5). Output resistance 6–10 Ω (12 Ω hot); rise/fall 13/15 ns into 1000 pF (p3).",
+    "No undervoltage lockout: below 4.5 V the outputs are not guaranteed, so a slowly rising supply can half-enhance the MOSFET.",
+    "Pins 1 and 8 are NC and are not in the symbol; EP (symbol pin 9) is GND (p9). Supply current 1.4 mA typ with inputs high, 0.18 mA with inputs low.",
+    "Old Min/Max Supply Voltage repeat Supply Voltage Range and are dropped.",
+    "12-26 (short fields): Propagation Delay was \"37 ns (tD1), 40 ns (tD2) @ 25 °C, 1000 pF; max 60 ns / 70 ns over temperature\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Microchip publishes no plain SPICE model for the MIC4126/27/28 in the datasheet; none found"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:0576be636f7e775a1ae05b5a0ee500ccec9a3ffeafdeba29a1e1d9f61f06d644",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:3e52c9f96642e0224cb5af4688f503e290558b3bd4b1c199553af0b1109cdb0a",
+      "committed": false
+    }
+  ]
+}

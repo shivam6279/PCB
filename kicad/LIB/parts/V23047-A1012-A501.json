@@ -1,0 +1,63 @@
+{
+  "mpn": "V23047-A1012-A501",
+  "symbol": "V23047-A1012-A501",
+  "part_type": "Relay",
+  "datasheet": {
+    "file": "datasheets/V23047-A1012-A501.pdf",
+    "url": "https://www.farnell.com/datasheets/2239840.pdf"
+  },
+  "sources": {
+    "Coil Resistance": "p3 coil table code 012: 12 V, operate 9 V, release 1.2 V, 206 Ω ±10 %, 699 mW",
+    "Contact Current": "p3 contact data, rated current 6 A (limiting continuous 8 A, p1 TE page)",
+    "Contact Voltage": "p3 rated voltage 250 V AC, max switching 400 V AC",
+    "Min Operating Temperature": "p4 other data, ambient -25 to 70 °C",
+    "Contact Form": "p5 code: A1 standard, 012 coil, A single contact, 5 AgNi, 01 = 2 form C",
+    "Case/Package": "p2 TE product page dimensions",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Per EN 50205 only one NO + one NC pair (11-14 with 22-21, or 12-11 with 21-24) may be used as force-guided contacts on the 2 CO version (p3).",
+    "Contact ratings IEC 60947-5-1 on NO: AC15 3 A, DC13 6 A. Min recommended load 5 V / 10 mA. Coil power about 700 mW.",
+    "The TE web page (p1) lists \"Coil rated voltage 230 VAC\" and max ambient 50 °C: these contradict the datasheet table (12 V DC coil, -25..70 °C); the datasheet values are used.",
+    "Operate time is not given in this datasheet.",
+    "Symbol pin 22 is named \"2\" (pin name typo, pin number is right).",
+    "12-26: TE SR2M catalog sheet (PCB layout and terminal assignment p2, part list p3: 1393258-4); was a TE product web page"
+  ],
+  "unsure": [
+    "Operate Time: not in the datasheet."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:685c86c19b83b04d1496504ec187ac4cfae19d80ae220536df853f85e67c4c52",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:e7b54700983de5c4723a15489e9e187a02be99c0b4a15010e95f0b1eda4f1aa4",
+      "committed": false
+    }
+  ]
+}

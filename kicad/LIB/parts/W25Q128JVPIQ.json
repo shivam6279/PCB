@@ -1,0 +1,57 @@
+{
+  "mpn": "W25Q128JVPIQ",
+  "symbol": "W25Q128JVPIQ",
+  "part_type": "Memory",
+  "datasheet": {
+    "file": "datasheets/W25Q128JVPIQ.pdf",
+    "url": "https://www.winbond.com/resource-files/w25q128jv%20revf%2003272018%20plus.pdf"
+  },
+  "sources": {
+    "Max Clock": "p65 AC characteristics fC1/fC2 (Read Data 03h max 50 MHz)",
+    "Supply Voltage Range": "p61 / p75 V = 2.7–3.6 V",
+    "Min Operating Temperature": "p75 I = Industrial -40 to +85 °C",
+    "Case/Package": "p75 P = WSON8 6 × 5 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Suffix Q: QE = 1 fixed in status register 2 - pins 3 and 7 always work as IO2/IO3; /WP and /HOLD functions are disabled (p17, p75). Do not leave them floating: pull-ups recommended.",
+    "Standard read (03h) is limited to 50 MHz; 133 MHz needs VCC ≥ 3.0 V.",
+    "Old \"Mounting Technology\" SMD replaced by Surface Mount.",
+    "12-26 (short fields): Max Clock was \"133 MHz @ VCC 3.0–3.6 V; 104 MHz @ VCC 2.7–3.0 V\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:edd4cb1f1fa59d098fdf986de1c7acbfced4147eec3e4cf2e307da593aebf857",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:3b740aef0f8fc9d8a71d953b9b6574934358b1008d92cc06aa8fa6d573ebd3cb",
+      "committed": false
+    }
+  ]
+}

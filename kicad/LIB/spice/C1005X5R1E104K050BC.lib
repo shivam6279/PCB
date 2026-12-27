@@ -1,0 +1,8 @@
+* C1005X5R1E104K050BC: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias, ESR (at SRF) and ESL (from SRF) from TDK measured data (product page)), not the maker's model.
+* C 1e-07 F, ESR 0.01856 Ω, ESL 5.33e-10 H, DC bias C/(1+(V/11.4815 V)^1.8).
+* Terminals: 1 2. Datasheet: https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf
+.subckt C1005X5R1E104K050BC 1 2
+R1 1 a 0.01856
+L1 a b 5.33e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/11.4815,1.8))'
+.ends

@@ -1,0 +1,95 @@
+{
+  "mpn": "LSQPB201616T100K",
+  "symbol": "BRC2016T100K",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/BRC2016T100K.pdf",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=LSQPB201616T100K"
+  },
+  "sources": {
+    "Inductance": "p1 10 uH ±10 %, measuring frequency 0.1 MHz",
+    "Saturation Current": "p1, Saturation Current (max) 0.45 A (ΔL 30 %); rated (curve p2: -30 % near 590 mA typ)",
+    "Rated Current": "p1 Rated Current (max) 0.45 A; temperature rise current 0.52 A (ΔT = 40 °C)",
+    "DC Resistance": "p1 DC Resistance (max) 0.52 Ω, typ 0.4 Ω",
+    "Self-Resonant Frequency": "p1 SRF (min) 35 MHz",
+    "Min Operating Temperature": "p1 -40 to +105 °C including self heating",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0.01,
+        0.2,
+        0.3,
+        0.4,
+        0.45,
+        0.5,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62
+      ],
+      "y_µH": [
+        9.08,
+        8.81,
+        8.6,
+        8.36,
+        8.2,
+        7.9,
+        7.56,
+        7.19,
+        6.61,
+        5.89,
+        4.66
+      ],
+      "page": 2,
+      "of": "LSQPB201616T100K (the same part, new PN)"
+    }
+  },
+  "notes": [
+    "PN RENAMED: Taiyo Yuden now calls BRC2016T100K \"LSQPB201616T100K\" (the spec sheet says Previous PN: BRC2016T100K). Order by either; the maker model is filed under the new name.",
+    "OLD FIELDS WRONG: Description says 20 % and 3.1 A, \"Current - Saturation\" said 3.3 A, Tolerance 10 %. The datasheet gives ±10 %, saturation 0.45 A, rated 0.45 A. The old \"Current Rating\" 450 mA was right.",
+    "L at 0 A on the curve is about 9.1 µH (typical); it falls steeply above ~550 mA.",
+    "Maker model: Taiyo Yuden TY-COMPAS SPICE (General Type, 25 °C, 0 A bias): small-signal only, no saturation.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "fixed 12-25: MPN BRC2016T100K -> LSQPB201616T100K (maker rename, same part; both active at Digi-Key/Mouser); symbol name kept, used in schematics",
+    "12-25: Saturation Current 450 mA @ ΔL -30 % from p1, Saturation Current (max) 0.45 A (ΔL 30 %); model saturates (fitted to the L vs DC bias curve, p2 (LSQPB201616T100K))."
+  ],
+  "unsure": [
+    "Shielded: the spec sheet does not say; \"Yes\" is the old field value."
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/BRC2016T100K/LSQPB201616T100K.cir",
+    "maker_file": "",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=LSQPB201616T100K&fileType=cir_file",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d931941d341b5ced737d6cd64d078e4db30f75ca3e62acd2278a50d44d14340e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:bfcdeaa239317c1b6ae69fe4a222ae3398c3e8b59ae0f19ba4d6f38ccb380a99",
+      "committed": false
+    }
+  ]
+}

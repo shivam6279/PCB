@@ -1,0 +1,8 @@
+* C2012X7S1E106K125AC: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias, ESR (at SRF) and ESL (from SRF) from TDK measured data (product page)), not the maker's model.
+* C 1e-05 F, ESR 0.002016 Ω, ESL 7.441e-10 H, DC bias C/(1+(V/9.77237 V)^1.8).
+* Terminals: 1 2. Datasheet: https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf
+.subckt C2012X7S1E106K125AC 1 2
+R1 1 a 0.002016
+L1 a b 7.441e-10
+C1 b 2 C='1e-05/(1+pow(abs(v(b,2))/9.77237,1.8))'
+.ends

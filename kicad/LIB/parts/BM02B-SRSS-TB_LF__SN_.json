@@ -1,0 +1,60 @@
+{
+  "mpn": "BM02B-SRSS-TB(LF)(SN)",
+  "symbol": "BM02B-SRSS-TB(LF)(SN)",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/JST_SH_series.pdf",
+    "url": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "eSH p1, Specifications",
+    "Voltage Rating": "eSH p1",
+    "Min Operating Temperature": "eSH p1 (incl. temperature rise)",
+    "Positions": "eSH p3 header table, BM02B-SRSS-TB",
+    "Pitch": "eSH p1 title",
+    "Mating Part": "eSH p2 housing and contact tables",
+    "Case/Package": "eSH p4 model number allocation (BM = SMT top entry, SM = SMT side entry)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "JST SH datasheet p1: current rating 1.0 A AC/DC with AWG #28 wire; the old Max Current Rating 0.7 A (DigiKey) is lower than the datasheet.",
+    "Manufacturer Series field says \"SR\"; the part is in the JST SH series (eSH.pdf p3). The SR is the IDC socket that also mates with this header.",
+    "Mating: crimp housing SHR-02V-S-B (with protrusions) or SHR-02V-S, contacts SSH-003T-P0.2-H (AWG #32-#28); also mates the SR series IDC socket.",
+    "Old Datasheet field pointed to eSR.pdf; the right sheet is eSH.pdf."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:2d5cb72b44cc89aefbac127d3add9822a51059e80c59102f8054b1e01388e1d0",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0f684cde1100e2ea6c17c533720ff93e386b402796cbefe8e2d765d378eb6fdc",
+      "committed": false
+    }
+  ]
+}

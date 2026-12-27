@@ -1,0 +1,8 @@
+* C1206C223KBRAC7800: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-08 F, ESR 0.0512 Ω, ESL 7.97e-10 H, DC bias C/(1+(V/251.189 V)^1.75).
+* Terminals: 1 2. Datasheet: https://content.kemet.com/datasheets/KEM_C1010_X7R_HV_SMD.pdf
+.subckt C1206C223KBRAC7800 1 2
+R1 1 a 0.0512
+L1 a b 7.97e-10
+C1 b 2 C='2.2e-08/(1+pow(abs(v(b,2))/251.189,1.75))'
+.ends

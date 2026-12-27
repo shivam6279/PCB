@@ -1,0 +1,8 @@
+* VJ0402Y104KXJCW1BC: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias ESTIMATED from Murata GRM155R71C104KA88 (no maker data); ESR 5 mΩ and ESL by case are defaults), not the maker's model.
+* C 1e-07 F, ESR 0.005 Ω, ESL 4e-10 H, DC bias C/(1+(V/15.6675 V)^2.2).
+* Terminals: 1 2. Datasheet: https://www.vishay.com/docs/28548/vjw1bcbascomseries.pdf
+.subckt VJ0402Y104KXJCW1BC 1 2
+R1 1 a 0.005
+L1 a b 4e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/15.6675,2.2))'
+.ends

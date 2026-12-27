@@ -55,7 +55,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -66,7 +66,7 @@
 					)
 				)
 			)
-			(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+			(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -75,31 +75,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "GRT155R71H104KE01D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -176,6 +154,17 @@
 					)
 				)
 			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Multilayer" "Yes"
 				(at 0 0 0)
 				(show_name no)
@@ -242,7 +231,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -308,11 +297,109 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "100nF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GRT155R71H104KE01"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=Port1 2=Port2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GRT155R71H104KE01D_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -324,8 +411,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -337,8 +423,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -350,8 +435,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -446,7 +530,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -457,7 +541,7 @@
 					)
 				)
 			)
-			(property "Description" "Res Thick Film 0402 11K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD Automotive T/R"
+			(property "Description" "Thick film chip resistor, 11 kΩ ±1 %, 0.063 W, 0402, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -466,31 +550,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "RMCF0402FT11K0"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -535,6 +597,17 @@
 				)
 			)
 			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -600,17 +673,88 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Stackpole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "11kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "RMCF0402FT11K0_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -705,7 +849,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -716,7 +860,7 @@
 					)
 				)
 			)
-			(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 1000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+			(property "Description" "Thick film chip resistor, 1 kΩ ±1 %, 0.0625 W, 50 V, 0402 (WR04), power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -725,31 +869,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "WR04X1001FTL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "No"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -827,6 +949,17 @@
 				)
 			)
 			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -969,17 +1102,6 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient (ppm/Cel)" "100"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Terminal Finish" "Nickel"
 				(at 0 0 0)
 				(show_name no)
@@ -1013,7 +1135,7 @@
 					)
 				)
 			)
-			(property "Working Voltage" "50V"
+			(property "ki_keywords" "Resistors/0402"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1024,7 +1146,73 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Resistors/0402"
+			(property "Manufacturer" "Walsin"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "1kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1038,14 +1226,8 @@
 			(symbol "WR04X1001FTL_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -1111,7 +1293,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "UHD111A-FKA-C3K23E1L3VG5ZB3Z3"
+			(property "Value" "RGB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1134,7 +1316,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.mouser.com/datasheet/2/723/HB_UHD111A_FKA-3402029.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1145,7 +1327,7 @@
 					)
 				)
 			)
-			(property "Description" "LED Chip Blue/Green/Red 469nm/528nm/622nm 10A/10A/10A 4-Pin SMD T/R"
+			(property "Description" "RGB LED, 1.0 x 1.0 mm 4-pin SMD, common anode, matte black (Cree LED UHD111A-FKA)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1157,13 +1339,12 @@
 				)
 			)
 			(property "MPN" "UHD111A-FKA-C3K23E1L3VG5ZB3Z3"
-				(at 0 0 0)
+				(at 0 -12.065 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
@@ -1178,11 +1359,197 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Cree LED"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "LED"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "1010 4-pad"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Min Operating Temperature" "-40°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Operating Temperature" "85°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Colour" "RGB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Forward Voltage" "1.7–2.3V @ If 5mA, red; 2.3–3.1V @ If 3mA, green; 2.3–3.1V @ If 3mA, blue"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Forward Current Max" "10mA, red; 10mA, green; 10mA, blue"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Luminous Intensity" "35mcd @ If 5mA, red; 60mcd @ If 3mA, green; 12mcd @ If 3mA, blue"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Wavelength" "617–622nm, red; 524–528nm, green; 465–469nm, blue"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/UHD111A_FKA_C3K23E1L3VG5ZB3Z3.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "UHD111A_FKA_C3K23E1L3VG5ZB3Z3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=KB 2=KG 3=KR 4=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "UHD111A-FKA-C3K23E1L3VG5ZB3Z3_1_0"
 				(polyline
 					(pts
-						(xy -2.54 2.54)
-						(xy -2.54 -7.62)
+						(xy -2.54 2.54) (xy -2.54 -7.62)
 					)
 					(stroke
 						(width 0)
@@ -1194,8 +1561,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 2.54)
-						(xy -1.27 2.54)
+						(xy -2.54 2.54) (xy -1.27 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1207,8 +1573,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -2.54)
-						(xy -1.27 -2.54)
+						(xy -2.54 -2.54) (xy -1.27 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1220,8 +1585,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -7.62)
-						(xy -1.27 -7.62)
+						(xy -2.54 -7.62) (xy -1.27 -7.62)
 					)
 					(stroke
 						(width 0)
@@ -1233,9 +1597,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 4.572)
-						(xy -0.508 5.588)
-						(xy -1.27 5.588)
+						(xy -1.524 4.572) (xy -0.508 5.588) (xy -1.27 5.588)
 					)
 					(stroke
 						(width 0)
@@ -1247,9 +1609,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508)
-						(xy -0.508 0.508)
-						(xy -1.27 0.508)
+						(xy -1.524 -0.508) (xy -0.508 0.508) (xy -1.27 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1261,9 +1621,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -5.588)
-						(xy -0.508 -4.572)
-						(xy -1.27 -4.572)
+						(xy -1.524 -5.588) (xy -0.508 -4.572) (xy -1.27 -4.572)
 					)
 					(stroke
 						(width 0)
@@ -1275,10 +1633,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 4.064)
-						(xy -1.27 1.016)
-						(xy 1.016 2.54)
-						(xy -1.27 4.064)
+						(xy -1.27 4.064) (xy -1.27 1.016) (xy 1.016 2.54) (xy -1.27 4.064)
 					)
 					(stroke
 						(width 0)
@@ -1290,10 +1645,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 4.064)
-						(xy -1.27 1.016)
-						(xy 1.016 2.54)
-						(xy -1.27 4.064)
+						(xy -1.27 4.064) (xy -1.27 1.016) (xy 1.016 2.54) (xy -1.27 4.064)
 					)
 					(stroke
 						(width 0)
@@ -1305,10 +1657,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -1.016)
-						(xy -1.27 -4.064)
-						(xy 1.016 -2.54)
-						(xy -1.27 -1.016)
+						(xy -1.27 -1.016) (xy -1.27 -4.064) (xy 1.016 -2.54) (xy -1.27 -1.016)
 					)
 					(stroke
 						(width 0)
@@ -1320,10 +1669,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -1.016)
-						(xy -1.27 -4.064)
-						(xy 1.016 -2.54)
-						(xy -1.27 -1.016)
+						(xy -1.27 -1.016) (xy -1.27 -4.064) (xy 1.016 -2.54) (xy -1.27 -1.016)
 					)
 					(stroke
 						(width 0)
@@ -1335,10 +1681,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -6.096)
-						(xy -1.27 -9.144)
-						(xy 1.016 -7.62)
-						(xy -1.27 -6.096)
+						(xy -1.27 -6.096) (xy -1.27 -9.144) (xy 1.016 -7.62) (xy -1.27 -6.096)
 					)
 					(stroke
 						(width 0)
@@ -1350,10 +1693,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -6.096)
-						(xy -1.27 -9.144)
-						(xy 1.016 -7.62)
-						(xy -1.27 -6.096)
+						(xy -1.27 -6.096) (xy -1.27 -9.144) (xy 1.016 -7.62) (xy -1.27 -6.096)
 					)
 					(stroke
 						(width 0)
@@ -1365,8 +1705,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 5.588)
-						(xy -0.508 4.826)
+						(xy -0.508 5.588) (xy -0.508 4.826)
 					)
 					(stroke
 						(width 0)
@@ -1378,8 +1717,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 0.508)
-						(xy -0.508 -0.254)
+						(xy -0.508 0.508) (xy -0.508 -0.254)
 					)
 					(stroke
 						(width 0)
@@ -1391,8 +1729,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.508 -4.572)
-						(xy -0.508 -5.334)
+						(xy -0.508 -4.572) (xy -0.508 -5.334)
 					)
 					(stroke
 						(width 0)
@@ -1404,9 +1741,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 4.064)
-						(xy 0.762 5.08)
-						(xy 0 5.08)
+						(xy -0.254 4.064) (xy 0.762 5.08) (xy 0 5.08)
 					)
 					(stroke
 						(width 0)
@@ -1418,9 +1753,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -1.016)
-						(xy 0.762 0)
-						(xy 0 0)
+						(xy -0.254 -1.016) (xy 0.762 0) (xy 0 0)
 					)
 					(stroke
 						(width 0)
@@ -1432,9 +1765,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -6.096)
-						(xy 0.762 -5.08)
-						(xy 0 -5.08)
+						(xy -0.254 -6.096) (xy 0.762 -5.08) (xy 0 -5.08)
 					)
 					(stroke
 						(width 0)
@@ -1446,8 +1777,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 5.08)
-						(xy 0.762 4.318)
+						(xy 0.762 5.08) (xy 0.762 4.318)
 					)
 					(stroke
 						(width 0)
@@ -1459,8 +1789,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 0)
-						(xy 0.762 -0.762)
+						(xy 0.762 0) (xy 0.762 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1472,8 +1801,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 -5.08)
-						(xy 0.762 -5.842)
+						(xy 0.762 -5.08) (xy 0.762 -5.842)
 					)
 					(stroke
 						(width 0)
@@ -1485,8 +1813,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 4.064)
-						(xy 1.016 1.016)
+						(xy 1.016 4.064) (xy 1.016 1.016)
 					)
 					(stroke
 						(width 0)
@@ -1498,8 +1825,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 2.54)
-						(xy 2.54 2.54)
+						(xy 1.016 2.54) (xy 2.54 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1511,8 +1837,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 -1.016)
-						(xy 1.016 -4.064)
+						(xy 1.016 -1.016) (xy 1.016 -4.064)
 					)
 					(stroke
 						(width 0)
@@ -1524,8 +1849,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 -2.54)
-						(xy 2.54 -2.54)
+						(xy 1.016 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1537,8 +1861,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 -6.096)
-						(xy 1.016 -9.144)
+						(xy 1.016 -6.096) (xy 1.016 -9.144)
 					)
 					(stroke
 						(width 0)
@@ -1550,8 +1873,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 -7.62)
-						(xy 2.54 -7.62)
+						(xy 1.016 -7.62) (xy 2.54 -7.62)
 					)
 					(stroke
 						(width 0)
@@ -1668,7 +1990,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "DMN61D9UWQ-7"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1691,7 +2013,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN61D9UWQ.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1702,7 +2024,7 @@
 					)
 				)
 			)
-			(property "Description" "Small Signal Field-Effect Transistor"
+			(property "Description" "MOSFET N-channel 60 V 340 mA, 2 Ω @ 5 V, ESD protected gate, SOT-323, automotive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1713,29 +2035,17 @@
 					)
 				)
 			)
-			(property "Case/Package" "xxx-xxx"
-				(at 2.54 -2.54 0)
+			(property "MPN" "DMN61D9UWQ-7"
+				(at -3.937 -9.525 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.8288 1.8288)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "MPN" "DMN61D9UWQ-7"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Max Operating Temperature" "175°C"
+			(property "Max Operating Temperature" "150°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1768,7 +2078,7 @@
 					)
 				)
 			)
-			(property "Transistor Type" "n-FET"
+			(property "ki_keywords" "Transistors/MOSFETs"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1779,7 +2089,271 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Transistors/MOSFETs"
+			(property "Manufacturer" "Diodes Incorporated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "SOT-323"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Channel" "N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Vds Max" "60V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Vgs Max" "±20V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Vgs(th) Min" "0.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Vgs(th) Max" "1V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rds(on) Max" "2Ω @ Vgs 5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Id Max @ 25 °C" "340mA @ Ta 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Qg" "0.4nC @ Vgs 4.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Ciss" "28.5pF @ Vds 30V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Coss" "3.9pF @ Vds 30V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Crss" "2.5pF @ Vds 30V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Body Diode Vsd" "0.75V @ Is 115mA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Qrr" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Thermal Resistance J-C" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power Dissipation" "440mW @ 1 in² Cu"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/DMN61D9UWQ_7/DMN61D9UWQ.spice.txt"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "DMN61D9UWQ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=20 2=30 3=10"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "NRND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1793,8 +2367,7 @@
 			(symbol "DMN61D9UWQ-7_1_0"
 				(polyline
 					(pts
-						(xy -4.064 -2.54)
-						(xy -5.08 -2.54)
+						(xy -4.064 -2.54) (xy -5.08 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1806,8 +2379,7 @@
 				)
 				(polyline
 					(pts
-						(xy -4.064 -2.54)
-						(xy -4.064 2.54)
+						(xy -4.064 -2.54) (xy -4.064 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1819,8 +2391,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.302 2.032)
-						(xy 0 2.032)
+						(xy -3.302 2.032) (xy 0 2.032)
 					)
 					(stroke
 						(width 0)
@@ -1832,8 +2403,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.302 1.524)
-						(xy -3.302 2.54)
+						(xy -3.302 1.524) (xy -3.302 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1845,8 +2415,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.302 0.508)
-						(xy -3.302 -0.508)
+						(xy -3.302 0.508) (xy -3.302 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1858,8 +2427,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.302 -1.524)
-						(xy -3.302 -2.54)
+						(xy -3.302 -1.524) (xy -3.302 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1871,8 +2439,7 @@
 				)
 				(polyline
 					(pts
-						(xy -3.302 -2.032)
-						(xy 0 -2.032)
+						(xy -3.302 -2.032) (xy 0 -2.032)
 					)
 					(stroke
 						(width 0)
@@ -1884,8 +2451,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.794 0)
-						(xy -1.524 0.762)
+						(xy -2.794 0) (xy -1.524 0.762)
 					)
 					(stroke
 						(width 0)
@@ -1897,8 +2463,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.794 0)
-						(xy -1.524 -0.762)
+						(xy -2.794 0) (xy -1.524 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1910,11 +2475,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.794 0)
-						(xy -1.524 0.762)
-						(xy -1.524 -0.762)
-						(xy -2.794 0)
-						(xy -2.794 0)
+						(xy -2.794 0) (xy -1.524 0.762) (xy -1.524 -0.762) (xy -2.794 0) (xy -2.794 0)
 					)
 					(stroke
 						(width -0.0001)
@@ -1926,8 +2487,7 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 0)
-						(xy 0 0)
+						(xy -2.54 0) (xy 0 0)
 					)
 					(stroke
 						(width 0)
@@ -1939,8 +2499,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 0.762)
-						(xy -1.524 -0.762)
+						(xy -1.524 0.762) (xy -1.524 -0.762)
 					)
 					(stroke
 						(width 0)
@@ -1963,8 +2522,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.032)
-						(xy 0 2.54)
+						(xy 0 2.032) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1976,8 +2534,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
+						(xy 0 0) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0)
@@ -1989,8 +2546,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.032)
-						(xy 1.778 -2.032)
+						(xy 0 -2.032) (xy 1.778 -2.032)
 					)
 					(stroke
 						(width 0)
@@ -2013,8 +2569,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -0.508)
-						(xy 2.286 -0.508)
+						(xy 1.27 -0.508) (xy 2.286 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -2026,11 +2581,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -0.508)
-						(xy 1.778 0.508)
-						(xy 2.286 -0.508)
-						(xy 1.27 -0.508)
-						(xy 1.27 -0.508)
+						(xy 1.27 -0.508) (xy 1.778 0.508) (xy 2.286 -0.508) (xy 1.27 -0.508) (xy 1.27 -0.508)
 					)
 					(stroke
 						(width -0.0001)
@@ -2042,8 +2593,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.778 2.032)
-						(xy 0 2.032)
+						(xy 1.778 2.032) (xy 0 2.032)
 					)
 					(stroke
 						(width 0)
@@ -2055,8 +2605,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.778 0.508)
-						(xy 1.27 0.508)
+						(xy 1.778 0.508) (xy 1.27 0.508)
 					)
 					(stroke
 						(width 0)
@@ -2068,8 +2617,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.778 0.508)
-						(xy 1.27 -0.508)
+						(xy 1.778 0.508) (xy 1.27 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -2081,8 +2629,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.778 0.508)
-						(xy 2.286 0.508)
+						(xy 1.778 0.508) (xy 2.286 0.508)
 					)
 					(stroke
 						(width 0)
@@ -2094,8 +2641,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.778 -2.032)
-						(xy 1.778 2.032)
+						(xy 1.778 -2.032) (xy 1.778 2.032)
 					)
 					(stroke
 						(width 0)
@@ -2107,8 +2653,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.286 -0.508)
-						(xy 1.778 0.508)
+						(xy 2.286 -0.508) (xy 1.778 0.508)
 					)
 					(stroke
 						(width 0)
@@ -2221,7 +2766,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2232,7 +2777,7 @@
 					)
 				)
 			)
-			(property "Description" "Res Thick Film 0402 75K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD T/R"
+			(property "Description" "Thick film chip resistor, 75 kΩ ±1 %, 0.0625 W, 50 V, 0402 (WR04), power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2241,31 +2786,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "WR04X7502FTL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2309,7 +2832,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2364,17 +2898,88 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Walsin"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "75kΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "WR04X7502FTL_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -2440,7 +3045,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "AT42QT1010-MAHR"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2463,7 +3068,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/40001946A.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2474,7 +3079,7 @@
 					)
 				)
 			)
-			(property "Description" "S-PDSO-N8 Buttons 1997 Tape & Reel (TR) capacitive touch sensor 2mm 378.5muA 14b 1.8V~5.5V"
+			(property "Description" "Single-key capacitive touch / proximity sensor IC, QTouch charge transfer, digital output, 1.8–5.5 V, 8-pin UDFN"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2486,17 +3091,16 @@
 				)
 			)
 			(property "MPN" "AT42QT1010-MAHR"
-				(at 0 0 0)
+				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
-			(property "Case/Package" "8-UFDFN"
+			(property "Case/Package" "UDFN-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2518,29 +3122,7 @@
 					)
 				)
 			)
-			(property "Max Supply Voltage" "5.5V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Min Operating Temperature" "-40°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Min Supply Voltage" "1.8V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2563,6 +3145,149 @@
 				)
 			)
 			(property "ki_keywords" "ICs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Microchip Technology"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Sensor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sensor Type" "Capacitive touch (1 key or proximity)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Range" "Cx 2–50pF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Accuracy" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resolution" "9–14bit"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Interface" "Digital output, active high"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "1.8–5.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Current" "34µA @ 3V LP mode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2797,7 +3522,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASL105CD7105MFCA01"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2808,7 +3533,7 @@
 					)
 				)
 			)
-			(property "Description" "Cap Cer 1UF 20V X7T 0402"
+			(property "Description" "Ceramic capacitor 1 µF ±20 % 10 V X7T 0402, Taiyo Yuden automotive, Cu external electrode (AEC-Q200)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2817,31 +3542,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "MAASL105CD7105MFCA01"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2907,6 +3610,17 @@
 					)
 				)
 			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Pins" "2"
 				(at 0 0 0)
 				(show_name no)
@@ -2929,7 +3643,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7T"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2973,11 +3687,109 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Taiyo Yuden"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "1µF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "435nF @ 10V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/MAASL105CD7105MFCA01_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "MAASL105CD7105_FCA01"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "MAASL105CD7105MFCA01_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -2989,8 +3801,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -3002,8 +3813,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -3015,8 +3825,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -3111,7 +3920,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3122,7 +3931,7 @@
 					)
 				)
 			)
-			(property "Description" "Res Thick Film 0402 330 Ohm 1% 0.063W ±100ppm/°C Molded SMD Paper T/R"
+			(property "Description" "Thick film chip resistor, 330 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3131,31 +3940,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "RMCF0402FT330R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "Yes"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3200,6 +3987,17 @@
 				)
 			)
 			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3265,17 +4063,88 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Stackpole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "330Ω"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "50V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "±100ppm/°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "RMCF0402FT330R_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -3370,7 +4239,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3381,7 +4250,7 @@
 					)
 				)
 			)
-			(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 0ohm, Surface Mount, 0402"
+			(property "Description" "Thick film chip jumper, 0 Ω (≤50 mΩ), 1 A, 0402 (WR04)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3390,31 +4259,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "WR04X000PTL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "AECQ" "No"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3491,6 +4338,17 @@
 					)
 				)
 			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Package Height" "0.35mm"
 				(at 0 0 0)
 				(show_name no)
@@ -3557,7 +4415,7 @@
 					)
 				)
 			)
-			(property "Power" "62.5mW"
+			(property "Power" "1A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3645,7 +4503,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "0%"
+			(property "Tolerance" "n/a"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3667,17 +4525,88 @@
 					)
 				)
 			)
+			(property "Manufacturer" "Walsin"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resistance" "0Ω"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "n/a"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Temperature Coefficient" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "WR04X000PTL_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -3743,7 +4672,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "TPS70933DRVT"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3766,7 +4695,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps709.pdf?ts=1798087790621"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3777,7 +4706,7 @@
 					)
 				)
 			)
-			(property "Description" "INTERSIL DG412DJZ Analogue Switch, SPST, 4 Channels, 35 ohm, 5V to 34V, DIP, 16 Pins"
+			(property "Description" "LDO regulator, fixed 3.3 V, 150 mA, 2.7-30 V in, 1 µA Iq, enable, reverse-current protection, WSON-6 2x2 mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3789,17 +4718,16 @@
 				)
 			)
 			(property "MPN" "TPS70933DRVT"
-				(at 0 0 0)
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
 				)
 			)
-			(property "Case/Package" "6-WSON (2x2)"
+			(property "Case/Package" "WSON-6 2x2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3821,17 +4749,6 @@
 					)
 				)
 			)
-			(property "Max Supply Voltage" "28V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Min Operating Temperature" "-40°C"
 				(at 0 0 0)
 				(show_name no)
@@ -3843,7 +4760,7 @@
 					)
 				)
 			)
-			(property "Min Supply Voltage" "3.66V"
+			(property "Mounting Technology" "Surface Mount"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3854,7 +4771,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMT"
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3865,29 +4782,7 @@
 					)
 				)
 			)
-			(property "Nominal Supply Current" "2µA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Output Current" "150mA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Output Voltage" "3.3V"
+			(property "Output Voltage" "3.3V (±1%)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3921,6 +4816,160 @@
 				)
 			)
 			(property "ki_keywords" "Regulators"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Linear Regulator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Input Voltage Range" "2.7–30V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Input Voltage Abs Max" "32V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Output Current Max" "150mA (200mA peak)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dropout" "1400mV @ 150mA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Quiescent Current" "1.3µA (2.05µA max, IOUT 0mA)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "PSRR" "80dB @ 10Hz"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Output Capacitor Required" "Yes, 2.2 µF ceramic or larger"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/TPS70933DRVT/TPS70933_TRANS.LIB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "TPS70933_TRANS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=OUT 2=NC 3=GND 4=EN 6=IN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4092,7 +5141,7 @@
 					)
 				)
 			)
-			(property "Value" "BM07B-SRSS-TB(LF)(SN)"
+			(property "Value" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4113,7 +5162,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+			(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4136,10 +5185,9 @@
 				)
 			)
 			(property "MPN" "BM07B-SRSS-TB(LF)(SN)"
-				(at 0 0 0)
+				(at 0 -12.065 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -4212,17 +5260,6 @@
 					)
 				)
 			)
-			(property "DigiKey Part Number" "455-1793-1-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Fastening Type" "Push-Pull"
 				(at 0 0 0)
 				(show_name no)
@@ -4278,7 +5315,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "JST Sales America Inc."
+			(property "Manufacturer" "JST"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4311,17 +5348,6 @@
 					)
 				)
 			)
-			(property "Max Current Rating" "0.7A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Max Operating Temperature" "85°C"
 				(at 0 0 0)
 				(show_name no)
@@ -4344,7 +5370,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4366,40 +5403,7 @@
 					)
 				)
 			)
-			(property "Number of Rows" "1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Packaging" "TapeAndReel"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pins" "7"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Pitch - Mating" "0.039\" (1.00mm)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4443,7 +5447,7 @@
 					)
 				)
 			)
-			(property "Voltage Rating" "50V"
+			(property "Voltage Rating" "50V AC/DC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4455,6 +5459,116 @@
 				)
 			)
 			(property "ki_fp_filters" "*JST{space}BM07B-SRSS-TB*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Case/Package" "JST SH 7p"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Positions" "7"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rows" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Pitch" "1mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Gender" "Male"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current Rating per Contact" "1A @ AWG 28"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mating Part" "SHR-07V-S-B + SSH-003T-P0.2-H"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4624,7 +5738,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "STM32C011F6U6TR"
+			(property "Value" ""
 				(at -17.78 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4646,7 +5760,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32c011f6.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4657,7 +5771,7 @@
 					)
 				)
 			)
-			(property "Description" "RISC Microcontroller, 32-Bit, FLASH, CORTEX-M4F CPU, 180MHz, CMOS, PBGA216"
+			(property "Description" "STM32C0 MCU, Arm Cortex-M0+ 48 MHz, 32 KB flash, 6 KB RAM, 2–3.6 V, UFQFPN-20 (3 × 3 mm)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4668,7 +5782,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "20-UFQFPN (3x3)"
+			(property "Case/Package" "UFQFPN-20 3x3"
 				(at -17.78 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4680,28 +5794,17 @@
 				)
 			)
 			(property "MPN" "STM32C011F6U6TR"
-				(at 0 0 0)
+				(at -17.78 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 2.1844 2.1844)
 					)
+					(justify left bottom)
 				)
 			)
 			(property "ADC Channels (Resolution)" "13-Ch 12-Bit"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Clock Frequency" "48MHz"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4778,17 +5881,6 @@
 					)
 				)
 			)
-			(property "Max Supply Voltage" "3.6V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Memory Format" "FLASH"
 				(at 0 0 0)
 				(show_name no)
@@ -4811,17 +5903,6 @@
 					)
 				)
 			)
-			(property "Min Supply Voltage" "3V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Number of I/Os" "2"
 				(at 0 0 0)
 				(show_name no)
@@ -4833,29 +5914,7 @@
 					)
 				)
 			)
-			(property "Operating Supply Voltage" "3V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Peripherals" "POR, PWM"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "RAM Size" "6kB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4889,6 +5948,127 @@
 				)
 			)
 			(property "ki_keywords" "Processors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "STMicroelectronics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "MCU"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Core" "Arm Cortex-M0+"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Max Clock" "48MHz"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Flash" "32KB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "RAM" "6KB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "2–3.6V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5354,11 +6534,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Ground_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -5370,8 +6560,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
 					)
 					(stroke
 						(width 0.254)
@@ -5383,8 +6572,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
 					)
 					(stroke
 						(width 0.254)
@@ -5396,8 +6584,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
 					)
 					(stroke
 						(width 0.254)
@@ -5409,8 +6596,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
+						(xy 0 0) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -5523,11 +6709,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Bar_0_1"
 				(polyline
 					(pts
-						(xy -1.27 2.54)
-						(xy 1.27 2.54)
+						(xy -1.27 2.54) (xy 1.27 2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -5539,8 +6735,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 2.54)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -5653,13 +6848,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Arrow_0_1"
 				(polyline
 					(pts
-						(xy -0.635 1.27)
-						(xy 0.635 1.27)
-						(xy 0 2.54)
-						(xy -0.635 1.27)
+						(xy -0.635 1.27) (xy 0.635 1.27) (xy 0 2.54) (xy -0.635 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -5671,8 +6874,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 1.27)
+						(xy 0 0) (xy 0 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -7818,7 +9020,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 177.8 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -7829,7 +9031,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 177.8 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -7848,19 +9050,10 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "C25")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 175.006 229.362 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
 			)
 		)
 		(property "Voltage Rating" "50V"
@@ -7881,7 +9074,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 177.8 228.6 0)
 			(effects
 				(font
@@ -7891,15 +9084,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 177.8 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 177.8 228.6 0)
 			(effects
 				(font
@@ -8034,6 +9218,125 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 175.006 229.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 177.8 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:RMCF0402FT11K0")
@@ -8079,7 +9382,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 			(at 256.54 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -8090,7 +9393,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 11K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD Automotive T/R"
+		(property "Description" "Thick film chip resistor, 11 kΩ ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 256.54 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -8109,7 +9412,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R19")
 					(unit 1)
 				)
@@ -8142,7 +9445,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "11k"
 			(at 256.54 208.28 0)
 			(effects
 				(font
@@ -8152,15 +9455,6 @@
 			)
 		)
 		(property "MPN" "RMCF0402FT11K0"
-			(at 256.54 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 256.54 208.28 0)
 			(effects
 				(font
@@ -8214,6 +9508,94 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 256.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 256.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 256.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "11kΩ"
+			(at 256.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 256.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 256.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 256.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 256.54 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:WR04X1001FTL")
@@ -8259,7 +9641,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 			(at 160.02 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8270,7 +9652,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 1000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+		(property "Description" "Thick film chip resistor, 1 kΩ ±1 %, 0.0625 W, 50 V, 0402 (WR04), power @ 70°C"
 			(at 160.02 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -8289,7 +9671,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R3")
 					(unit 1)
 				)
@@ -8322,7 +9704,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1k"
 			(at 160.02 99.06 0)
 			(effects
 				(font
@@ -8332,15 +9714,6 @@
 			)
 		)
 		(property "MPN" "WR04X1001FTL"
-			(at 160.02 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "No"
 			(at 160.02 99.06 0)
 			(effects
 				(font
@@ -8502,15 +9875,6 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient (ppm/Cel)" "100"
-			(at 160.02 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Terminal Finish" "Nickel"
 			(at 160.02 99.06 0)
 			(effects
@@ -8529,13 +9893,92 @@
 				(hide yes)
 			)
 		)
-		(property "Working Voltage" "50V"
+		(property "Assembly" "Reflow"
 			(at 160.02 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Walsin"
+			(at 160.02 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 160.02 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "1kΩ"
+			(at 160.02 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 160.02 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 160.02 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 160.02 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 160.02 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -8562,7 +10005,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "UHD111A-FKA-C3K23E1L3VG5ZB3Z3"
+		(property "Value" "RGB"
 			(at 327.66 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8584,7 +10027,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/723/HB_UHD111A_FKA-3402029.pdf"
 			(at 332.74 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8595,7 +10038,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Chip Blue/Green/Red 469nm/528nm/622nm 10A/10A/10A 4-Pin SMD T/R"
+		(property "Description" "RGB LED, 1.0 x 1.0 mm 4-pin SMD, common anode, matte black (Cree LED UHD111A-FKA)"
 			(at 332.74 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8620,19 +10063,208 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "D1")
 					(unit 1)
 				)
 			)
 		)
 		(property "MPN" "UHD111A-FKA-C3K23E1L3VG5ZB3Z3"
+			(at 327.66 183.388 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Manufacturer" "Cree LED"
 			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Part Type" "LED"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "1010 4-pad"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Min Operating Temperature" "-40°C"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Operating Temperature" "85°C"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Colour" "RGB"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Voltage" "1.7–2.3V @ If 5mA, red; 2.3–3.1V @ If 3mA, green; 2.3–3.1V @ If 3mA, blue"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward Current Max" "10mA, red; 10mA, green; 10mA, blue"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Luminous Intensity" "35mcd @ If 5mA, red; 60mcd @ If 3mA, green; 12mcd @ If 3mA, blue"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Wavelength" "617–622nm, red; 524–528nm, green; 465–469nm, blue"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/UHD111A_FKA_C3K23E1L3VG5ZB3Z3.lib"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "UHD111A_FKA_C3K23E1L3VG5ZB3Z3"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=KB 2=KG 3=KR 4=A"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 332.74 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -8658,7 +10290,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DMN61D9UWQ-7"
+		(property "Value" ""
 			(at 136.652 200.152 90)
 			(hide yes)
 			(show_name no)
@@ -8681,7 +10313,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN61D9UWQ.pdf"
 			(at 147.32 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -8692,7 +10324,7 @@
 				)
 			)
 		)
-		(property "Description" "Small Signal Field-Effect Transistor"
+		(property "Description" "MOSFET N-channel 60 V 340 mA, 2 Ω @ 5 V, ESD protected gate, SOT-323, automotive"
 			(at 147.32 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -8714,13 +10346,13 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "Q10")
 					(unit 1)
 				)
 			)
 		)
-		(property "Case/Package" "xxx-xxx"
+		(property "Case/Package" "SOT-323"
 			(at 147.32 208.28 0)
 			(effects
 				(font
@@ -8730,15 +10362,17 @@
 			)
 		)
 		(property "MPN" "DMN61D9UWQ-7"
-			(at 147.32 208.28 0)
+			(at 143.383 216.916 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right)
 			)
 		)
-		(property "Max Operating Temperature" "175°C"
+		(property "Max Operating Temperature" "150°C"
 			(at 147.32 208.28 0)
 			(effects
 				(font
@@ -8765,13 +10399,268 @@
 				(hide yes)
 			)
 		)
-		(property "Transistor Type" "n-FET"
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Part Type" "MOSFET"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Channel" "N"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vds Max" "60V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs Max" "±20V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs(th) Min" "0.5V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs(th) Max" "1V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rds(on) Max" "2Ω @ Vgs 5V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Id Max @ 25 °C" "340mA @ Ta 25°C"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Qg" "0.4nC @ Vgs 4.5V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ciss" "28.5pF @ Vds 30V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Coss" "3.9pF @ Vds 30V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Crss" "2.5pF @ Vds 30V"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Body Diode Vsd" "0.75V @ Is 115mA"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Qrr" "-"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Thermal Resistance J-C" "-"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Dissipation" "440mW @ 1 in² Cu"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/DMN61D9UWQ_7/DMN61D9UWQ.spice.txt"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "DMN61D9UWQ"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=20 2=30 3=10"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "NRND"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 147.32 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -8837,12 +10726,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 256.54 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47c1b19a-8290-4fda-9924-965550bb3039")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -8911,12 +10811,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 63.5 213.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "088a439e-3160-4690-abc0-046bcb33400b")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -8967,7 +10878,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 251.46 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8978,7 +10889,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 251.46 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -8997,19 +10908,10 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "C27")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 248.666 229.362 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
 			)
 		)
 		(property "Voltage Rating" "50V"
@@ -9030,7 +10932,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 251.46 228.6 0)
 			(effects
 				(font
@@ -9040,15 +10942,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 251.46 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 251.46 228.6 0)
 			(effects
 				(font
@@ -9181,6 +11074,125 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 248.666 229.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 251.46 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -9246,12 +11258,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 317.5 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fef2b6c8-8610-4419-9768-7ac4a5c667b3")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -9302,7 +11325,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 			(at 256.54 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9313,7 +11336,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 75K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD T/R"
+		(property "Description" "Thick film chip resistor, 75 kΩ ±1 %, 0.0625 W, 50 V, 0402 (WR04), power @ 70°C"
 			(at 256.54 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9332,7 +11355,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R21")
 					(unit 1)
 				)
@@ -9365,7 +11388,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "75k"
 			(at 256.54 228.6 0)
 			(effects
 				(font
@@ -9375,15 +11398,6 @@
 			)
 		)
 		(property "MPN" "WR04X7502FTL"
-			(at 256.54 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 256.54 228.6 0)
 			(effects
 				(font
@@ -9410,7 +11424,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 256.54 228.6 0)
 			(effects
 				(font
@@ -9426,6 +11440,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 256.54 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin"
+			(at 256.54 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 256.54 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "75kΩ"
+			(at 256.54 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 256.54 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 256.54 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 256.54 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 256.54 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -9451,7 +11553,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "AT42QT1010-MAHR"
+		(property "Value" ""
 			(at 93.98 127.508 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9473,7 +11575,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/40001946A.pdf"
 			(at 104.14 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9484,7 +11586,7 @@
 				)
 			)
 		)
-		(property "Description" "S-PDSO-N8 Buttons 1997 Tape & Reel (TR) capacitive touch sensor 2mm 378.5muA 14b 1.8V~5.5V"
+		(property "Description" "Single-key capacitive touch / proximity sensor IC, QTouch charge transfer, digital output, 1.8–5.5 V, 8-pin UDFN"
 			(at 104.14 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9524,22 +11626,24 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "U4")
 					(unit 1)
 				)
 			)
 		)
 		(property "MPN" "AT42QT1010-MAHR"
-			(at 104.14 116.84 0)
+			(at 93.98 127.508 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
-		(property "Case/Package" "8-UFDFN"
+		(property "Case/Package" "UDFN-8"
 			(at 93.98 130.048 0)
 			(effects
 				(font
@@ -9557,25 +11661,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Supply Voltage" "5.5V"
-			(at 104.14 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Min Operating Temperature" "-40°C"
-			(at 104.14 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Supply Voltage" "1.8V"
 			(at 104.14 116.84 0)
 			(effects
 				(font
@@ -9591,6 +11677,149 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Microchip Technology"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Sensor"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sensor Type" "Capacitive touch (1 key or proximity)"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Range" "Cx 2–50pF"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Accuracy" "-"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resolution" "9–14bit"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Interface" "Digital output, active high"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "1.8–5.5V"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Current" "34µA @ 3V LP mode"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 104.14 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -9656,12 +11885,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 182.88 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d0d81e94-5769-4d96-92a4-55326e0b5d36")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -9712,7 +11952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 68.58 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9723,7 +11963,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 68.58 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9742,19 +11982,10 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "C5")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 65.786 117.602 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
 			)
 		)
 		(property "Voltage Rating" "50V"
@@ -9775,7 +12006,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 68.58 116.84 0)
 			(effects
 				(font
@@ -9785,15 +12016,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 68.58 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 68.58 116.84 0)
 			(effects
 				(font
@@ -9928,6 +12150,125 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 65.786 117.602 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 68.58 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Power_Ground")
@@ -9991,12 +12332,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 121.92 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b5b83a39-2fa4-44a4-8676-83ebb2ff210c")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10047,7 +12399,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASL105CD7105MFCA01"
 			(at 93.98 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10058,7 +12410,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Cer 1UF 20V X7T 0402"
+		(property "Description" "Ceramic capacitor 1 µF ±20 % 10 V X7T 0402, Taiyo Yuden automotive, Cu external electrode (AEC-Q200)"
 			(at 93.98 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10077,19 +12429,10 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "C7")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 96.266 203.962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(property "Voltage Rating" "10V"
@@ -10110,7 +12453,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 93.98 200.66 0)
 			(effects
 				(font
@@ -10120,15 +12463,6 @@
 			)
 		)
 		(property "MPN" "MAASL105CD7105MFCA01"
-			(at 93.98 200.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 93.98 200.66 0)
 			(effects
 				(font
@@ -10200,6 +12534,125 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7T"
+			(at 96.266 203.962 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Taiyo Yuden"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1µF"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "435nF @ 10V DC, 25°C"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/MAASL105CD7105MFCA01_bias.lib"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MAASL105CD7105_FCA01"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 93.98 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Power_Bar")
@@ -10263,12 +12716,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 160.02 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2bf7bcd0-832d-4b51-be7a-57896e4f4342")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10319,7 +12783,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 			(at 220.98 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -10330,7 +12794,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 11K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD Automotive T/R"
+		(property "Description" "Thick film chip resistor, 11 kΩ ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 220.98 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -10349,7 +12813,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R18")
 					(unit 1)
 				)
@@ -10382,7 +12846,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "11k"
 			(at 220.98 208.28 0)
 			(effects
 				(font
@@ -10392,15 +12856,6 @@
 			)
 		)
 		(property "MPN" "RMCF0402FT11K0"
-			(at 220.98 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 220.98 208.28 0)
 			(effects
 				(font
@@ -10452,6 +12907,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 220.98 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 220.98 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 220.98 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "11kΩ"
+			(at 220.98 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 220.98 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 220.98 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 220.98 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 220.98 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -10517,12 +13060,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 220.98 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cdb74c57-bbb8-4c9c-8eb9-f1c46206df24")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10573,7 +13127,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 			(at 297.18 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -10584,7 +13138,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 330 Ohm 1% 0.063W ±100ppm/°C Molded SMD Paper T/R"
+		(property "Description" "Thick film chip resistor, 330 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 297.18 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -10603,7 +13157,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R17")
 					(unit 1)
 				)
@@ -10636,7 +13190,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "330"
 			(at 297.18 165.1 0)
 			(effects
 				(font
@@ -10646,15 +13200,6 @@
 			)
 		)
 		(property "MPN" "RMCF0402FT330R"
-			(at 297.18 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 297.18 165.1 0)
 			(effects
 				(font
@@ -10706,6 +13251,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 297.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 297.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 297.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "330Ω"
+			(at 297.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 297.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 297.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 297.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 297.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -10771,12 +13404,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 86.36 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c076ab38-a476-48e3-b38f-e0f830879b7b")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -10827,7 +13471,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 			(at 53.34 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10838,7 +13482,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 0ohm, Surface Mount, 0402"
+		(property "Description" "Thick film chip jumper, 0 Ω (≤50 mΩ), 1 A, 0402 (WR04)"
 			(at 53.34 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10857,13 +13501,13 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R5")
 					(unit 1)
 				)
 			)
 		)
-		(property "Power" "62.5mW"
+		(property "Power" "1A"
 			(at 50.546 131.064 0)
 			(effects
 				(font
@@ -10872,7 +13516,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Tolerance" "0%"
+		(property "Tolerance" "n/a"
 			(at 50.546 133.604 0)
 			(effects
 				(font
@@ -10890,7 +13534,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "0"
 			(at 53.34 124.46 0)
 			(effects
 				(font
@@ -10900,15 +13544,6 @@
 			)
 		)
 		(property "MPN" "WR04X000PTL"
-			(at 53.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "No"
 			(at 53.34 124.46 0)
 			(effects
 				(font
@@ -11079,6 +13714,94 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 53.34 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin"
+			(at 53.34 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 53.34 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "0Ω"
+			(at 53.34 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "n/a"
+			(at 53.34 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "-"
+			(at 53.34 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 53.34 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 53.34 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:WR04X1001FTL")
@@ -11124,7 +13847,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 			(at 147.32 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11135,7 +13858,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 1000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+		(property "Description" "Thick film chip resistor, 1 kΩ ±1 %, 0.0625 W, 50 V, 0402 (WR04), power @ 70°C"
 			(at 147.32 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11154,7 +13877,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R28")
 					(unit 1)
 				)
@@ -11187,7 +13910,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1k"
 			(at 147.32 180.34 0)
 			(effects
 				(font
@@ -11197,15 +13920,6 @@
 			)
 		)
 		(property "MPN" "WR04X1001FTL"
-			(at 147.32 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "No"
 			(at 147.32 180.34 0)
 			(effects
 				(font
@@ -11367,15 +14081,6 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient (ppm/Cel)" "100"
-			(at 147.32 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Terminal Finish" "Nickel"
 			(at 147.32 180.34 0)
 			(effects
@@ -11394,13 +14099,92 @@
 				(hide yes)
 			)
 		)
-		(property "Working Voltage" "50V"
+		(property "Assembly" "Reflow"
 			(at 147.32 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Walsin"
+			(at 147.32 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 147.32 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "1kΩ"
+			(at 147.32 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 147.32 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 147.32 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 147.32 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 147.32 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -11466,12 +14250,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 223.52 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "88c73c06-17c2-4a6f-901e-95ff65009f5c")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11541,12 +14336,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 251.46 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "544f9eb2-471c-484c-9eff-fcc861dd94d1")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11597,7 +14403,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 215.9 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11608,7 +14414,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 215.9 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11627,19 +14433,10 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "C26")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 213.106 229.362 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
 			)
 		)
 		(property "Voltage Rating" "50V"
@@ -11660,7 +14457,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 215.9 228.6 0)
 			(effects
 				(font
@@ -11670,15 +14467,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 215.9 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 215.9 228.6 0)
 			(effects
 				(font
@@ -11813,6 +14601,125 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 213.106 229.362 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 215.9 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:Power_Arrow")
@@ -11876,12 +14783,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 43.18 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d02218a1-65fa-4799-92dd-2be27f458941")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -11950,12 +14868,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 93.98 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6950b0ca-4ded-406d-86fe-f2fe99b2d3dd")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -12006,7 +14935,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 			(at 297.18 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12017,7 +14946,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 330 Ohm 1% 0.063W ±100ppm/°C Molded SMD Paper T/R"
+		(property "Description" "Thick film chip resistor, 330 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 297.18 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -12036,7 +14965,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R30")
 					(unit 1)
 				)
@@ -12069,7 +14998,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "330"
 			(at 297.18 175.26 0)
 			(effects
 				(font
@@ -12079,15 +15008,6 @@
 			)
 		)
 		(property "MPN" "RMCF0402FT330R"
-			(at 297.18 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 297.18 175.26 0)
 			(effects
 				(font
@@ -12139,6 +15059,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 297.18 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 297.18 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 297.18 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "330Ω"
+			(at 297.18 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 297.18 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 297.18 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 297.18 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 297.18 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -12204,12 +15212,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 86.36 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d46ab7ca-8c30-419a-a109-633647f6c68b")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -12278,12 +15297,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 147.32 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5f29d42b-0791-4000-bfcb-cca54df1c766")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -12334,7 +15364,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 			(at 182.88 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -12345,7 +15375,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 11K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD Automotive T/R"
+		(property "Description" "Thick film chip resistor, 11 kΩ ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 182.88 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -12364,7 +15394,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R14")
 					(unit 1)
 				)
@@ -12397,7 +15427,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "11k"
 			(at 182.88 208.28 0)
 			(effects
 				(font
@@ -12407,15 +15437,6 @@
 			)
 		)
 		(property "MPN" "RMCF0402FT11K0"
-			(at 182.88 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 182.88 208.28 0)
 			(effects
 				(font
@@ -12469,6 +15490,94 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 182.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 182.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 182.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "11kΩ"
+			(at 182.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 182.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 182.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 182.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 182.88 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:TPS70933DRVT")
@@ -12492,7 +15601,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "TPS70933DRVT"
+		(property "Value" ""
 			(at 63.5 206.248 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12514,7 +15623,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps709.pdf?ts=1798087790621"
 			(at 71.12 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -12525,7 +15634,7 @@
 				)
 			)
 		)
-		(property "Description" "INTERSIL DG412DJZ Analogue Switch, SPST, 4 Channels, 35 ohm, 5V to 34V, DIP, 16 Pins"
+		(property "Description" "LDO regulator, fixed 3.3 V, 150 mA, 2.7-30 V in, 1 µA Iq, enable, reverse-current protection, WSON-6 2x2 mm"
 			(at 71.12 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -12559,22 +15668,24 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "U5")
 					(unit 1)
 				)
 			)
 		)
 		(property "MPN" "TPS70933DRVT"
-			(at 71.12 195.58 0)
+			(at 63.5 206.248 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
-		(property "Case/Package" "6-WSON (2x2)"
+		(property "Case/Package" "WSON-6 2x2"
 			(at 71.12 195.58 0)
 			(effects
 				(font
@@ -12592,15 +15703,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Supply Voltage" "28V"
-			(at 71.12 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Min Operating Temperature" "-40°C"
 			(at 71.12 195.58 0)
 			(effects
@@ -12610,7 +15712,7 @@
 				(hide yes)
 			)
 		)
-		(property "Min Supply Voltage" "3.66V"
+		(property "Mounting Technology" "Surface Mount"
 			(at 71.12 195.58 0)
 			(effects
 				(font
@@ -12619,34 +15721,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMT"
-			(at 71.12 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Nominal Supply Current" "2µA"
-			(at 71.12 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Output Current" "150mA"
-			(at 71.12 195.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Output Voltage" "3.3V"
+		(property "Output Voltage" "3.3V (±1%)"
 			(at 71.12 195.58 0)
 			(effects
 				(font
@@ -12671,6 +15746,171 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Linear Regulator"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Input Voltage Range" "2.7–30V"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Input Voltage Abs Max" "32V"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Output Current Max" "150mA (200mA peak)"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dropout" "1400mV @ 150mA"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Quiescent Current" "1.3µA (2.05µA max, IOUT 0mA)"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PSRR" "80dB @ 10Hz"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Output Capacitor Required" "Yes, 2.2 µF ceramic or larger"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/TPS70933DRVT/TPS70933_TRANS.LIB"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "TPS70933_TRANS"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=OUT 2=NC 3=GND 4=EN 6=IN"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 71.12 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -12718,7 +15958,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 			(at 238.76 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12729,7 +15969,7 @@
 				)
 			)
 		)
-		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.0625W, 1000ohm, 50V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 0402"
+		(property "Description" "Thick film chip resistor, 1 kΩ ±1 %, 0.0625 W, 50 V, 0402 (WR04), power @ 70°C"
 			(at 238.76 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12748,7 +15988,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R4")
 					(unit 1)
 				)
@@ -12781,7 +16021,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1k"
 			(at 238.76 137.16 0)
 			(effects
 				(font
@@ -12791,15 +16031,6 @@
 			)
 		)
 		(property "MPN" "WR04X1001FTL"
-			(at 238.76 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "No"
 			(at 238.76 137.16 0)
 			(effects
 				(font
@@ -12961,15 +16192,6 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient (ppm/Cel)" "100"
-			(at 238.76 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Terminal Finish" "Nickel"
 			(at 238.76 137.16 0)
 			(effects
@@ -12988,13 +16210,92 @@
 				(hide yes)
 			)
 		)
-		(property "Working Voltage" "50V"
+		(property "Assembly" "Reflow"
 			(at 238.76 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Walsin"
+			(at 238.76 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 238.76 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "1kΩ"
+			(at 238.76 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 238.76 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 238.76 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 238.76 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 238.76 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -13042,7 +16343,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 			(at 220.98 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -13053,7 +16354,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 75K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD T/R"
+		(property "Description" "Thick film chip resistor, 75 kΩ ±1 %, 0.0625 W, 50 V, 0402 (WR04), power @ 70°C"
 			(at 220.98 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -13072,7 +16373,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R20")
 					(unit 1)
 				)
@@ -13105,7 +16406,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "75k"
 			(at 220.98 228.6 0)
 			(effects
 				(font
@@ -13115,15 +16416,6 @@
 			)
 		)
 		(property "MPN" "WR04X7502FTL"
-			(at 220.98 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 220.98 228.6 0)
 			(effects
 				(font
@@ -13150,7 +16442,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 220.98 228.6 0)
 			(effects
 				(font
@@ -13166,6 +16458,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 220.98 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin"
+			(at 220.98 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 220.98 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "75kΩ"
+			(at 220.98 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 220.98 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 220.98 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 220.98 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 220.98 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -13213,7 +16593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASL105CD7105MFCA01"
 			(at 43.18 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -13224,7 +16604,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap Cer 1UF 20V X7T 0402"
+		(property "Description" "Ceramic capacitor 1 µF ±20 % 10 V X7T 0402, Taiyo Yuden automotive, Cu external electrode (AEC-Q200)"
 			(at 43.18 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -13243,19 +16623,10 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "C6")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 45.466 203.962 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
 			)
 		)
 		(property "Voltage Rating" "10V"
@@ -13276,7 +16647,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1µF"
 			(at 43.18 200.66 0)
 			(effects
 				(font
@@ -13286,15 +16657,6 @@
 			)
 		)
 		(property "MPN" "MAASL105CD7105MFCA01"
-			(at 43.18 200.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 43.18 200.66 0)
 			(effects
 				(font
@@ -13366,6 +16728,125 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7T"
+			(at 45.466 203.962 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Manufacturer" "Taiyo Yuden"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "1µF"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "435nF @ 10V DC, 25°C"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/MAASL105CD7105MFCA01_bias.lib"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "MAASL105CD7105_FCA01"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 43.18 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:GRT155R71H104KE01D")
@@ -13411,7 +16892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R71H104KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 241.3 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -13422,7 +16903,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0402"
+		(property "Description" "Ceramic capacitor 100 nF ±10 % 50 V X7R 0402, Murata GRT AEC-Q200"
 			(at 241.3 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -13441,19 +16922,10 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "C24")
 					(unit 1)
 				)
-			)
-		)
-		(property "Temperature Coefficient" "X7R"
-			(at 243.84 109.22 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right top)
 			)
 		)
 		(property "Voltage Rating" "50V"
@@ -13474,7 +16946,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "100nF"
 			(at 241.3 106.68 0)
 			(effects
 				(font
@@ -13484,15 +16956,6 @@
 			)
 		)
 		(property "MPN" "GRT155R71H104KE01D"
-			(at 241.3 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 241.3 106.68 0)
 			(effects
 				(font
@@ -13627,6 +17090,125 @@
 				(hide yes)
 			)
 		)
+		(property "Assembly" "Reflow"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 243.84 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right top)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance" "100nF"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "16.7nF @ 50V DC, 25°C"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GRT155R71H104KE01D_bias.lib"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GRT155R71H104KE01"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=Port1 2=Port2"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 241.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LIB:BM07B-SRSS-TB(LF)(SN)")
@@ -13651,7 +17233,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "BM07B-SRSS-TB(LF)(SN)"
+		(property "Value" ""
 			(at 327.66 124.968 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13673,7 +17255,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
 			(at 330.2 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13718,19 +17300,21 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "J2")
 					(unit 1)
 				)
 			)
 		)
 		(property "MPN" "BM07B-SRSS-TB(LF)(SN)"
-			(at 330.2 111.76 0)
+			(at 327.66 124.968 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(hide yes)
+				(justify left top)
 			)
 		)
 		(property "Connector Type" "Header"
@@ -13787,15 +17371,6 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey Part Number" "455-1793-1-ND"
-			(at 330.2 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Fastening Type" "Push-Pull"
 			(at 330.2 111.76 0)
 			(effects
@@ -13841,7 +17416,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "JST Sales America Inc."
+		(property "Manufacturer" "JST"
 			(at 330.2 111.76 0)
 			(effects
 				(font
@@ -13868,15 +17443,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Current Rating" "0.7A"
-			(at 330.2 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Max Operating Temperature" "85°C"
 			(at 330.2 111.76 0)
 			(effects
@@ -13895,7 +17461,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 330.2 111.76 0)
 			(effects
 				(font
@@ -13913,34 +17479,7 @@
 				(hide yes)
 			)
 		)
-		(property "Number of Rows" "1"
-			(at 330.2 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Packaging" "TapeAndReel"
-			(at 330.2 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pins" "7"
-			(at 330.2 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pitch - Mating" "0.039\" (1.00mm)"
 			(at 330.2 111.76 0)
 			(effects
 				(font
@@ -13976,13 +17515,134 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "50V"
+		(property "Voltage Rating" "50V AC/DC"
 			(at 330.2 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case/Package" "JST SH 7p"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Positions" "7"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rows" "1"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pitch" "1mm"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Gender" "Male"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current Rating per Contact" "1A @ AWG 28"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mating Part" "SHR-07V-S-B + SSH-003T-P0.2-H"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Connector"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 330.2 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -14048,12 +17708,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 220.98 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1f029270-0b60-4cf6-83bb-25db34a55e58")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -14082,7 +17753,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "STM32C011F6U6TR"
+		(property "Value" ""
 			(at 177.8 147.828 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14104,7 +17775,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32c011f6.pdf"
 			(at 195.58 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14115,7 +17786,7 @@
 				)
 			)
 		)
-		(property "Description" "RISC Microcontroller, 32-Bit, FLASH, CORTEX-M4F CPU, 180MHz, CMOS, PBGA216"
+		(property "Description" "STM32C0 MCU, Arm Cortex-M0+ 48 MHz, 32 KB flash, 6 KB RAM, 2–3.6 V, UFQFPN-20 (3 × 3 mm)"
 			(at 195.58 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14188,13 +17859,13 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "U1")
 					(unit 1)
 				)
 			)
 		)
-		(property "Case/Package" "20-UFQFPN (3x3)"
+		(property "Case/Package" "UFQFPN-20 3x3"
 			(at 177.8 150.368 0)
 			(effects
 				(font
@@ -14204,24 +17875,17 @@
 			)
 		)
 		(property "MPN" "STM32C011F6U6TR"
-			(at 195.58 124.46 0)
+			(at 177.8 147.828 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.524 1.524)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
 		(property "ADC Channels (Resolution)" "13-Ch 12-Bit"
-			(at 195.58 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Clock Frequency" "48MHz"
 			(at 195.58 124.46 0)
 			(effects
 				(font
@@ -14284,15 +17948,6 @@
 				(hide yes)
 			)
 		)
-		(property "Max Supply Voltage" "3.6V"
-			(at 195.58 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Memory Format" "FLASH"
 			(at 195.58 124.46 0)
 			(effects
@@ -14311,15 +17966,6 @@
 				(hide yes)
 			)
 		)
-		(property "Min Supply Voltage" "3V"
-			(at 195.58 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Number of I/Os" "2"
 			(at 195.58 124.46 0)
 			(effects
@@ -14329,25 +17975,7 @@
 				(hide yes)
 			)
 		)
-		(property "Operating Supply Voltage" "3V"
-			(at 195.58 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Peripherals" "POR, PWM"
-			(at 195.58 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "RAM Size" "6kB"
 			(at 195.58 124.46 0)
 			(effects
 				(font
@@ -14372,6 +18000,127 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "MCU"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Core" "Arm Cortex-M0+"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Max Clock" "48MHz"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Flash" "32KB"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RAM" "6KB"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "2–3.6V"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 195.58 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -14437,12 +18186,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 238.76 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "31577b98-74cf-4562-8f33-4bd186853aa0")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -14511,12 +18271,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 317.5 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2247b81d-d3e1-49af-94a9-faf96b1c2158")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -14546,7 +18317,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "DMN61D9UWQ-7"
+		(property "Value" ""
 			(at 172.212 182.372 90)
 			(hide yes)
 			(show_name no)
@@ -14569,7 +18340,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN61D9UWQ.pdf"
 			(at 182.88 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14580,7 +18351,7 @@
 				)
 			)
 		)
-		(property "Description" "Small Signal Field-Effect Transistor"
+		(property "Description" "MOSFET N-channel 60 V 340 mA, 2 Ω @ 5 V, ESD protected gate, SOT-323, automotive"
 			(at 182.88 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14602,13 +18373,13 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "Q7")
 					(unit 1)
 				)
 			)
 		)
-		(property "Case/Package" "xxx-xxx"
+		(property "Case/Package" "SOT-323"
 			(at 182.88 190.5 0)
 			(effects
 				(font
@@ -14618,15 +18389,17 @@
 			)
 		)
 		(property "MPN" "DMN61D9UWQ-7"
-			(at 182.88 190.5 0)
+			(at 178.943 199.136 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Max Operating Temperature" "175°C"
+		(property "Max Operating Temperature" "150°C"
 			(at 182.88 190.5 0)
 			(effects
 				(font
@@ -14653,13 +18426,268 @@
 				(hide yes)
 			)
 		)
-		(property "Transistor Type" "n-FET"
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Part Type" "MOSFET"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Channel" "N"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vds Max" "60V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs Max" "±20V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs(th) Min" "0.5V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs(th) Max" "1V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rds(on) Max" "2Ω @ Vgs 5V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Id Max @ 25 °C" "340mA @ Ta 25°C"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Qg" "0.4nC @ Vgs 4.5V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ciss" "28.5pF @ Vds 30V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Coss" "3.9pF @ Vds 30V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Crss" "2.5pF @ Vds 30V"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Body Diode Vsd" "0.75V @ Is 115mA"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Qrr" "-"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Thermal Resistance J-C" "-"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Dissipation" "440mW @ 1 in² Cu"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/DMN61D9UWQ_7/DMN61D9UWQ.spice.txt"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "DMN61D9UWQ"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=20 2=30 3=10"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "NRND"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 182.88 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -14686,7 +18714,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "DMN61D9UWQ-7"
+		(property "Value" ""
 			(at 210.312 182.372 90)
 			(hide yes)
 			(show_name no)
@@ -14709,7 +18737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN61D9UWQ.pdf"
 			(at 220.98 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14720,7 +18748,7 @@
 				)
 			)
 		)
-		(property "Description" "Small Signal Field-Effect Transistor"
+		(property "Description" "MOSFET N-channel 60 V 340 mA, 2 Ω @ 5 V, ESD protected gate, SOT-323, automotive"
 			(at 220.98 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14742,13 +18770,13 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "Q8")
 					(unit 1)
 				)
 			)
 		)
-		(property "Case/Package" "xxx-xxx"
+		(property "Case/Package" "SOT-323"
 			(at 220.98 190.5 0)
 			(effects
 				(font
@@ -14758,15 +18786,17 @@
 			)
 		)
 		(property "MPN" "DMN61D9UWQ-7"
-			(at 220.98 190.5 0)
+			(at 217.043 199.136 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Max Operating Temperature" "175°C"
+		(property "Max Operating Temperature" "150°C"
 			(at 220.98 190.5 0)
 			(effects
 				(font
@@ -14793,13 +18823,268 @@
 				(hide yes)
 			)
 		)
-		(property "Transistor Type" "n-FET"
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Part Type" "MOSFET"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Channel" "N"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vds Max" "60V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs Max" "±20V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs(th) Min" "0.5V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs(th) Max" "1V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rds(on) Max" "2Ω @ Vgs 5V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Id Max @ 25 °C" "340mA @ Ta 25°C"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Qg" "0.4nC @ Vgs 4.5V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ciss" "28.5pF @ Vds 30V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Coss" "3.9pF @ Vds 30V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Crss" "2.5pF @ Vds 30V"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Body Diode Vsd" "0.75V @ Is 115mA"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Qrr" "-"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Thermal Resistance J-C" "-"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Dissipation" "440mW @ 1 in² Cu"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/DMN61D9UWQ_7/DMN61D9UWQ.spice.txt"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "DMN61D9UWQ"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=20 2=30 3=10"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "NRND"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 220.98 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -14826,7 +19111,7 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "DMN61D9UWQ-7"
+		(property "Value" ""
 			(at 245.872 182.372 90)
 			(hide yes)
 			(show_name no)
@@ -14849,7 +19134,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMN61D9UWQ.pdf"
 			(at 256.54 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14860,7 +19145,7 @@
 				)
 			)
 		)
-		(property "Description" "Small Signal Field-Effect Transistor"
+		(property "Description" "MOSFET N-channel 60 V 340 mA, 2 Ω @ 5 V, ESD protected gate, SOT-323, automotive"
 			(at 256.54 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -14882,13 +19167,13 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "Q9")
 					(unit 1)
 				)
 			)
 		)
-		(property "Case/Package" "xxx-xxx"
+		(property "Case/Package" "SOT-323"
 			(at 256.54 190.5 0)
 			(effects
 				(font
@@ -14898,15 +19183,17 @@
 			)
 		)
 		(property "MPN" "DMN61D9UWQ-7"
-			(at 256.54 190.5 0)
+			(at 252.603 199.136 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left)
 			)
 		)
-		(property "Max Operating Temperature" "175°C"
+		(property "Max Operating Temperature" "150°C"
 			(at 256.54 190.5 0)
 			(effects
 				(font
@@ -14933,13 +19220,268 @@
 				(hide yes)
 			)
 		)
-		(property "Transistor Type" "n-FET"
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Part Type" "MOSFET"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Channel" "N"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vds Max" "60V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs Max" "±20V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs(th) Min" "0.5V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vgs(th) Max" "1V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rds(on) Max" "2Ω @ Vgs 5V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Id Max @ 25 °C" "340mA @ Ta 25°C"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Qg" "0.4nC @ Vgs 4.5V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ciss" "28.5pF @ Vds 30V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Coss" "3.9pF @ Vds 30V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Crss" "2.5pF @ Vds 30V"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Body Diode Vsd" "0.75V @ Is 115mA"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Qrr" "-"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Thermal Resistance J-C" "-"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power Dissipation" "440mW @ 1 in² Cu"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/DMN61D9UWQ_7/DMN61D9UWQ.spice.txt"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "DMN61D9UWQ"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=20 2=30 3=10"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "NRND"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 256.54 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -14987,7 +19529,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
 			(at 182.88 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -14998,7 +19540,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 75K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD T/R"
+		(property "Description" "Thick film chip resistor, 75 kΩ ±1 %, 0.0625 W, 50 V, 0402 (WR04), power @ 70°C"
 			(at 182.88 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -15017,7 +19559,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R15")
 					(unit 1)
 				)
@@ -15050,7 +19592,7 @@
 				(justify right top)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "75k"
 			(at 182.88 228.6 0)
 			(effects
 				(font
@@ -15060,15 +19602,6 @@
 			)
 		)
 		(property "MPN" "WR04X7502FTL"
-			(at 182.88 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 182.88 228.6 0)
 			(effects
 				(font
@@ -15095,7 +19628,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 182.88 228.6 0)
 			(effects
 				(font
@@ -15111,6 +19644,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 182.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Walsin"
+			(at 182.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 182.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "75kΩ"
+			(at 182.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 182.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 182.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 182.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 182.88 228.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -15176,12 +19797,23 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 350.52 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84fd5ba0-8717-4f62-b668-32368d1b1d41")
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "#PWR?")
 					(unit 1)
 				)
@@ -15232,7 +19864,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf"
 			(at 297.18 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15243,7 +19875,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thick Film 0402 330 Ohm 1% 0.063W ±100ppm/°C Molded SMD Paper T/R"
+		(property "Description" "Thick film chip resistor, 330 Ω ±1 %, 0.063 W, 0402, power @ 70°C"
 			(at 297.18 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15262,7 +19894,7 @@
 		)
 		(instances
 			(project "Charger"
-				(path "/78b5bc01-b54a-4c7e-8273-682e6b9b7377/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
+				(path "/16f67c58-a18c-4509-a169-e5cf9af55eea/991c7794-3f65-41a1-9a51-24eb9e91c0e3"
 					(reference "R29")
 					(unit 1)
 				)
@@ -15295,7 +19927,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "330"
 			(at 297.18 170.18 0)
 			(effects
 				(font
@@ -15305,15 +19937,6 @@
 			)
 		)
 		(property "MPN" "RMCF0402FT330R"
-			(at 297.18 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "AECQ" "Yes"
 			(at 297.18 170.18 0)
 			(effects
 				(font
@@ -15365,6 +19988,94 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 297.18 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Stackpole"
+			(at 297.18 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 297.18 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "330Ω"
+			(at 297.18 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "50V"
+			(at 297.18 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Temperature Coefficient" "±100ppm/°C"
+			(at 297.18 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 297.18 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 297.18 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)

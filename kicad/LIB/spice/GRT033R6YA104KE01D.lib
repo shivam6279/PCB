@@ -1,0 +1,8 @@
+* GRT033R6YA104KE01D: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-07 F, ESR 0.0348 Ω, ESL 1.75e-10 H, DC bias C/(1+(V/4.9545 V)^1.35).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT033R6YA104KE01-01A-EN_PDF_CERAMICCAPACITORSMD
+.subckt GRT033R6YA104KE01D 1 2
+R1 1 a 0.0348
+L1 a b 1.75e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/4.9545,1.35))'
+.ends

@@ -1,0 +1,9 @@
+* UWZ1V101MCL1GS: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 0.0001 F, ESR 1.86 Ω, ESL 3e-09 H, leakage 3.5e-05 A at 35 V.
+* Terminals: 1 2. Datasheet: https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-uwz.pdf
+.subckt UWZ1V101MCL1GS 1 2
+R1 1 a 1.86
+L1 a b 3e-09
+C1 b 2 0.0001
+R2 b 2 1e+06
+.ends

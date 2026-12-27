@@ -1,0 +1,70 @@
+{
+  "mpn": "LM2901Q4T",
+  "symbol": "LM2901Q4T",
+  "part_type": "Comparator",
+  "datasheet": {
+    "file": "datasheets/LM2901Q4T.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/lm2901.pdf"
+  },
+  "sources": {
+    "Supply Voltage Range": "p4 table 2 operating conditions",
+    "Propagation Delay": "p5 tres, trel",
+    "Input Offset Voltage": "p5 typ (max 7 mV, 15 mV over temperature)",
+    "Input Bias Current": "p5 typ (max 250 nA)",
+    "Output Swing": "p5 VOL typ (max 400 mV)",
+    "Quiescent Current": "p5 ICC typ (max 2 mA)",
+    "Max Operating Temperature": "p4 Toper",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Max Supply Voltage 36V is the absolute maximum (p4 table 1); operating range is 2–32 V (p4 table 2). The p1 feature line says 2–36 V.",
+    "Common-mode input range 0 to VCC+ – 1.5 V (VCC+ – 2 V over temperature).",
+    "Pins 3 and 10 are NC (p3).",
+    "12-25 (libfix2): Footprint QFN50P300X300X100-16N set to ST's land: centre pad 17 added, 1.70 x 1.70 mm, and the 16 pads 0.84 x 0.26 mm at ±1.435 → 0.70 x 0.30 mm at ±1.40 (outer edges 3.50 mm apart) (ST LM2901 DocID2468 Rev 10, Figure 23 \"QFN16 3 x 3 mm footprint recommendation\" p13; package D2/E2 1.50-1.80 mm, p12), paste 20 % smaller. No symbol pin: the datasheet does not say what the pad connects to, so it stays without a net",
+    "12-26 (short fields): Supply Voltage Range was \"2–32 V; ±1–±16 V\"; the field keeps the first rating only.",
+    "12-26 (short fields): Propagation Delay was \"1.3 µs @ 100 mV step, 5 mV overdrive; 500 ns @ TTL input, 50 % point\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "No SPICE model found: the ST datasheet names none and st.com could not be fetched from here (timed out)."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:36aee23045d2054228d5a9be2653a99322b80ae95e8f28d4efbc4f7cbb7b0a24",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:328a18ae001dff74058290a663b5fe80ae1ea47410c4a9c9dd1b023f358d02bc",
+      "committed": false
+    },
+    {
+      "rev": 3,
+      "date": "2026-12-25 23:40",
+      "message": "Footprint QFN50P300X300X100-16N set to ST's land: centre pad 17 added, 1.70 x 1.70 mm, and the 16 pads 0.84 x 0.26 mm at ±1.435 → 0.70 x 0.30 mm at ±1.40 (outer edges 3.50 mm apart) (ST LM2901 DocID2468 Rev 10, Figure 23 \"QFN16 3 x 3 mm footprint recommendation\" p13; package D2/E2 1.50-1.80 mm, p12), paste 20 % smaller. No symbol pin: the datasheet does not say what the pad connects to, so it stays without a net",
+      "what": "",
+      "fingerprint": "v1:4d6f4ab33f075b6db90e854d98b34da1ba3837e538d2fdbcb0c304f8728ddb82",
+      "committed": false
+    }
+  ]
+}

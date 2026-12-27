@@ -1,0 +1,61 @@
+{
+  "mpn": "INA2180",
+  "symbol": "INA2180A3IDSGR",
+  "part_type": "Current Sense Amplifier",
+  "datasheet": {
+    "file": "datasheets/INA2180.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ina2180.pdf"
+  },
+  "sources": {
+    "Gain": "p8",
+    "Bandwidth": "p8, CLOAD 10 pF",
+    "Common-Mode Range": "p7 ROC",
+    "Offset Voltage": "p8 typ (max ±500 / ±150 µV)",
+    "Gain Error": "p8 typ (max ±1 %)",
+    "Supply Voltage Range": "p7 ROC",
+    "Output Swing": "p8 typ",
+    "Capacitive Load Max": "p8",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "MPN is incomplete: the gain variant is not chosen. Orderable WSON-8 parts are INA2180A1IDSGR ... INA2180A4IDSGR (p33). Pick one before ordering.",
+    "Unidirectional (output referenced to GND). Quiescent current 355 µA typ for both channels (p8).",
+    "made 12-25 from INA2180: gain 100 V/V (datasheet ordering list).",
+    "12-26 (short fields): Offset Voltage was \"±100 µV @ VIN+ 12 V; ±25 µV @ VIN+ 0 V\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/sbomad0a (INA180A1..A4), subckt INA180Ax), but plain ngspice refuses it: PSpice syntax, ngspice: undefined parameter [temp] and switch model type mismatches. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:2b3866b07c4bfe588a7faf0f517c319dca278c1a14882bf40dafdbcd9111736d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:6c30493bb0e5857b0d9b14addb7d27cf3d7e2ad60218186ce362465eead05e65",
+      "committed": false
+    }
+  ]
+}

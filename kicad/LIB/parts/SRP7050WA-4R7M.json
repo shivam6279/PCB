@@ -1,0 +1,86 @@
+{
+  "mpn": "SRP7050WA-4R7M",
+  "symbol": "SRP7050WA-4R7M",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/SRP7050WA-4R7M.pdf",
+    "url": "https://www.bourns.com/docs/Product-Datasheets/SRP7050WA.pdf"
+  },
+  "sources": {
+    "Inductance": "p1 table @ 100 kHz 1 V",
+    "DC Resistance": "p1 DCR typ 17.8 / max 20.5 mΩ",
+    "Rated Current": "p1 Irms typ (ΔT 40 °C)",
+    "Saturation Current": "p1 table, Isat typ (inductance drops 30 %); rated",
+    "Self-Resonant Frequency": "p1 SRF typ",
+    "Case/Package": "p2 dimensions 7.9 ±0.3 (7.3 ±0.2 body) × 7.3 ±0.2 × 5.2 ±0.2 mm",
+    "Min Operating Temperature": "p1 -55 to +165 °C including temperature rise",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0,
+        1.5,
+        3,
+        6,
+        9,
+        10.5,
+        12,
+        13.5,
+        15
+      ],
+      "y_µH": [
+        4.77,
+        4.79,
+        4.77,
+        4.63,
+        4.35,
+        4.14,
+        3.86,
+        3.47,
+        2.82
+      ],
+      "page": 2
+    }
+  },
+  "notes": [
+    "Old fields had no operating temperature; datasheet -55 to +165 °C (temperature rise included). Old DCR 20.5 m is the maximum.",
+    "Metal alloy powder core, AEC-Q200. Curve points read off the p2 L vs I chart by eye (±0.1 µH).",
+    "12-25: Saturation Current 13.3 A typ @ ΔL -30 % from p1 table, Isat typ (inductance drops 30 %); model saturates (fitted to the L vs I chart, p2).",
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/SRP7050WA_4R7M.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5320276de01b05301440a381507e383c4afd059f17adf427b8f09550aa4fb8e8",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:7170bc670822df33962ec103afa0f402fd0486678e916cbe60569f9a739215d8",
+      "committed": false
+    }
+  ]
+}

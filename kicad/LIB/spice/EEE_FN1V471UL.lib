@@ -1,0 +1,9 @@
+* EEE-FN1V471UL: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 0.00047 F, ESR 0.08 Ω, ESL 3e-09 H, leakage 0.0001645 A at 35 V.
+* Terminals: 1 2. Datasheet: https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1266.pdf
+.subckt EEE_FN1V471UL 1 2
+R1 1 a 0.08
+L1 a b 3e-09
+C1 b 2 0.00047
+R2 b 2 212766
+.ends

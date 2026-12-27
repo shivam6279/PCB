@@ -1,0 +1,60 @@
+{
+  "mpn": "54-00371",
+  "symbol": "54-00371",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/54-00371.pdf",
+    "url": "https://www.tensility.com/pdffiles/54-00371.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p1 Ratings, Current 4 A",
+    "Voltage Rating": "p1 Ratings, Voltage 250 V",
+    "Min Operating Temperature": "p1 -40~105 °C",
+    "Case/Package": "p1 title block: 12xL26.2 mm, panel cutout PG9, panel 3.5 mm max",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MANUFACTURER WRONG in the library: it says TE Connectivity, but 54-00371 is a Tensility part (drawing 54-00371). Changed to Tensility International.",
+    "The footprint is \"Copy 2 of T4143012041-000\", a TE A-code part: check its hole pattern against Tensility's PCB layout on p1 before using it.",
+    "Contact resistance 10 mΩ max, 500 mating cycles, IP67. Panel thickness 3.5 mm max.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "fixed 12-25: footprint renamed Copy 2 of T4143012041-000 -> 54-00371; drill 1.2 -> 1.0 mm per Tensility p1"
+  ],
+  "unsure": [
+    "Mounting Technology: drawing says \"panel mount, thru hole\"; straight vs right angle read from the description only."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5e1015a7fa8f5a4617fc15dafdc62cf56e4ca019f310157c7b3ae6d8d7e9fa70",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:5ffb1bcc2351ace42559bf197e3482fdf66deb6a7eb5c364f4223ebd93221d17",
+      "committed": false
+    }
+  ]
+}

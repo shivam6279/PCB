@@ -1,0 +1,81 @@
+{
+  "mpn": "ECLAMP2410PQTCT",
+  "symbol": "ECLAMP2410PQTCT",
+  "part_type": "TVS",
+  "datasheet": {
+    "file": "datasheets/ECLAMP2410PQTCT.pdf",
+    "url": "https://datasheet.chipsmall.com/ECLAMP2410PQTCT/497906.pdf"
+  },
+  "sources": {
+    "Standoff Voltage": "p3, VRWM 5 V",
+    "Breakdown Voltage Min": "p3, VBR 6 / 8 / 10 V at It 1 mA, 25 °C",
+    "Capacitance": "p3, input to GND each line 10 / 12 / 15 pF at VR 2.5 V, 1 MHz",
+    "Direction": "p5 negative TLP: conducts at about -0.8 V (forward), so each line is a unidirectional TVS to GND",
+    "Min Operating Temperature": "p3, TA -40 to +125 °C",
+    "Max Operating Temperature": "p3",
+    "Clamping Voltage": "Semtech EClamp2410PQ PDF p6 (printed p5) positive TLP plot (tp 100 ns, 25 °C): 7.4 V at 0 A rising to 20.5 V at 28 A, read 15 V at 16 A; 8 kV contact ESD waveform settles at about 15-17 V; no clamping voltage in the p3 table",
+    "Case/Package": "p2, 4.0 x 1.6 x 0.58 mm, 0.5 mm pitch",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "TLP I-V positive (100 ns)": {
+      "x_V": [
+        7.3,
+        10,
+        15,
+        20.5
+      ],
+      "y_A": [
+        0,
+        5.5,
+        16,
+        28
+      ],
+      "page": 6
+    }
+  },
+  "notes": [
+    "Old Polarity said \"Bidirectional\": the datasheet's \"bidirectional\" refers to the EMI filter; the TVS diodes are line-to-GND and conduct forward at negative voltage (TLP plot), so Direction is Unidirectional.",
+    "No clamping voltage, peak pulse current or power at 8/20 µs is given; from the TLP plot about 15 V at 16 A (100 ns), read by eye. ESD rating ±17 kV air / ±12 kV contact (abs max table p3; features list says ±15 / ±8 kV per IEC 61000-4-2).",
+    "Series resistors 38 / 45 / 52 Ω; pull-ups 12 / 15 / 17 kΩ (Rup1, Rup3) and 42 / 50 / 58 kΩ (Rup2) (p3). Leakage 0.5 µA max at 3 V.",
+    "Maker model: Semtech prints the full SPICE netlist and D1 parameters in the datasheet (p8 \"Spice Model\"); it was typed into maker\\ECLAMP2410PQTCT\\EClamp2410PQ.lib unchanged. All 16 pins plus the GND tab (17) are modelled.",
+    "The Datasheet address from the group list is a chipsmall.com copy; Semtech's own page is https://www.semtech.com/products/circuit-protection/automotive/eclamp2410pq.",
+    "12-25 (fixes33, required fields): Clamping Voltage = 15 V @ 16 A TLP (from TLP curve, maker gives typ only) (Semtech EClamp2410PQ PDF p6 (printed p5) positive TLP plot (tp 100 ns, 25 °C): 7.4 V at 0 A rising to 20.5 V at 28 A, read 15 V at 16 A; 8 kV contact ESD waveform settles at about 15-17 V; no clamping voltage in the p3 table)"
+  ],
+  "unsure": [
+    "Clamping Voltage, Peak Pulse Current, Peak Pulse Power: not rated in the datasheet"
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/ECLAMP2410PQTCT/EClamp2410PQ.lib",
+    "maker_file": "",
+    "url": "datasheet p8 (Semtech EClamp2410PQ, 7/24/2012), \"Applications Information - Spice Model\"",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:2e37f03fc5330d5a1d081ea886e26aa227b1d62dd6b2853309b2f238e4744258",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:5746b0083cb5c6be1d3c1e373abed3fc80a6d9d90df202fb6ee88a5af0190b1f",
+      "committed": false
+    }
+  ]
+}

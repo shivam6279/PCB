@@ -1,0 +1,64 @@
+{
+  "mpn": "105309-1102",
+  "symbol": "105309-1102",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/105309-1102.pdf",
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/105/105309/1053091102_sd.pdf"
+  },
+  "sources": {
+    "Positions": "SD-105309-100 rev H1 p3 table (105309-1102: 2 circuits, tin, black)",
+    "Pitch": "SD-105309-100 p1",
+    "Current Rating per Contact": "Molex PS-105300-100 rev H (2020-07-29) sec 4.3 table (2 circuits single row, 20 AWG: 8.00 A), third-party copy https://www.zeuthen.desy.de/~sulanke/Projects/ICECUBE/mDOM/PCA/mainboard_con/con_MOLEX-Nano-Fit-105300.pdf (maker\\105309-1102\\PS-105300-100_copy.pdf)",
+    "Voltage Rating": "PS-105300-100 sec 4.1 (250 V AC rms / DC)",
+    "Max Operating Temperature": "PS-105300-100 sec 4.4 (tin)",
+    "Min Operating Temperature": "PS-105300-100 sec 4.4",
+    "Mating Part": "SD-105309-100 p5 note 5",
+    "Mounting Technology": "SD-105309-100 p1 recommended PCB layout (plated holes, PCB 1.6–2.4 mm)",
+    "Total Current Rating": "Molex PS-105300-100 rev H (Nano-Fit product spec, referenced on the part drawing; copy at LIB/datasheets/Molex_PS-105300-100.pdf), p7 sec 4.3 table \"Wire to Board Current Rating (Amp Max.) ... Connector fully loaded with all circuits powered\", 20 AWG row, single row 2-circuit column: 8.00 A; note 4 p8 \"Data is for all circuits powered.\"",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Same part as the library's 105309-2102 except the housing colour (1 = black, 2 = natural): values match that file.",
+    "Current is Molex's guideline at 20 AWG with every circuit powered and 30 °C rise (PS-105300-100 sec 4.3); thinner wire gives less. Derate for ambient, trace size and neighbours. Operating temperature includes the current's temperature rise (105 °C max for tin).",
+    "molex.com did not answer a curl download of PS-105300-100 (timed out after 120 s); the product specification is a third-party copy.",
+    "Old Connector Type \"Power,Rectangular\" replaced with Header; old Mounting Technology \"Board\" replaced with \"Through Hole\"; old Max Current Rating 8 A and Pins 2 dropped (repeat Current Rating per Contact and Positions).",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-25 (card 45): Total Current Rating 16 A @ both circuits powered (8 A each, 20 AWG wire): Molex PS-105300-100 rev H (Nano-Fit product spec, referenced on the part drawing; copy at LIB/datasheets/Molex_PS-105300-100.pdf), p7 sec 4.3 table \"Wire to Board Current Rating (Amp Max.) ... Connector fully loaded with all circuits powered\", 20 AWG row, single row 2-circuit column: 8.00 A; note 4 p8 \"Data is for all circuits powered.\""
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:472f9c2c01c667d5670ba18aaccd5741594be66bb827f292307cb405868ba162",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Total Current Rating from the maker's document (card 45); Assembly field: Wave (card 39)",
+      "what": "Total Current Rating added \"16 A @ both circuits powered (8 A each, 20 AWG wire)\"; Assembly added \"Wave\"",
+      "fingerprint": "v1:4e496bf9ddcf24363cf9ee421bb6f82b595c743931af8938c228d244bbfb1394",
+      "committed": false
+    }
+  ]
+}

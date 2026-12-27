@@ -1,0 +1,65 @@
+{
+  "mpn": "TPS62824DMQR",
+  "symbol": "TPS62824DMQR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/TPS62824DMQR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps62824.pdf?ts=1798095232828"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Input Voltage Range": "p4 6.3",
+    "Input Voltage Abs Max": "p4 6.1 VIN",
+    "Output Voltage Range": "p4 6.3",
+    "Output Current Max": "p4 6.3 TPS62824x",
+    "Switching Frequency": "p6 6.5 fSW typ, IOUT 1 A, VOUT 1.8 V",
+    "Feedback Voltage": "p5 6.5 VFB PWM mode",
+    "Quiescent Current": "p5 6.5 IQ, Tj 25 °C, VIN 5 V",
+    "Min Operating Temperature": "p4 6.3, junction",
+    "Max Operating Temperature": "p4 6.3, junction",
+    "Case/Package": "p3, p26 addendum",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Current limit: the EC table (p6) lists the high-side current limit only for TPS62824A (forced-PWM version): 1.7/2.1/2.4 A min/typ/max. The TPS62824 (PSM version, this part) is not named, so the field is '-'.",
+    "Old fields Min/Max Supply 2.4/5.5 V, Frequency 2.2 MHz and Output Current 1 A agree with the datasheet.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default)."
+  ],
+  "unsure": [
+    "Current Limit: datasheet table names only TPS62824A (1.7–2.4 A); likely the same for TPS62824 but not stated"
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/TPS62824DMQR/TPS62824_TRANS.LIB",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/SLVMDQ7",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1b6c93bd0c7015bf5d736f59797cec46f84011170042dd738a34e78ce32532d8",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:541fe4e13478965f7cc7a8dfc6e4328c13c36e0dd6056bf310380374977c7e58",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "mpn": "T510X227K016ATE040",
+  "symbol": "T510X227K016ATE040",
+  "part_type": "Capacitor Electrolytic",
+  "datasheet": {
+    "file": "datasheets/T510X227K016ATE040.pdf",
+    "url": "https://api.kemet.com/component-edge/download/datasheet/T510X227K016ATE040.pdf"
+  },
+  "sources": {
+    "ESR": "p1 specifications (max); K-SIM typical 37 mΩ at 100 kHz",
+    "Ripple Current": "p1",
+    "Leakage Current": "p1",
+    "Voltage Rating": "p1, derated above 85 °C",
+    "Case/Package": "p1 dimensions L 7.3, W 4.3, H 4.0 ±0.3 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Part Type: tantalum MnO2 has no own type; Capacitor Electrolytic is the closest (polarised, ESR/ripple/leakage fields fit).",
+    "Old \"Lifetime @ Temp.\" 2000 Hrs @ 85 °C is not in the KEMET datasheet (it is a DigiKey value); the field is renamed and set to \"-\". Old Height 4.30 mm max vs datasheet H 4.0 ±0.3 mm: same.",
+    "MnO2 tantalum: derate voltage (typ. 50 % in low-impedance circuits) and limit inrush; can fail short.",
+    "KEMET K-SIM has no SPICE export for this part (spicePn empty, export answers \"ModelState Invalid spice\"); model fitted from K-SIM typical impedance: ESR 37 mΩ at 100 kHz, ESL ≈ 1.7 nH from |Z| 0.115 Ω at 10 MHz (maker\\T510X227K016ATE040\\ksim_imp_esr.json).",
+    "Polarity: model terminal 1 = +; assumes symbol pin 1 is the anode (+), as in the CAP POL footprint - check the symbol.",
+    "12-26 (short fields): Voltage Rating was \"16 V @ 85 °C; 10.72 V @ 125 °C\"; the field keeps the first rating only.",
+    "12-26 (short fields): Ripple Current was \"2.598 A @ 100 kHz, 25 °C; 2.338 A @ 85 °C; 1.039 A @ 125 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Lifetime @ Temperature: not specified by KEMET."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/T510X227K016ATE040.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:01352425f98810b45fca67749adda0bfc6c132d7763467ef7cac35c90ebb60c1",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d36ae382a64b6bb3c3a96ad4a9be2f5e2f09c09754cafe7f627c90607a629c02",
+      "committed": false
+    }
+  ]
+}

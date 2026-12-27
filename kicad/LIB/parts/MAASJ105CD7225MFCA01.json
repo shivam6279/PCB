@@ -1,0 +1,128 @@
+{
+  "mpn": "MAASJ105CD7225MFCA01",
+  "symbol": "MAASJ105CD7225MFCA01",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/MAASJ105CD7225MFCA01.pdf",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/specSheet?pn=MAASJ105CD7225MFCA01"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "spec sheet characteristics table",
+    "Tolerance": "spec sheet characteristics table",
+    "Voltage Rating": "spec sheet characteristics table",
+    "Capacitance": "spec sheet characteristics table",
+    "Min Operating Temperature": "spec sheet -55 to +125 °C",
+    "Case/Package": "spec sheet dimensions",
+    "Max Operating Temperature": "spec sheet -55 to +125 °C",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "Taiyo Yuden TY-COMPAS DC Bias characteristic (25 °C), typical",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        0.256,
+        0.512,
+        0.768,
+        1.024,
+        1.28,
+        1.536,
+        1.792,
+        2.048,
+        2.304,
+        2.56,
+        2.816,
+        3.072,
+        3.328,
+        3.584,
+        3.84,
+        4.096,
+        4.352,
+        4.608,
+        4.864,
+        5.12,
+        5.376,
+        5.632,
+        5.888,
+        6.144,
+        6.4
+      ],
+      "y_%": [
+        0.0,
+        0.46,
+        1.16,
+        1.4,
+        0.67,
+        -0.81,
+        -2.81,
+        -5.23,
+        -8.02,
+        -11.02,
+        -14.15,
+        -17.37,
+        -20.6,
+        -23.8,
+        -26.95,
+        -30.0,
+        -32.96,
+        -35.79,
+        -38.51,
+        -41.09,
+        -43.55,
+        -45.88,
+        -48.08,
+        -50.18,
+        -52.17,
+        -54.06
+      ],
+      "source": "Taiyo Yuden TY-COMPAS DC Bias characteristic (25 °C) (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (Taiyo Yuden TY-COMPAS DC Bias characteristic, typical): -21.6 % at 3.15 V, -53.3 % at the rated 6.3 V.",
+    "X7T: capacitance change +22/-33 % over -55 to +125 °C (not ±15 %).",
+    "model.fit: ESR from the maker |Z| minimum (6.15 MHz, 7.28 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+    "SPICE: Taiyo Yuden's \"Standard Model\" netlist from TY-COMPAS, 25 °C and 0 V DC bias; it does not follow DC bias. Sim.Library links the DC-bias fit instead (spice\\MAASJ105CD7225MFCA01.lib, fitted to the maker bias points, same pins); the maker's netlist is staged beside it, unlinked, in spice\\MAASJ105CD7225MFCA01\\ for 0 V work.",
+    "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "12-25: combined model: maker network + DC bias from Taiyo Yuden TY-COMPAS (measured, ty_CDCBA.json): Sim.Library links spice/MAASJ105CD7225MFCA01_bias.lib (subckt MAASJ105CD7225_FCA01, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/5.795 V)^2.26); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 2.6 % of the 31 maker points, 42.4 % of nominal at the rated 6.3 V. The simple fit spice/MAASJ105CD7225MFCA01.lib stays, unlinked."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/MAASJ105CD7225MFCA01_bias.lib",
+    "maker_file": "spice/MAASJ105CD7225MFCA01/MAASJ105CD7225MFCA01.cir",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=MAASJ105CD7225MFCA01&fileType=cir_file",
+    "why": "",
+    "fitted_file": "spice/MAASJ105CD7225MFCA01.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "New Product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:c53c2ce078169f64b40ed3531458a63b2f63d4abafa1962e6a9ab4a110c2f7e9",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0a038733a9f6c79df88ab431dd5f7c18e1dd60f4bb7dc2a9471870d7ca909744",
+      "committed": false
+    }
+  ]
+}

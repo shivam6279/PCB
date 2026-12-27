@@ -1,0 +1,104 @@
+{
+  "mpn": "SSM3K376R,LF",
+  "symbol": "SSM3K376R,LF",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/SSM3K376R_LF.pdf",
+    "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=60463&prodName=SSM3K376R"
+  },
+  "sources": {
+    "Vds Max": "p2 absolute maximum ratings",
+    "Vgs Max": "p2, VGSS 12/-8 V",
+    "Id Max @ 25 °C": "p2, ID DC 4 A (pulsed 10 A)",
+    "Power Dissipation": "p2, PD 1 W on FR4 25.4 × 25.4 mm, 645 mm² Cu (2 W for t ≤ 10 s)",
+    "Vgs(th) Min": "p3, VDS 3 V, ID 1 mA",
+    "Vgs(th) Max": "p3",
+    "Rds(on) Max": "p3, ID 2.0 A / 1.0 A / 0.5 A (typ 45 / 55 / 69 mΩ)",
+    "Qg": "p3, VDD 10 V, ID 2.4 A, typ",
+    "Ciss": "p3 typ, f 1 MHz",
+    "Coss": "p3 typ",
+    "Crss": "p3 typ",
+    "Body Diode Vsd": "p4, IDR 4 A, max (typ 0.8 V)",
+    "Min Operating Temperature": "p2, Tstg -55; Tch 150 °C",
+    "Max Operating Temperature": "p2, Tch 150 °C",
+    "Case/Package": "p1/p8, SOT-23F",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Ta": {
+      "x_°C": [
+        -50,
+        0,
+        25,
+        50,
+        100,
+        150
+      ],
+      "y_norm": [
+        0.79,
+        0.92,
+        1.0,
+        1.07,
+        1.21,
+        1.35
+      ],
+      "page": 5
+    }
+  },
+  "notes": [
+    "Datasheet gives no Qrr, no trr and no junction-to-case resistance; only Rth(ch-a) 125 °C/W on the 645 mm² FR4 board (p2). Real boards with small pads run much hotter.",
+    "Vgs is asymmetric: +12 V / -8 V. A reverse gate bias lowers the breakdown voltage to V(BR)DSX 18 V min (p3 note 1).",
+    "Old field Vgs (Max) \"12V\" left out the -8 V limit; old Datasheet field was empty (set to the Toshiba address).",
+    "Rds(on) vs Ta curve read off Fig. 8.6 (ID 2 A, VGS 4.5 V), normalised to 25 °C.",
+    "Vth for the fit (0.63 V) is read off Fig. 8.2 (ID 1 mA at 25 °C); the datasheet tabulates only 0.4–1.0 V.",
+    "12-26 (short fields): Rds(on) Max was \"56 mΩ @ Vgs 4.5 V; 72 mΩ @ Vgs 2.5 V; 109 mΩ @ Vgs 1.8 V\"; the field keeps the first rating only.",
+    "12-26: Toshiba's own model (user download, written for PSpice; loads and runs in ngspice, one harmless BSIM3 warning Pscbe2 = 0). Its terminals are 1 drain, 2 gate, 3 source, so Sim.Pins 1=2 (G), 2=3 (S), 3=1 (D). In ngspice: 45 mΩ at Vgs 4.5 V, 2 A. The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/SSM3K376R_LF/SSM3K376R_PSpice_20180425.lib",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (Toshiba SSM3K376R_PSpice_20180425.lib, Ver.2)",
+    "why": "",
+    "subckt": "NMOS_SSM3K376R",
+    "terminals": [
+      "1",
+      "2",
+      "3"
+    ],
+    "pins": {
+      "1": "2",
+      "2": "3",
+      "3": "1"
+    },
+    "fitted_file": "spice/SSM3K376R_LF.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d02bf2a3580e30fb02af12071bf0651bba51c96b7ff7494749849588eaaed1b7",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:8f66e038148365e013fb7104cbf274d56655cbf1aac39003e164cfe18b6cdbaa",
+      "committed": false
+    }
+  ]
+}

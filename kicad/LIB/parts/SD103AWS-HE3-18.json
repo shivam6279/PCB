@@ -1,0 +1,67 @@
+{
+  "mpn": "SD103AWS-HE3-18",
+  "symbol": "SD103AWS-HE3-18",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/SD103AWS-HE3-18.pdf",
+    "url": "https://www.farnell.com/datasheets/2049258.pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "p1, VRRM SD103AWS",
+    "Forward Current": "p1, IF",
+    "Forward Voltage": "p2, max",
+    "Reverse Leakage": "p2, max",
+    "Surge Current": "p1, IFSM 10 µs square",
+    "Reverse Recovery Time": "p2 (IF = IR = 50–200 mA)",
+    "Junction Capacitance": "p2, 1 MHz",
+    "Min Operating Temperature": "p1, Top",
+    "Max Operating Temperature": "p1, Top; Tj 125 °C",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Datasheet address is a Farnell copy (Vishay doc 85682 rev 1.9); the maker address is https://www.vishay.com/docs/85682/sd103aws.pdf.",
+    "Vishay publishes no SPICE model for SD103AWS (product page 86463 lists none); Diodes Inc. has one for its own SD103AWS, not used (different maker). Fitted.",
+    "Forward fit uses the two MAX points of the table (20 mA @ 0.37 V, 200 mA @ 0.60 V).",
+    "Symbol (extends \"Generic 2 pin Diode\"): pin 1 = C, pin 2 = A; footprint SOD-323 has its cathode bar at pad 1. Consistent.",
+    "Old field \"Forward Voltage = 600mV\" is overwritten by the list field with both points.",
+    "12-26 (short fields): Forward Voltage was \"370 mV @ If 20 mA; 600 mV @ If 200 mA\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Reverse Recovery Time / Junction Capacitance: the table column (typ or max) did not survive the text extraction; values are as printed."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/SD103AWS_HE3_18.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:084504267d5ca8ebd6e95f632ac90e8e820803c3fe9743a570ddb699ecc257cf",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:e64301eada845633f177757bf5953adf89aaa169ddfeb39e798db6abb873fc94",
+      "committed": false
+    }
+  ]
+}

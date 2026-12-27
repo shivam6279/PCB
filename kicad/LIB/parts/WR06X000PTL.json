@@ -1,0 +1,61 @@
+{
+  "mpn": "WR06X000PTL",
+  "symbol": "WR06X000PTL",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/Walsin_WR_series.pdf",
+    "url": "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
+  },
+  "sources": {
+    "Resistance": "p3 jumper table / p4 catalogue number: 000_ with P tolerance = ≤50 mΩ",
+    "Tolerance": "p4: P code means resistance ≤50 mΩ (no ± tolerance for a jumper)",
+    "Power": "p3 jumper table, WR06X: 1/10 W @ Tamb 70 °C",
+    "Voltage Rating": "p3: no operating voltage given for a jumper",
+    "Temperature Coefficient": "p3: TCR is not applicable for jumper product",
+    "Case/Package": "p4 dimensions, WR06: 1.60 × 0.80 × 0.45 mm",
+    "Min Operating Temperature": "p3 jumper table, -55 to +155 °C",
+    "Max Operating Temperature": "p3 jumper table, -55 to +155 °C",
+    "Mounting Technology": "chip resistor",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Zero-ohm jumper, P grade: resistance ≤50 mΩ, rated current 1 A, peak current 3 A (p3, WR06X P tol.). The F grade (WR06X0000FTL, ≤30 mΩ) carries 1.8 A.",
+    "Old field Tolerance \"0%\" is not a datasheet value: a jumper has no tolerance, only the ≤50 mΩ limit. Set to -.",
+    "12-26 (short fields): 0 Ω jumper: Power is its current rating 1A (from parts\\WR06X000PTL.json note: rated current 1 A, peak 3 A (datasheet p3)); Tolerance and Voltage Rating n/a."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1970e5f157400c74373851ab0ccb330580010e1bb550b0bb006d29fbd30faf6f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:8cf394bc4f3ac592800a3e2f76db03870fe6e0c3a8e02c5038415aa84d17b501",
+      "committed": false
+    }
+  ]
+}

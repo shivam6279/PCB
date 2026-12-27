@@ -1,0 +1,82 @@
+{
+  "mpn": "CD-MBL206SL",
+  "symbol": "CD-MBL206SL",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/CD-MBL206SL.pdf",
+    "url": "https://www.bourns.com/docs/product-datasheets/cd-mbl2xxsl.pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "p1, VRRM CD-MBL206SL",
+    "Forward Current": "p1, IF(AV) average rectified output of the bridge at TA 55 °C; derates to 0 at 175 °C (p2)",
+    "Forward Voltage": "p1, VF max per leg at IF 2 A, CD-MBL2xxSL (0.94 V typ)",
+    "Reverse Leakage": "p1, IRRM max at VR = VRRM, TA 25 °C (0.08 µA typ)",
+    "Surge Current": "p1, IFSM 60 A for the SL versions (50 A for S)",
+    "Junction Capacitance": "p1, CJ typ CD-MBL2xxSL",
+    "Min Operating Temperature": "p1, operating JUNCTION temperature -55 to +175 °C",
+    "Max Operating Temperature": "p1, operating JUNCTION temperature",
+    "Reverse Recovery Time": "not given (standard rectifier)",
+    "Case/Package": "p3 dimensions (A 5.2–5.4, B 4.1–4.3, C 5.7–5.9 mm)",
+    "Datasheet": "maker's copy, checked with curl -I (200, application/pdf)",
+    "model.fit": "vf 0.68 V at 10 mA read off the TJ 25 °C forward curve (p2, rendered); 0.94 V typ at 2 A (p1); Cj 35 pF typ at 4 V; BV = VRRM",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "A bridge of four diodes; every Diode field is per leg as the datasheet gives it, except Forward Current, which is the bridge's average output.",
+    "Datasheet changed from the Farnell mirror to the maker's copy at bourns.com.",
+    "Manufacturer and Case/Package were missing; added.",
+    "Symbol pins match the datasheet: 1 +, 2 ~, 3 ~, 4 −.",
+    "Thermal resistance junction to air 95 °C/W (5 × 5 mm pads).",
+    "12-26: Bourns' own model, published as a Word file (user download): the four diodes' parameters (CD-MBL206SL column) and a picture of the bridge, written out as a netlist with the values unchanged (TT, EG, L blank in the table: SPICE defaults). Bridge: D1 ~1→+, D2 ~2→+, D3 −→~1, D4 −→~2; all four pins mapped (+ PLUS, ~1 AC1, ~2 AC2, − MINUS). The text taken from the .doc is beside it. In ngspice: 0.78 V at 0.1 A, 0.89 V at 1 A per diode. The old one-leg fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/CD_MBL206SL/CD-MBL206SL.lib",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (Bourns CD-MBL2xxS_SPICE.doc: parameter table and bridge picture, netlist written by Kiluminium)",
+    "why": "",
+    "subckt": "CD-MBL206SL",
+    "terminals": [
+      "PLUS",
+      "AC1",
+      "AC2",
+      "MINUS"
+    ],
+    "pins": {
+      "1": "PLUS",
+      "2": "AC1",
+      "3": "AC2",
+      "4": "MINUS"
+    },
+    "fitted_file": "spice/CD_MBL206SL.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:343a4082d9d7dc037b22c6f9e37d4aefa89911735e1c506b97105c9979405dd1",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:92b7e7db667070475685e7688bd4487a49fb23c2040ecd6d3828a2cb64618529",
+      "committed": false
+    }
+  ]
+}

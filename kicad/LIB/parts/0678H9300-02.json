@@ -1,0 +1,65 @@
+{
+  "mpn": "0678H9300-02",
+  "symbol": "0678H9300-02",
+  "part_type": "Fuse",
+  "datasheet": {
+    "file": "datasheets/0678H9300-02.pdf",
+    "url": "https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-0678h-series.pdf"
+  },
+  "sources": {
+    "Rated Current": "p2, row 0678H9300-XX: 30 A",
+    "Voltage Rating": "p1, UL: 500 mA–40 A / 250 V AC, 125 V DC",
+    "Breaking Capacity": "p1, >20 A–30 A: 250 V @ 100 A AC, 125 V @ 200 A AC, 125 V @ 1000 A DC",
+    "Resistance": "p2, nominal cold resistance 0.0016 Ω",
+    "Speed": "p1, UL 248-14 blow times: 200 % In opens within 60 s",
+    "Min Operating Temperature": "p1, -55 °C to 125 °C",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p1, \"3912 Size\"",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Nominal melting I²t 990 A²s at 10 In; nominal voltage drop 0.09 V and 2.7 W dissipation at 30 A (p2): needs 3 oz copper, 10 mm wide traces as tested.",
+    "Derate with temperature (p2 curve); a fuse is normally run at no more than about 75–80 % of rating continuously.",
+    "Old Datasheet field was empty; set to the Bel address from the group list. The -02 suffix is the 2000/reel tape packaging (p4).",
+    "12-26 (short fields): Voltage Rating was \"250 V AC; 125 V DC\"; the field keeps the first rating only.",
+    "12-26 (short fields): Breaking Capacity was \"100 A @ 250 V AC; 200 A @ 125 V AC; 1000 A @ 125 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Speed: the datasheet never names it fast-acting or time-lag; \"Fast\" is from its UL 248-14 opening times (200 % within 60 s), check Bel's product page",
+    "Case/Package: the exact body size is only on the p4 drawing (old field 9.8x3, description 9.8 x 3.05 mm)"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:28a0b931c3128230d69ac824fcdfc2657d0029728590df9e991db6bb5e184208",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:cbd62b44b1802d02548ae87c9365ed2838ca6c18edfe7024eb2df286e653e925",
+      "committed": false
+    }
+  ]
+}

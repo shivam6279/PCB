@@ -1,0 +1,73 @@
+{
+  "mpn": "C1608NP02A470J080AA",
+  "symbol": "C1608NP02A470J080AA",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/C1608NP02A470J080AA.pdf",
+    "url": "https://product.tdk.com/info/en/catalog/datasheets/mlcc_commercial_hightemp_en.pdf"
+  },
+  "sources": {
+    "Capacitance": "TDK mlcc_commercial_hightemp_en (Nov 2021) p11 capacitance table, 47 pF row",
+    "Tolerance": "p11 (J = ±5 %)",
+    "Voltage Rating": "p4 voltage code 2A = 100 V",
+    "Dielectric": "p4 temperature characteristic NP0 (0 ±30 ppm/°C)",
+    "Min Operating Temperature": "p3/p4 NP0 -55 to +150 °C",
+    "Max Operating Temperature": "p3/p4",
+    "Case/Package": "p4 C1608 = EIA 0603; thickness code 080 = 0.80 mm",
+    "Capacitance @ Rated Voltage": "p3: NP0 \"excellent stable ... DC-bias characteristics\"; no curve given",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The datasheet in the group (farnell 4170049.pdf) is for C1608X5R1C475K080AC, a different TDK part. Used the TDK catalog mlcc_commercial_hightemp_en (Nov 2021, via LCSC, maker\\C1608NP02A470J080AA\\lcsc_C3908514.pdf), which lists C1608NP02A470J080AA.",
+    "TDK calls the dielectric NP0; it is the EIA C0G class (0 ±30 ppm/°C), written C0G here like the other parts.",
+    "12-26: TDK's own precision model (C0G: no DC-bias change), user download. The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: C0G, no DC-bias curve in the datasheet; nominal value given on the strength of the NP0 class, not a measured point."
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/C1608NP02A470J080AA/c1608np02a470j080aa_p.mod",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (TDK product page, precision netlist, 0 V, 25 °C)",
+    "why": "",
+    "subckt": "C1608NP02A470J080AA_p",
+    "terminals": [
+      "n1",
+      "n2"
+    ],
+    "pins": {
+      "1": "n1",
+      "2": "n2"
+    },
+    "fitted_file": "spice/C1608NP02A470J080AA.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d05b2fd66226b3614149f1d4a76ae07a19c68951c0b79fda12703c2b654b818e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:cfc9f63b46a1a2b5262b4644e918a1a54d126629044a0bc56279e652dbbadc1e",
+      "committed": false
+    }
+  ]
+}

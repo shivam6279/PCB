@@ -1,0 +1,73 @@
+{
+  "mpn": "STPS340UY",
+  "symbol": "STPS340UY",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/STPS340UY.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stps340-y.pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "STPS340-Y p2, VRRM",
+    "Forward Current": "STPS340-Y p2, IF(AV), SMB TL 95 °C",
+    "Forward Voltage": "STPS340-Y p2, max, Tj 25 °C (no typical at 25 °C; 0.52 V typ at 125 °C)",
+    "Reverse Leakage": "STPS340-Y p2, max, Tj 25 °C",
+    "Surge Current": "STPS340-Y p2, IFSM 10 ms sine",
+    "Junction Capacitance": "stps340.pdf p5 Fig. 10, read off the graph, typ",
+    "Min Operating Temperature": "STPS340-Y p2, Tj",
+    "Max Operating Temperature": "STPS340-Y p2, Tj",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "WRONG DATASHEET IN THE LIBRARY: the stored PDF (stps340.pdf, DS0792) does not list STPS340UY; the automotive part is in STPS340-Y (Doc ID 17390), downloaded to out\\_datasheets\\stps340-y.pdf. Datasheet field changed to https://www.st.com/resource/en/datasheet/stps340-y.pdf. The ratings are the same as the STPS340U except avalanche power (1300 W, 1 µs).",
+    "Symbol pin 1 = anode, pin 2 = cathode (footprint DO214AA SMB).",
+    "12-26: ST's own model (user download; a plain .MODEL D in ST's automotive Schottky library, which goes over whole). In ngspice: Vf 0.35 V at 0.1 A, 0.44 V at 1 A, 0.57 V at 3 A (typical, where the old fit used the max curve). The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Junction Capacitance: read off a log graph (~250 pF at 1 V), not a table value."
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/STPS340UY/AUTOMOTIVE_GRADE_SCHOTTKY_DIODES_V11.LIB",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (ST st_auto_schottky_diodes_pspice_models.zip, AUTOMOTIVE_GRADE_SCHOTTKY_DIODES_V11.LIB, .MODEL STPS340UY D)",
+    "why": "",
+    "subckt": "STPS340UY",
+    "terminals": [
+      "A",
+      "K"
+    ],
+    "pins": {
+      "1": "A",
+      "2": "K"
+    },
+    "fitted_file": "spice/STPS340UY.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:535789b795798c59bf01ea9193d566a9e5abeed0e28e21f593b66e937c5014b2",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:7da6daba7f0d41d3bae11ca403b3fc5f0a0276d4c3d157a839b95d44011b7c0f",
+      "committed": false
+    }
+  ]
+}

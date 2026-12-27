@@ -1,0 +1,118 @@
+{
+  "mpn": "GRM1555C1H220JA01D",
+  "symbol": "GRM1555C1H220JA01D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRM1555C1H220JA01D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM1555C1H220JA01-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Tolerance": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Voltage Rating": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Dielectric": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Min Operating Temperature": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Max Operating Temperature": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Case/Package": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Mounting Technology": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Manufacturer": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "MPN": "Murata reference sheet GRM1555C1H220JA01-01A p1-2 (rated value, dimensions, part numbering)",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Size / Dimension": "Digi-Key product data",
+    "Thickness (Max)": "Digi-Key product data",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC1Vrms), typical",
+    "Lifecycle": "Digi-Key Active (GRM1555C1H220JA01D, stock 1336), Mouser no status (stock 190535), 2026-12-26"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0,
+        24.0,
+        26.0,
+        28.0,
+        30.0,
+        32.0,
+        34.0,
+        36.0,
+        38.0,
+        40.0,
+        42.0,
+        44.0,
+        46.0,
+        48.0,
+        50.0
+      ],
+      "y_%": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "C0G (Murata 5C, 0 ±30 ppm/°C): no DC-bias change, so Sim.Library links the maker's 0 V network as it is.",
+    "SPICE: Murata's own netlist (GRM1555C1H220JA01.mod, murata.com netlist library v79, 0 V, 25 °C), linked as it is; C at 1 MHz in ngspice 22 pF.",
+    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: ESC\\STM32\\Rev2 C39."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/GRM1555C1H220JA01D/GRM1555C1H220JA01.mod",
+    "maker_file": "spice/GRM1555C1H220JA01D/GRM1555C1H220JA01.mod",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grm-n-v79 archive)",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 01:03",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:29118eeea43e45c8dbc15c3286c8e3a6819f7f1209b35afb31fdac32210131d0",
+      "committed": false
+    }
+  ]
+}

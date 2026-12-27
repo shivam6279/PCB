@@ -1,0 +1,93 @@
+{
+  "mpn": "IPT017N10NM5LF2ATMA1",
+  "symbol": "IPT017N10NM5LF2ATMA1",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/IPT017N10NM5LF2ATMA1.pdf",
+    "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipt017n10nm5lf2-datasheet-cn.pdf"
+  },
+  "sources": {
+    "Rds(on) Max": "p4 table 4, Id 150 A, Tj 25 °C",
+    "Vgs(th) Min": "p4, Vds = Vgs",
+    "Id Max @ 25 °C": "p3 table 2, Vgs 10 V",
+    "Qg": "p5 table 6, typ (max 206 nC), Id 100 A",
+    "Ciss": "p4 table 5 typ (max 17000 pF), f 1 MHz",
+    "Coss": "p4 typ (max 2300 pF)",
+    "Crss": "p4 typ (max 61 pF)",
+    "Body Diode Vsd": "p5 table 7 max (typ 0.85 V)",
+    "Qrr": "p5 table 7 typ (max 206 nC), Vr 50 V",
+    "Thermal Resistance J-C": "p3 table 3 max",
+    "Power Dissipation": "p3 table 2",
+    "Min Operating Temperature": "p3, Tj and Tstg",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj (normalised to 25 °C, Id 150 A, Vgs 10 V)": {
+      "x_°C": [
+        -55,
+        0,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150,
+        175
+      ],
+      "y_ratio": [
+        0.65,
+        0.86,
+        1.0,
+        1.13,
+        1.28,
+        1.45,
+        1.63,
+        1.86,
+        2.12
+      ],
+      "page": 8
+    }
+  },
+  "notes": [
+    "Datasheet URL is Infineon's Chinese translation (Rev 1.0, 2024-08-21); Infineon says the English version is the controlling document.",
+    "Symbol pins 2-8 are all source; the model maps only pin 2. Pin 9 (tab) is drain.",
+    "Maker model: Infineon OptiMOS5 100 V library v240725 (plain SPICE). The level-1 subckt IPT017N10NM5LF2_L1 does not load in ngspice (error in the library at line 3302); the level-0 subckt IPT017N10NM5LF2_L0 loads and is used (no thermal nodes).",
+    "Linear FET: rated for linear-mode SOA (hot-swap); Ipulse 6.7 A at Vds 56 V, tp 10 ms (p1). Rds(on) roughly doubles at 175 °C (curve).",
+    "RthJA 40 °C/W on 6 cm² copper, 62 °C/W minimal footprint.",
+    "12-26 (short fields): Rds(on) Max was \"1.6 mΩ @ Vgs 15 V; 1.7 mΩ @ Vgs 10 V\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/IPT017N10NM5LF2ATMA1/OptiMOS5_100V_Spice.lib",
+    "maker_file": "",
+    "url": "https://www.infineon.com/assets/row/public/documents/24/50/infineon-optimos-power-mosfet-spice-100-v-n-channel-simulationmodels-en.zip",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:dd32dcff0f193d1903b6d85140aaa779cd9ee950214039f71af21299ad62626a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0b7edab5a6253b88f237d0d8a07a8c079095f73c31cf8cb3f0dcd0ad8666abde",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+*****************************************************************
+******STMicroelectronics MOSFET, IGBT and Bipolar Library *******
+*****************************************************************
+*								            				    *
+* Models provided by STMicroelectronics are not guaranteed to   *
+* fully represent all the specifications and operating	        *
+* characteristics of the product behavior that they reproduce.  *
+* The model describes the characteristics of a typical device.  *
+* In all cases, the current product data sheet contains all     *
+* information to be used like final design guidelines and the   *
+* only actual performance specification.                        *
+* Altough models can be a useful tool in evaluating device      *
+* performance, they cannot model exact device performance under *
+* all conditions.						                        *
+* STMicroelectronics therefore does not assume any              *
+* responsibility arising from their use.                        *
+* STMicroelectronics reserves the right to change models        *
+* without prior notice.                                         *
+*                                                               *
+* Note: The model doesn't take into account the drain, gate,    *
+* source inductances.If these contributions have to be          *
+* considered it is possible include the inductors externally.   *
+* For this package the values can be estimated as follow        *
+*                                                               *
+* Ldrain= 1nH ,Lsource=2nH and Lgate=2.5nH                      *
+*****************************************************************
+********************* D G S *************************************
+
+.SUBCKT STL220N6F7_v3 drain gate source Tj Tcase
+
+***********************************************************
+***********************************************************
+***********************************************************
+
+*E1    Tj     val_T      VALUE={TEMP}
+*R1   val_T   0      1m
+
+.param Areacap={1/1} Area={1/1} GFS={1/1}
+
+***********************************************************
+Rtk Tj 0 1e010
+Rtk1 Tj 0 1e010
+***********************************************************
+VLd drain d1k 0
+V_Read d1k d1 0
+VLs source ss 0
+VLG gate g2 0
+
+rg1 g2 g {rg}
+.PARAM  rg=5.5
+***********************************************************
+.PARAM  Vth0=3.75 KpSat0=160  KpLin0=160     
+.PARAM  rs=0.1m drs=-1.5 
+.PARAM  Vthx=2.2m KSat=-0.2   KLin=-1.5    
+.PARAM  lambda=0.08  rdrain={0.1m/Area}  drd=0.0052 alpha=1m
+***********************************************************
+.FUNC vth1(x) {vth0-vthx*(x-27)}
+.FUNC kpsat(x) {kpsat0*((x+273)/300)**(ksat)}
+.FUNC kplin(x) {kplin0*((x+273)/300)**(klin)}
+
+***********************************************************
+************************* Rdrain(f(Tj))********************
+
+R_drain  d1   d  1k
+Vdrainx    11xy dfet 0
+Edrainx 11xy d1  VALUE={Rdrainx(LIMIT(I(Vdrainx),-1MEG,1MEG),V(TJ))}
+.FUNC Rdrainx(Itj,T1x)   {-(Itj)*(rdrain)*(1+drd*T1x)}
+E-fet  dfet d VALUE={(v(d1,dfet)*v(d1,s))*alpha}
+
+****************************** GRS *****************************
+r_grs ss s 1k
+V1xx    11xxx ss 0
+E1xxx 11xxx s  VALUE={R1(LIMIT(I(V1xx),-1MEG,1MEG),V(TJ))}
+.FUNC R1(I1,T1)   {-(I1)*((rs/(Area*(((T1+273)/300)**(drs)))))}
+
+******* gmos ******
+
+Gmos d s value {0.9*GFS*(IF(V(d,s)>0,(IF(v(g,s)<vth1(V(TJ)),0,
++(IF((V(d,s)<(v(g,s)-vth1(V(TJ)))*kpsat(v(TJ))/kplin(v(TJ))),(1+LAMBDA*v(d,s))*kplin(v(TJ))/2*v(d,s)*
++(2*(v(g,s)-vth1(V(TJ)))-kplin(v(TJ))/kpsat(v(TJ))*v(d,s)),
++(1+LAMBDA*v(d,s))*kpsat(v(TJ))/2*(v(g,s)-vth1(V(TJ)))**2)))),-(IF(v(g,s)<vth1(V(TJ)),0,
++(IF((V(s,d)<(v(g,s)-vth1(V(TJ)))*kpsat(v(TJ))/kplin(v(TJ))),(1+LAMBDA*v(s,d))*kplin(v(TJ))/2*v(s,d)*
++(2*(v(g,s)-vth1(V(TJ)))-kplin(v(TJ))/kpsat(v(TJ))*v(s,d)),
++(1+LAMBDA*v(s,d))*kpsat(v(TJ))/2*(v(g,s)-vth1(V(TJ)))**2))))))} 
+
+.param pir=0.95
+
+Gmos2 d s value {0.1*GFS*(IF(V(d,s)>0,(IF(v(g,s)<pir*vth1(V(TJ)),0,
++(IF((V(d,s)<(v(g,s)-pir*vth1(V(TJ)))*kpsat(v(TJ))/kplin(v(TJ))),(1+LAMBDA*v(d,s))*kplin(v(TJ))/2*v(d,s)*
++(2*(v(g,s)-pir*vth1(V(TJ)))-kplin(v(TJ))/kpsat(v(TJ))*v(d,s)),
++(1+LAMBDA*v(d,s))*kpsat(v(TJ))/2*(v(g,s)-pir*vth1(V(TJ)))**2)))),-(IF(v(g,s)<pir*vth1(V(TJ)),0,
++(IF((V(s,d)<(v(g,s)-pir*vth1(V(TJ)))*kpsat(v(TJ))/kplin(v(TJ))),(1+LAMBDA*v(s,d))*kplin(v(TJ))/2*v(s,d)*
++(2*(v(g,s)-pir*vth1(V(TJ)))-kplin(v(TJ))/kpsat(v(TJ))*v(s,d)),
++(1+LAMBDA*v(s,d))*kpsat(v(TJ))/2*(v(g,s)-pir*vth1(V(TJ)))**2))))))}
+R_DS d s 1000meg
+
+***************************************************************
+************************* Capacitance *************************
+
+**** CGS *******
+CGS source g {6600p*Areacap}
+RCGS source g 1000meg 
+*******************
+ 
+***** CMiller******
+Edev dev1 0 value {v(d,g)}
+c_dev1 dev1 dev2 1E-12
+R_dev dev2 dev3 1E-06
+V_miller dev3 0 0 
+G_miller d g  value ={areacap*v(alfa)*i(V_miller)*1E12}
+*************************************************************
+Rcap alfa 0 1E03
+Ecap alfa 0 TABLE ={V(d,g)}
++(0.1,2010.31p) 
++(0.2,1803.07p) 
++(0.5,1009.68p) 
++(1,1007.08p) 
++(2,1005.21p) 
++(3,906.06p) 
++(5,780.34p) 
++(7,652.81p) 
++(10,522.78p) 
++(15,374.56p) 
++(20,272.06p) 
++(25,189.73p) 
++(30,121.87p) 
++(35,70.78p) 
++(40,45.63p) 
++(45,38.13p) 
++(50,35.71p) 
++(55,34.3p) 
++(60,33.81p) 
+ 
+
+************************* COSS ****************************
+Edevc dev1c 0 value {v(d,s)}
+c_dev1c dev1c dev2c 1E-12
+R_devc dev2c dev3c 1u
+V_millerc dev3c 0 0 
+G_coss d s  value ={0.16*areacap*v(alfa2)*i(V_millerc)*1E12}
+************************************************************
+Rcap2 alfa2 0 1E03
+Ecap2 alfa2 0 TABLE ={V(d,s)}
++(0.1,8554.23p) 
++(0.2,8240.76p) 
++(0.5,7472.16p) 
++(1,6752.54p) 
++(2,5993.61p) 
++(3,5544.37p) 
++(5,4996.44p) 
++(7,4613.17p) 
++(10,4183.79p) 
++(15,3634.23p) 
++(20,3201.93p) 
++(25,2803.64p) 
++(30,2396.07p) 
++(35,1944.85p) 
++(40,1564.27p) 
++(45,1384.15p) 
++(50,1301.21p) 
++(55,1253.93p) 
++(60,1224.05p) 
+ 
+********************
+V_sense2  sx s  0
+************************ BV *****************************
+
+.PARAM RAV=0.0012
+G_bvdss   d1bvdss1   ss  VALUE={I_BVDSS(V(d1bvdss1,ss),v(Tj))}
+R_GBDSS d1bvdss1 0 1E10
+.FUNC  I_BVDSS(z,k1) {(exp(min(-175+z/(bvd(k1)),7))-0p)}
+.FUNC bvd(k) {0.40+0.0006*k}
+R_bvdss d1 d1bvdss1 {RAV}
+
+************************* VF ******************************
+.PARAM resdiodo={0.40m/Area}
+V_diodo d1zd d1z 0
+G_diode source d1zd VALUE={I_diode(V(source,d1zd),v(Tj))}
+R_x source d1zd 1E9
+.FUNC I_diode(z3,k3) {(exp(min(-15+z3/(did(k3)),7))-0)}
+.FUNC did(k4) {0.045-72E-06*k4}
+R_G_R_didd d1 d1z {resdiodo}
+
+*********************** recovery diode ********************
+E_E001 ba 0 VALUE {-I(V_diodo)}
+R_R002 aa ba 500
+C aa 0 30E-12
+.param irrm=1.90e4
+
+
+R_edep d d_dedep 30
+E_Eds d_dedep edep VALUE {-V(aa,0)*irrm*Area}
+C_Cds edep source {1p}
+
+***********************************************************
+***************  Thermal Net Junction Case  ***************
+***********************************************************
+
+
+E_Power thx 0 VALUE ={v(drain,source)*I(V_Read)}
+R_power thx 0 1E9
+RTHXX thx thxx 1k
+CTXX thxx 0 5n
+G_pw1 0 TJ VALUE ={v(thxx)}
+
+
+
+.param Kth=1.6
+
+Rth1 Tj Th1		{6.4m*Kth}
+Rth2 Th1 Th2	{30m*Kth}
+Rth3 Th2 Th3	{160m*Kth}
+Rth4 Th3 Tcase	{305m*Kth}
+
+Cth1 Tj 0		{14u/Kth}
+Cth2 Th1 0		{2.0m/Kth}
+Cth3 Th2 0		{9m/Kth}
+Cth4 Th3 0		{20m/Kth}
+Cth5 Tcase 0	{20m/Kth}
+
+.ENDS STL220N6F7_v3
+

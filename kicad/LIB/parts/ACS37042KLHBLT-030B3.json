@@ -1,0 +1,61 @@
+{
+  "mpn": "ACS37042KLHBLT-030B3",
+  "symbol": "ACS37042KLHBLT-030B3",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/ACS37042KLHBLT-030B3.pdf",
+    "url": "https://www.allegromicro.com/-/media/files/datasheets/acs37041-2-datasheet.pdf"
+  },
+  "sources": {
+    "Range": "p7 xKLHB-030B3 IPR -30 to 30 A; p2 selection guide",
+    "Accuracy": "p7 ESENS max ±2.9 % (-40 to 25 °C), VQVO_E max ±16 mV (-40 to 25 °C), including lifetime drift",
+    "Interface": "p7 Sens 44 mV/A typ, VQVO 1.65 V typ; p5 bandwidth 125 kHz, CL_VOUT max 1 nF",
+    "Supply Voltage Range": "p5 3.3 V variant VDD 3/3.3/3.6 V (abs max 6 V, p3)",
+    "Supply Current": "p5 3.3 V variant IDD 8 mA typ, 10 mA max",
+    "Min Operating Temperature": "p3 operating ambient TA",
+    "Max Operating Temperature": "p3 operating ambient TA",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "ACS37042 has no isolation rating (the 100 Vrms functional isolation applies to the ACS37041 only, p1): do not use it as an isolation barrier.",
+    "Primary conductor 1.6 mΩ, 2 nH (p3). For currents above 15 A see the IP power dissipation output drift section (p7 note 1).",
+    "Output noise ±4 mVrms at 125 kHz bandwidth (about 0.09 A rms); VOUT load max 1 nF, min 10 kΩ."
+  ],
+  "unsure": [
+    "Resolution: analog output, the datasheet gives none (noise ±4 mVrms, p7)"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "New Product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:55d7b2128710134d450bb90e392896e870ae2d2f829eec3b3ccfd6f3d521d458",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c3486f1f248f85702fccc6a62a8522a99f8f4db2dabf72643178f7fe150a91f6",
+      "committed": false
+    }
+  ]
+}

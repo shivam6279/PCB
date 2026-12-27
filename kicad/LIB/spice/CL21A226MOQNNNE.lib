@@ -1,0 +1,8 @@
+* CL21A226MOQNNNE: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-05 F, ESR 0.0038 Ω, ESL 4.92e-10 H, DC bias C/(1+(V/3.84592 V)^1.7).
+* Terminals: 1 2. Datasheet: https://product.samsungsem.com/mlcc/CL21A226MOQNNN.do
+.subckt CL21A226MOQNNNE 1 2
+R1 1 a 0.0038
+L1 a b 4.92e-10
+C1 b 2 C='2.2e-05/(1+pow(abs(v(b,2))/3.84592,1.7))'
+.ends

@@ -1,0 +1,8 @@
+* CGA2B2X7R1H222K050BA: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias, ESR (at SRF) and ESL (from SRF) from TDK measured data (product page)), not the maker's model.
+* C 2.2e-09 F, ESR 0.1416 Ω, ESL 6.099e-10 H, DC bias C/(1+(V/66.0693 V)^2.3).
+* Terminals: 1 2. Datasheet: https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf
+.subckt CGA2B2X7R1H222K050BA 1 2
+R1 1 a 0.1416
+L1 a b 6.099e-10
+C1 b 2 C='2.2e-09/(1+pow(abs(v(b,2))/66.0693,2.3))'
+.ends

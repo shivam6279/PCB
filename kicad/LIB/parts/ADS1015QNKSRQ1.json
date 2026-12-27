@@ -1,0 +1,59 @@
+{
+  "mpn": "ADS1015QNKSRQ1",
+  "symbol": "ADS1015QNKSRQ1",
+  "part_type": "ADC/DAC",
+  "datasheet": {
+    "file": "datasheets/ADS1015QNKSRQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ads1015-q1.pdf"
+  },
+  "sources": {
+    "Resolution": "p1 features, noise-free resolution 12 bit",
+    "Sample Rate": "p1, programmable data rate",
+    "Channels": "p1 device information",
+    "Reference": "p1, internal low-drift reference (no external reference input)",
+    "Min Operating Temperature": "p1, AEC-Q100 grade 1 TA",
+    "Case/Package": "p1 package information, NKS",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Supply 2.0–5.5 V; PGA full-scale ranges ±0.256 V to ±6.144 V (p4), but inputs must stay within GND–0.3 V to VDD+0.3 V.",
+    "INL 0.5 LSB, gain error 0.05 % typ / 0.25 % max at 25 °C (p5). The datasheet gives no ENOB; noise-free resolution is the full 12 bit.",
+    "Symbol pin 7 is named AIN4; the datasheet calls it AIN3 (p3). Rename the pin.",
+    "fixed 12-25: pin 7 AIN4 -> AIN3 (datasheet p3 table 5-1, NKS package)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d04d12976422fb480a4aa55ac99e37df024d3be71c9a88e0b2c84680e19df93b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a79abce12d93fe5f3ad15155f155ed82fed027e5cb70326dc8bfa99818da34ad",
+      "committed": false
+    }
+  ]
+}

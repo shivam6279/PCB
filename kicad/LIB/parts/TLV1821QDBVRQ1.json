@@ -1,0 +1,60 @@
+{
+  "mpn": "TLV1821QDBVRQ1",
+  "symbol": "TLV1821QDBVRQ1",
+  "part_type": "Comparator",
+  "datasheet": {
+    "file": "datasheets/TLV1821QDBVRQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv1821-q1.pdf?ts=1798092589035"
+  },
+  "sources": {
+    "Supply Voltage Range": "p6 Recommended Operating Conditions VS 2.4-40 V (abs max 42 V)",
+    "Propagation Delay": "p9 TPD-HL 450 ns typ (VOD 100 mV), 900 ns (VOD 10 mV), CL 50 pF, VS 12 V; low-to-high of the open-drain output depends on the pull-up",
+    "Input Offset Voltage": "p8 VOS ±0.5 mV typ, ±3 mV max at 25 °C, ±4 mV max over -40 to 125 °C (max over temperature given)",
+    "Input Bias Current": "p8 IB 150 fA typ at 25 °C; ±1.2 nA max over -40 to 125 °C",
+    "Output Swing": "p8 VOL 250 mV max at ISINK 4 mA over temperature; p6 open-drain output up to 40 V",
+    "Quiescent Current": "p8 IQ per comparator 6 µA typ (output low), 7 µA typ (output high), 10 µA max over temperature",
+    "Min Operating Temperature": "p6 Recommended Operating Conditions, ambient TA; AEC-Q100 Grade 1",
+    "Max Operating Temperature": "p6 Recommended Operating Conditions, ambient TA",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old fields: no Manufacturer and no Mounting Technology were set; added.",
+    "Open-drain output can be pulled up to 40 V independent of V+ (p1). Power-on reset holds the output known until the supply reaches about 1.7 V.",
+    "Pinout checked against p3 SOT-23 standard pinout: 1 OUT, 2 V-, 3 IN+, 4 IN-, 5 V+ (matches the symbol; not the L variant)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice transient model (SNOM763.ZIP (TLV182x PSpice Model), https://www.ti.com/lit/zip/snom763), downloaded to maker\\TLV1821QDBVRQ1\\snom763\\, but it does not load in ngspice with the models.py --check run: PSpice IF() expression ('no such function if' at line 196), circuit not parsed"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:cfd6c682ce0d78c46eed6b973d08d1838f7fe5cdd7b05eef0e9037673a45ca87",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:68e34d646608cf7bbc450916d727cccc98f2390e635cdf3d719636eddc3475ea",
+      "committed": false
+    }
+  ]
+}

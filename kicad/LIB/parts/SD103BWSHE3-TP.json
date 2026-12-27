@@ -1,0 +1,61 @@
+{
+  "mpn": "SD103BWSHE3-TP",
+  "symbol": "SD103BWSHE3-TP",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/SD103BWSHE3-TP.pdf",
+    "url": "https://www.mccsemi.com/pdf/products/SD103AWSHE3-SD103CWSHE3(SOD-323).pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "p1 VRRM / VR 30 V; p2 VBR min 30 V @ 100 µA",
+    "Forward Current": "p1 IF(AV) 350 mA",
+    "Forward Voltage": "p2 SD103BWSHE3 table, max",
+    "Reverse Leakage": "p2 max @ VR 20 V",
+    "Surge Current": "p1 IFSM t < 1 s",
+    "Reverse Recovery Time": "p2 max, IF = IR = 200 mA, Irr 1 mA",
+    "Junction Capacitance": "p2 max at 0 V 1 MHz (Fig. 3 typical ≈ 25 pF at 0 V, ≈ 8 pF at 5 V)",
+    "Min Operating Temperature": "p1 TJ -55 to +125 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Forward Voltage 370 mV is the max at 20 mA only; 0.60 V max at 200 mA. Power dissipation 200 mW, Rth(j-a) 500 °C/W.",
+    "Symbol pin 1 = cathode, pin 2 = anode.",
+    "No MCC SPICE model found. Diodes Inc. publishes an SD103BWS model (another maker's part); not used. Fitted from Fig. 1 typical 25 °C points read by eye (10 mA ≈ 0.33 V, 100 mA ≈ 0.44 V) and Fig. 3 Cj 25 pF.",
+    "12-26 (short fields): Forward Voltage was \"0.37 V @ 20 mA; 0.60 V @ 200 mA\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/SD103BWSHE3_TP.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a12faf6f0bd22d6aa5ae2966bb270b57e50bc66382de5de5d935bd3d6cee0052",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d9e41af3562929c4be6cec438f7fb8c811b34afa460346a646a711f63d2bde2a",
+      "committed": false
+    }
+  ]
+}

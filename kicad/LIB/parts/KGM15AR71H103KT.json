@@ -1,0 +1,127 @@
+{
+  "mpn": "KGM15AR71H103KT",
+  "symbol": "KGM15AR71H103KT",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/KGM15AR71H103KT.pdf",
+    "url": "https://www.mouser.com/datasheet/2/40/KGM_X7R-3223212.pdf"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "datasheet How to order (15 = 0603, R7 = X7R, 1H = 50 V, 103, K)",
+    "Tolerance": "datasheet How to order (15 = 0603, R7 = X7R, 1H = 50 V, 103, K)",
+    "Voltage Rating": "datasheet How to order (15 = 0603, R7 = X7R, 1H = 50 V, 103, K)",
+    "Capacitance": "datasheet How to order (15 = 0603, R7 = X7R, 1H = 50 V, 103, K)",
+    "Min Operating Temperature": "datasheet Operating Temperature Range -55 to +125 °C",
+    "Max Operating Temperature": "datasheet Operating Temperature Range -55 to +125 °C",
+    "Case/Package": "datasheet How to order (15 = 0603, R7 = X7R, 1H = 50 V, 103, K)",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "KYOCERA AVX SpiCat DC bias data (25 °C), typical",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0,
+        24.0,
+        26.0,
+        28.0,
+        30.0,
+        32.0,
+        34.0,
+        36.0,
+        38.0,
+        40.0,
+        42.0,
+        44.0,
+        46.0,
+        48.0,
+        50.0
+      ],
+      "y_%": [
+        0.0,
+        -0.24,
+        -0.53,
+        -0.88,
+        -1.27,
+        -1.71,
+        -2.21,
+        -2.75,
+        -3.34,
+        -3.97,
+        -4.65,
+        -5.37,
+        -6.13,
+        -6.94,
+        -7.78,
+        -8.66,
+        -9.58,
+        -10.53,
+        -11.51,
+        -12.53,
+        -13.57,
+        -14.64,
+        -15.73,
+        -16.85,
+        -17.99,
+        -19.15
+      ],
+      "source": "KYOCERA AVX SpiCat DC bias data (25 °C) (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (KYOCERA AVX SpiCat DC bias data, typical): -6.53 % at 25 V, -19.1 % at the rated 50 V.",
+    "Old AECQ field \"45\" is meaningless: KGM is KYOCERA AVX's general-purpose series (SpiCat product type General), not AEC-Q200. Correct the AECQ field by hand.",
+    "SpiCat lists historical PN 06035C103KAT2A for this part.",
+    "No maker SPICE netlist (SpiCat: CSV data and S-parameters only); fitted with the SpiCat bias points.",
+    "model.fit: ESR from the maker |Z| minimum (56.8 MHz, 67.8 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "fixed 12-25: AECQ = No (general-purpose series (was \"45\"))."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/KGM15AR71H103KT.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b678403f14b63a34f999ea7b1f184baa2a22fb4d527b1f646fd7def525e99b8f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:fa74cdb29afb3252d86c124ff6bec670d3ab3f34114f5db190757e1b24488c3c",
+      "committed": false
+    }
+  ]
+}

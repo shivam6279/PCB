@@ -1,0 +1,98 @@
+{
+  "mpn": "G370P10K",
+  "symbol": "G370P10K",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/G370P10K.pdf",
+    "url": "https://www.gofordsemi.com/upload/cn/propdf/G370P10K.pdf"
+  },
+  "sources": {
+    "Vds Max": "p1 absolute maximum ratings, Tc 25 °C",
+    "Vgs Max": "p1",
+    "Id Max @ 25 °C": "p1, Tc 25 / 100 °C",
+    "Power Dissipation": "p1",
+    "Thermal Resistance J-C": "p1 RthJC (RthJA 50 °C/W)",
+    "Vgs(th) Min": "p2, Vds = Vgs, typ -1.9 V",
+    "Vgs(th) Max": "p2",
+    "Rds(on) Max": "p2, Id -15 A / -10 A; typ 32 / 36 mΩ",
+    "Qg": "p2, Vdd -50 V, Id -15 A (Qgs 25, Qgd 15 nC)",
+    "Ciss": "p2 typ, f 1 MHz",
+    "Coss": "p2 typ",
+    "Crss": "p2 typ",
+    "Body Diode Vsd": "p2 max",
+    "Qrr": "p2 typ, If -15 A, di/dt 100 A/µs; trr 32 ns",
+    "Min Operating Temperature": "p1 TJ, Tstg -55 to 150 °C",
+    "Max Operating Temperature": "p1 TJ",
+    "Case/Package": "p1 ordering information, TO-252; p6 package",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj": {
+      "x_°C": [
+        25,
+        50,
+        75,
+        100,
+        125,
+        150
+      ],
+      "y_norm": [
+        1.0,
+        1.19,
+        1.39,
+        1.58,
+        1.82,
+        2.08
+      ],
+      "page": 5
+    }
+  },
+  "notes": [
+    "The part exists: GOFORD (Goford Semiconductor, Shenzhen) G370P10K, marking G370P10, 2500/reel (p1). It had been listed as unknown.",
+    "OLD MAX OPERATING TEMPERATURE WRONG: the old field said 175 °C; the datasheet gives TJ -55 to 150 °C (p1).",
+    "Pinout (p1): 1 = gate, 2 = drain (centre lead and tab), 3 = source; the symbol (GATE, DRAIN, SOURCE) agrees.",
+    "Threshold: p2 gives min -1.8 / typ -1.9 / max -2.5 V, an unusually narrow low side; the p4 transfer curve shows conduction from about -2.3 V at Vds -5 V.",
+    "Coss (170 pF) is barely above Crss (155 pF) in the p2 table; the p4 capacitance curve agrees at -50 V.",
+    "Old fields \"Transistor Type\", \"Vgs (Max)\" and \"Vgs(th) (Max) @ Id\" (no unit, \"2.5\") repeat list fields: dropped.",
+    "SPICE: no maker model. gofordsemi.com product pages list datasheets only, no SPICE files (checked 2026-12-24). Fitted VDMOS from the p2 typical Rds(on) at -10 V and -4.5 V, Vgs(th) typ, Ciss/Coss/Crss, body diode 0.82 V at 15 A (p4 figure 6, 25 °C) and trr 32 ns. Rds(on) temperature rise (p5 figure 7) is in curves, not in the model.",
+    "12-26 (short fields): Rds(on) Max was \"37 mΩ @ Vgs -10 V; 43 mΩ @ Vgs -4.5 V\"; the field keeps the first rating only.",
+    "12-26 (short fields): Id Max @ 25 °C was \"-34 A @ Tc 25 °C; -21 A @ Tc 100 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "model.fit Vsd 0.82 V @ 15 A: read off the p4 figure 6 log graph (±0.03 V); the p2 table gives only the -1.2 V maximum."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/G370P10K.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:62da1feda613ef3d76825cca6cc8a784bb90cabd91d1061893641f2969cf9f0b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:74da22d1e7ce7eaf40fcd773bdafff3a25774f2757854c5f3f70401be796ea9a",
+      "committed": false
+    }
+  ]
+}

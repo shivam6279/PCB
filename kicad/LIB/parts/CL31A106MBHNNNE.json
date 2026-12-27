@@ -1,0 +1,127 @@
+{
+  "mpn": "CL31A106MBHNNNE",
+  "symbol": "CL31A106MBHNNNE",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/CL31A106MBHNNNE.pdf",
+    "url": "https://product.samsungsem.com/mlcc/CL31A106MBHNNN.do"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "spec sheet",
+    "Tolerance": "spec sheet",
+    "Voltage Rating": "spec sheet",
+    "Capacitance": "spec sheet",
+    "Min Operating Temperature": "spec sheet -55 to 85 °C",
+    "Case/Package": "spec sheet",
+    "Max Operating Temperature": "spec sheet -55 to 85 °C",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "Samsung EM weblib DC bias characteristic (25 °C, 1000 Hz, 1.0 Vrms), typical",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0,
+        24.0,
+        26.0,
+        28.0,
+        30.0,
+        32.0,
+        34.0,
+        36.0,
+        38.0,
+        40.0,
+        42.0,
+        44.0,
+        46.0,
+        48.0,
+        50.0
+      ],
+      "y_%": [
+        0.0,
+        -2.54,
+        -17.4,
+        -33.84,
+        -47.43,
+        -57.72,
+        -64.73,
+        -70.83,
+        -75.48,
+        -78.73,
+        -81.29,
+        -83.43,
+        -85.29,
+        -86.93,
+        -88.23,
+        -89.3,
+        -90.24,
+        -91.12,
+        -92.01,
+        -92.67,
+        -93.08,
+        -93.48,
+        -93.84,
+        -94.18,
+        -94.52,
+        -94.86
+      ],
+      "source": "Samsung EM weblib DC bias characteristic (25 °C, 1000 Hz, 1.0 Vrms) (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "Very strong DC bias (Samsung data): -58 % at 10 V, -86 % at 25 V, -95 % at the rated 50 V: about 0.5 µF left at 50 V. A 50 V rating on a 10 µF 1206 X5R is mostly a reliability margin.",
+    "Old \"Temperature Characteristics Code\" X5R dropped: it repeats Dielectric.",
+    "model.fit: ESR from the maker |Z| minimum (1.96 MHz, 5.85 mΩ), ESL from that frequency and the nominal C; bias points from the maker data.",
+    "SPICE: Samsung's own netlist (weblib \"Static Precise\" model, HSPICE format, plain SPICE), 25 °C and 0 V DC bias; it does not follow DC bias. Sim.Library links the DC-bias fit instead (spice\\CL31A106MBHNNNE.lib, fitted to the maker bias points, same pins); the maker's netlist is staged beside it, unlinked, in spice\\CL31A106MBHNNNE\\ for 0 V work.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "12-25: combined model: maker network + DC bias from Samsung EM (measured, sem_dcbias.json): Sim.Library links spice/CL31A106MBHNNNE_bias.lib (subckt CL31A106MBHNNN_Precise_DC0V_25degC, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/8.535 V)^1.71) (pad/fringe C8, C26, C27 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 5.8 % of the 140 maker points, 3.5 % of nominal at the rated 50 V. The simple fit spice/CL31A106MBHNNNE.lib stays, unlinked."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/CL31A106MBHNNNE_bias.lib",
+    "maker_file": "spice/CL31A106MBHNNNE/CL31A106MBHNNN_Precise_DC0V_25degC_H.lib",
+    "url": "https://weblib.samsungsem.com/mlcc/mlcc-ec.do?partNumber=CL31A106MBHNNN (Static, Precise, HSPICE .lib, DC 0 V, 25 °C; POST /mlcc/download.do)",
+    "why": "",
+    "fitted_file": "spice/CL31A106MBHNNNE.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:3f515cee7b895c204ee68dfaf496a0dbcf11ac240f1ff3095f467283f85d830f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4b35990eada9b9232c8abeae52ea5c7e695bdb7d5af99abc8c2f401301497809",
+      "committed": false
+    }
+  ]
+}

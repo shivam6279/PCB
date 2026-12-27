@@ -1,0 +1,58 @@
+{
+  "mpn": "STM32G0B1CBU3",
+  "symbol": "STM32G0B1CBU3",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/stm32g0b1cb.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stm32g0b1cb.pdf"
+  },
+  "sources": {
+    "Core": "p1 features",
+    "Max Clock": "p1 features",
+    "Flash": "p161, B = 128 KB",
+    "RAM": "p1 features",
+    "Supply Voltage Range": "p1 features",
+    "Max Operating Temperature": "p161, 3 = -40–125 °C (130 °C junction)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Frequency 170MHz and Clock Frequency 48MHz are wrong: the core runs up to 64 MHz (p1). Dropped.",
+    "The 3 suffix is -40–125 °C ambient (130 °C junction).",
+    "12-26 (short fields): Supply Voltage Range was \"1.7–3.6 V; 1.65–3.6 V @ VDDIO2\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e23dbe232d46c5c8dba39096eb00b8cf6d85ed52bd092277f74c1d3f0b6c7640",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:70f6acd951fa1316aa50db481160de9689870ad6acc3c92115889c5f05817bb2",
+      "committed": false
+    }
+  ]
+}

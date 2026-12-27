@@ -1,0 +1,127 @@
+{
+  "mpn": "C0402C104K4RACAUTO",
+  "symbol": "C0402C104K4RACAUTO",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/C0402C104K4RACAUTO.pdf",
+    "url": "https://content.kemet.com/datasheets/KEM_C1023_X7R_AUTO_SMD.pdf"
+  },
+  "sources": {
+    "Capacitance": "C1023 p2 Ordering Information (code 104); KEMET K-SIM part data",
+    "Tolerance": "C1023 p2 Ordering Information (K)",
+    "Voltage Rating": "C1023 Ordering Information (voltage code 4); K-SIM voltageRating 16 V",
+    "Dielectric": "C1023 Ordering Information (R = X7R)",
+    "Min Operating Temperature": "C1023 p1 Benefits",
+    "Max Operating Temperature": "C1023 p1 Benefits",
+    "Capacitance @ Rated Voltage": "KEMET K-SIM \"Capacitance vs. Vbias (DC)\", 25 °C, typical",
+    "Case/Package": "C1023 Ordering Information",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0,
+        0.64,
+        1.28,
+        1.92,
+        2.56,
+        3.2,
+        3.84,
+        4.48,
+        5.12,
+        5.76,
+        6.4,
+        7.04,
+        7.68,
+        8.32,
+        8.96,
+        9.6,
+        10.24,
+        10.88,
+        11.52,
+        12.16,
+        12.8,
+        13.44,
+        14.08,
+        14.72,
+        15.36,
+        15.84
+      ],
+      "y_%": [
+        0,
+        -0.14,
+        -0.57,
+        -1.28,
+        -2.27,
+        -3.55,
+        -5.11,
+        -6.95,
+        -9.08,
+        -11.49,
+        -14.18,
+        -17.16,
+        -20.83,
+        -26.92,
+        -32.14,
+        -36.67,
+        -40.62,
+        -44.12,
+        -47.22,
+        -50,
+        -52.5,
+        -54.76,
+        -56.82,
+        -58.7,
+        -60.42,
+        -61.62
+      ],
+      "source": "KEMET K-SIM Vbias, 25 °C (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "DC bias (KEMET K-SIM, 25 °C, typical): -24 % at 8 V, -62 % at the rated 16 V.",
+    "SPICE: KEMET K-SIM export (RLC \"Cerm\" model, 25 °C, 0 V DC bias, fitted by K-SIM around a 1 MHz centre frequency); the netlist is kept unchanged, only a .subckt wrapper (C0402C104K4RACAUTO_KSIM, terminals 1 6) was added so ngspice can load it. It does not follow DC bias or the low-frequency ESR rise: for DC-bias work use out\\spice\\C0402C104K4RACAUTO_bias_fit.lib (fitted with the K-SIM bias points).",
+    "Automotive grade (AUTO C-spec, AEC-Q200).",
+    "model.fit: ESR/ESL from the K-SIM |Z| minimum (24 MHz, 21.6 mΩ), bias points from K-SIM.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "Sim.Library links the DC-bias fit (spice\\C0402C104K4RACAUTO.lib, fitted to the maker bias points); the maker's 0 V netlist (C0402C104K4RACAUTO_KSIM.lib) is staged beside it, unlinked, in spice\\C0402C104K4RACAUTO\\.",
+    "12-25: combined model: maker network + DC bias from KEMET K-SIM (measured, ksim_vbias.json): Sim.Library links spice/C0402C104K4RACAUTO_bias.lib (subckt C0402C104K4RACAUTO_KSIM, pins 1 6), the maker's 0 V network with every capacitor times 1/(1+(|V|/12.6 V)^2.33) (pad/fringe C2 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 4.6 % of the 99 maker points, 32.9 % of nominal at the rated 16 V. The simple fit spice/C0402C104K4RACAUTO.lib stays, unlinked."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: K-SIM data stops at 15.8 V; the value at 16 V is continued from the last two points."
+  ],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/C0402C104K4RACAUTO_bias.lib",
+    "maker_file": "spice/C0402C104K4RACAUTO/C0402C104K4RACAUTO_KSIM.lib",
+    "url": "https://ksim3.kemet.com (SPICE Model export, CIR, 1 MHz centre, 0 V bias)",
+    "why": "",
+    "fitted_file": "spice/C0402C104K4RACAUTO.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:234be4607b6444f67d4e638c6b253f9655d213580f199a021aab2e27bf48b7c9",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:bdfce969202f885968edb003dd9e58845e66375bebc7e73aff13dca623073469",
+      "committed": false
+    }
+  ]
+}

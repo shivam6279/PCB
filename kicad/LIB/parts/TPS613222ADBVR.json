@@ -1,0 +1,69 @@
+{
+  "mpn": "TPS613222ADBVR",
+  "symbol": "TPS613222ADBVR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/TPS613222ADBVR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps61322.pdf?ts=1798100590896"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Input Voltage Range": "p3 6.3 / p5 6.5",
+    "Input Voltage Abs Max": "p3 6.1, SW/VOUT -0.3 to 6.0 V",
+    "Output Voltage Range": "p5 6.5, TPS613222A, Tj -40 to 125 °C",
+    "Current Limit": "p5 6.5 ILIM TPS613222A min/typ/max",
+    "Quiescent Current": "p5 6.5 IQ, VOUT = 1.2 x target",
+    "Min Operating Temperature": "p3 6.3, junction",
+    "Max Operating Temperature": "p3 6.3, junction",
+    "Case/Package": "p3 pin table, p25 orderable addendum",
+    "Topology": "p9 7.1 (hysteretic current control, synchronous rectification)",
+    "Output Current Max": "TI TPS61322 p9 overview: \"The TPS613222A can support as high as 500-mA output current from 3-V input voltage to 5-V output voltage conversion with an external schottky diode\"; p10 section 7.3.3; lower VIN gives less (p12 Eq 1; ILIM min 1.10 A p5)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Max Operating Temperature 85 °C disagreed: the datasheet gives Tj -40 to 125 °C (recommended) and the orderable addendum -40 to 125 °C.",
+    "Old Frequency 2 MHz is not in the datasheet: the converter is hysteretic; fsw varies with L, VIN and VOUT (p12 Eq. 2). It starts switching at 1.6 MHz fixed only during start-up (p9). Switching Frequency left '-'.",
+    "Output Current Max is not specified: the datasheet says >500 mA at VIN 3 V to VOUT 5 V only with an external Schottky diode in parallel with the high-side FET (p9); the example on p12 computes 114 mA.",
+    "Fixed output, no FB pin: the internal reference ramps to 0.8 V (p9), so Feedback Voltage is '-'.",
+    "Symbol has pins 1 SW, 2 GND, 4 VOUT only; DBV pins 3 and 5 are NC (p3).",
+    "12-25 (fixes33, required fields): Output Current Max = 500 mA @ VIN 3 V, VOUT 5 V, external Schottky SW–VOUT (TI TPS61322 p9 overview: \"The TPS613222A can support as high as 500-mA output current from 3-V input voltage to 5-V output voltage conversion with an external schottky diode\"; p10 section 7.3.3; lower VIN gives less (p12 Eq 1; ILIM min 1.10 A p5))"
+  ],
+  "unsure": [
+    "Output Current Max: not specified in the datasheet (depends on VIN/VOUT and current limit, see p12 8.2.1.2.2)",
+    "Switching Frequency: hysteretic control, no fixed frequency given"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice transient model (https://www.ti.com/lit/zip/SLVMCM9, downloaded to maker\\TPS613222ADBVR\\SLVMCM9\\TPS613222A_PSPICE_TRANS\\tps613222A_trans.lib), but ngspice refuses it in the check (models.py --check): netlist errors at lines 261, 262, 298, 322, 325, then 'no circuits loaded'. It uses PSpice-only syntax (IF() expressions, PSpice switch/ABM forms); it may load with ngspice's PSpice compatibility mode, not tried."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1c9915f9fd224dbcb62ec4d6c4de5c8a1b04f9d733fb471bbdb0b3b2f8f878a6",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:555d44a26d2650897eee2e703026c0442f66c401b320992f21038f2cee0dbe32",
+      "committed": false
+    }
+  ]
+}

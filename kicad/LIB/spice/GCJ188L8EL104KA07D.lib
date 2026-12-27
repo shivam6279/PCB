@@ -1,0 +1,8 @@
+* GCJ188L8EL104KA07D: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias, ESR (at SRF) and ESL (from SRF) from Murata SimSurfing data), not the maker's model.
+* C 1e-07 F, ESR 0.04115 Ω, ESL 5.113e-10 H, DC bias C/(1+(V/47.3151 V)^1.85).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188L8EL104KA07-01B-EN_PDF_CERAMICCAPACITORSMD
+.subckt GCJ188L8EL104KA07D 1 2
+R1 1 a 0.04115
+L1 a b 5.113e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/47.3151,1.85))'
+.ends

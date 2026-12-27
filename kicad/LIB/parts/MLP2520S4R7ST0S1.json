@@ -1,0 +1,104 @@
+{
+  "mpn": "MLP2520S4R7ST0S1",
+  "symbol": "MLP2520S4R7ST0S1",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/MLP2520S4R7ST0S1.pdf",
+    "url": "https://product.tdk.com/en/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_mlp2520_en.pdf"
+  },
+  "sources": {
+    "Inductance": "p2 table, S type 1.2 mm, 4.70 µH ±20 %, 2 MHz",
+    "Rated Current": "p2 1000 mA max, current at 40 °C rise",
+    "DC Resistance": "p2 0.110 Ω ±30 %",
+    "Min Operating Temperature": "p1 -40 to +125 °C including self heating",
+    "Saturation Current": "no rated Isat in the sheet (p2 gives only the 1000 mA 40 °C rise current); read where the 4.7 µH L vs DC bias curve (p9) falls 30 % (4.86 -> 3.40 µH)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.8,
+        1.0,
+        1.2
+      ],
+      "y_µH": [
+        4.86,
+        4.51,
+        3.96,
+        3.37,
+        2.81,
+        2.26,
+        1.88,
+        1.28,
+        0.98,
+        0.74
+      ],
+      "page": 9,
+      "of": "4.7 uH curve, S characteristic, T 1.2 mm"
+    }
+  },
+  "notes": [
+    "NO SATURATION RATING and a very soft core: on the p9 curve L is down 30 % at about 300 mA and below half at 500 mA, long before the 1 A thermal rating. In a buck converter this part is much less than 4.7 µH at load.",
+    "Old \"DC Resistance (DCR)\" 143 mΩ Max = 110 mΩ +30 %, consistent.",
+    "No SRF in the datasheet; the L vs frequency curve (p9) stays inductive to at least ~35 MHz. Fitted model has no self-resonance.",
+    "Old Datasheet link had a DigiKey referral; datasheet_url used.",
+    "12-25: Saturation Current 290 mA @ ΔL -30 % (from L vs DC bias curve) from no rated Isat in the sheet (p2 gives only the 1000 mA 40 °C rise current); model saturates (fitted to the 4.7 µH L vs DC bias curve, p9).",
+    "12-26: TDK's own simple netlist (no precision model offered; user download) with the 12-25 saturation fit added (models.maker_saturated); maker's original beside it (_original.mod). It has 2.47 pF across the coil (self-resonance about 46 MHz). Checked: L 4.7 µH, DCR 0.11 Ω, curve points within 15 %. The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Shielded: multilayer parts are closed-magnetic; \"Yes\" is the old field, the datasheet does not say.",
+    "Self-Resonant Frequency: not given."
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/MLP2520S4R7ST0S1/mlp2520s4r7st0s1_s.mod",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (TDK product page, simple netlist: TDK offers no precision model for MLP2520)",
+    "why": "",
+    "subckt": "MLP2520S4R7ST0S1_s",
+    "terminals": [
+      "n1",
+      "n2"
+    ],
+    "pins": {
+      "1": "n1",
+      "2": "n2"
+    },
+    "fitted_file": "spice/MLP2520S4R7ST0S1.lib",
+    "saturation": "added by Kiluminium from the 12-25 fit (see the file header)"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:75ea182574edb54db50decb3dca8798bc39e1ddd21000e62c20cc9be6d1a255a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:fb9a1127aee9c3873f14ec1d2a432b5c01b6a2cb12634d4c4d48d11df351921f",
+      "committed": false
+    }
+  ]
+}

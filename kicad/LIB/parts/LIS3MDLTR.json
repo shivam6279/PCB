@@ -1,0 +1,60 @@
+{
+  "mpn": "LIS3MDLTR",
+  "symbol": "LIS3MDLTR",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/LIS3MDLTR.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/lis3mdl.pdf"
+  },
+  "sources": {
+    "Range": "p4 table 2",
+    "Accuracy": "p4 table 2 typ",
+    "Resolution": "p1; p4 sensitivity",
+    "Interface": "p1 description",
+    "Supply Voltage Range": "p5",
+    "Supply Current": "p5",
+    "Max Operating Temperature": "p4 Top",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "C1 (pin 4) needs a 100 nF capacitor; Reserved pins 2 and 12 go to GND (p3).",
+    "RMS noise 3.2 mgauss X/Y, 4.1 mgauss Z at FS ±12 gauss (p4). Typical values are \"not guaranteed\" per ST.",
+    "12-26 (short fields): Supply Voltage Range was \"1.9–3.6 V @ Vdd; 1.71 V–Vdd + 0.1 V @ Vdd_IO\"; the field keeps the first rating only.",
+    "12-26 (short fields): Supply Current was \"270 µA @ ultra-high-resolution, ODR 20 Hz; 40 µA @ low power, ODR 20 Hz; 1 µA @ power down\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": "Obsolete"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f3f6e91620565566009339988f9b333f43e2ab61a670d296eb89c424b3344e17",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c18ff30ee83518a6960a80dcc441b9fd40ae3433fcdb185378a2288af75d513a",
+      "committed": false
+    }
+  ]
+}

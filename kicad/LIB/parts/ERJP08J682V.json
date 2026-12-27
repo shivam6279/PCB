@@ -1,0 +1,57 @@
+{
+  "mpn": "ERJP08J682V",
+  "symbol": "ERJP08J682V",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/ERJP08J682V.pdf",
+    "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDO0000/AOA0000C331.pdf"
+  },
+  "sources": {
+    "Power": "p2 ratings ERJP08, 0.66 W at 70 °C ambient / 125 °C terminal",
+    "Voltage Rating": "p2, limiting element voltage (overload 1000 V)",
+    "Tolerance": "p1, J = ±5 %",
+    "Temperature Coefficient": "p2, ±5 % 10 Ω ≤ R: ±200",
+    "Min Operating Temperature": "p2, -55 to +155 °C",
+    "Max Operating Temperature": "p2",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Power is 0.66 W at 70 °C ambient or 125 °C terminal part temperature (terminal temperature takes priority, p2); old \"667mW\" is this rating rounded.",
+    "RCWV is sqrt(P × R) or 500 V: at 6.8 kΩ about 67 V. AEC-Q200 Grade 0."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:4c628bbf513f7e9444c272d3e44641d32418af389ef22297e53ac542b30cf737",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:70047c61b3373db2a467e6b08b05516d9b46ef4462e2e90cba424057da856fc6",
+      "committed": false
+    }
+  ]
+}

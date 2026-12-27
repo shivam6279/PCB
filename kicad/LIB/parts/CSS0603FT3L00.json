@@ -1,0 +1,60 @@
+{
+  "mpn": "CSS0603FT3L00",
+  "symbol": "CSS0603FT3L00",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/CSS0603FT3L00.pdf",
+    "url": "https://www.mouser.com/datasheet/2/385/sei_css_cssh-3077671.pdf"
+  },
+  "sources": {
+    "Power": "p1 electrical specifications, CSS0603",
+    "Temperature Coefficient": "p1, CSS0603 0.0025–0.005 Ω row: ±100",
+    "Tolerance": "p1 / p15 how to order F = 1 %",
+    "Voltage Rating": "Stackpole CSS/CSSH p2 \"V = √(P*R)\"; power 0.33 W p1 (CSS0603); √(0.33 W × 0.003 Ω) = 31.5 mV",
+    "Min Operating Temperature": "p7, CSS0402/0603/0805/0508: -55 to +155 °C",
+    "Max Operating Temperature": "p7",
+    "Case/Package": "p3 mechanical, 1.60 × 0.80 × 0.40 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "No voltage rating: the datasheet gives only V = sqrt(P × R), 31.5 mV at 3 mΩ / 0.33 W (about 10.5 A).",
+    "Datasheet is the Mouser copy of the Stackpole CSS/CSSH sheet (rev 1/3/2025). Old fields agree with it.",
+    "Use Kelvin (4-wire) sensing on the pads for 1 % accuracy at 3 mΩ.",
+    "12-25 (fixes33, required fields): Voltage Rating = 31.5 mV (Stackpole CSS/CSSH p2 \"V = √(P*R)\"; power 0.33 W p1 (CSS0603); √(0.33 W × 0.003 Ω) = 31.5 mV)"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8e99fbc8670afcf9fba96bbb4c4c56f62004c1a50f8a735a38d76ec9d427e66c",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:1f2264327b2667e47e857bdbc8504b685b3bc9b5d848c56e8bbf3ce6d743e831",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+* GRT155R61A475ME13D: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 4.7e-06 F, ESR 0.0107 Ω, ESL 4.28e-10 H, DC bias C/(1+(V/3.71535 V)^1.7).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT155R61A475ME13-01A-EN_PDF_CERAMICCAPACITORSMD
+.subckt GRT155R61A475ME13D 1 2
+R1 1 a 0.0107
+L1 a b 4.28e-10
+C1 b 2 C='4.7e-06/(1+pow(abs(v(b,2))/3.71535,1.7))'
+.ends

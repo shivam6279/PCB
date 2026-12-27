@@ -1,0 +1,8 @@
+* EMK325ABJ107MM-P: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 0.0001 F, ESR 0.00167 Ω, ESL 5.04e-10 H, DC bias C/(1+(V/4.62381 V)^1.6).
+* Terminals: 1 2. Datasheet: https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=EMK325ABJ107MM-P&u=M
+.subckt EMK325ABJ107MM_P 1 2
+R1 1 a 0.00167
+L1 a b 5.04e-10
+C1 b 2 C='0.0001/(1+pow(abs(v(b,2))/4.62381,1.6))'
+.ends

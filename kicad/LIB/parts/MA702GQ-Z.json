@@ -1,0 +1,60 @@
+{
+  "mpn": "MA702GQ-Z",
+  "symbol": "MA702GQ-Z",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/MA702GQ-Z.pdf",
+    "url": "https://www.farnell.com/datasheets/2914944.pdf"
+  },
+  "sources": {
+    "Range": "p4, applied magnetic field 30-60 mT",
+    "Accuracy": "p5 INL typ",
+    "Resolution": "p1; p5 effective 11.8 bit typ",
+    "Supply Voltage Range": "p4 recommended operating",
+    "Supply Current": "p4 typ (10.2-13.8 mA)",
+    "Min Operating Temperature": "p4",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The symbol has no pin 12 (SCLK, SPI clock): SPI readout and configuration are impossible with it. Add the pin. Pin 14 is NC.",
+    "Old Description mentions UVW: the MA702 has ABZ and PWM outputs only (p1).",
+    "Abs max supply 4.6 V; input pins -0.5 to 6 V; θJA 50 °C/W.",
+    "fixed 12-25: pin 12 SCLK added, right side at y=0 between Z and MISO (datasheet p8 pin functions).",
+    "fixed 12-25: Value text moved below the body (it overlapped the MISO pin name)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:2c81e26027b48ce8c77bc20a6d03da405edf3599329e2ef8bc12fd7eb4fd55ef",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:77039bf9db8d1979637b2da23e3836dfc004b622083ce7a4240215641c996c24",
+      "committed": false
+    }
+  ]
+}

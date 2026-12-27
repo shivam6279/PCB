@@ -1,0 +1,61 @@
+{
+  "mpn": "ICM-20649",
+  "symbol": "ICM-20649",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/ICM-20649.pdf",
+    "url": "https://cdn.sparkfun.com/assets/7/e/5/f/1/ICM-20649_datasheet.pdf"
+  },
+  "sources": {
+    "Range": "p12-13 full-scale ranges",
+    "Accuracy": "p12 gyro, p13 accel, component level, 25 °C",
+    "Supply Current": "p14 table 3",
+    "Supply Voltage Range": "p14 table 3",
+    "Case/Package": "p1, 3x3x0.9 mm 24-pin QFN",
+    "Min Operating Temperature": "p15 operating range ambient",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Case/Package \"QFN-24 (4x4)\" and Description disagree with the datasheet: the package is 3 × 3 × 0.9 mm (p1). Check the footprint.",
+    "The symbol has no pin 22 (nCS): SPI cannot be used with it; for I2C nCS must be tied to VDDIO. Add the pin.",
+    "Abs max VDD and VDDIO -0.5 to 4 V; ESD 2 kV HBM (p19). The gyro FSR list on p1 says ±100 dps: a typo for ±1000 dps (p12).",
+    "fixed 12-25: pin 22 nCS added, right side under SCL (datasheet p20 table 9).",
+    "12-26 (short fields): Supply Voltage Range was \"1.71–3.6 V @ VDD; 1.71–3.6 V @ VDDIO\"; the field keeps the first rating only.",
+    "12-26 (short fields): Supply Current was \"3.21 mA @ gyro + accel low-noise; 1.27 mA @ low-power 102 Hz; 8 µA @ sleep\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": "Obsolete"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:660c5c995b3c912e50925161c7241b70b342ff2bc060b82ced3b7fa9ab66e1ff",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:e3bcfbab36346df472c0693bd19f4e763f0181e888dfde1205f7fca3fe5b02ee",
+      "committed": false
+    }
+  ]
+}

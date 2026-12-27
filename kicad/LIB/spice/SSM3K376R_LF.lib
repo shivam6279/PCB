@@ -1,0 +1,7 @@
+* SSM3K376R,LF: FITTED by Kiluminium from datasheet values, not the maker's model.
+* VDMOS from Vgs(th) 0.8883 V, Rds(on) 0.045 Ω at Vgs 4.5 V, Ciss/Coss/Crss, body diode 0.8 V at 4 A.
+* Terminals: D G S. Datasheet: https://toshiba.semicon-storage.com/info/docget.jsp?did=60463&prodName=SSM3K376R
+.subckt SSM3K376R_LF D G S
+M1 D G S S SSM3K376R_LF_M
+.model SSM3K376R_LF_M VDMOS(VTO=0.8883 KP=34.1825 RD=0.02952 RS=0.00738 LAMBDA=0.01 CGDMAX=5.2e-11 CGDMIN=3.9e-12 CGS=1.87e-10 CJO=2.7e-11 IS=2.52166e-11 N=1.2 RB=0.0225 BV=30)
+.ends

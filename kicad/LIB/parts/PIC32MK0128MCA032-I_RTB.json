@@ -1,0 +1,62 @@
+{
+  "mpn": "PIC32MK0128MCA032-I/RTB",
+  "symbol": "PIC32MK0128MCA032-I_RTB",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/PIC32MK0128MCA032-I_RTB.pdf",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU32/ProductDocuments/DataSheets/PIC32MK-Motor-Control-Family-Data-Sheet-DS60001690.pdf"
+  },
+  "sources": {
+    "Flash": "p3 Table 1 (DS60001690C): PIC32MK0128MCA032 program memory 128K (+16K boot flash)",
+    "RAM": "p3 Table 1: data memory 32K",
+    "Core": "p1: MIPS32 microAptiv MCU core with FPU",
+    "Max Clock": "p1; p487 Table 35-1: 120 MHz for Industrial (-40..85 °C)",
+    "Supply Voltage Range": "p487 Table 35-1: DC5a 2.3–3.6 V (BORSEL = 1, op amps unused); DC5b 3.0–3.6 V when op amps are used",
+    "Min Operating Temperature": "p487 Table 35-2: Industrial (I) ambient TA -40..+85 °C",
+    "Max Operating Temperature": "p487 Table 35-2, ambient",
+    "Case/Package": "p555 Product Identification: RTB = 32 lead (5x5x0.9 mm) VQFN; p549 RTB drawing (Table 0-1 on p2 lists 5 x 5 x 1 mm)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Dropped SnapEDA leftovers for the WRONG part, PIC32MK1024MCF064-I/PT (MP, MF, Package 'TQFP-64 Microchip', Digi-Key_Part_Number PIC32MK1024MCF064-I/PT-ND, Digi-Key_Purchase_URL, SnapEDA_Link, ALTIUM_VALUE): they are order data for a different chip, not for this one.",
+    "Old RAM Size '16KB' is wrong: the datasheet gives 32 KB data memory (16 KB is the boot flash). Description corrected.",
+    "Supply minimum is 3.0 V when the op amps are used (DEVCFG2<BORSEL> = 0); 2.3 V only without them.",
+    "Extended-temperature parts (-40..125 °C) are limited to 80 MHz; this -I part is 120 MHz.",
+    "Old Manufacturer 'Microchip' becomes 'Microchip Technology'; Mounting Technology 'SMD' becomes 'Surface Mount'."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:7a7020353f7be3c506aa5bf671ad0084612aff136b4d05e93816d0f1ba48f468",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d1ab3babfbb6b8bba224e3b5bedc56201ddaa8c439971c8ba17e83d99fa36e29",
+      "committed": false
+    }
+  ]
+}

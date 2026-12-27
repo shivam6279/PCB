@@ -1,0 +1,67 @@
+{
+  "mpn": "PESD2CANFD54VT-QR",
+  "symbol": "PESD2CANFD54VT-QR",
+  "part_type": "TVS",
+  "datasheet": {
+    "file": "datasheets/PESD2CANFD54VT-QR.pdf",
+    "url": "https://assets.nexperia.com/documents/data-sheet/PESD2CANFD54VT-Q.pdf"
+  },
+  "sources": {
+    "Standoff Voltage": "p4 table 6, VRWM max",
+    "Breakdown Voltage Min": "p4 table 6, VBR min 56 / typ 64 / max 76 V at IR 10 mA",
+    "Clamping Voltage": "p4 table 6, VCL typ (no max given)",
+    "Peak Pulse Current": "p3 table 5, IPPM 8/20 µs",
+    "Peak Pulse Power": "not given in the datasheet",
+    "Capacitance": "p4 table 6, Cd typ 3.1 pF / max 3.6 pF, f 1 MHz",
+    "Direction": "p1/p4: each line pin 1-3 and 2-3 is bidirectional (fig. 3)",
+    "Min Operating Temperature": "p3 table 5, Tamb",
+    "Max Operating Temperature": "p3 table 5, Tamb",
+    "Case/Package": "p2 table 3, SOT23",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Two protected lines: pin 1 (K1) and pin 2 (K2) each to pin 3 (CC, connect to GND). Each path is bidirectional, so the 'cathode' pin names are Nexperia's but there is no polarity to respect.",
+    "-QR is the reel orderable of PESD2CANFD54VT-Q; the datasheet has no packing table to confirm the suffix. The old Datasheet field was empty; set to the Nexperia PDF.",
+    "Peak Pulse Power is not given; 74 V × 2.8 A ≈ 207 W is only an estimate (not entered).",
+    "Leakage 1 nA typ / 50 nA max at 54 V; ISO 7637-2 pulse 3a/3b ±300 V, pulse 2a +80 V; ESD 17 kV contact (p1, p3).",
+    "Nexperia's SPICE download (assets.nexperia.com) refused automated access (HTTP 403); fitted. The model is one line (pin 1 to pin 3); pin 2 to pin 3 is the same and is not mapped: place the model twice for both lines.",
+    "12-26 (short fields): Clamping Voltage was \"74 V @ Ipp 2.8 A (8/20 µs); 63 V @ Ipp 1 A (8/20 µs); 89 V @ Ipp 16 A (TLP 100 ns)\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Peak Pulse Power: not in the datasheet"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/PESD2CANFD54VT_QR.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "New Product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b6714ef2520ef329586b988d0f83e5a585030f293025e71533f447e4bdb4bedf",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:178bf306c0f7773c54c345aef53aa3c8a9d00ec7896c290d6cc49a998559e3b9",
+      "committed": false
+    }
+  ]
+}

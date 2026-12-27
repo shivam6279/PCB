@@ -1,0 +1,58 @@
+{
+  "mpn": "MA600AGQE-0000-Z",
+  "symbol": "MA600AGQE-0000-Z",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/MA600AGQE-0000-Z.pdf",
+    "url": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MA600A/document_id/12989/"
+  },
+  "sources": {
+    "Accuracy": "p7 general characteristics, INL typ 0.2 / max 0.6 deg; after calibration 0.06 / 0.1 deg",
+    "Resolution": "p7, 12–15 bit (±3σ noise); p2 filter window table, FW 5 default 12.5 bit, 12 kHz",
+    "Interface": "p1 features; p13 SPI max clock 25 MHz, mode 0 and 3",
+    "Supply Voltage Range": "p6, VAVDD / VDVDD 3–3.6 V",
+    "Supply Current": "p6, IAVDD + IDVDD 5.5 / 7.5 / 9.5 mA at 25 °C",
+    "Min Operating Temperature": "p7, TOP -40 to +125 °C",
+    "Max Operating Temperature": "p7",
+    "Case/Package": "p3 ordering information",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "added 12-25 (report card #34): MPS successor of the NRND MA600GQE-0000-Z; same pinout (MOSI/MISO now named COPI/CIPO as in MPS's sheet) and the same recommended land pattern (0.70 x 0.25 mm pads, 0.50 pitch, 2.90 mm centres, 1.70 mm pad), so the same footprint IC_MA702GQ-Z; fields from the MA600A datasheet Rev 1.1"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "New Product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:0512d5bdfcd4204edb1bee2544d6537d700d899c10c8fcb05fce7b049d754660",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0502aa237ae8260e6554b02e53aa0f00d40183a62ea9978f14b31b68c0e61ab9",
+      "committed": false
+    }
+  ]
+}

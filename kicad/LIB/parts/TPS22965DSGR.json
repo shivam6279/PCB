@@ -1,0 +1,59 @@
+{
+  "mpn": "TPS22965DSGR",
+  "symbol": "TPS22965DSGR",
+  "part_type": "Power Switch",
+  "datasheet": {
+    "file": "datasheets/TPS22965DSGR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps22965.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p5 ROC",
+    "Input Voltage Abs Max": "p5",
+    "On Resistance": "p6 typ (max 21 mΩ at 25 °C)",
+    "Current Limit": "p5 IMAX",
+    "Quiescent Current": "p6 IQ VBIAS, ISD VBIAS max",
+    "Max Operating Temperature": "p5 ROC TA",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "OLD FIELDS WRONG (copied from another part): Sensor Type \"Current shunt amp\", Nominal Supply Voltage 5.7V, Nominal Supply Current 370µA. Dropped.",
+    "TPS22965 has quick output discharge; TPS22965N is the version without.",
+    "12-26 (short fields): Input Voltage Range was \"0.8 V–VBIAS @ VIN; 2.5–5.7 V @ VBIAS\"; the field keeps the first rating only.",
+    "12-26 (short fields): Quiescent Current was \"50 µA @ VBIAS; 2 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/slvm831b, subckt TPS22965_TRANS), but plain ngspice refuses it: PSpice syntax, ngspice: no such function 'if'. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e34944e720c30b6d83020a8c11b6594a471b74beb1f3a4834c56b50b0a2e0840",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:1c411b93784c7aabfe7c777a88257671941dadef4e16ad821f8dbfbc830ff4f1",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "mpn": "RT6285GSP",
+  "symbol": "RT6285GSP",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/RT6285GSP.pdf",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/a4a196ba3ae9854f647ed4959f708891.pdf?productCode=C3020455"
+  },
+  "sources": {
+    "Case/Package": "p1 ordering information: G = green, SP = SOP-8 (Exposed Pad-Option 1)",
+    "Min Operating Temperature": "p4 recommended: ambient -40..85 °C (junction -40..125 °C)",
+    "Max Operating Temperature": "p4, ambient",
+    "Input Voltage Range": "p1 features, p4 recommended VIN 5.5..30 V",
+    "Input Voltage Abs Max": "p4 abs max VIN -0.3..40 V",
+    "Output Voltage Range": "p1 features: adjustable 1.222 V to 24 V",
+    "Output Current Max": "p1: 5 A continuous",
+    "Current Limit": "p4 ILIM 6/7.5/9 A min/typ/max, duty 90%, VBOOT-SW 4.8 V",
+    "Switching Frequency": "p4 fOSC 425/500/575 kHz (150 kHz at VFB = 0 V)",
+    "Feedback Voltage": "p4 VREF 1.202/1.222/1.239 V",
+    "Quiescent Current": "p4 IQ typ 0.6 mA (VEN 2 V, VFB 1.5 V), ISHDN typ 25 µA, VIN 12 V, TA 25 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Description said 'Synchronous buck': the datasheet title is '5A, 30V, 500kHz Asynchronous Step-Down Converter' – it needs an external catch diode (D1 in the application circuit). Description corrected.",
+    "A web search reports the Richtek product page marks the RT6285 EOL and DigiKey lists it obsolete (not confirmed from the page itself, which is rendered by script).",
+    "The Datasheet link is an LCSC copy of DS6285-00 (March 2020); Richtek's page is https://www.richtek.com/en/product-specifications/rt62/rt6285.",
+    "Old Mounting Technology 'SMD' becomes 'Surface Mount'.",
+    "12-26 (short fields): Quiescent Current was \"0.6 mA @ not switching; 25 µA @ shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "no plain SPICE model found for RT6285 on Richtek's product page or in a web search"
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": "Obsolete"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:770ac03e4efec7e0407b9c03b3491739a41b33abe27de09c011bb1aeb86ae661",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a5622b9585d7f3f70c84d83f9b3caca92aa548fbcadb711b6d52ad35cb2194cd",
+      "committed": false
+    }
+  ]
+}

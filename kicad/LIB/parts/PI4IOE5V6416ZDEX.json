@@ -1,0 +1,61 @@
+{
+  "mpn": "PI4IOE5V6416ZDEX",
+  "symbol": "PI4IOE5V6416ZDEX",
+  "part_type": "Interface",
+  "datasheet": {
+    "file": "datasheets/PI4IOE5V6416ZDEX.pdf",
+    "url": "https://www.diodes.com/datasheet/download/PI4IOE5V6416.pdf"
+  },
+  "sources": {
+    "Case/Package": "p18 Ordering Information: PI4IOE5V6416ZDEX = ZD, 24-contact TQFN; p17 ZD drawing D = E = 4.00 mm, A 0.85 mm nom, e 0.50 mm, exposed thermal pad",
+    "Standard": "p1 features: I2C-bus Fast and Standard modes",
+    "Data Rate": "p1 features; p7 fSCL max 400 kHz",
+    "Supply Voltage Range": "p5 Recommended Operating Conditions: VDD(I2C-bus) and VDD(P) 1.65..5.5 V",
+    "Bus Fault Voltage": "p5 Maximum Ratings: voltage on an I/O pin -0.5..+6.0 V",
+    "ESD Rating": "p5 Maximum Ratings: ESD (HBM) 2 kV",
+    "Min Operating Temperature": "p5 Maximum Ratings: operation temperature -40~85 °C",
+    "Max Operating Temperature": "p5",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Case/Package '14-TSSOP' and old 'Pins' = 14 are wrong: the ZD suffix is the 24-contact TQFN 4 x 4 mm (ZD24) with exposed pad (the other variant, PI4IOE5V6416LEX, is TSSOP-24). The old dimension fields (4 x 4 mm, 0.5 mm pitch, 0.9 mm max height) agree with the TQFN. The symbol's TQFN pin numbers match p3 Figure 3.",
+    "Interface is the closest Part Type: this is an I2C GPIO expander. Bus Fault Voltage is given as the I/O-pin absolute maximum; the datasheet has no separate bus-fault rating.",
+    "Two supplies: VDD(I2C-bus) sets the SCL/SDA levels, VDD(P) the port levels (both 1.65–5.5 V).",
+    "Old fields had no Manufacturer or Mounting Technology; added."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f6fc77a851a8696ca97e2603ba7d5417c981a6062c7c2d48df7bb24a211aa7e4",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:f0d4acb49323eee3b8dae23f2075151e544720275e40428b51abdc839815ec0c",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "mpn": "EMB1061-P",
+  "symbol": "EMB1061-P",
+  "part_type": "RF Module",
+  "datasheet": {
+    "file": "datasheets/EMB1061-P.pdf",
+    "url": "https://files.seeedstudio.com/products/113990637/res/DS0080EN_EMB1061_V1.3.pdf"
+  },
+  "sources": {
+    "Core": "Seeed sheet p1 overview; MXCHIP AN0092EN (EMB1061 Hardware Design Guide) p4 block diagram",
+    "Flash": "Seeed sheet p1 (160 KB Flash); AN0092EN p4 block diagram ('ROM 160K Bytes')",
+    "RAM": "Seeed sheet p1; AN0092EN p4 block diagram (RAM 24K Bytes)",
+    "Max Clock": "AN0092EN p4 block diagram, 'MCU frequency 32MHz' (16 MHz oscillator)",
+    "Supply Voltage Range": "AN0092EN p5 §2.3: operation voltage 1.7–3.6 V, typ 3.3 V",
+    "Min Operating Temperature": "old field; a web search quotes MXCHIP DS0080EN v1.3 as -40..+105 °C ambient (not read here)",
+    "Max Operating Temperature": "old field; same as above",
+    "Case/Package": "old field and the symbol (22 pads); not in the Seeed sheet",
+    "Protocol": "Seeed sheet p2 Overview (BLE4.2 single mode SoC)",
+    "Frequency Band": "Seeed sheet p2 Overview (BLE/2.4G radio)",
+    "Transmit Power": "not in the Seeed sheet",
+    "Sensitivity": "not in the Seeed sheet",
+    "Interface": "not in the Seeed sheet",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "The Datasheet link is a 3-page Seeed Studio product sheet (overview and links only), not MXCHIP's datasheet. MXCHIP's own datasheet (DS0080EN) is on mxchip.com but no stable URL was found; the values here come from the Seeed sheet and MXCHIP's hardware design guide AN0092EN (Seeed-hosted copy: https://yic-electronics.cz/datasheet/26/113990637.pdf).",
+    "MCU is the closest Part Type: this is a BLE 4.2 module (Cortex-M0 SoC, radio, PCB antenna, LDO).",
+    "Peak current of the module is about 10 mA (AN0092EN p5); keep 15 mm clear of the PCB antenna (p6).",
+    "Old Mounting Technology 'SMD' becomes 'Surface Mount'.",
+    "12-25: Part Type MCU -> RF Module; fields filled from the datasheet",
+    "12-26: MXCHIP DS0080EN EMB1061 V1.3 (pins p7-8, size p6/p15); was a Seeed product page"
+  ],
+  "unsure": [
+    "Min Operating Temperature / Max Operating Temperature: -40/105 °C kept from the old fields; neither the Seeed sheet nor AN0092EN gives a temperature range, and MXCHIP's DS0080EN could not be downloaded.",
+    "Case/Package: pad count from the symbol/old field; the module outline (24 x 16 mm) is a picture in AN0092EN p5 that was not read."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": "not carried",
+      "maker": "MXCHIP module catalog lists EMB1061-P (and -E) as a current module, no status mark",
+      "maker_url": "https://www.mxchip.com/en/products/module"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:639774aeaf888b69c5efa93f006205914462f96dc263efb7571aab6494aef792",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a583f4015097d98ff7a9d255510b93becd21e796a55470b58b1bf04d0fd2847e",
+      "committed": false
+    }
+  ]
+}

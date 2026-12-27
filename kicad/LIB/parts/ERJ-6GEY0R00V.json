@@ -1,0 +1,57 @@
+{
+  "mpn": "ERJ-6GEY0R00V",
+  "symbol": "ERJ-6GEY0R00V",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/Panasonic_ERJ_general.pdf",
+    "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf"
+  },
+  "sources": {
+    "Resistance": "p2 ratings for jumper, 50 mΩ or less",
+    "Min Operating Temperature": "p2, -55 to +155 °C (ERJ6G)",
+    "Max Operating Temperature": "p2",
+    "Case/Package": "p1, 6GE = 0805",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Zero-ohm jumper: ≤50 mΩ, rated current 2 A, max overload current 4 A (p2). No power, tolerance, voltage or TCR rating for a jumper.",
+    "Old fields Power \"125mW\" (that is the ERJ6G resistor rating) and Tolerance \"0%\" are not jumper ratings; set to -.",
+    "Old fields had no temperature range; datasheet gives -55 to +155 °C.",
+    "12-26 (short fields): 0 Ω jumper: Power is its current rating 2A (from parts\\ERJ-6GEY0R00V.json note: rated current 2 A (datasheet p2)); Tolerance and Voltage Rating n/a."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:3507e4456e877af51bb9080b8d4b19f62215da1305481faa00e6a78b9c39d249",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:2d38ac8529908942b80615529c4ef6b09149657bc3dd5a75a4b9210bb863d30a",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "mpn": "20538-033E-01",
+  "symbol": "20538-033E-01",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/20538-033E-01.pdf",
+    "url": "https://www.i-pex.com/sites/default/files/downloads/pdf/2D_MINIFLEX_3-BFN_L_20538C18.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "I-PEX drawing 20538 sheet 1 spec table (rating amperage per contact)",
+    "Voltage Rating": "sheet 1 rating voltage per contact",
+    "Min Operating Temperature": "sheet 1",
+    "Positions": "sheet 1 table 20538-033E-0#",
+    "Pitch": "sheet 3 recommended PCB layout",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "No text was extracted for this datasheet (datasheet_text was null); read with pdftotext from the I-PEX drawing.",
+    "Contacts are staggered top and bottom: 0.6 mm pitch per row, 0.3 mm effective; the old Pitch 0.6 mm is the per-row pitch. Rows set to 2 (top and bottom rows of pads).",
+    "-01 = Au 0.03 µm soldering area finish (-02 has thicker contact Au).",
+    "Footprint field is \"LIB:Copy of 3-2172068-2\" (copied from an M8 connector's name); check the footprint is really the I-PEX 20538-033 layout.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "fixed 12-25: footprint renamed from \"Copy of 3-2172068-2\" (an M8 connector name) to 20538-033E-01; all 33 pads checked against the I-PEX recommended PCB layout (sheet 3): 0.30 x 0.55 mm, 0.60 mm pitch, rows 2.40 mm apart, B 9.00 / C 9.60 mm; body 10.80 x 3.50 mm"
+  ],
+  "unsure": [
+    "Rows: counted as 2 (staggered top/bottom); a single-row FPC entry could also be argued.",
+    "Mating Part: FPC thickness not read reliably from the drawing text; check sheet 3."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a989bbb77c44a040390b387714d496a4c470e54e004484f4e2b64d83f5f6d2b6",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:045b8ad322ecbb3c87022ed5d9bfe3b7321d4780f813798d001b42766c7440dd",
+      "committed": false
+    }
+  ]
+}

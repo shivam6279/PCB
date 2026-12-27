@@ -1,0 +1,9 @@
+* PESD3V3V1BLYL: FITTED by Kiluminium from datasheet values, not the maker's model.
+* bidirectional IS=1e-14 N=1 BV=3.8 IBV=1e-3 CJO=2.2e-11 RS=0.8.
+* Terminals: A K. Datasheet: https://assets.nexperia.com/documents/data-sheet/PESD3V3V1BL.pdf
+.subckt PESD3V3V1BLYL A K
+R1 A n1 0.8
+D1 n1 n2 PESD3V3V1BLYL_D
+D2 K n2 PESD3V3V1BLYL_D
+.model PESD3V3V1BLYL_D D(IS=1e-14 N=1 BV=3.8 IBV=1e-3 CJO=2.2e-11)
+.ends

@@ -1,0 +1,60 @@
+{
+  "mpn": "KRL1632E-M-R039-F-T5",
+  "symbol": "KRL1632E-M-R039-F-T5",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/KRL1632E-M-R039-F-T5.pdf",
+    "url": "https://www.mouser.com/datasheet/2/392/n_catalog_partition09_en-1957520.pdf"
+  },
+  "sources": {
+    "Power": "p1 electrical specification KRL1632; p2 derating: M type full power to 100 °C terminal",
+    "Temperature Coefficient": "p1, KRL1632 10 mΩ–500 mΩ: ±50",
+    "Tolerance": "p1 part numbering, F = ±1 %",
+    "Voltage Rating": "Susumu KRL p1: no voltage rating given, only power 0.75 W (KRL1632); derived √(P·R); √(0.75 W × 0.039 Ω) = 171 mV",
+    "Min Operating Temperature": "p1, M type -55 to 155 °C",
+    "Max Operating Temperature": "p1, M type",
+    "Case/Package": "p2 dimensions 3.20 × 1.60 × 0.50 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "M = low EMF type: -55 to +155 °C, full 0.75 W up to 100 °C terminal temperature, 0 at 155 °C (p2). (C type goes to 175 °C.)",
+    "No voltage rating: sqrt(P × R) = 171 mV at 39 mΩ / 0.75 W (about 4.4 A).",
+    "E = wrap-around terminal; T5 = 5000 pcs reel. Old fields agree with the datasheet.",
+    "12-25 (fixes33, required fields): Voltage Rating = 171 mV (Susumu KRL p1: no voltage rating given, only power 0.75 W (KRL1632); derived √(P·R); √(0.75 W × 0.039 Ω) = 171 mV)"
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:7b08345a2f113b1b9ec51090a765a17d33894f1d8b7746e84b0da6b62413b33c",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b163d57252dc3ae2f4c6645221d5e70d56137852b3af596cfa9602dc95025f3d",
+      "committed": false
+    }
+  ]
+}

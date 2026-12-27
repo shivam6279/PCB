@@ -1,0 +1,71 @@
+{
+  "mpn": "TPS65137ASDSCR",
+  "symbol": "TPS65137ASDSCR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/TPS65137ASDSCR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps65137as.pdf?ts=1798100600911"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Input Voltage Range": "p3 EC, p2 ROC",
+    "Input Voltage Abs Max": "p2 abs max PVIN/SWP/OUTP 5.5 V",
+    "Output Voltage Range": "p3 EC VPOS, VNEG range",
+    "Output Current Max": "p1 features, p3 load regulation 0-250 mA",
+    "Current Limit": "p3 EC ISWP, ISWN",
+    "Switching Frequency": "p3 EC fSWP (IPOS 0 mA), fSWN (INEG 100 mA)",
+    "Quiescent Current": "p3 EC IQ",
+    "Min Operating Temperature": "p2 ROC, ambient",
+    "Max Operating Temperature": "p2 ROC, ambient (Tj max 125 °C)",
+    "Case/Package": "p14 addendum WSON (DSC)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Two converters: a boost with LDO post-regulator for VPOS = +4.6 V and an inverting buck-boost for VNEG; VNEG is set in digital steps through the single-wire CTRL pin (also the enable).",
+    "Old Switcher Configuration 'BUCK-BOOST' and Channels '1' are incomplete/wrong: the part has two outputs (boost + inverting buck-boost). Switcher Configuration is dropped (Topology replaces it); Channels is kept but reads 1, which is wrong.",
+    "Old Case/Package 'HVSON': the TI addendum calls it WSON (DSC) 10-pin 3x3 mm.",
+    "Fixed internal feedback (no FB pin), so Feedback Voltage is '-'.",
+    "Abs max table on p2 shows TJ 'operating junction temperature range -40 to 50 °C', apparently a typo (ROC gives Tj -40 to 125 °C).",
+    "Quiescent current 16 mA is with both converters switching (inductor DFE252012C), not a sleep current; shutdown current 0.1 µA.",
+    "12-26 (short fields): Output Voltage Range was \"4.6 V (VPOS fixed); -2.2 V to -5.2 V (VNEG, default -4.9 V)\"; the field keeps the first rating only.",
+    "12-26 (short fields): Current Limit was \"0.9 A @ SWP valley, min (1.2 A typ); 1.2 A @ SWN, VIN 2.9 V, min (2.2 A typ)\"; the field keeps the first rating only.",
+    "12-26 (short fields): Switching Frequency was \"1.6 MHz @ SWP (boost); 1.7 MHz @ SWN (buck-boost)\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Current Limit: the EC row shows two values in the MIN and TYP columns, no MAX"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI's product page lists no SPICE/PSpice model for TPS65137AS (checked https://www.ti.com/product/TPS65137AS)."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:0426f48a1a13d12fa654bb24af1eb9f76f6d1140abd3296ac6d45ab8d29b9990",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4b93ed6dfb901e608496228636947e902a3ea6a2bb2cb0b1750c8fffeb6cccdc",
+      "committed": false
+    }
+  ]
+}

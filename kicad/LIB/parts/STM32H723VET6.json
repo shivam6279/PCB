@@ -1,0 +1,56 @@
+{
+  "mpn": "STM32H723VET6",
+  "symbol": "STM32H723VET6",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/STM32H723VET6.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stm32h723ve.pdf"
+  },
+  "sources": {
+    "Core": "p1 features",
+    "Max Clock": "p91, VOS0 520 MHz; 550 MHz with CPU_FREQ_BOOST",
+    "Flash": "p231, E = 512 KB",
+    "RAM": "p1, total 564 KB incl. TCM and backup",
+    "Supply Voltage Range": "p1 features",
+    "Max Operating Temperature": "ordering information, temperature code",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "550 MHz needs VOS0 with CPU_FREQ_BOOST; 520 MHz otherwise (p91)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b415f275c23d52ce9fcdf6243e88a6c4550e1eb61cabab3a55a2a12abc6ad5d7",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:546b2dec702116076ba282d5cebba3d6432392ff03e4b18a9781fd01aa5c116a",
+      "committed": false
+    }
+  ]
+}

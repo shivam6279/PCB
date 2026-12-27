@@ -1,0 +1,57 @@
+{
+  "mpn": "2508051017Y0",
+  "symbol": "2508051017Y0",
+  "part_type": "Ferrite Bead",
+  "datasheet": {
+    "file": "datasheets/2508051017Y0.pdf",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/983148754a57b15b8101f80ec7e8e83c.pdf?productCode=C3716684"
+  },
+  "sources": {
+    "Impedance @ 100 MHz": "p2, electrical specifications: 100 Ω ±25 % at 100 MHz (test frequency)",
+    "Rated Current": "p2, max current 300 mA",
+    "DC Resistance": "p2, max DCR 0.20 Ω",
+    "Min Operating Temperature": "p1, recommended operating range -55 °C to 125 °C",
+    "Max Operating Temperature": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Typical impedance 75 Ω at 50 MHz, 100 Ω at 100 MHz, 134 Ω at 500 MHz (p2): the peak is above 500 MHz.",
+    "Fair-Rite publishes no SPICE models (their forum: on request only). Fitted model: template R||L||C shape with f_peak set to 165 MHz so that |Z| at 100 MHz comes out at 100 Ω (checked in ngspice: 50 MHz 50 Ω, 100 MHz 100 Ω, 500 MHz about 50 Ω). The real part keeps rising to 134 Ω at 500 MHz, so the model underestimates suppression above about 200 MHz.",
+    "DCR 200 mΩ is the max; no typical given."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/2508051017Y0.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:9e9d7717b2fecf029b934e66c31842099597e4572ce10b27d9fd7dc1cc15cbb6",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:4102f7442c615cfc1067017d96c1630d36b5b04b56a2ce22aa6ccc6bd738fdcf",
+      "committed": false
+    }
+  ]
+}

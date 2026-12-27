@@ -1,0 +1,58 @@
+{
+  "mpn": "FTSH-107-01-L-DV-K-A",
+  "symbol": "FTSH-107-01-L-DV-K-A",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/Samtec_FTSH_series.pdf",
+    "url": "https://suddendocs.samtec.com/catalog_english/ftsh_smt.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "Samtec FTSH catalog (ftsh_smt.pdf) p1 specifications",
+    "Voltage Rating": "FTSH catalog p1",
+    "Min Operating Temperature": "FTSH catalog p1, -55 to +125 °C",
+    "Mating Part": "FTSH catalog p1: -01 post (3.05 mm) mates with FFSD; -K keying shroud for mating with FFSD",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The old datasheet link (Mouser a_ftsh_smt) is the automotive A-FTSH sheet; the Datasheet field now points to the FTSH sheet (has -K and -A options).",
+    "Option codes: -01 = 3.05 mm post, -L = 10 µ\" gold, -DV double vertical, -K keying shroud for FFSD, -A = alignment pins (needs the two alignment holes in the footprint; metal or plastic at Samtec's choice).",
+    "Old Description said \"CONN HEADER SMD 14POS 1.27MM\": fine. Old \"Reach SVHC Compliant\" No differs from the -K part (Yes); not checked.",
+    "12-26 (short fields): Current Rating per Contact was \"3.4 A @ mated with CLP, 2 pins powered; 2.9 A @ mated with FLE\"; the field keeps the first rating only.",
+    "12-26 (short fields): Voltage Rating was \"280 V AC; 396 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:c3facd11dab0b1683afeb02bb5786c5a39bfcd998ea0fb9ada7c91395eadf14b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:99dfb6c152ed6450a1e13a52d7f3ceee3c7f57c36695363544b9a639dcf1af51",
+      "committed": false
+    }
+  ]
+}

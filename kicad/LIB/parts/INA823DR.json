@@ -1,0 +1,62 @@
+{
+  "mpn": "INA823DR",
+  "symbol": "INA823DR",
+  "part_type": "Op-Amp",
+  "datasheet": {
+    "file": "datasheets/INA823DR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ina823.pdf"
+  },
+  "sources": {
+    "Supply Voltage Range": "p4 ROC",
+    "Gain Bandwidth": "p6, BW -3 dB G = 1 (350 kHz at G 10, 60 kHz at G 100)",
+    "Slew Rate": "p6",
+    "Input Offset Voltage": "p5 typ (max 100 / 450 µV)",
+    "Input Bias Current": "p5 typ (max 8 nA)",
+    "Output Swing": "p6",
+    "Noise Density": "p5 eNI",
+    "Capacitive Load Max": "p6 stable operation",
+    "Quiescent Current": "p6 typ (max 250 µA)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Instrumentation amplifier: no matching Part Type, Op-Amp is the closest. Gain = 1 + 100 kΩ / RG (p6); \"Gain Bandwidth\" here is the closed-loop -3 dB bandwidth at G 1.",
+    "Gain error ±0.01 % at G 1, ±0.025 % at G 10/100 (p6).",
+    "12-26 (short fields): Supply Voltage Range was \"2.7–36 V; ±1.35–±18 V\"; the field keeps the first rating only.",
+    "12-26 (short fields): Input Offset Voltage was \"20 µV @ input stage; 140 µV @ output stage\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/sbombu8b, subckt INA823), but plain ngspice refuses it: PSpice syntax, ngspice: undefined parameter [temp] and switch model type mismatches. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:4cb9a39a6febbc194b3f3c7e426134bc7af1365f64d11130b9e7ac14f4274bf2",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:454fe9b18e6901fad0ada9d58c04b738298c9ee104b800923afe1a4e9b683abc",
+      "committed": false
+    }
+  ]
+}

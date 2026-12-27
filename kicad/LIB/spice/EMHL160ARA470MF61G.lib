@@ -1,0 +1,9 @@
+* EMHL160ARA470MF61G: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 4.7e-05 F, ESR 1.2 Ω, ESL 3e-09 H, leakage 7.52e-06 A at 16 V.
+* Terminals: 1 2. Datasheet: https://chemi-con.com/wp-content/uploads/2021/05/Alchip-MHL-Series.pdf
+.subckt EMHL160ARA470MF61G 1 2
+R1 1 a 1.2
+L1 a b 3e-09
+C1 b 2 4.7e-05
+R2 b 2 2.12766e+06
+.ends

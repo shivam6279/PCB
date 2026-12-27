@@ -1,0 +1,10 @@
+* TYA201610100M-10: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 1e-05 H, DCR 0.875 Ω; saturates: L(I) = L0*(0.96265/(1+(|I|/1.992 A)^1.8)+0.03735), fitted to the inductance vs DC current curve, p6.
+* Terminals: 1 2. Datasheet: https://www.laird.com/sites/default/files/2020-05/TYA201610%20series%20%28Rev%20A%29.pdf
+.subckt TYA201610100M_10 1 2
+R1 1 a 0.875
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=1e-05*(0.96265/(1+pow(abs(i(VL1s))/1.992,1.8))+0.03735)*v(L1x)
+.ends

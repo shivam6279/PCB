@@ -1,0 +1,54 @@
+{
+  "mpn": "ADS131M06IRSNT",
+  "symbol": "ADS131M06IRSNT",
+  "part_type": "ADC/DAC",
+  "datasheet": {
+    "file": "datasheets/ADS131M06IRSNT.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ads131m06.pdf"
+  },
+  "sources": {
+    "Sample Rate": "p1, programmable data rate up to 32 kSPS",
+    "Reference": "p9, VREF internal 1.2 V; p5 REFIN pin",
+    "Max Operating Temperature": "p7, TA operating ambient",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "AVDD and DVDD 2.7–3.6 V. Dynamic range 102 dB at gain 1, 4 kSPS (p1); the datasheet gives no ENOB.",
+    "The library footprint is named ADS131M06IRSNR (reel of 3000); the MPN IRSNT is the 250 reel, same RSN package."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:adaf907607a475fdbcb57c7c0fcc88e892218e4236924902351d8efabdf4e36f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ab49917d47e52a47b63ea877643b0fa7a8ac6af3a64cc6510ae083fdbc18f25e",
+      "committed": false
+    }
+  ]
+}

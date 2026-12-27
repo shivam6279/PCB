@@ -1,0 +1,63 @@
+{
+  "mpn": "BSS123-7-F",
+  "symbol": "BSS123-7-F",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/BSS123-7-F.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/BSS123.pdf"
+  },
+  "sources": {
+    "Vds Max": "p2 maximum ratings",
+    "Vgs(th) Min": "p2, VDS = VGS",
+    "Rds(on) Max": "p2, Id 0.17 A",
+    "Id Max @ 25 °C": "p2, TA 25 °C, FR-4",
+    "Ciss": "p2 typ (max 60 pF), f 1 MHz",
+    "Coss": "p2 typ (max 15 pF)",
+    "Crss": "p2 typ (max 6 pF)",
+    "Body Diode Vsd": "p2 max (typ 0.84 V)",
+    "Power Dissipation": "p2, FR-4 recommended pad, RθJA 417 °C/W",
+    "Min Operating Temperature": "p2 TJ, TSTG",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Datasheet gives no Qg, Qrr or junction-to-case resistance; only RθJA 417 °C/W (p2).",
+    "Ciss/Coss/Crss are typical values; the old DigiKey field gave the 60 pF maximum.",
+    "Maker model is the Zetex BSS123 v1.0 (2006) level-1 NMOS; its subckt is named BSS123/ZTX (the .ENDS line says BSS123, ngspice accepts it).",
+    "12-26 (short fields): Rds(on) Max was \"6 Ω @ Vgs 10 V; 10 Ω @ Vgs 4.5 V\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/BSS123_7_F/BSS123.spice.txt",
+    "maker_file": "",
+    "url": "https://www.diodes.com/spice/download/2060/BSS123.spice.txt",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:9c0a7321097ae742ca8edb20f25f1db354bd42ad9aa576c9df3e03cc1c570da0",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:f914f1df24994809c9c65586129caa716dfc6275a0648c626b0d4818b0d65d3b",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "mpn": "BLM18HE152SN1D",
+  "symbol": "BLM18HE152SN1D",
+  "part_type": "Ferrite Bead",
+  "datasheet": {
+    "file": "datasheets/BLM18HE152SN1D.pdf",
+    "url": "https://docs.rs-online.com/b59e/A700000008507985.pdf"
+  },
+  "sources": {
+    "Impedance @ 100 MHz": "p2, 1500 Ω ±25 % at 100 MHz (also 1500 Ω typ at 1 GHz)",
+    "Rated Current": "p2, 500 mA at 85 °C, 400 mA at 125 °C",
+    "DC Resistance": "p2, DC resistance max 0.5 Ω",
+    "Min Operating Temperature": "p2, -55 °C to 125 °C",
+    "Max Operating Temperature": "p2",
+    "Case/Package": "p2, 1.6 x 0.8 x 0.8 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old fields were wrong: DCR \"20.5m\" (datasheet 0.5 Ω max), \"Current - Saturation 13.3A\" (a bead has no such rating; this looks copied from another part, remove it), Current Rating 400 mA is only the 125 °C value.",
+    "Old Datasheet field was empty; set to the rs-online copy from the group list. The datasheet itself is the Murata Chinese-language product page printout (2022-02-22).",
+    "Maker model: Murata SPICE netlist BLM18HE152SN1.mod (series BLM18, v22), small-signal at 25 °C with no DC bias: impedance drops with DC current, which the model does not show. Loads in ngspice; |Z| 1503 Ω at 100 MHz, 1404 Ω at 1 GHz (datasheet 1500 / 1500).",
+    "ComponentLink1Description/URL (\"New link\", \"*\") and Shielded/Tolerance/Height are Altium leftovers; not touched.",
+    "12-26 (short fields): Rated Current was \"500 mA @ 85 °C; 400 mA @ 125 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/BLM18HE152SN1D/BLM18HE152SN1.mod",
+    "maker_file": "",
+    "url": "https://www.murata.com/-/media/webrenewal/tool/netlist/ferritebeads/v22/blm18-n-v22.ashx (from https://www.murata.com/en-global/tool/data/spicedata/netlist-ferritebead)",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:519fcdc84740a4e4f0c678238032d670e1a060484c56e2761ac7fb3999170019",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:8c22587d753724f5baa80998f11d8c3add6c6381cafe92cd71652bddb086de9c",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "mpn": "CC0603KRX7R6BB225",
+  "symbol": "CC0603KRX7R6BB225",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/CC0603KRX7R6BB225.pdf",
+    "url": "https://yageogroup.com/download/specsheet/CC0603KRX7R6BB225"
+  },
+  "sources": {
+    "Capacitance": "YAGEO spec sheet p1 Specifications",
+    "Tolerance": "YAGEO spec sheet p1 Specifications",
+    "Voltage Rating": "YAGEO spec sheet p1 Specifications",
+    "Dielectric": "YAGEO spec sheet p1 Specifications",
+    "Min Operating Temperature": "YAGEO spec sheet p1 Specifications",
+    "Max Operating Temperature": "YAGEO spec sheet p1 Specifications",
+    "Case/Package": "spec sheet p1: L 1.6, W 0.8, T 0.8 ±0.1 mm",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Manufacturer": "datasheet",
+    "Capacitance @ Rated Voltage": "YAGEO spec sheet p2 \"Capacitance Change vs. DC Voltage Bias\" (Y-SIM simulation, read off the graph), typical: -68 % at 10 V",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "y_%": [
+        0.0,
+        3.5,
+        -1.0,
+        -13.0,
+        -25.0,
+        -36.0,
+        -45.5,
+        -52.5,
+        -59.0,
+        -64.0,
+        -68.0
+      ],
+      "source": "YAGEO spec sheet CC0603KRX7R6BB225 p2 \"Capacitance Change vs. DC Voltage Bias\" (Y-SIM simulation, read off the graph) (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "12-25 replaced (card 38): was CC0603ZRY5V5BB225, Y5V (loses most of its capacitance with bias and temperature). YAGEO CC0603KRX7R6BB225: same 2.2 µF and 0603, X7R, 10 V (above the old 6.3 V, so less DC-bias loss), -55 to 125 °C. Active, Digi-Key 40 884 / Mouser 9 681. (The 6.3 V CC0603KRX7R5BB225 is Active too.)",
+    "Datasheet: YAGEO spec sheet of the exact part (2.2 uF 10 V X7R 0603), generated 12/25/2026.",
+    "Fitted model: DC bias points read off the spec sheet p2 graph (+3.5 % at 1 V, -36 % at 5 V, -68 % at the rated 10 V), ESR about 7.5 mΩ (|Z| minimum near 2.7 MHz) and ESL about 1.66 nH read off the impedance and inductance graphs. No maker SPICE netlist (YAGEO points to Y-SIM).",
+    "Symbol renamed from CC0603ZRY5V5BB225 (placed in no project, 12-25)."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage and the model's bias points: read off a graph (±1 %)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/CC0603KRX7R6BB225.lib",
+    "maker_file": "",
+    "url": "",
+    "why": "",
+    "fitted": "2026-12-25; DC bias, ESR and ESL read off the YAGEO spec sheet graphs (p2)",
+    "fit": {
+      "C": "2.2 µF",
+      "case": "0603",
+      "V_rated": "10 V",
+      "bias": [
+        [
+          "1 V",
+          "2.277 µF"
+        ],
+        [
+          "2 V",
+          "2.178 µF"
+        ],
+        [
+          "3 V",
+          "1.914 µF"
+        ],
+        [
+          "4 V",
+          "1.65 µF"
+        ],
+        [
+          "5 V",
+          "1.408 µF"
+        ],
+        [
+          "6 V",
+          "1.199 µF"
+        ],
+        [
+          "7 V",
+          "1.045 µF"
+        ],
+        [
+          "8 V",
+          "902 nF"
+        ],
+        [
+          "9 V",
+          "792 nF"
+        ],
+        [
+          "10 V",
+          "704 nF"
+        ]
+      ],
+      "ESR": "7.5 mΩ",
+      "ESL": "1.66 nH",
+      "C_at_rated": "704 nF"
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:be9ad07e7db5a0dd73a8e144f89f789b24beeed929155fb5a45052066c3571d5",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Replaced CC0603ZRY5V5BB225 (Y5V (loses most of its capacitance with bias and temperature)) by CC0603KRX7R6BB225; fields, datasheet, ordering data and model refreshed (card 38); symbol renamed from CC0603ZRY5V5BB225 (placed in no project); Assembly field: Reflow (card 39)",
+      "what": "renamed from CC0603ZRY5V5BB225; Description \"Ceramic capacitor 2.2 µF +80/-20 % 6.3 V Y5V 0603, YAGEO CC Y5V\" → \"Ceramic capacitor 2.2 µF ±10 % 10 V X7R 0603, YAGEO CC X7R\"; Datasheet \"https://yageogroup.com/download/specsheet/CC0603ZRY5V5BB225\" → \"https://yageogroup.com/download/specsheet/CC0603KRX7R6BB225\"; MPN \"CC0603ZRY5V5BB225\" → \"CC0603KRX7R6BB225\"; Tolerance \"+80/-20 %\" → \"±10 %\"; Voltage Rating \"6.3 V\" → \"10 V\"; Dielectric \"Y5V\" → \"X7R\"; Case/Package \"0603 (1608 Metric), T 0.8 mm\" → \"0603 (1608 Metric), T 0.8 ±0.1 mm\"; Min Operating Temperature \"-30 °C\" → \"-55 °C\"; Max Operating Temperature \"85 °C\" → \"125 °C\"; Capacitance @ Rated Voltage \"1.38 µF @ 6.3 V DC, 25 °C\" → \"704 nF @ 10 V DC, 25 °C\"; Sim.Library \"${KILU_LIB}/spice/CC0603ZRY5V5BB225.lib\" → \"${KILU_LIB}/spice/CC0603KRX7R6BB225.lib\"; Sim.Name \"CC0603ZRY5V5BB225\" → \"CC0603KRX7R6BB225\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:d814cc5b3f791d75a74c00b3437b7c2b9457e36b50d360223b3afbb2dd7fac9f",
+      "committed": false
+    }
+  ]
+}

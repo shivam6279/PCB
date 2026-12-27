@@ -1,0 +1,68 @@
+{
+  "mpn": "TLV77733PDBVR",
+  "symbol": "TLV77733PDBVR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/TLV77733PDBVR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv777.pdf?ts=1798091249824"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Input Voltage Range": "p4 5.3",
+    "Input Voltage Abs Max": "p4 5.1 VIN",
+    "Output Voltage": "p5 5.5, 1.8 V ≤ VOUT ≤ 3.3 V at 25 °C",
+    "Output Current Max": "p4 5.3",
+    "Dropout": "p5 5.5 max, 2.8 V ≤ VOUT ≤ 3.3 V",
+    "Quiescent Current": "p5 5.5 IGND, IOUT 0, TJ -40 to 85 °C",
+    "PSRR": "p5 5.5, IOUT 150 mA, VIN = VOUT + 1 V",
+    "Output Capacitor Required": "p4 5.3 COUT, ESR",
+    "Min Operating Temperature": "p4 5.3, junction",
+    "Max Operating Temperature": "p4 5.3, junction",
+    "Case/Package": "p3, p18 addendum",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Min Supply Voltage 1.45 V disagreed: datasheet VIN range is 1.5–5.5 V.",
+    "Old Dropout Voltage 585 mV is the max over Tj -40 to 85 °C; 495 mV max at 25 °C.",
+    "Footprint field is 'LIB:SOT23-3_3x5x1.1mm_P0.95mm' (3-pin) while the part and its symbol are SOT-23-5: check the footprint.",
+    "Current limit 1.05–1.65 A, short-circuit (foldback) 200 mA (p5).",
+    "12-25: Footprint: TI SOT-23-5, the library's footprint of TI's DBV0005A example land (rows 2.6 mm apart, pads 1.1 x 0.6 mm, TLV77733 datasheet p23); was SOT23-3_3x5x1.1mm_P0.95mm (rows 2.3 mm apart), which TLV75512PDBVR and TPS7A2028PDBVR keep (card 7)",
+    "12-26 (short fields): Dropout was \"495 mV @ 1 A, Tj 25 °C; 585 mV @ 1 A, Tj -40 to 85 °C\"; the field keeps the first rating only.",
+    "12-26 (short fields): PSRR was \"60 dB @ 1 kHz; 56 dB @ 100 kHz; 45 dB @ 1 MHz\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI's product page lists no SPICE/PSpice model for TLV777 (checked https://www.ti.com/product/TLV777)."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "New Product"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:0ca15d210b4348835a50cb15706fb1d4c38a2f4eb32648d887d4be2c5b8d4452",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Footprint: TI SOT-23-5, the library's footprint of TI's DBV0005A example land (rows 2.6 mm apart, pads 1.1 x 0.6 mm, TLV77733 datasheet p23); was SOT23-3_3x5x1.1mm_P0.95mm (rows 2.3 mm apart), which TLV75512PDBVR and TPS7A2028PDBVR keep (card 7); Assembly field: Reflow (card 39)",
+      "what": "Footprint \"LIB:SOT23-3_3x5x1.1mm_P0.95mm\" → \"LIB:TI SOT-23-5\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:51ad04532ae30fe70b78595f380093c16f8a39f624eea16c477810b04b647aed",
+      "committed": false
+    }
+  ]
+}

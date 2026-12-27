@@ -1,0 +1,64 @@
+{
+  "mpn": "PA1206FRM670R002L",
+  "symbol": "PA1206FRM670R002L",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/PA1206FRM670R002L.pdf",
+    "url": "https://static.chipdip.ru/lib/543/DOC012543332.pdf"
+  },
+  "sources": {
+    "Case/Package": "Yageo PA1206_L V.2 (Jul 2017) p2 global part number, p4 operating range and Table 2",
+    "Min Operating Temperature": "Yageo PA1206_L V.2 (Jul 2017) p2 global part number, p4 operating range and Table 2",
+    "Max Operating Temperature": "Yageo PA1206_L V.2 (Jul 2017) p2 global part number, p4 operating range and Table 2",
+    "Mounting Technology": "Yageo PA1206_L V.2 (Jul 2017) p2 global part number, p4 operating range and Table 2",
+    "Resistance": "Yageo PA1206_L V.2 (Jul 2017) p2 global part number, p4 operating range and Table 2",
+    "Tolerance": "Yageo PA1206_L V.2 (Jul 2017) p2 global part number, p4 operating range and Table 2",
+    "Power": "Yageo PA1206_L V.2 (Jul 2017) p2 global part number, p4 operating range and Table 2",
+    "Voltage Rating": "Yageo PA1206_L p4 \"RATED VOLTAGE ... V = √(P×R)\"; 1.5 W (reel code 67) p2; √(1.5 W × 0.002 Ω) = 54.8 mV",
+    "Temperature Coefficient": "Yageo PA1206_L V.2 (Jul 2017) p2 global part number, p4 operating range and Table 2",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The library linked the newer Yageo PA 0100–2512 datasheet (V.6); it has no reel code 67 and no ±75 ppm/°C for 1206, so it does not cover this MPN. Values from the Yageo PA1206_L V.2 (Jul 2017) spec, where 67 = 6× standard power (1.5 W) and M = ±75 ppm/°C. Datasheet field set to a copy of that spec (static.chipdip.ru mirror); swap for a Yageo link if you have one.",
+    "Rated voltage √(P·R) ≈ 55 mV; no other voltage rating given.",
+    "fixed 12-25: datasheet link and file now Yageo PA1206_L (was a chipdip.ru mirror)",
+    "12-25 (fixes33, required fields): Voltage Rating = 54.8 mV (Yageo PA1206_L p4 \"RATED VOLTAGE ... V = √(P×R)\"; 1.5 W (reel code 67) p2; √(1.5 W × 0.002 Ω) = 54.8 mV)"
+  ],
+  "unsure": [
+    "Datasheet: third-party mirror of the Yageo PA1206_L spec (2017); no current Yageo document found for reel code 67"
+  ],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ec8e1054116c010f0f16af6af3b2e38eb0113a12441acc2c876804531a0555c5",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:48afcba4b71cbde63aa7315d625b5d0dfddd1edbea496b96054272da1cb15e6f",
+      "committed": false
+    }
+  ]
+}

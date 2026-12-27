@@ -1,0 +1,104 @@
+{
+  "mpn": "NVTFS5C680NLTAG",
+  "symbol": "NVTFS5C680NLTAG",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/NVTFS5C680NLTAG.pdf",
+    "url": "https://www.onsemi.com/pdf/datasheet/nvtfs5c680nl-d.pdf"
+  },
+  "sources": {
+    "Vds Max": "p1 maximum ratings",
+    "Vgs Max": "p1",
+    "Vgs(th) Min": "p2, Id 13 µA",
+    "Vgs(th) Max": "p2",
+    "Rds(on) Max": "p2, Id 10 A (typ 22 / 34 mΩ)",
+    "Id Max @ 25 °C": "p1",
+    "Qg": "p2 typ, Vds 48 V Id 10 A (2.9 nC @ 4.5 V)",
+    "Ciss": "p2 typ",
+    "Coss": "p2 typ",
+    "Crss": "p2 typ",
+    "Body Diode Vsd": "p2 typ, 25 °C (max 1.2 V)",
+    "Qrr": "p2 typ",
+    "Thermal Resistance J-C": "p1, RθJC",
+    "Power Dissipation": "p1",
+    "Min Operating Temperature": "p1, TJ",
+    "Max Operating Temperature": "p1, TJ",
+    "Datasheet": "datasheet_url",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj": {
+      "x_°C": [
+        -50,
+        -25,
+        0,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150,
+        175
+      ],
+      "y_norm": [
+        0.69,
+        0.79,
+        0.89,
+        1.0,
+        1.14,
+        1.3,
+        1.48,
+        1.68,
+        1.89,
+        2.1
+      ],
+      "page": 3
+    }
+  },
+  "notes": [
+    "onsemi publishes no plain-text model for NVTFS5C680NL at the usual /download/models/txt/ address (only the older 5116PL has one); fitted.",
+    "Fit uses Vgs(th) 1.7 V (middle of 1.2–2.2 V; no typical), Rds(on) 22 mΩ @ 10 V and 34 mΩ @ 4.5 V typ, body diode 0.9 V @ 10 A, trr 17 ns.",
+    "Pins 1, 2, 3 are source (only pin 1 mapped); pins 5–8 are drain (only pin 5 mapped).",
+    "Footprint name is LIB:NVTFS015N04CTAG (a sibling part in the same WDFN-8 package); fine if the pads match, but the name is misleading.",
+    "12-26 (short fields): Rds(on) Max was \"26.5 mΩ @ Vgs 10 V; 42.5 mΩ @ Vgs 4.5 V\"; the field keeps the first rating only.",
+    "12-26 (short fields): Id Max @ 25 °C was \"20 A @ Tc 25 °C; 7.82 A @ Ta 25 °C\"; the field keeps the first rating only.",
+    "12-26 (short fields): Power Dissipation was \"20 W @ Tc 25 °C; 3 W @ Ta 25 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Vgs(th) test current: the PDF text reads \"ID = 13 A\"; the µ is lost in extraction (as with \"250 A\" elsewhere), so 13 µA.",
+    "model: Vgs(th) for the fit is the middle of min/max, not a typical."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/NVTFS5C680NLTAG.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:85e80737f740c8d5df329edcde7dba0a3e7b8708097811e07ca2b6566dfe1171",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0da831cc3fb3cf5a89d54b473c5592a9f71520d225427fd8433d95c3563d0348",
+      "committed": false
+    }
+  ]
+}

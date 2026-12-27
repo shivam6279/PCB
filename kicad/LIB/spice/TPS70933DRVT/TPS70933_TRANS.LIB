@@ -1,0 +1,176 @@
+*$
+* TPS70933
+*****************************************************************************
+* (C) Copyright 2016 Texas Instruments Incorporated. All rights reserved.
+*****************************************************************************
+** This model is designed as an aid for customers of Texas Instruments.
+** TI and its licensors and suppliers make no warranties, either expressed
+** or implied, with respect to this model, including the warranties of
+** merchantability or fitness for a particular purpose. The model is
+** provided solely on an "as is" basis. The entire risk as to its quality
+** and performance is with the customer.
+*****************************************************************************
+*
+** Released by: WEBENCH Design Center, Texas Instruments Inc.
+* Part: TPS70933
+* Date: 15JAN2016 
+* Model Type: Transient
+* Simulator: PSPICE
+* Simulator Version: 16.2.0.p001
+* EVM Order Number: TPS709xxEVM-110
+* EVM User's Guide: SLVU689A–June 2011–Revised September 2012
+* Datasheet: SBVS186G–MARCH 2012–REVISED NOVEMBER 2015
+*
+* Model Version: Final 1.10
+*
+*****************************************************************************
+*
+* Updates:
+*
+* Final 1.10
+*<Made these changes to the model>
+*       1. Pull-up current on EN pin
+* 	    2. 6.5V clamp on EN to avoid going out of abs max when this pin is floated
+*
+* Final 1.0
+* Release to Web.
+*
+*****************************************************************************
+*
+* Model Usage Notes:
+*
+* A. Features have been modelled
+*	1. Power-Up with Enable
+*	2. Power-up & Power-Down  
+*	3. Peak Current Limit
+*	4. Dropout Voltage 
+*	5. PSRR Plot
+*	6. Reverse Current Response 
+*	7. Startup, Line & Load Transinet Response 
+*
+* B. Features haven't been modelled
+*	1. Quiescent Current & GND pin Current vs Input Voltage
+*	2. Temperature dependent characteristics 
+*
+*****************************************************************************
+.SUBCKT TPS70933_TRANS IN GND EN OUT NC 
+R_R2         GND VFB  1.2MEG  
+X_F1    VZZ N15505639 N15505739 VYY TPS70933_F1 
+R_R1         VFB N15505647  2.1MEG  
+R_R9         NC IN  100MEG TC=0,0 
+C_U1_C3         0 N15505751  1n  
+E_U1_ABM8         U1_N15530372 0 VALUE { IF(V(U1_UVLO_OK) > 0.5 & V(IN) > 6.5,
++  6.5, V(IN))    }
+D_U1_D5         U1_N15498519 U1_EN_INT D_D1 
+E_U1_E2         U1_DROP 0 TABLE { V(ISENSE, 0) } 
++ ( (0,0)(50m,295m)(150m,960m)(320m, 1) )
+X_U1_U6         U1_N15498519 EN_OK BUF_BASIC_GEN PARAMS: VDD=1 VSS=0
++  VTHRESH=0.5
+G_U1_ABMII1         IN EN VALUE { IF(V(U1_UVLO_OK) > 0.5, 300n,0)    }
+E_U1_ABM6         U1_N15488677 0 VALUE { IF(V(U1_UVLO_OK)> 0.5 & V(EN_OK) >
++  0.5, {VREF}, 0)    }
+R_U1_R8         U1_N15498581 U1_N15498519  78k TC=0,0 
+E_U1_ABM7         UVLO_EN_OK 0 VALUE { IF(V(U1_UVLO_OK)> 0.5 & V(U1_EN_INT) >
++  0.5, 1, 0)    }
+R_U1_R3         U1_N15488677 U1_N15488381  {3.333e5*SQRT(TTRN)} TC=0,0 
+C_U1_C4         0 U1_N15498519  1n  TC=0,0 
+C_U1_C1         U1_N15488381 0  {1e-6*SQRT(TTRN)}  
+X_U1_U1         EN U1_N15496735 U1_N15496695 U1_EN_INT COMPHYS_BASIC_GEN
++  PARAMS: VDD=1 VSS=0 VTHRESH=0.5
+X_U1_U2         IN U1_N15502244 U1_N154889573 U1_UVLO_OK COMPHYS_BASIC_GEN
++  PARAMS: VDD=1 VSS=0 VTHRESH=0.5
+R_U1_Rcmlp         U1_N15530372 U1_N155121060  1m TC=0,0 
+R_U1_R4         U1_N15488775 U1_N15488397  10 TC=0,0 
+V_U1_Vhys         U1_N15496695 0 0.5
+D_U1_D6         U1_EN_INT U1_N15498581 D_D1 
+R_U1_R2         GND U1_N15488397  1G  
+C_U1_C2         0 U1_N15488397  1n  
+X_U1_U4         EN U1_N155121060 d_d PARAMS:
+V_U1_V3         U1_N154889573 0 {UHYS}
+V_U1_V5         U1_N15496735 0 {VEN}
+E_U1_ABM5         U1_N15488841 0 VALUE { MIN(V(U1_N15488397),  
++ MAX(V(IN) - V(U1_DROP), 0))   }
+R_U1_R5         U1_N15488841 N15505751  10 TC=0,0 
+V_U1_V4         U1_N15502244 0 {UVLO}
+E_U1_ABM4         U1_N15488775 0 VALUE { V(U1_N15488381)  
++ * (ABS(V(N15505639)) + 1e-6)  
++ / (ABS(V(VFB)) + 1e-6)  }
+R_U1_R1         GND U1_N15488381  1G  
+X_S5    N15695214 0 N15505647 OUT TPS70933_S5 
+R_R11         VXX N15505739  {RINP}  
+X_H1    N15505639 N15505647 ISENSE 0 TPS70933_H1 
+E_ABM1         N15506157 0 VALUE { MIN(V(VXX), (V(Vzz)+(ILIM*ROUT)))    }
+R_R22         N15505751 VXX  {PSRR*RINP}  
+X_S4    EN_OK 0 IN N15505739 TPS70933_S4 
+C_C1         VXX N15505739  {1/(6.28*RINP*POLE)}  
+X_U2         IN OUT N15704502 COMP_BASIC_GEN PARAMS: VDD=1 VSS=0 VTHRESH=0.5
+R_R6         N15506157 VYY  10 TC=0,0 
+C_C2         VXX N15505751  {1/(6.28*PSRR*RINP*ZERO*2.5)}  
+X_U3         N15704502 UVLO_EN_OK N15695214 AND2_BASIC_GEN PARAMS: VDD=1 VSS=0
++  VTHRESH=500E-3
+R_R5         VZZ VYY  {ROUT}  
+R_R10         NC 0  1MEG TC=0,0 
+C_C3         0 VYY  1n  
+.PARAM  psrr=80e-6 uvlo=2.3 ilim=320m ven=0.9 pole=25 zero=5k rinp=1e9
++  ttrn=140u rout=10m vref=1.2 uhys=0
+.ENDS TPS70933_TRANS
+*$
+.SUBCKT TPS70933_F1 1 2 3 4  
+F_F1         3 4 VF_F1 1
+VF_F1         1 2 0V
+.ENDS TPS70933_F1
+*$
+.SUBCKT TPS70933_S5 1 2 3 4  
+S_S5         3 4 1 2 _S5
+RS_S5         1 2 1G
+.MODEL         _S5 VSWITCH Roff=33MEG Ron=1u Voff=0.1 Von=0.9
+.ENDS TPS70933_S5
+*$
+.SUBCKT TPS70933_H1 1 2 3 4  
+H_H1         3 4 VH_H1 1
+VH_H1         1 2 0V
+.ENDS TPS70933_H1
+*$
+.SUBCKT TPS70933_S4 1 2 3 4  
+S_S4         3 4 1 2 _S4
+RS_S4         1 2 1G
+.MODEL         _S4 VSWITCH Roff=500 Ron=30 Voff=0.4 Von=0.5
+.ENDS TPS70933_S4
+*$
+.SUBCKT COMPHYS_BASIC_GEN INP INM HYS OUT PARAMS: VDD=1 VSS=0 VTHRESH=0.5	
+EIN INP1 INM1 INP INM 1 
+EHYS INP1 INP2 VALUE { IF( V(1) > {VTHRESH},-V(HYS),0) }
+EOUT OUT 0 VALUE { IF( V(INP2)>V(INM1), {VDD} ,{VSS}) }
+R1 OUT 1 1
+C1 1 0 5n
+RINP1 INP1 0 1K
+.ENDS COMPHYS_BASIC_GEN
+*$
+.SUBCKT AND2_BASIC_GEN A B Y PARAMS: VDD=1 VSS=0 VTHRESH=0.5 
+E_ABMGATE    YINT 0 VALUE {{IF(V(A) > {VTHRESH}  &  
++ V(B) > {VTHRESH},{VDD},{VSS})}}
+RINT YINT Y 1
+CINT Y 0 1n
+.ENDS AND2_BASIC_GEN
+*$
+.SUBCKT BUF_BASIC_GEN A  Y PARAMS: VDD=1 VSS=0 VTHRESH=0.5 
+E_ABMGATE    YINT 0 VALUE {{IF(V(A) > {VTHRESH} , 
++ {VDD},{VSS})}}
+RINT YINT Y 1
+CINT Y 0 1n
+.ENDS BUF_BASIC_GEN
+*$
+.SUBCKT COMP_BASIC_GEN INP INM Y PARAMS: VDD=1 VSS=0 VTHRESH=0.5	
+E_ABM Yint 0 VALUE {IF (V(INP) > 
++ V(INM), {VDD},{VSS})}
+R1 Yint Y 1
+C1 Y 0 1n
+.ENDS COMP_BASIC_GEN
+*$
+.MODEL D_D1 D( IS=1e-15 TT=10p Rs=0.05 N=.1  )
+*$
+.SUBCKT D_D 1 2
+D1 1 2 DD
+.MODEL DD D (IS=1E-015 N=0.01 TT=10p)
+.ENDS D_D
+*$

@@ -1,0 +1,69 @@
+{
+  "mpn": "B2972USNB05D000514U1930",
+  "symbol": "B2972USNB05D000514U1930",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/B2972USNB05D000514U1930.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2500/B2972USNB05D000514U1930%20%20V1.3.pdf"
+  },
+  "sources": {
+    "Forward Voltage": "p7 typ; p4 shipped test conditions @ 5 mA for this part (not 20 mA)",
+    "Forward Current Max": "p7 absolute maximum ratings",
+    "Luminous Intensity": "p7 typical; bins p6",
+    "Wavelength": "p7 dominant wavelength λD (bins p6)",
+    "Min Operating Temperature": "p7 TOP",
+    "Max Operating Temperature": "p7 TOP",
+    "Case/Package": "p7 outline 1.6 x 0.8 x 0.5 mm, 4 pads",
+    "Mounting Technology": "p7",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "SPICE: one die only. The dice share no pin (two anodes, two cathodes), and the fitted multi-colour template (\"channels\") is common anode only: it would join pins 1 and 4 inside the model, which is wrong whenever the two anodes are driven separately. So, as for B2972USNG20D000814U1930, the fitted model is Die1 (blue (NB)) on pins 1 (A) and 2 (K), mapped by the datasheet, not by the wrong symbol pin names. Die2 (red (US), pins 4 A / 3 K) is not simulated: Vf about 1.86 V @ 5 mA, 2.0 V @ 20 mA (p8 curve). Harvatek publishes no SPICE models.",
+    "BLUE IS RATED 5 mA DC ONLY (p7: IF 5 mA, PD 15.75 mW, pulse 80 mA). The red die is 20 mA, 48 mW, pulse 100 mA. All test data of this part are at 5 mA (p4).",
+    "Vf max 2.4 V red, 3.15 V blue; blue Vf bins G2T–H3T 2.55–3.15 V (p6). Iv bins red M/N/P 18–71.5 mcd, blue L/M/N 11.25–45 mcd; blue wavelength bins 460–475 nm (p6).",
+    "The p7 table gives red 2.0 V typ at the 5 mA test current, but the p8 forward curve shows about 1.86 V at 5 mA and 2.0 V at 20 mA: the table value is probably the 20 mA figure. Field kept as the datasheet table says.",
+    "Old field \"Pins = 2\" is wrong (4 pads); old Forward Voltage \"2.1V\" replaced by the per-colour values. Old Description said \"Red/blue\" only.",
+    "Correction 12-24 (checked on the datasheet p7 polarity drawing): the symbol is RIGHT (pin 1 = cathode Die1, pin 2 = anode Die1, pin 3 = anode Die2, pin 4 = cathode Die2); an earlier note here said the LEDs were reversed, which was wrong. The model pin map was the error: Sim.Pins is now 1=K 2=A.",
+    "fixed 12-25: Pins field 2 -> 4 (4 pads); Sim.Pins 1=K 2=A unchanged.",
+    "12-25: both dice modelled (template \"dice\", models.py: separate-die LED, subckt terminals A1 K1 A2 K2, one fitted diode per die to its own colour's p7 table typ and forward curve); Sim.Pins 1=K1 2=A1 3=A2 4=K2."
+  ],
+  "unsure": [
+    "Forward Voltage (red): table 2.0 V @ 5 mA disagrees with the p8 curve, see notes.",
+    "model: curves read off the p8 graph by colour (about ±0.01 V). Die 1 blue keeps the curve shape moved down 0.04 V onto the p7 typ 2.8 V @ 5 mA (curve 2.84 V); curve points above 5 mA are past its DC rating. Die 2 red is fitted to the p8 curve (1.85 V @ 5 mA, 2.0 V @ 20 mA), not to the table 2.0 V at the 5 mA test current (7 % apart; the table value looks like the 20 mA figure)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/B2972USNB05D000514U1930.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:623bfd670bec926f95adb0e0da4d98ab2c0c7e0c3424140e62848d4008c3979c",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:497daa294c68d194e5ac54a18753ddff556286eb1d0a2fd989214a41945fa015",
+      "committed": false
+    }
+  ]
+}

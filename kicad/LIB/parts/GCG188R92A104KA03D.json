@@ -1,0 +1,116 @@
+{
+  "mpn": "GCJ188L8EL104KA07D",
+  "symbol": "GCG188R92A104KA03D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GCJ188L8EL104KA07D.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188L8EL104KA07-01B-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "Murata reference sheet GCJ188L8EL104KA07-01B p2-3",
+    "Tolerance": "Murata reference sheet GCJ188L8EL104KA07-01B p2-3",
+    "Voltage Rating": "Murata reference sheet GCJ188L8EL104KA07-01B p2-3",
+    "Dielectric": "Murata reference sheet GCJ188L8EL104KA07-01B p2-3",
+    "Case/Package": "Murata reference sheet GCJ188L8EL104KA07-01B p2-3",
+    "Min Operating Temperature": "Murata reference sheet GCJ188L8EL104KA07-01B p2-3",
+    "Max Operating Temperature": "Murata reference sheet GCJ188L8EL104KA07-01B p2-3",
+    "Mounting Technology": "reference sheet p3: mounting method Reflow",
+    "Manufacturer": "datasheet",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing DC-bias data (capchange, 25 °C, AC 1 Vrms), read 12-25",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "12-25 replaced (card 33): was GCG188R92A104KA03D, conductive-glue mounting only (\"Limited to Conductive Glue Mounting\"). No solder-mount 0.1 µF 100 V X8R 0603 exists at Murata, TDK, KEMET, KYOCERA AVX or Samsung (Digi-Key and Mouser searches 12-25: Murata's GCM188R92A stops at 6.8 nF). The closest is Murata GCJ188L8EL104KA07D: same 0.1 µF ±10 % 100 V 0603, AEC-Q200, -55 to 150 °C, soft termination for reflow; X8L(Murata) -40/+15 % over -55 to 150 °C (X8R is ±15 %), and the rated voltage is derated above 125 °C. Active, Digi-Key 51 744 / Mouser 173 822 in stock.",
+    "Datasheet: Murata reference sheet GCJ188L8EL104KA07-01B (Apr 4 2026).",
+    "Fitted model from Murata SimSurfing data (read 12-25): DC bias at 10 points to 100 V (-79.7 % at 100 V), ESR 41.15 mΩ at the |Z| minimum 22.26 MHz, ESL from it. Murata's netlist for this part was not fetched.",
+    "Placed copies keep their saved fields (MPN, and the old Sim.Library, whose model file stays in spice/): ERC part_field_differs lists them."
+  ],
+  "unsure": [
+    "Dielectric X8L, not X8R: no solder-mount X8R 0.1 µF 100 V 0603 found (see the replacement note)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/GCJ188L8EL104KA07D.lib",
+    "maker_file": "",
+    "url": "",
+    "why": "",
+    "fitted": "2026-12-25; DC bias, ESR (at SRF) and ESL (from SRF) from Murata SimSurfing data",
+    "fit": {
+      "C": "0.1 µF",
+      "case": "0603",
+      "V_rated": "100 V",
+      "bias": [
+        [
+          "10 V",
+          "95.92 nF"
+        ],
+        [
+          "20 V",
+          "85.06 nF"
+        ],
+        [
+          "30 V",
+          "70.91 nF"
+        ],
+        [
+          "40 V",
+          "57.55 nF"
+        ],
+        [
+          "50 V",
+          "46.61 nF"
+        ],
+        [
+          "60 V",
+          "38.15 nF"
+        ],
+        [
+          "70 V",
+          "31.74 nF"
+        ],
+        [
+          "80 V",
+          "26.89 nF"
+        ],
+        [
+          "90 V",
+          "23.18 nF"
+        ],
+        [
+          "100 V",
+          "20.32 nF"
+        ]
+      ],
+      "ESR": "41.15 mΩ",
+      "ESL": "0.5113 nH",
+      "C_at_rated": "20.32 nF"
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:3b0cfc72d0a7cf532d2dba6181015042d6c2c8683c36f523a2c745deeb442228",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Replaced GCG188R92A104KA03D (conductive-glue mounting only (\"Limited to Conductive Glue Mounting\")) by GCJ188L8EL104KA07D; fields, datasheet, ordering data and model refreshed (card 33); symbol name GCG188R92A104KA03D kept: placed in projects; Assembly field: Reflow (card 39)",
+      "what": "Description \"MLCC 0.1 µF ±10 % 100 V X8R 0603, for conductive glue (epoxy) mounting, AEC-Q200\" → \"MLCC 0.1 µF ±10 % 100 V X8L 0603, Murata GCJ soft termination, automotive (AEC-Q200)\"; Datasheet \"https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCG188R92A104KA03-01.pdf\" → \"https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188L8EL104KA07-01B-EN_PDF_CERAMICCAPACITORSMD\"; MPN \"GCG188R92A104KA03D\" → \"GCJ188L8EL104KA07D\"; Manufacturer Series \"GCG\" → \"GCJ\"; Dielectric \"X8R\" → \"X8L\"; Case/Package \"0603 (1608 Metric)\" → \"0603 (1608 Metric), T 0.8 ±0.1 mm\"; Features \"Epoxy Mountable\" → \"Soft Termination\"; Capacitance @ Rated Voltage \"-\" → \"20.32 nF @ 100 V DC, 25 °C\"; Sim.Library \"${KILU_LIB}/spice/GCG188R92A104KA03D.lib\" → \"${KILU_LIB}/spice/GCJ188L8EL104KA07D.lib\"; Sim.Name \"GCG188R92A104KA03D\" → \"GCJ188L8EL104KA07D\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:247468100891f91888aaca943cdd36923409c71e24e9bdfe630e85d98f138729",
+      "committed": false
+    }
+  ]
+}

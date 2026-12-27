@@ -1,0 +1,57 @@
+{
+  "mpn": "MMCX-J-P-H-ST-SM1",
+  "symbol": "MMCX-J-P-H-ST-SM1",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/MMCX-J-P-H-ST-SM1.pdf",
+    "url": "https://suddendocs.samtec.com/catalog_english/mmcx.pdf"
+  },
+  "sources": {
+    "Connector Type": "MMCX catalog (catalog_english/mmcx.pdf): -J jack, -P PCB, -H 30 µ\" gold centre, -ST straight, -SM1 surface mount",
+    "Description": "product spec productspecs/mmcx.pdf 5.2 impedance 50 Ω, 5.3 rating DC–6 GHz; withstanding voltage 1000 V DC",
+    "Mating Part": "MMCX catalog: cable mates RF174/RF178/RF316/RS316",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The old Datasheet link is a Samtec high-speed test report, not a datasheet; set to the MMCX catalog page.",
+    "Neither the catalog, the print (prints/mmcx-j-p-x-st-sm1-mkt.pdf) nor the product spec gives an operating temperature, a current or a working voltage rating: the old fields (-65/+125 °C, 1.5 A, 335 V) could not be checked and are not carried over. Product spec tests: thermal cycles -55/+85 °C, withstanding voltage 1000 V DC.",
+    "Symbol pins S1–S4 are the four shell (ground) legs; pin 1 is the centre contact."
+  ],
+  "unsure": [
+    "Min/Max Operating Temperature, Current Rating per Contact, Voltage Rating: not in any Samtec document found (samtec.com product page refused automated access); old values -65/+125 °C, 1.5 A, 335 V unverified."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:6e99705f820362357e71c600fca5723824e9b1b5c471f9b56665e6762800e147",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:3a29829123e8598828461c0651fd70f64d5d82e9d3c626902417d41ef4d3ed8d",
+      "committed": false
+    }
+  ]
+}

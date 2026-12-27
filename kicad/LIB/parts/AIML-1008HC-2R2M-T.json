@@ -1,0 +1,91 @@
+{
+  "mpn": "AIML-1008HC-2R2M-T",
+  "symbol": "AIML-1008HC-2R2M-T",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/AIML-1008HC-2R2M-T.pdf",
+    "url": "https://abracon.com/Magnetics/inductors/AIML-1008HC.pdf"
+  },
+  "sources": {
+    "Inductance": "p1, spec table, row AIML-1008HC-2R2, test 1 MHz 50 mV",
+    "Tolerance": "p2, part numbering, M = ±20 %",
+    "Rated Current": "p1, Irms (max) 1500 mA, current at which the part reaches +40 °C rise",
+    "DC Resistance": "p1, DCR 0.090 Ω ±30 %",
+    "Self-Resonant Frequency": "p1, SRF 40 MHz min",
+    "Shielded": "p1, features: magnetically shielded",
+    "Min Operating Temperature": "p1, -55 °C to +125 °C",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p2, 2.50 x 2.00 x 0.85 mm",
+    "Saturation Current": "not in the Abracon sheet nor at Digi-Key (Isat \"-\"); estimated where the L vs DC bias curve of TDK MLP2520S2R2MT0S1 (comparable 2520 multilayer ferrite 2.2 µH, MLP2520 sheet p8) falls 30 %",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.1,
+        1.2
+      ],
+      "y_µH": [
+        2.06,
+        1.96,
+        1.78,
+        1.62,
+        1.48,
+        1.22,
+        1.16,
+        1.04
+      ],
+      "page": 8,
+      "of": "TDK MLP2520S2R2MT0S1 (2.2 uH, 2520 multilayer ferrite, 1.0 mm, DCR 0.090 ohm): comparable part; the Abracon sheet has no Isat and no DC-bias curve"
+    }
+  },
+  "notes": [
+    "DCR is 90 mΩ ±30 %, so up to 117 mΩ on a given part.",
+    "SRF 40 MHz is the minimum; the fitted model uses it, so its self-resonance sits at or below the real one.",
+    "No saturation current or L vs DC current curve in the datasheet; a multilayer ferrite part loses inductance well before 1.5 A, check on the bench in a converter.",
+    "Height 0.85 ±0.15 mm (old field said 1.00 mm max, which is the same limit).",
+    "12-25: Saturation Current 830 mA @ ΔL -30 % (estimated from L vs DC bias curve of TDK MLP2520S2R2MT0S1) from not in the Abracon sheet nor at Digi-Key (Isat \"-\"); estimated where the L vs DC bias curve of TDK MLP2520S2R2MT0S1 (comparable 2520 multilayer ferrite 2.2 µH, MLP2520 sheet p8) falls 30 %; model saturates (fitted to the TDK MLP2520S2R2MT0S1 L vs DC bias curve (MLP2520 sheet p8; 2.2 µH 2520 multilayer ferrite, DCR 0.090 Ω like this part) (ESTIMATED (no Isat and no curve in the Abracon sheet or at Digi-Key): shape of a comparable part, TDK MLP2520S2R2MT0S1, scaled to L0 2.2 µH))."
+  ],
+  "unsure": [
+    "Saturation Current: the datasheet gives none"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/AIML_1008HC_2R2M_T.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d3ba496070acea5ab586e9421e3d2d8ab5406edfb3338020d0aff76e5f858060",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b4d2bdd042b690cd401c6b55b3f56ffe78f3ed1cd812b4a00ecf49ea05880b3d",
+      "committed": false
+    }
+  ]
+}

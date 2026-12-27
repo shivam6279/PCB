@@ -1,0 +1,73 @@
+{
+  "mpn": "TMC2209-LA",
+  "symbol": "TMC2209-LA",
+  "part_type": "Motor Driver",
+  "datasheet": {
+    "file": "datasheets/TMC2209-LA.pdf",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/tmc2209_datasheet_rev1.09.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p75 20.1 operational range, VVS",
+    "Input Voltage Abs Max": "p75 19 absolute maximum ratings, VVMAX / VVS",
+    "On Resistance": "p76, RONL / RONH 0.170 typ / 0.21 max Ω at 200 mA, 25 °C",
+    "Current Limit": "no current limit; short detection by voltage (p78)",
+    "Quiescent Current": "p76 power supply current, VVS 24 V",
+    "Min Operating Temperature": "p75 operational range, junction -40 to 125 °C",
+    "Max Operating Temperature": "p75",
+    "Case/Package": "p9 figure 2.1 QFN28 5 x 5 mm, 0.5 mm pitch; p2 order codes",
+    "Motor Type": "p1 Features",
+    "Supply Voltage Range": "p75 20.1 Operational Range, VVS",
+    "Output Current (RMS)": "p75 20.1 Operational Range, IRMS",
+    "Peak Current": "p75 20.1 Operational Range, IOx (sine wave peak)",
+    "Interface": "p1 Features",
+    "Microstepping": "p1 Features, p4",
+    "Rds(on)": "p76 DC Characteristics, RONL/RONH",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Filed as Power Switch, like the earlier DRV8244/DRV8245 motor drivers (no motor-driver Part Type in the list).",
+    "Coil current: 1.4 A RMS continuous per coil as design guideline, 2.0 A RMS with duty-cycle limit, 2.8 A peak (p75). Temperatures are junction limits; overtemperature shutdown 143–157 °C selectable, prewarning 120 °C (p78).",
+    "No current limit: short to GND / VS is detected by voltage (VS - VOx 2.5 V, VOx 2 V) within 0.8–2 µs (p78). VS undervoltage reset 3.5–4.6 V.",
+    "Old fields disagree with the datasheet: Case/Package \"32-TQFN (5x5)\" and Pins \"32\" (it is QFN-28, 28 pins plus pad), Min Supply Voltage \"1.5V\" (that is VCC_IO in standby; VS min is 4.75–5.5 V), Max 29 V is right. Old Description \"28-Pin QFN Tray\" is right; dropped Min/Max Supply Voltage repeat Input Voltage Range.",
+    "VCC_IO 3.0–5.25 V; 5VOUT needs 2.2–4.7 µF, CPO-CPI 22 nF 50 V, VCP-VS 100 nF (p9). -LA = tray; -LA-T = tape and reel.",
+    "Manufacturer: Trinamic, now Analog Devices.",
+    "12-25: Part Type Power Switch -> Motor Driver; fields filled from the datasheet",
+    "12-26 (short fields): Supply Voltage Range was \"5.5–29 V (internal 5 V regulator); 4.7–5.4 V with 5VOUT tied to VS\"; the field keeps the first rating only.",
+    "12-26 (short fields): Output Current (RMS) was \"1.4 A; 2 A @ duty-cycle limit (1 s on, 1 s standby)\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "ADI/Trinamic publish no SPICE model for the TMC2209"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ff33f9ab9ffd78866ec55a4aa8f0af5f95b30e6dee195752054912e4fbcc2409",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c2d77b3723f65f9cfdb66f6ec90a66885669dcf5fac0f259f69c56fd4973c5c3",
+      "committed": false
+    }
+  ]
+}

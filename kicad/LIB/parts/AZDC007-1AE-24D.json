@@ -1,0 +1,57 @@
+{
+  "mpn": "AZDC007-1AE-24D",
+  "symbol": "AZDC007-1AE-24D",
+  "part_type": "Relay",
+  "datasheet": {
+    "file": "datasheets/AZDC007-1AE-24D.pdf",
+    "url": "https://www.azettler.com/pdfs/AZDC007.pdf"
+  },
+  "sources": {
+    "Coil Resistance": "p2 coil table 24 VDC, ±10 %",
+    "Contact Current": "p1 ratings",
+    "Contact Voltage": "p1 switched voltage",
+    "Operate Time": "p1 ≤ 20 ms at nominal coil voltage",
+    "Min Operating Temperature": "p1: -40 to 85 °C at 50 A (105 °C at 35 A)",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The load contacts are POLARISED: pin 4 = NO contact positive, pin 3 = NO contact negative (p2 wiring diagram). Check the symbol and the circuit.",
+    "Max temperature 85 °C at 50 A, 105 °C at 35 A. Recommended coil economy: 50-75 % of nominal after ≥ 200 ms (p2 note 3).",
+    "Operate Time is a maximum. Old Datasheet field was empty; set to datasheet_url. Manufacturer was empty."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:17dc3517f91aac2f21caea8c2692a9bf56768f65f86634801bc2cf8d06c6541b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:57351ead1d3b3633d4fc63a62f6b730341f625a0ad4d4d06a38a9fe70eaf2c99",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+* MLP2520S4R7ST0S1: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 4.7e-06 H, DCR 0.11 Ω; saturates: L(I) = L0*(0.96004/(1+(|I|/0.4398 A)^1.976)+0.03996), fitted to the 4.7 µH L vs DC bias curve, p9.
+* Terminals: 1 2. Datasheet: https://product.tdk.com/en/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_mlp2520_en.pdf
+.subckt MLP2520S4R7ST0S1 1 2
+R1 1 a 0.11
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=4.7e-06*(0.96004/(1+pow(abs(i(VL1s))/0.4398,1.976))+0.03996)*v(L1x)
+.ends

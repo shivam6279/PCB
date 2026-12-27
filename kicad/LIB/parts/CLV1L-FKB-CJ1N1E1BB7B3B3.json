@@ -1,0 +1,68 @@
+{
+  "mpn": "CLV1L-FKB-CJ1N1E1BB7B3B3",
+  "symbol": "CLV1L-FKB-CJ1N1E1BB7B3B3",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/CLV1L-FKB-CJ1N1E1BB7B3B3.pdf",
+    "url": "https://www.mouser.com/datasheet/2/723/CLV1L_FKB_1238-2583652.pdf"
+  },
+  "sources": {
+    "Forward Voltage": "datasheet typical characteristics, VF(avg)",
+    "Forward Current Max": "datasheet absolute maximum ratings",
+    "Luminous Intensity": "datasheet IV(avg)",
+    "Wavelength": "datasheet dominant wavelength",
+    "Min Operating Temperature": "datasheet Topr -40 to +100 °C",
+    "Max Operating Temperature": "datasheet Topr",
+    "Case/Package": "p7 mechanical dimensions",
+    "Mounting Technology": "p7",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "SYMBOL PIN NAMES WRONG: pins 2, 3 and 4 are all named \"BLUE(C)\". Datasheet p7: 1 = common anode, 2 = red cathode, 3 = green cathode, 4 = blue cathode. Rename pins 2 and 3 by hand (the footprint numbering is not changed by this).",
+    "ORDER DATA MISMATCH: the DigiKey/Mouser numbers kept from the old fields (CLV1L-FKB-CHMMQEHBB7673673-ND, 941-CLV1LFKBC7673673) are for kit CLV1L-FKB-CHMMQEHBB7673673, not CJ1N1E1BB7B3B3. Check which kit is wanted and fix the MPN or the order numbers.",
+    "Luminous intensity in the fields is the datasheet average; minimum 450 mcd red, 900 green, 180 blue. Forward voltage max: 2.6 V red, 4.0 V green and blue.",
+    "Old \"Package\" field (LED_3MM2X2MM8, a footprint name) and the three temperature fields (repeat Min/Max Operating Temperature) dropped.",
+    "SPICE: no maker model (Cree LED publishes none). Fitted per colour from two points of the p5 forward curves (read off the graphs); out\\spice\\CLV1L_FKB_CJ1N1E1BB7B3B3.lib holds the three diodes in one subckt (terminals A KR KG KB). model.fit has one vf set per channel; each channel was verified on its own (out\\spice\\..._R/_G/_B.lib).",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "fixed 12-25: pin 2 BLUE(C) -> RED(C), pin 3 BLUE(C) -> GREEN(C); pin 4 stays BLUE(C) (datasheet p7 pin drawing).",
+    "fixed 12-25: distributor order-number fields removed (order by MPN; numbers come live from Digi-Key/Mouser)."
+  ],
+  "unsure": [
+    "model.fit vf points: read off small graphs (±0.03 V).",
+    "model.fit Rs per channel is not a datasheet value: chosen so the emission coefficient comes out 2 (red) / 2.5 (green, blue) through the two curve points."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/CLV1L_FKB_CJ1N1E1BB7B3B3.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:1bdfb9c01dc13faeafba467dddef07238684308045e6a7e22367c16e684319d2",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:38cf74a2127da6e62f6bfd520d365f194b1156363e0205d3b5eb205242ff3a60",
+      "committed": false
+    }
+  ]
+}

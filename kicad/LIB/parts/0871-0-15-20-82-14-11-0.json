@@ -1,0 +1,56 @@
+{
+  "mpn": "0871-0-15-20-82-14-11-0",
+  "symbol": "0871-0-15-20-82-14-11-0",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/0871-0-15-20-82-14-11-0.pdf",
+    "url": "https://4donline.ihs.com/images/VipMasterIC/IC/MMMC/MMMC-S-A0005140656/MMMC-S-A0005138419-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6"
+  },
+  "sources": {
+    "Current Rating per Contact": "Mill-Max current datasheet p2: 12 A @ 30 °C rise, 9.60 A derated (20 %)",
+    "Mounting Technology": "Mill-Max current datasheet p1/p3: Surface Mount",
+    "Min Operating Temperature": "p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The library's datasheet (IHS copy, 2018) gives 9 A @ 10 °C rise; Mill-Max's current sheet (https://www.mill-max.com/products/datasheet/0871-0-15-20-82-14-11-0) gives 12 A @ 30 °C rise, 9.60 A derated. Used the derated value; consider switching the Datasheet link to the Mill-Max one.",
+    "Surface mount (Mill-Max sheet p3, SMT pad circular 0.197 in); the old description said T/H. The footprint is SMD, which matches.",
+    "Spring force 25 g initial, 120 g at mid-stroke (1.143 mm); max stroke 2.286 mm; 12 A high-force stainless spring (82).",
+    "Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ca998400fdd3a731eafbfd4ea0bd24100505a03015463321a7b72ba9759e63cf",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:03f1d2d0cfa3e0e9cfd29b35b28e5ad412fd505a194b0f767e4702dc76182d74",
+      "committed": false
+    }
+  ]
+}

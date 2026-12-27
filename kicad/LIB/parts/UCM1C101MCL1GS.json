@@ -1,0 +1,65 @@
+{
+  "mpn": "UCM1C101MCL1GS",
+  "symbol": "UCM1C101MCL1GS",
+  "part_type": "Capacitor Electrolytic",
+  "datasheet": {
+    "file": "datasheets/UCM1C101MCL1GS.pdf",
+    "url": "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-ucm.pdf"
+  },
+  "sources": {
+    "Capacitance": "datasheet table, UCM1C101MCL1GS",
+    "ESR": "tan δ 0.16 (datasheet) / (2π·120 Hz·100 µF)",
+    "Ripple Current": "datasheet rated ripple (105 °C / 100 kHz)",
+    "Leakage Current": "datasheet leakage current (20 °C, 2 min)",
+    "Lifetime @ Temperature": "datasheet Endurance",
+    "Min Operating Temperature": "datasheet category temperature range -55 to +105 °C",
+    "Max Operating Temperature": "datasheet category temperature range -55 to +105 °C",
+    "Tolerance": "datasheet capacitance tolerance ±20 % (120 Hz, 20 °C)",
+    "Voltage Rating": "datasheet table, UCM1C101MCL1GS",
+    "Case/Package": "datasheet table, UCM1C101MCL1GS",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The datasheet gives no ESR at 100 kHz, only impedance 0.36 Ω max (20 °C, 100 kHz). ESR field is the 120 Hz value from tan δ; the fit uses 0.36 Ω (at 100 kHz the impedance is almost all ESR: Xc = 0.016 Ω).",
+    "Old \"Ripple Current\" 120 mA is the 120 Hz value (0.50 × 240 mA, datasheet frequency coefficients); now the 100 kHz rating. Old \"Ripple Current (AC)\" 240 mA dropped: it repeats Ripple Current.",
+    "Lifetime: 2000 h at 105 °C for case ø10 mm and smaller (5000 h for the larger cases, datasheet ).",
+    "No maker SPICE model (Nichicon publishes none). Fitted.",
+    "Symbol pin 1 is + (base symbol \"Polarized Capacitor Pin1+\"); the fitted model is not polarised.",
+    "Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/UCM1C101MCL1GS.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a67e51a0009af084a17ec6acd62b0cf6b4fd5bf7b7c6be46970cdd9b2accf537",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a5b7032e597dffcb4554f250fb38d7987bbec8a8bc34e6122ee2cce12b12a849",
+      "committed": false
+    }
+  ]
+}

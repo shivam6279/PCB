@@ -1,0 +1,7 @@
+* G370P10K: FITTED by Kiluminium from datasheet values, not the maker's model.
+* VDMOS from Vgs(th) 2.299 V, Rds(on) 0.032 Ω at Vgs 10 V, Ciss/Coss/Crss, body diode 0.82 V at 15 A.
+* Terminals: D G S. Datasheet: https://www.gofordsemi.com/upload/cn/propdf/G370P10K.pdf
+.subckt G370P10K D G S
+M1 D G S S G370P10K_M
+.model G370P10K_M VDMOS(pchan VTO=-2.299 KP=81.1583 RD=0.02432 RS=0.00608 LAMBDA=0.01 CGDMAX=6.2e-10 CGDMIN=4.65e-11 CGS=5.245e-09 CJO=8.5e-11 IS=4.96259e-11 N=1.2 RB=0.016 BV=100 TT=2.22222e-08)
+.ends

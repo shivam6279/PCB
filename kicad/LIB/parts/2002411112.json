@@ -1,0 +1,64 @@
+{
+  "mpn": "2002411112",
+  "symbol": "2002411112",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/2002411112.pdf",
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/200/200241/2002411112_sd.pdf"
+  },
+  "sources": {
+    "Positions": "drawing 2002411000 rev C5 p3 table (tin, black, tray)",
+    "Pitch": "drawing 2002411000 rev C5 p1/p2",
+    "Mating Part": "drawing 2002411000 rev C5 p1 note 4/5",
+    "Current Rating per Contact": "Molex Mega-Fit Power Connectors datasheet, Order No. 987650-5401 Rev. 9 (2022.11; Farnell copy), p3 \"Electrical\": \"Current (max.): 30.0A\"; p1: \"deliver 30.0A per circuit\", \"10-16 AWG\"; p4 ordering table lists 200241-11XX / -12XX (single-row right-angle header, tin/gold). No wire size or circuits-powered condition given.",
+    "Voltage Rating": "Molex Mega-Fit Power Connectors datasheet, Order No. 987650-5401 Rev. 9 (2022.11; Farnell copy), p3 \"Electrical\": \"Voltage (max.): 600V\"",
+    "Max Operating Temperature": "Molex Mega-Fit flyer, https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1100/Mega-Fit_Power_Conn.pdf: tin -40 to +105 °C",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Drawing 2002411000 rev C5: tin plated, black LCP housing (UL94 V-0, glow wire), copper terminals; PCB 1.58–2.36 mm. Product spec 1720631000-PS (not obtained).",
+    "Old Max Current Rating \"26A\" disagrees with the Molex part page's 30.0 A per contact (seen only as search-result text: molex.com refused every download). The 30 A is likely with 10 AWG wire; the drawing gives no current. 26 A is what a sibling (2002411124) lists.",
+    "Temperature range is the Mega-Fit family figure for tin (-40 to +105 °C; gold -40 to +120 °C).",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "Old Mounting Technology \"Board\" replaced with \"Through Hole\".",
+    "12-25 (cards 48/57): Molex Mega-Fit datasheet 987650-5401 Rev 9 (2022) gives 30.0 A max per circuit and 600 V for the family incl. 200241; the old 26 A and the 2014 flyer's 23.0 A are older figures. The conditions (wire gauge, circuits powered) are only in product spec 1720631000-PS, which molex.com refused (timeout/HTTP2 reset, also in the headless browser). The datasheet's -40 to +150 °C is not used: it is not split by plating and the earlier flyer gives tin -40 to +105 °C."
+  ],
+  "unsure": [
+    "Current Rating per Contact: 30 A from the Molex part page text only, conditions (wire size, circuits powered) not seen; old field said 26 A",
+    "Max Operating Temperature: family flyer figure, not the 200241 spec"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ee81602ad6bb801e20f79b8cb64b1d2ea7e2939b83c68bf9e3e82e908e2f3d4b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:2858f253da7141ba9ecf19d2e49837f3fcfe38a9650f1e983db9d04fc0188fa1",
+      "committed": false
+    }
+  ]
+}

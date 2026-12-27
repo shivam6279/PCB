@@ -1,0 +1,54 @@
+{
+  "mpn": "ERA-2AEB5621X",
+  "symbol": "ERA-2AEB5621X",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/Panasonic_ERA_series.pdf",
+    "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+  },
+  "sources": {
+    "Resistance": "Panasonic ERA-xA datasheet (AOA0000C307) p1 part numbers (2A = 0402, E = ±25 ppm/K, B = ±0.1 %), p2 ratings (ERA2A 0.063 W @ 85 °C, limiting element voltage 50 V, -55 to +155 °C, AEC-Q200 grade 1, ERA2AEB 47 Ω to 100 kΩ E24/E96)",
+    "Tolerance": "Panasonic ERA-xA datasheet (AOA0000C307) p1 part numbers (2A = 0402, E = ±25 ppm/K, B = ±0.1 %), p2 ratings (ERA2A 0.063 W @ 85 °C, limiting element voltage 50 V, -55 to +155 °C, AEC-Q200 grade 1, ERA2AEB 47 Ω to 100 kΩ E24/E96)",
+    "Power": "Panasonic ERA-xA datasheet (AOA0000C307) p1 part numbers (2A = 0402, E = ±25 ppm/K, B = ±0.1 %), p2 ratings (ERA2A 0.063 W @ 85 °C, limiting element voltage 50 V, -55 to +155 °C, AEC-Q200 grade 1, ERA2AEB 47 Ω to 100 kΩ E24/E96)",
+    "Voltage Rating": "Panasonic ERA-xA datasheet (AOA0000C307) p1 part numbers (2A = 0402, E = ±25 ppm/K, B = ±0.1 %), p2 ratings (ERA2A 0.063 W @ 85 °C, limiting element voltage 50 V, -55 to +155 °C, AEC-Q200 grade 1, ERA2AEB 47 Ω to 100 kΩ E24/E96)",
+    "Temperature Coefficient": "Panasonic ERA-xA datasheet (AOA0000C307) p1 part numbers (2A = 0402, E = ±25 ppm/K, B = ±0.1 %), p2 ratings (ERA2A 0.063 W @ 85 °C, limiting element voltage 50 V, -55 to +155 °C, AEC-Q200 grade 1, ERA2AEB 47 Ω to 100 kΩ E24/E96)",
+    "Min Operating Temperature": "Panasonic ERA-xA datasheet (AOA0000C307) p1 part numbers (2A = 0402, E = ±25 ppm/K, B = ±0.1 %), p2 ratings (ERA2A 0.063 W @ 85 °C, limiting element voltage 50 V, -55 to +155 °C, AEC-Q200 grade 1, ERA2AEB 47 Ω to 100 kΩ E24/E96)",
+    "Max Operating Temperature": "Panasonic ERA-xA datasheet (AOA0000C307) p1 part numbers (2A = 0402, E = ±25 ppm/K, B = ±0.1 %), p2 ratings (ERA2A 0.063 W @ 85 °C, limiting element voltage 50 V, -55 to +155 °C, AEC-Q200 grade 1, ERA2AEB 47 Ω to 100 kΩ E24/E96)",
+    "Case/Package": "Panasonic ERA-xA datasheet (AOA0000C307) p1 part numbers (2A = 0402, E = ±25 ppm/K, B = ±0.1 %), p2 ratings (ERA2A 0.063 W @ 85 °C, limiting element voltage 50 V, -55 to +155 °C, AEC-Q200 grade 1, ERA2AEB 47 Ω to 100 kΩ E24/E96)",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Lifecycle": "Digi-Key Active (ERA-2AEB5621X, stock 3640), Mouser no status (stock 12004), 2026-12-26"
+  },
+  "curves": {},
+  "notes": [
+    "Rated power is at 85 °C ambient (derated linearly to 0 at 155 °C). RCWV is sqrt(P × R) or 50 V, whichever is lower: about 18.8 V at 5.62 kΩ.",
+    "The Altium original (Cubli Main Board Rev2 3V3_LDO.SchDoc, R16) names TE RP73PF1E5K62BTD (\"RES 5.62K OHM 0.1% 1/10W 0402\"); TE refuses the datasheet download (403, also headless), so the same value and tolerance from Panasonic ERA (already in LIB, shared datasheet). The Altium Value parameter said 10k; the part number and description say 5.62k.",
+    "Symbol drawn as the placed Altium import (vertical, pins at 0,±5.08) so the six placed copies keep their wires; fields as ERA-2AEB222X.",
+    "2026-12-26: new part for Cubli\\Main Board\\Rev2 R16 (6 copies of 3V3_LDO)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 15:40",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f5cc5c69ab83e473af656ac932a02c3c8a14db1e78287251a0f2763b2feb9c99",
+      "committed": false
+    }
+  ]
+}

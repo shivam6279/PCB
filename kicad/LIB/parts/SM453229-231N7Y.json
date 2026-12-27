@@ -1,0 +1,59 @@
+{
+  "mpn": "SM453229-231N7Y",
+  "symbol": "SM453229-231N7Y",
+  "part_type": "Transformer",
+  "datasheet": {
+    "file": "datasheets/SM453229-231N7Y.pdf",
+    "url": "https://www.bourns.com/docs/Product-Datasheets/SM453229-231N7Y.pdf"
+  },
+  "sources": {
+    "Inductance": "Bourns datasheet p1, minimum values (Pin 1-2 & 6-7 / short 3-4)",
+    "Turns Ratio": "p1, ±3 %",
+    "Isolation Voltage": "p1 Hi-Pot pin 1 to 6",
+    "Min Operating Temperature": "p1",
+    "Case/Package": "p1 product dimensions",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "WRONG DATASHEET: the group linked this part to the JST SH connector sheet (eSH.pdf). Set to the Bourns sheet; the library PDF should be replaced.",
+    "Inductance values are minimums. PoE+ current 700 mA; insertion loss -1.5 dB max (1-100 MHz); 35 pF typ pin 5-3. Pair with Bourns SRF2012A-801Y common-mode choke.",
+    "Symbol pin \"3-4\" is the joined centre tap (pads 3 and 4).",
+    "Bourns PCN (2021): core/winding changed from date code 2146; same pad layout.",
+    "12-26 (short fields): Inductance was \"230 µH @ 100 kHz, 0.1 V; 200 µH @ 100 kHz, 15 mA DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e3ad7ee794fd91de27a8d93422f57fbaa6ab1d7512d00c9ae542b031d6980af6",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:8a242960565201c858b3b3b1e3ed1f2331df0f245098ab0dcfd70c820ba092a1",
+      "committed": false
+    }
+  ]
+}

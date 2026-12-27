@@ -1,0 +1,70 @@
+{
+  "mpn": "AP101 6R8 J",
+  "symbol": "AP101 6R8 J 100ppm",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/AP101_6R8_J.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7182/273_acl-ap101.pdf"
+  },
+  "sources": {
+    "Resistance": "MPN (AP101 series, value code, tolerance code J)",
+    "Tolerance": "p1 tolerance code J = ±5 %",
+    "Power": "p1: 100 W at 25 °C case, heat sink mounted; free air 3.5 W at 25 °C",
+    "Voltage Rating": "p1 operating voltage 700 V max",
+    "Temperature Coefficient": "old Description (100ppm/Cel); p1: >3R–10R ±100 or ±200 ppm/°C",
+    "Min Operating Temperature": "p1 operating temperature -65 to +175 °C",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p1 TO-247 style; p2 dimensions",
+    "Manufacturer": "p1/p2 ARCOL UK Limited (an Ohmite company)",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Made by Arcol UK (an Ohmite company; the datasheet carries the Arcol name). Manufacturer set to Ohmite, as distributors list it.",
+    "Power derates linearly from 100 % at 25 °C case to 0 at 175 °C case (p1 derating curve); the case temperature is measured at the centre of the part on its heat sink, with thermal grease. Without a heat sink only 3.5 W. Mounting torque 0.9 N·m max.",
+    "Electrically isolated case: 1800 V AC dielectric strength, 10 GΩ insulation (p1).",
+    "The MPN has no TCR code (the ordering example is \"AP101 10K J 50ppm\"); for >3R–10R the datasheet offers ±100 or ±200 ppm/°C. ±100 ppm/°C is from the old Description: confirm with the order.",
+    "At 6.8 Ω, 100 W is reached at 26 V (√(P·R)).",
+    "made 12-25 from AP101 6R8 J: TCR ±100 ppm/°C in the order code (Arcol AP101 p1).",
+    "MPN set 12-25 to the Ohmite order code \"AP101 6R8 J\" (standard part, TCR ±100 ppm/°C; Digi-Key lists it at ±100 ppm/°C). Mouser also lists \"AP101 6R8 J 100PPM\" (Verify Status with Factory), the same part with the TCR written out. Was \"AP101 6R8 J 100ppm\"."
+  ],
+  "unsure": [
+    "Temperature Coefficient: MPN gives no TCR code; ±100 ppm/°C from the old Description (datasheet allows ±100 or ±200)."
+  ],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null,
+      "maker": "Ohmite AP101 datasheet (ACL AP101, Arcol/Ohmite): order code = series + value + tolerance + TCR; blank TCR = standard, ±100 ppm/°C std for >3R–10K; AP1016R8J is in its standard part list",
+      "maker_url": "https://media.onlinecomponents.com/productfiles/mf-oi/acl_ap101.pdf"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:772815c70c26f786c4c5c3d7e421cd122a0e2ee0800f0f2298c976c7227f3fa0",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:44f07732010338e3f79daddb6e207318579d7d6477e131b8a7c4910e4cc1a4eb",
+      "committed": false
+    }
+  ]
+}

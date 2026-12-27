@@ -1,0 +1,57 @@
+{
+  "mpn": "STM32H562RGV6",
+  "symbol": "STM32H562RGV6",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/STM32H562RGV6.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stm32h562rg.pdf"
+  },
+  "sources": {
+    "Core": "p1 features",
+    "Max Clock": "p1 features",
+    "Flash": "p272, G = 1 MB",
+    "RAM": "p1 features",
+    "Supply Voltage Range": "p2 features",
+    "Max Operating Temperature": "p272, 6 = -40–85 °C, LDO option only",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "OLD DESCRIPTION WRONG: it said Cortex-M4F 180 MHz PBGA216. Old Max Supply Voltage -40V and RAM 640K x 8 dropped.",
+    "Suffix 6 = LDO option only: the SMPS is not available on this part (p272)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:97a0e606d9cf3ed61f7463c51d3b1cd2d2ff86fde9d69fadb50463fced42166e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:11bb31e6df49cdc13b9c641b093ee2ae98b24cdfbc1a8f8ed07baff23da20290",
+      "committed": false
+    }
+  ]
+}

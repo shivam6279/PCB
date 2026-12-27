@@ -1,0 +1,105 @@
+{
+  "mpn": "STL220N6F7",
+  "symbol": "STL220N6F7",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/STL220N6F7.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stl220n6f7.pdf"
+  },
+  "sources": {
+    "Vds Max": "p2 table 1",
+    "Vgs Max": "p2",
+    "Vgs(th) Min": "p3 table 3, Id 250 µA",
+    "Vgs(th) Max": "p3 table 3",
+    "Rds(on) Max": "p3, Id 20 A (typ 1.2 mΩ)",
+    "Id Max @ 25 °C": "p2",
+    "Qg": "p3 table 4, typ, Vdd 30 V Id 40 A",
+    "Ciss": "p3 typ",
+    "Coss": "p3 typ",
+    "Crss": "p3 typ",
+    "Body Diode Vsd": "p3 table 6, max (typ 0.78 V from Fig. 10)",
+    "Qrr": "p3 table 6, typ, di/dt 100 A/µs",
+    "Thermal Resistance J-C": "p2 table 2, Rthj-case",
+    "Power Dissipation": "p2",
+    "Min Operating Temperature": "p2, Tj",
+    "Max Operating Temperature": "p2, Tj",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj": {
+      "x_°C": [
+        -55,
+        -25,
+        25,
+        75,
+        125,
+        175
+      ],
+      "y_norm": [
+        0.67,
+        0.78,
+        1.0,
+        1.3,
+        1.63,
+        2.0
+      ],
+      "page": 5
+    }
+  },
+  "notes": [
+    "Pins 1, 2, 3 are all source: the model maps only pin 1 to source (pins 2, 3 tie to it on the board). Pin 5 = drain (exposed pad).",
+    "Fit uses Vgs(th) 3 V (middle of 2–4 V; no typical given) and the only Rds(on) point (1.2 mΩ typ @ 10 V); body diode 0.78 V @ 40 A from Fig. 10; trr 69 ns.",
+    "At this Rds(on) the board copper and the package (not modelled) matter as much as the die.",
+    "12-26 (short fields): Id Max @ 25 °C was \"120 A @ Tc 25 °C; 40 A @ Tpcb 25 °C\"; the field keeps the first rating only.",
+    "12-26 (short fields): Power Dissipation was \"188 W @ Tc 25 °C; 4.8 W @ Tpcb 25 °C\"; the field keeps the first rating only.",
+    "12-26: ST's own model (user download): STL220N6F7_V2 (3 terminals, junction at the simulation temperature). The zip's v3 adds thermal nodes Tj/Tcase and TN is its thermal network; both sit beside it unreferenced. In ngspice: Rds(on) 1.21 mΩ at Vgs 10 V, 40 A (sheet 1.2 typ), body diode 0.82 V at 40 A. No package inductance in the model (ST suggests Ld 1 nH, Ls 2 nH, Lg 2.5 nH). The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/STL220N6F7/STL220N6F7_V2.lib",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (ST stl220n6f7_spice.zip)",
+    "why": "",
+    "subckt": "STL220N6F7_V2",
+    "terminals": [
+      "drain",
+      "gate",
+      "source"
+    ],
+    "pins": {
+      "1": "source",
+      "4": "gate",
+      "5": "drain"
+    },
+    "fitted_file": "spice/STL220N6F7.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:460f39deb3f88fed7e4b126641fd3b62bebd750a8fd8de4f279f38ecb69ecd16",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:1658a0ea25275b290129a7bbccecaa93c03cd93f61cd02b2e9dd7acb418a6b80",
+      "committed": false
+    }
+  ]
+}

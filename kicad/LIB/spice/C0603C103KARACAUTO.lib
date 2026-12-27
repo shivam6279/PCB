@@ -1,0 +1,8 @@
+* C0603C103KARACAUTO: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 1e-08 F, ESR 0.0695 Ω, ESL 4.4e-10 H, DC bias C/(1+(V/71.6143 V)^1.6).
+* Terminals: 1 2. Datasheet: https://api.kemet.com/component-edge/download/datasheet/C0603C103KARACAUTO.pdf
+.subckt C0603C103KARACAUTO 1 2
+R1 1 a 0.0695
+L1 a b 4.4e-10
+C1 b 2 C='1e-08/(1+pow(abs(v(b,2))/71.6143,1.6))'
+.ends

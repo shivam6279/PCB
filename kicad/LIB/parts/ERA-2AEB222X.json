@@ -1,0 +1,58 @@
+{
+  "mpn": "ERA-2AEB222X",
+  "symbol": "ERA-2AEB222X",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/Panasonic_ERA_series.pdf",
+    "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+  },
+  "sources": {
+    "Power": "p2 ratings, ERA2A rated power at 85 °C",
+    "Voltage Rating": "p2, limiting element voltage (overload 100 V)",
+    "Tolerance": "p1 part numbers, B = ±0.1 %",
+    "Temperature Coefficient": "p1/p2, E = ±25 ppm/K, ERA2AEB row 47 Ω–100 kΩ",
+    "Min Operating Temperature": "p2 category temperature range -55 to +155 °C",
+    "Max Operating Temperature": "p2",
+    "Case/Package": "p3 dimensions, 1.00 × 0.50 × 0.35 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Rated power is at 85 °C ambient (derated linearly to 0 at 155 °C). RCWV is sqrt(P × R) or 50 V, whichever is lower: about 11.8 V at 2.2 kΩ.",
+    "AEC-Q200 Grade 1 (p2). Old fields agree with the datasheet; the old value \"63mW\" is the 0.063 W rating."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d6578ae7a906671b36361c1b100fb18f0778ce7f8a6e8528760bf907cd150e43",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:f07d55af1b7e80be5865aaf6bc219ea28099c75c14ef31c15c2dcd6965022c27",
+      "committed": false
+    }
+  ]
+}

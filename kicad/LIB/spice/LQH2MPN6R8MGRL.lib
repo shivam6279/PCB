@@ -1,0 +1,12 @@
+* LQH2MPN6R8MGRL: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 6.8e-06 H, DCR 0.72 Ω, SRF 3.5e+07 Hz (Cp 3.04085e-12 F); saturates: L(I) = L0*(0.93708/(1+(|I|/0.8674 A)^4.367)+0.06292), fitted to the rated current based on inductance change, 730 mA (L within -30 %, p2), with the wound-ferrite curve shape of TDK VLCF4028T-101MR33-2; saturation ESTIMATED from Isat (no curve): wound-ferrite shape (VLCF4028T-101M fit: n 4.367, floor 0.063) anchored at L -30 % at 730 mA.
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/inductor/JELF243A-0142_PDF_INDUCTOR
+.subckt LQH2MPN6R8MGRL 1 2
+R1 1 a 0.72
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=6.8e-06*(0.93708/(1+pow(abs(i(VL1s))/0.8674,4.367))+0.06292)*v(L1x)
+C1 1 2 3.04085e-12
+R2 1 2 44861.9
+.ends

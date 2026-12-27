@@ -1,0 +1,63 @@
+{
+  "mpn": "S25FL064LABNFA010",
+  "symbol": "S25FL064LABNFA010",
+  "part_type": "Memory",
+  "datasheet": {
+    "file": "datasheets/S25FL064LABNFA010.pdf",
+    "url": "https://www.infineon.com/assets/row/public/documents/10/49/infineon-s25fl064l-64-mbit-8-mbyte-3-datasheet-en.pdf"
+  },
+  "sources": {
+    "Case/Package": "p161 ordering part number: AB = 108 MHz, N = USON 4x4 / WSON 5x6, F = Pb/halogen free, A = automotive AEC-Q100 grade 3, 01 = 8-contact WSON footprint, 0 = tray; p162 Table 59 NFA with models 01, 04 (04 = USON); p166 WND008 drawing 5.0 × 6.0 × 0.8 mm, 4.0 × 3.4 mm E-pad",
+    "Min Operating Temperature": "p143 §11.4.2: automotive grade 3 (A) ambient TA -40..+85 °C",
+    "Max Operating Temperature": "p143, ambient",
+    "Supply Voltage Range": "p143 §11.4.1: VCC 2.7..3.6 V",
+    "Max Clock": "p161 speed AB = 108 MHz SDR and 54 MHz DDR; p3 Quad I/O read 108 MHz",
+    "Density": "p161: 064 = 64 Mb",
+    "Interface": "p2 features: SPI multi-I/O (single, dual, quad, QPI)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Package from the ordering code: ...N(package) F A(temp) 01(model) 0(tray) = WSON 5 x 6 mm (WND008) with exposed pad, AEC-Q100 grade 3. The old Description says '8-Pin SOIC' (wrong), and the old dimension fields (Length 4 mm, Width 4 mm, Terminal Pitch 800 µm, Height 600 µm) describe the USON 4 x 4 mm (UNF008), which is model 04 (S25FL064LABNFA040), not this part. Check the footprint 'LIB:S25FL064LABNFA010': WSON 5x6 has 1.27 mm pitch.",
+    "This is an automotive AEC-Q100 grade 3 part (temperature code A); the old fields have no AECQ field.",
+    "Old Memory Size '8MB' = 64 Mbit (kept as Density), old Memory Format 'FLASH' becomes Type 'NOR Flash', old Interface 'Serial' becomes 'SPI / Dual / Quad / QPI'.",
+    "fixed 12-25: Length 6 mm, Width 5 mm, Terminal Pitch 1.27 mm, Height max 0.8 mm (WND008 drawing p166; were the USON 4x4 values). Footprint confirmed right by the user.",
+    "12-26 (short fields): Max Clock was \"108 MHz @ SDR; 54 MHz @ DDR\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Case/Package: model code 01 with package N is read as WSON 5x6 (Table 58/59 allow 01 and 04 for N; 04 = USON 4x4). The old dimension fields say 4 x 4 mm; the user should confirm which package was actually bought."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:7171f537f91fe2129d5ea5fe92c0b11c82aeca2e18f6dfa4b3baaef150063b05",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:008c6585e790aaeab37bdc0605460757538225d93ab14e89a77254db8986d737",
+      "committed": false
+    }
+  ]
+}

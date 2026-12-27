@@ -1,0 +1,59 @@
+{
+  "mpn": "WR04X103JTL",
+  "symbol": "WR04X103JTL",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/Walsin_WR_series.pdf",
+    "url": "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
+  },
+  "sources": {
+    "Power": "p3 quick reference data, WR04 (0402): 1/16 W @ Tamb 70 °C",
+    "Voltage Rating": "p3, WR04 max. operation voltage (RCWV) 50 V; overload 100 V",
+    "Temperature Coefficient": "p3, 10 Ω < R ≤ 10 MΩ: ±100 ppm/°C",
+    "Case/Package": "p4 dimensions, WR04: 1.00 × 0.50 × 0.35 mm",
+    "Min Operating Temperature": "p3 operation temperature -55 to +155 °C",
+    "Max Operating Temperature": "p3",
+    "Resistance": "p4 catalogue number: 103_ = 10 kΩ, J = 5 %",
+    "Tolerance": "p4 catalogue number",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old field Temperature Coefficient (ppm/Cel) \"200\" disagrees with the datasheet: WR04 10 Ω < R ≤ 10 MΩ is ±100 ppm/°C for 1 % and 5 % alike (p3). Datasheet wins.",
+    "Datasheet is the Mouser copy of the Walsin WR approval sheet ASC_WR_V33 (Aug 2025). RCWV is sqrt(P × R) or 50 V, whichever is lower."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:748049cbe22e03275862814900969c28f551d9a8fbedf5fb9394ee8f02e5f0ab",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c63017b6ccfe3d7cea62b5dc370af160aa55b72d90f5767dee91f7c7ff0119ac",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "title": "Gantry Z \u002B vacuum R driver",
+  "summary": "Drives the Z stepper and the two vacuum R steppers of the PnP gantry from 24 V, controlled over CAN-FD by an STM32G431.",
+  "requirements": [
+    {
+      "name": "Supply",
+      "value": "24 V on the 4-pin power \u002B CAN connector",
+      "assumed": false
+    },
+    {
+      "name": "Motors",
+      "value": "Z NEMA17, R1 and R2 NEMA8 or NEMA11, all within the TMC2209 limit",
+      "assumed": false
+    },
+    {
+      "name": "Control",
+      "value": "CAN-FD",
+      "assumed": false
+    },
+    {
+      "name": "Inputs",
+      "value": "Z endstop only, no R index",
+      "assumed": false
+    },
+    {
+      "name": "Motor supply currents",
+      "value": "Z 0.7 A, R1 and R2 0.25 A each from 24 V",
+      "assumed": true
+    }
+  ],
+  "blocks": [
+    {
+      "id": "conn",
+      "name": "24 V \u002B CAN connector",
+      "kind": "",
+      "part": "BM04B-SRSS-TB(LF)(SN)"
+    },
+    {
+      "id": "prot",
+      "name": "Input Protection",
+      "kind": "",
+      "part": "LTC4368CDD-2#PBF"
+    },
+    {
+      "id": "buck",
+      "name": "5V Buck",
+      "kind": "",
+      "part": "AP63205WU-7"
+    },
+    {
+      "id": "ldo",
+      "name": "3V3 LDO",
+      "kind": "",
+      "part": "TLV77733PDBVR"
+    },
+    {
+      "id": "can",
+      "name": "CAN-FD",
+      "kind": "",
+      "part": "TJA1051TK/3/1J"
+    },
+    {
+      "id": "mcu",
+      "name": "MCU",
+      "kind": "",
+      "part": "STM32G431KBU3"
+    },
+    {
+      "id": "z",
+      "name": "Z Driver",
+      "kind": "",
+      "part": "TMC2209-LA"
+    },
+    {
+      "id": "r1",
+      "name": "R1 Driver",
+      "kind": "",
+      "part": "TMC2209-LA"
+    },
+    {
+      "id": "r2",
+      "name": "R2 Driver",
+      "kind": "",
+      "part": "TMC2209-LA"
+    },
+    {
+      "id": "end",
+      "name": "Z Endstop",
+      "kind": "",
+      "part": "BM02B-SRSS-TB(LF)(SN)"
+    },
+    {
+      "id": "swd",
+      "name": "SWD \u002B debug UART",
+      "kind": "",
+      "part": "FTSH-107-01-L-DV-K"
+    }
+  ],
+  "links": [
+    {
+      "from": "conn",
+      "to": "prot",
+      "label": "24V_IN"
+    },
+    {
+      "from": "prot",
+      "to": "buck",
+      "label": "24V_MAIN"
+    },
+    {
+      "from": "buck",
+      "to": "ldo",
+      "label": "5V0"
+    },
+    {
+      "from": "conn",
+      "to": "can",
+      "label": "CAN_H, CAN_L"
+    },
+    {
+      "from": "can",
+      "to": "mcu",
+      "label": "CAN_TX, CAN_RX"
+    },
+    {
+      "from": "mcu",
+      "to": "z",
+      "label": "STEP, DIR, DIAG, TMC_UART addr 0"
+    },
+    {
+      "from": "mcu",
+      "to": "r1",
+      "label": "STEP, DIR, DIAG, TMC_UART addr 1"
+    },
+    {
+      "from": "mcu",
+      "to": "r2",
+      "label": "STEP, DIR, DIAG, TMC_UART addr 2"
+    },
+    {
+      "from": "end",
+      "to": "mcu",
+      "label": "Z_ENDSTOP"
+    },
+    {
+      "from": "swd",
+      "to": "mcu",
+      "label": "SWD, UART"
+    }
+  ],
+  "rails": [
+    {
+      "name": "24V_IN",
+      "volts": 24,
+      "from": "",
+      "kind": "input",
+      "part": "",
+      "loads": []
+    },
+    {
+      "name": "24V_MAIN",
+      "volts": 24,
+      "from": "24V_IN",
+      "kind": "switch",
+      "part": "LTC4368CDD-2#PBF",
+      "maxAmps": 2.5,
+      "loads": [
+        {
+          "name": "Z motor",
+          "amps": 0.7
+        },
+        {
+          "name": "R1 motor",
+          "amps": 0.25
+        },
+        {
+          "name": "R2 motor",
+          "amps": 0.25
+        }
+      ]
+    },
+    {
+      "name": "5V0",
+      "volts": 5,
+      "from": "24V_MAIN",
+      "kind": "buck",
+      "part": "AP63205WU-7",
+      "efficiency": 0.85,
+      "maxAmps": 2,
+      "loads": [
+        {
+          "name": "CAN transceiver",
+          "amps": 0.07
+        }
+      ]
+    },
+    {
+      "name": "3V3",
+      "volts": 3.3,
+      "from": "5V0",
+      "kind": "ldo",
+      "part": "TLV77733PDBVR",
+      "dropoutVolts": 0.585,
+      "maxAmps": 1,
+      "loads": [
+        {
+          "name": "MCU",
+          "amps": 0.06
+        },
+        {
+          "name": "LEDs, endstop, driver logic",
+          "amps": 0.02
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "mpn": "STM32G431KBU3",
+      "manufacturer": "",
+      "block": "mcu",
+      "function": "MCU with CAN-FD",
+      "reason": "Used in OpticalSensor; the same on both new boards",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "TMC2209-LA",
+      "manufacturer": "",
+      "block": "z",
+      "function": "Stepper driver",
+      "reason": "Same as the main PnP board",
+      "quantity": 3,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "TJA1051TK/3/1J",
+      "manufacturer": "",
+      "block": "can",
+      "function": "CAN-FD transceiver",
+      "reason": "Same as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "LTC4368CDD-2#PBF",
+      "manufacturer": "",
+      "block": "prot",
+      "function": "Input protection",
+      "reason": "Same as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "AP63205WU-7",
+      "manufacturer": "",
+      "block": "buck",
+      "function": "5 V buck",
+      "reason": "Same as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "TLV77733PDBVR",
+      "manufacturer": "",
+      "block": "ldo",
+      "function": "3.3 V LDO",
+      "reason": "Same as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    },
+    {
+      "mpn": "ECS-250-12-33B2Q-JES-TR3",
+      "manufacturer": "",
+      "block": "mcu",
+      "function": "25 MHz crystal",
+      "reason": "Same as the main PnP board",
+      "quantity": 1,
+      "alternates": [],
+      "datasheet": ""
+    }
+  ],
+  "open": [
+    "Final power \u002B CAN connector, rated at least 2.5 A per contact.",
+    "Motor part numbers, to set the run currents."
+  ],
+  "watch": [
+    "The JST SH placeholder is rated 1.0 A per contact, but about 1.24 A is needed: do not run all motors at full current through it.",
+    "Stepper sense resistors are 110 mOhm: 1.77 A RMS at full scale, set lower over UART.",
+    "Input sense resistor is 20 mOhm: trips at 2.5 A typical.",
+    "Overvoltage cut-off is 27.6 V, below the TMC2209\u0027s 29 V; the main PnP board cuts off at 31.9 V.",
+    "The LTC4368-2 disconnects on reverse current, so braking energy stays on this board\u0027s 24 V bus."
+  ]
+}

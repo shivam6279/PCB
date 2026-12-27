@@ -1,0 +1,65 @@
+{
+  "mpn": "EMZA350ADA220ME61G",
+  "symbol": "EMZA350ADA220ME61G",
+  "part_type": "Capacitor Electrolytic",
+  "datasheet": {
+    "file": "datasheets/EMZA350ADA220ME61G.pdf",
+    "url": "http://www.chemi-con.co.jp/cgi-bin/CAT_DB/SEARCH/cat_db_al.cgi?e=e&j=p&pdfname=mza"
+  },
+  "sources": {
+    "Capacitance": "p2 Standard Ratings (35 V, 22 µF, E61)",
+    "Tolerance": "p1",
+    "Voltage Rating": "p2",
+    "ESR": "p1 tan δ 0.12 max at 120 Hz: ESR = tan δ / (2π·120 Hz·22 µF) = 7.2 Ω max; p2 gives impedance 0.70 Ω max at 100 kHz, 20 °C",
+    "Ripple Current": "p2 Rated ripple current (105 °C, 100 kHz)",
+    "Leakage Current": "p1 I = 0.01CV or 3 µA, whichever greater (0.01 x 22 x 35)",
+    "Lifetime @ Temperature": "p1 Endurance D61 to JA0: 2,000 h at 105 °C",
+    "Min Operating Temperature": "p1",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p1 Dimensions, size code E61 (φD 5, L 5.8, base 5.3 x 5.3)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "The datasheet gives no ESR at 100 kHz, only impedance 0.70 Ω max (old \"Impedance\" field 700 mΩ agrees). ESR field is the 120 Hz value from tan δ; the fit uses 0.70 Ω (at 100 kHz the impedance is almost all ESR: Xc = 0.07 Ω).",
+    "Ripple at 120 Hz is 0.40 x 160 mA = 64 mA (p2 multipliers), as the old low-frequency field says.",
+    "Datasheet address kept as the old field (Chemi-Con catalog CGI, pdfname=mza); the group file's PDF came from farnell 1793200 (the same MZA series pages).",
+    "No maker SPICE model (Chemi-Con publishes none). Fitted."
+  ],
+  "unsure": [
+    "ESR: derived from the maximum tan δ, not stated directly."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/EMZA350ADA220ME61G.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": "Obsolete"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:258629b7eafade15e80f23ad29673cce5ea53733bf3f4458cf39152415dd2e7a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:bd86ab6ef768b77119a1b2057cb8f168b6816b7c0b0738f45053ebe204804105",
+      "committed": false
+    }
+  ]
+}

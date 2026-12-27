@@ -1,0 +1,62 @@
+{
+  "mpn": "ECS-120-10-36Q-ES-TR",
+  "symbol": "ECS-120-10-36Q-ES-TR",
+  "part_type": "Crystal",
+  "datasheet": {
+    "file": "datasheets/ECS-120-10-36Q-ES-TR.pdf",
+    "url": "https://ecsxtal.com/store/pdf/ECX-2236Q.pdf"
+  },
+  "sources": {
+    "Frequency": "part number 120 = 12.000 MHz",
+    "Frequency Tolerance": "p1, standard ±30 ppm at +25 °C (blank option)",
+    "Frequency Stability": "p1, option E ±50 ppm, -40 to +125 °C",
+    "Load Capacitance": "part number -10- = 10 pF",
+    "ESR": "p1, 12.000–15.999 MHz: 150 Ω max",
+    "Drive Level": "p1, 10 µW typ, 100 µW max",
+    "Min Operating Temperature": "p1, option S: -40 to +125 °C",
+    "Max Operating Temperature": "p1, option S",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old ESR field was \"50\" (no unit, wrong): the datasheet gives 150 Ω max at 12 MHz, as the other old field said; that duplicate is dropped.",
+    "Pads 1 and 3 are the crystal (interchangeable), 2 and 4 GND (lid); the model uses pins 1 and 3 only.",
+    "Fitted model: ESR is the max (no typical given), C0 5 pF is the datasheet value, C1 not given so the template uses 10 fF; check oscillator margin with the real ESR."
+  ],
+  "unsure": [
+    "ESR, Drive Level: field holds the datasheet max"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/ECS_120_10_36Q_ES_TR.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:928fb0f84fc6b2059cc3c90ef3ea26e1679614afe2c642c588da87ba83dab267",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:7cd36b744d2792825540dea19ddc742090a786595df110989589ecdb99b077cd",
+      "committed": false
+    }
+  ]
+}

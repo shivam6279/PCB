@@ -1,0 +1,8 @@
+* 12061C225K4T2A: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-06 F, ESR 0.00503 Ω, ESL 1.07e-09 H, DC bias C/(1+(V/33.4965 V)^1.4).
+* Terminals: 1 2. Datasheet: https://datasheets.kyocera-avx.com/AutoMLCC.pdf
+.subckt 12061C225K4T2A 1 2
+R1 1 a 0.00503
+L1 a b 1.07e-09
+C1 b 2 C='2.2e-06/(1+pow(abs(v(b,2))/33.4965,1.4))'
+.ends

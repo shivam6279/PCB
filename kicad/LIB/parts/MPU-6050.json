@@ -1,0 +1,74 @@
+{
+  "mpn": "MPU-6050",
+  "symbol": "MPU-6050",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/MPU-6050.pdf",
+    "url": "https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf"
+  },
+  "sources": {
+    "Range": "PS-MPU-6000A rev 3.1 p12 FS_SEL 0-3, p13 AFS_SEL 0-3",
+    "Accuracy": "p12 sensitivity scale factor tolerance, initial ZRO tolerance; p13 initial calibration tolerance, zero-g initial calibration",
+    "Resolution": "p12-13 ADC word length and sensitivity scale factor",
+    "Interface": "p15 I2C operating frequency 400 kHz, I2C address 1101000 (AD0 = 0); p21 pin table",
+    "Supply Voltage Range": "p14 VDD operating voltages, VLOGIC 1.71 V to VDD",
+    "Supply Current": "p14 normal operating current, typ",
+    "Min Operating Temperature": "p14 specified temperature range",
+    "Max Operating Temperature": "p14",
+    "Case/Package": "p7 / p10 QFN 4x4x0.9 mm",
+    "Datasheet": "datasheet_url (the MPU-6000/6050 product specification, rev 3.1 in LIB is PS-MPU-6000A-00)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "SYMBOL LACKS PIN 22 CLKOUT (system clock output, p21). Pins 19 and 21 are RESV (do not connect) and 2-5, 14-17 NC: leaving them out is fine. The other symbol pins (1 CLKIN, 6 AUX_DA, 7 AUX_CL, 8 VLOGIC, 9 AD0, 10 REGOUT, 11 FSYNC, 12 INT, 13 VDD, 18 GND, 20 CPOUT, 23 SCL, 24 SDA, 25 EP) agree with p21.",
+    "Needs 0.1 µF on REGOUT and 2.2 nF on CPOUT (charge pump), see the typical operating circuit (section 7.2). Tie CLKIN and FSYNC to GND when unused. VLOGIC must never exceed VDD.",
+    "Accelerometer only 500 µA; low power 10–110 µA; idle 5 µA (p14). Gyro noise 0.005 °/s/√Hz, accel 400 µg/√Hz (p12-13).",
+    "Old Min/Max Supply Voltage (2.375 / 3.46 V) agree and are now in Supply Voltage Range: dropped. Old Mounting Technology \"SMD\" set to \"Surface Mount\". Old Sensor Type \"IMU\" extended. Old temperature fields read \"85Â°C\" / \"-40Â°C\" (a UTF-8 °C read as Latin-1); replaced.",
+    "fixed 12-25: pin 22 CLKOUT added, right side under INT (datasheet p21).",
+    "12-25 (libfix2): Footprint IC_MPU6050: solder paste removed from the exposed die pad (pad 25 keeps its copper and mask opening): InvenSense PS-MPU-6000A p47, 11.4.2 \"The exposed die pad is not required for heat sinking, and should not be soldered to the PCB ... There is no electrical connection between the pad and the CMOS\". Pin 25 EP kept: both placed MPU-6050s wire it",
+    "12-26 (short fields): Supply Voltage Range was \"2.375–3.46 V (VDD); 1.71 V–VDD (VLOGIC)\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": "Obsolete"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:30e31b878ba673cc8eb8ccdd2db4090581281db20fec1d7912d779f13566611f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:f3296fa17d0a70bc4968df2b8a25f82e78c4b06b2249f373b871836dfbb84a48",
+      "committed": false
+    },
+    {
+      "rev": 3,
+      "date": "2026-12-25 23:40",
+      "message": "Footprint IC_MPU6050: solder paste removed from the exposed die pad (pad 25 keeps its copper and mask opening): InvenSense PS-MPU-6000A p47, 11.4.2 \"The exposed die pad is not required for heat sinking, and should not be soldered to the PCB ... There is no electrical connection between the pad and the CMOS\". Pin 25 EP kept: both placed MPU-6050s wire it",
+      "what": "",
+      "fingerprint": "v1:7fed862688c27b8107bdb7bbf9777b58c5aea36d0e95a3d254a1e3684a2da44f",
+      "committed": false
+    }
+  ]
+}

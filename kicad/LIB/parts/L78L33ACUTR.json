@@ -1,0 +1,61 @@
+{
+  "mpn": "L78L33ACUTR",
+  "symbol": "L78L33ACUTR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/L78L33ACUTR.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/l78l.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p9 table 12, output-voltage test range VI 5.3–20 V",
+    "Input Voltage Abs Max": "p4 table 1",
+    "Output Voltage": "p9, 3.168–3.432 V at 25 °C",
+    "Output Current Max": "p4",
+    "Dropout": "p9 typ",
+    "Quiescent Current": "p9 typ, TJ 25 °C",
+    "PSRR": "p9 SVR typ (min 41 dB)",
+    "Output Capacitor Required": "p1 \"no external components are required\"; CI 0.33 µF, CO 0.1 µF test circuit",
+    "Min Operating Temperature": "p4, operating junction 0–125 °C for L78LxxAC",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "TEMPERATURE: the AC suffix is specified for junction 0–125 °C only (p4); the old Min Operating Temperature -40°C belongs to the AB suffix (L78L33ABUTR). Use L78L33ABUTR if -40 °C is needed.",
+    "Old Min Supply Voltage 5.3V is the lowest tested input, i.e. ~2 V dropout.",
+    "Quiescent current 6 mA is high for a 3.3 V/100 mA rail; it is not a low-Iq part."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "ST publishes no SPICE model for the L78L (the product page lists EDA symbols, footprints and 3D models only)."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8b3e5ab8d610aaba1f275d8660824633253672b5e700d2655eed1555897a78e3",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0a8d4ccd2cbdb09dc72592f7a87283d634c0a5fe8be9111e1025fdf05dab74f1",
+      "committed": false
+    }
+  ]
+}

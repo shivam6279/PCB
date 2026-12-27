@@ -1,0 +1,8 @@
+* GRM155R71H473KE14D: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 4.7e-08 F, ESR 0.0293 Ω, ESL 3.4e-10 H, DC bias C/(1+(V/24.8313 V)^1.95).
+* Terminals: 1 2. Datasheet: https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM155R71H473KE14-01A-EN_PDF_CERAMICCAPACITORSMD
+.subckt GRM155R71H473KE14D 1 2
+R1 1 a 0.0293
+L1 a b 3.4e-10
+C1 b 2 C='4.7e-08/(1+pow(abs(v(b,2))/24.8313,1.95))'
+.ends

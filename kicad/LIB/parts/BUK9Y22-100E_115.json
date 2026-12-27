@@ -1,0 +1,105 @@
+{
+  "mpn": "BUK9Y22-100E,115",
+  "symbol": "BUK9Y22-100E,115",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/BUK9Y22-100E_115.pdf",
+    "url": "https://cdn.eicom.ru/media/PDF/3920987.pdf"
+  },
+  "sources": {
+    "Vds Max": "p2 table 5",
+    "Vgs Max": "p2 table 5, DC (±15 V pulsed)",
+    "Vgs(th) Min": "p5 table 7, Id 1 mA, 25 °C (typ 1.7 V)",
+    "Vgs(th) Max": "p5 table 7",
+    "Rds(on) Max": "p5, Id 15 A (typ 17.4 / 16.8 mΩ)",
+    "Id Max @ 25 °C": "p2, Vgs 5 V",
+    "Qg": "p5, typ, Id 15 A Vds 80 V",
+    "Ciss": "p6 typ",
+    "Coss": "p6 typ",
+    "Crss": "p6 typ",
+    "Body Diode Vsd": "p6 typ (max 1.2 V)",
+    "Qrr": "p6, Qr typ",
+    "Thermal Resistance J-C": "p4, Rth(j-mb) max, junction to mounting base",
+    "Power Dissipation": "p2",
+    "Min Operating Temperature": "p3, Tj",
+    "Max Operating Temperature": "p3, Tj",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj": {
+      "x_°C": [
+        -55,
+        0,
+        25,
+        60,
+        120,
+        175
+      ],
+      "y_norm": [
+        0.6,
+        0.82,
+        1.0,
+        1.4,
+        2.08,
+        2.7
+      ],
+      "page": 8
+    }
+  },
+  "notes": [
+    "Vgs is only ±10 V DC (logic-level part): do not drive it from a 12 V gate driver.",
+    "Datasheet address is a mirror (cdn.eicom.ru); Nexperia's own is https://assets.nexperia.com/documents/data-sheet/BUK9Y22-100E.pdf.",
+    "Pins 1, 2, 3 are all source: the model maps only pin 1 to SOURCE. Pin 5 = drain (mounting base).",
+    "Old field \"Pins = 4\" (4 leads + mounting base) left as is.",
+    "12-26 (short fields): Rds(on) Max was \"22 mΩ @ Vgs 5 V; 21.5 mΩ @ Vgs 10 V\"; the field keeps the first rating only.",
+    "12-26: Nexperia's own model (user download). In ngspice: Rds(on) 17.4 mΩ at Vgs 5 V and 16.8 mΩ at 10 V, 10 A (sheet typ 17.4 / 16.8), body diode 0.79 V at 10 A. The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/BUK9Y22_100E_115/BUK9Y22-100E.lib",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (Nexperia BUK9Y22-100E.lib, Transim 2013)",
+    "why": "",
+    "subckt": "BUK9Y22-100E",
+    "terminals": [
+      "DRAIN",
+      "GATE",
+      "SOURCE"
+    ],
+    "pins": {
+      "1": "SOURCE",
+      "4": "GATE",
+      "5": "DRAIN"
+    },
+    "fitted_file": "spice/BUK9Y22_100E_115.lib"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b320ebf031828e2eb648718abad896b7fc3a4981b24ce3da9b6f3fccaf387978",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:f728116d5fca9237abf948977e2ee9693f4d571312b34d21cc39a150419ba672",
+      "committed": false
+    }
+  ]
+}

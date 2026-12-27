@@ -1,0 +1,68 @@
+{
+  "mpn": "AG5712-LPB",
+  "symbol": "AG5712-LPB",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/AG5712-LPB.pdf",
+    "url": "https://www.mouser.com/datasheet/2/1048/Ag5700LPB_datasheet_minature_IEEE802_3At_24W_power-3435365.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p17 recommended operating conditions, VIN 40 / 52 / 57 V; UVLO 30–36 V",
+    "Input Voltage Abs Max": "p17 absolute maximum, DC supply voltage 60 V (p13: transients above 80 V may damage it)",
+    "Output Voltage Range": "p18 nominal 11.5–12.5 V; p8 table 4: 68 kΩ ADJ to +VDC gives 10.8 V (do not go lower), 0 Ω ADJ to -VDC gives 12.8 V",
+    "Output Current Max": "p18, Ag5712-LPB continuous current 2 A",
+    "Current Limit": "p13: over-current protection with hiccup retry about every 2 s, no threshold given",
+    "Switching Frequency": "not in the datasheet",
+    "Feedback Voltage": "not applicable (ADJ resistor table only)",
+    "Quiescent Current": "not in the datasheet",
+    "Min Operating Temperature": "p17 TOP -40 to 85 °C",
+    "Max Operating Temperature": "p17; full 24 W only to 70 °C (p10)",
+    "Case/Package": "p19 package dimensions A × B × C nominal",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Mounting Technology \"Panel\" is wrong: it is a surface-mount module (p19 land pattern). The datasheet writes the part Ag5712-LPB.",
+    "Needs two external bridge rectifiers on VIN+/VIN- and an output capacitor of 220–1000 µF (470 µF typ, 16 V min, low-ESR/polymer below 0 °C) close to the output pins (p5, p17). A 58 V TVS (SMAJ58A) across VIN is recommended (p13).",
+    "24 W continuous to 70 °C, derating above (p10); 42.5 V minimum input for full power at 25 °C (p18). If the PSE is Type 1 only 15.4 W is supplied.",
+    "TYP2-DET pulls low from VIN+ on a two-event classification (drive an optocoupler, it is on the PoE side of the isolation) (p7). Symbol pin 5 is named TYPE2_DET; the datasheet says TYP2-DET.",
+    "Pin 2 (-VDC) is internally connected to pin 10 per the datasheet text, though the package shows 6 pins (p4); check the footprint.",
+    "Efficiency 88.4 % peak, ripple 124 mVp-p with filter A, isolation 1500 V peak impulse (p18). Switching frequency, current limit and no-load input current are not given."
+  ],
+  "unsure": [
+    "Pin 2 'internally connected to pin 10' in the pin table: probably a datasheet copy error (6-pin package)"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "module; Silvertel publishes no SPICE model"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:aceb16532d621f2bf65a49216ab983390ce7ee05015e5ac5e16398b9dba71752",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:19ab6bc1cd75043d9ad8c2c6843e63b46593488fd3f6f49264fb23b4bacdb97e",
+      "committed": false
+    }
+  ]
+}

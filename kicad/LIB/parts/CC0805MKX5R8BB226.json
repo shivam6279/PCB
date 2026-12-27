@@ -1,0 +1,128 @@
+{
+  "mpn": "CC0805MKX5R8BB226",
+  "symbol": "CC0805MKX5R8BB226",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/CC0805MKX5R8BB226.pdf",
+    "url": "https://www.mouser.com/datasheet/2/447/yago_s_a0000439884_1-2286515.pdf"
+  },
+  "sources": {
+    "Manufacturer": "datasheet",
+    "Dielectric": "spec sheet CC0805MKX5R8BB226 datasheet ",
+    "Tolerance": "spec sheet CC0805MKX5R8BB226 datasheet ",
+    "Voltage Rating": "spec sheet CC0805MKX5R8BB226 datasheet ",
+    "Capacitance": "spec sheet CC0805MKX5R8BB226 datasheet ",
+    "Min Operating Temperature": "spec sheet -55/+85 °C",
+    "Case/Package": "spec sheet T 1.25 ±0.2 mm",
+    "Max Operating Temperature": "spec sheet -55/+85 °C",
+    "Mounting Technology": "SMD chip (datasheet)",
+    "Capacitance @ Rated Voltage": "YAGEO spec sheet CC0805MKX5R8BB226 p2 \"Capacitance Change vs. DC Voltage Bias\" (K-SIM simulation, read off the graph), typical",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0,
+        16.0,
+        17.0,
+        18.0,
+        19.0,
+        20.0,
+        21.0,
+        22.0,
+        23.0,
+        24.0,
+        25.0
+      ],
+      "y_%": [
+        0.0,
+        -10.64,
+        -21.28,
+        -32.8,
+        -45.2,
+        -57.6,
+        -64.16,
+        -70.72,
+        -75.34,
+        -78.02,
+        -80.7,
+        -82.44,
+        -84.18,
+        -85.92,
+        -87.66,
+        -89.4,
+        -89.92,
+        -90.44,
+        -90.96,
+        -91.48,
+        -92.0,
+        -92.4,
+        -92.8,
+        -93.2,
+        -93.6,
+        -94
+      ],
+      "source": "YAGEO spec sheet CC0805MKX5R8BB226 p2 \"Capacitance Change vs. DC Voltage Bias\" (K-SIM simulation, read off the graph) (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "Very strong DC bias (YAGEO spec sheet, K-SIM simulation): -58 % at 5 V, -81 % at 10 V, -94 % at the rated 25 V: only about 1.3 µF left at 25 V. Size for the working voltage.",
+    "No maker SPICE netlist (YAGEO: K-SIM graphs only). Fitted with points read off the exact-part spec sheet (maker\\CC0805MKX5R8BB226\\yageo_specsheet.pdf, from yageogroup.com/download/specsheet/CC0805MKX5R8BB226, p2).",
+    "Part number decoded from the series sheet datasheet : 0805, M = ±20 %, K = 7\" blister reel, X5R, 8 = 25 V, 226.",
+    "model.fit: ESR (about 2.6 mΩ at the 1 MHz |Z| minimum) and ESL (about 2.1 nH) read off the spec sheet graphs.",
+    "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
+    "Old Datasheet field (https://www.yageo.com/upload/media/product/productsearch/datasheet/mlcc/UPY-GPHC_X5R_4V-to-50V_25.pdf) replaced by the datasheet read here (https://www.mouser.com/datasheet/2/447/yago_s_a0000439884_1-2286515.pdf).",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest)."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage: read off a graph (±1 % of nominal)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/CC0805MKX5R8BB226.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:cc7c32cd056e6befdc34e8bbb9d2ac57cd5a58c72701fed0f573ac0231ae8214",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:3b08bba089ed37942b3aca8ba7b5998cdd6003c7c34d2e42aa28f2f082b0224f",
+      "committed": false
+    }
+  ]
+}

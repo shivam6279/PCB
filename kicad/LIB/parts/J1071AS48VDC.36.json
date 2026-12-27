@@ -1,0 +1,61 @@
+{
+  "mpn": "J1071AS48VDC.36",
+  "symbol": "J1071AS48VDC.36",
+  "part_type": "Relay",
+  "datasheet": {
+    "file": "datasheets/J1071AS48VDC.36.pdf",
+    "url": "https://www.citrelay.com/Catalog%20Pages/RelayCatalog/J107.pdf"
+  },
+  "sources": {
+    "Coil Resistance": "p1 coil data 48 VDC, 6400 Ω ±10 %, pick-up 36 V, release 4.8 V",
+    "Contact Form": "p2 ordering: 1A = SPST N.O., S = sealed, .36 = 0.36 W",
+    "Contact Current": "p1 UL contact ratings",
+    "Operate Time": "p1 coil data, operate 10 ms (release 10 ms)",
+    "Min Operating Temperature": "p1 -40 °C to +125 °C",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Contact Voltage lists the highest UL-rated switching voltages (277 V AC at 10 A, 30 V DC at 7 A); 15 A only at 125 V AC general purpose. DC loads above 30 V are not rated.",
+    "Pick-up 36 V DC max (75 %), release 4.8 V DC min (10 %); coil 0.36 W. AgSnO2 contacts, < 30 mΩ initial. Coil to contact 1500 V rms.",
+    "Old Datasheet field was empty; set to datasheet_url. Manufacturer was empty; set from the datasheet.",
+    "12-26 (short fields): Contact Current was \"15 A @ 125 V AC general purpose; 10 A @ 277 V AC; 7 A @ 30 V DC\"; the field keeps the first rating only.",
+    "12-26 (short fields): Contact Voltage was \"277 V AC; 30 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Operate Time: the coil table gives 10 ms without saying max or typ."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:96b3dcb7bf7ff5a52cd1ed3d7ff33d3136e36723a4581a42ce68a80f721a1fb9",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:61889745ef02505084abe922136be87a939a80785d7995049fb65e3a4c61d41c",
+      "committed": false
+    }
+  ]
+}

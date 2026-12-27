@@ -1,0 +1,68 @@
+{
+  "mpn": "B2972UDUG20D000214U1930",
+  "symbol": "B2972UDUG20D000214U1930",
+  "part_type": "LED",
+  "datasheet": {
+    "file": "datasheets/B2972UDUG20D000214U1930.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2507/B2972UDUG20D000214U1930%20V1.3.pdf"
+  },
+  "sources": {
+    "Forward Voltage": "p7 electro-optical characteristics, typ (max in notes); test current p4 shipped test conditions",
+    "Forward Current Max": "p7 absolute maximum ratings",
+    "Luminous Intensity": "p7 typical; bins p6",
+    "Wavelength": "p7 dominant wavelength λD (bins p6)",
+    "Min Operating Temperature": "p7 TOP",
+    "Max Operating Temperature": "p7 TOP",
+    "Case/Package": "p7 outline 1.6 x 0.8 x 0.5 mm, 4 pads",
+    "Mounting Technology": "p7",
+    "Datasheet": "datasheet_url (old field empty)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "SPICE: one die only. The dice share no pin (two anodes, two cathodes), and the fitted multi-colour template (\"channels\") is common anode only: it would join pins 1 and 4 inside the model, which is wrong whenever the two anodes are driven separately. So, as for B2972USNG20D000814U1930, the fitted model is Die1 (yellow-green (UG)) on pins 1 (A) and 2 (K), mapped by the datasheet, not by the wrong symbol pin names. Die2 (orange (UD), pins 4 A / 3 K) is not simulated: Vf 2.0 V typ @ 20 mA, about 1.91 V @ 5 mA (p8 curve). Harvatek publishes no SPICE models.",
+    "Vf max 2.4 V both colours; Vf bin E18 1.6–2.4 V (p6). Iv bins N/P/Q 28.5–112.5 mcd; wavelength bins UD 600–612 nm, UG 567.5–576.5 nm (p6).",
+    "Pulse forward current 100 mA (1/10 duty, 0.1 ms), power 48 mW each die (p7). Derate the forward current above 25 °C pad temperature to about 2 mA at 85 °C (p8 graph).",
+    "The p8 forward curve puts yellow-green slightly lower than the p7 table (about 2.04 V at 20 mA vs 2.1 V typ): the fit keeps the table value at 20 mA and takes the slope from the curve.",
+    "Old field \"Pins = 2\" is wrong (4 pads); old Forward Voltage \"2.1V\" replaced by the per-colour values.",
+    "Correction 12-24 (checked on the datasheet p7 polarity drawing): the symbol is RIGHT (pin 1 = cathode Die1, pin 2 = anode Die1, pin 3 = anode Die2, pin 4 = cathode Die2); an earlier note here said the LEDs were reversed, which was wrong. The model pin map was the error: Sim.Pins is now 1=K 2=A.",
+    "fixed 12-25: Pins field 2 -> 4 (4 pads); Sim.Pins 1=K 2=A unchanged.",
+    "12-25: both dice modelled (template \"dice\", models.py: separate-die LED, subckt terminals A1 K1 A2 K2, one fitted diode per die to its own colour's p7 table typ and forward curve); Sim.Pins 1=K1 2=A1 3=A2 4=K2."
+  ],
+  "unsure": [
+    "model: curves read off the p8 graph by colour (about ±0.01 V). Die 1 yellow-green keeps the curve shape moved up 0.05 V onto the p7 typ 2.1 V @ 20 mA (curve 2.05 V); die 2 orange moved 0.01 V onto 2.0 V."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/B2972UDUG20D000214U1930.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a7622e4b899eaa62a6f6fe7bb3c84620b9cea80ff78f72eeed0cfa835b7d7654",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d358b16e2721dfe9bf7934e202f1350f566b61d8b8ebf15bcb08665e58cf2240",
+      "committed": false
+    }
+  ]
+}

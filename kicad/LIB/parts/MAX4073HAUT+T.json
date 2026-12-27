@@ -1,0 +1,71 @@
+{
+  "mpn": "MAX4073",
+  "symbol": "MAX4073HAUT+T",
+  "part_type": "Current Sense Amplifier",
+  "datasheet": {
+    "file": "datasheets/MAX4073.pdf",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/max4073-max4073t.pdf"
+  },
+  "sources": {
+    "Gain": "p3, AV per version",
+    "Bandwidth": "p3, BW at VCC 12 V, CLOAD 5 pF",
+    "Common-Mode Range": "p2, VCMR",
+    "Offset Voltage": "p2, extrapolated VOS typ (no max)",
+    "Gain Error": "p3, gain accuracy max (typ ±1 %)",
+    "Supply Voltage Range": "p2, VCC operating range",
+    "Output Swing": "p2, OUT high voltage VCC - VOH 0.8 typ / 1.2 max V at Vsense 150 mV",
+    "Capacitive Load Max": "not given (specs at CLOAD 5 pF; output resistance 12 kΩ)",
+    "Min Operating Temperature": "p1 ordering information, -40 to +125 °C",
+    "Max Operating Temperature": "p1",
+    "Case/Package": "p1 ordering information, p9 pin configurations",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "MPN is incomplete: MAX4073 is not orderable. Pick the gain and package, e.g. MAX4073TAUT+T (20 V/V, SOT23-6), MAX4073FAUT+T (50 V/V) or MAX4073HAUT+T (100 V/V); the SC70 versions are 5-pin (…AXK+T).",
+    "Package mismatch: the symbol's pins (1 GND, 2 GND, 3 VCC, 4 RS+, 5 RS-, 6 OUT) are the SOT23-6 pinout, but the footprint is LIB:TI SC70-6 DCK. There is no 6-pin SC70 MAX4073; the 5-pin SC70 has a different pinout (1 OUT, 2 GND, 3 VCC, 4 RS+, 5 RS-). Use a SOT23-6 footprint (p9).",
+    "Full-scale sense voltage 150 mV; output resistance 12 kΩ (buffer it for an ADC with a sampling input); supply current 0.5 mA typ, 1.2 mA max; input bias RS+ 20 µA, RS- 40 µA typ (p2, p3).",
+    "Old Min/Max Supply Voltage repeat Supply Voltage Range and are dropped. Old Manufacturer \"Analog Devices (Maxim)\" becomes \"Analog Devices\".",
+    "No SPICE model published for the MAX4073.",
+    "made 12-25 from MAX4073: orderable SOT23-6 part, gain 100 V/V; footprint SOT-23-6 (was the SC70-6 DCK, which did not fit the SOT23 pinout).",
+    "12-26 (short fields): Bandwidth was \"1.6 MHz @ Vsense 100 mV; 600 kHz @ Vsense 6.25 mV\"; the field keeps the first rating only.",
+    "12-26 (short fields): Gain Error was \"±4.5 % @ 25 °C; ±6.5 % @ -40–125 °C (Vsense 10–100 mV)\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Gain, Bandwidth: depend on the gain version not chosen yet",
+    "Offset Voltage: only a typical value is given"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "no maker SPICE model; gain variant not chosen"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a1834cefaddec93ab00dbdd0bb0063147dec6877d3f18835a7b49df74632af23",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:038f078ac2472e379acab49f850d19a1179695cbd7e6730133268b842680fad2",
+      "committed": false
+    }
+  ]
+}

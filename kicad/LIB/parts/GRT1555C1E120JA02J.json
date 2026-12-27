@@ -1,0 +1,77 @@
+{
+  "mpn": "GRT1555C1E120JA02J",
+  "symbol": "GRT1555C1E120JA02J",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRT1555C1E120JA02J.pdf",
+    "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRT1555C1E120JA02-01A-EN_PDF_CERAMICCAPACITORSMD"
+  },
+  "sources": {
+    "Capacitance": "p2 Rated Value (GRT1555C1E120JA02-01A reference sheet)",
+    "Tolerance": "p2 Rated Value",
+    "Voltage Rating": "p2 Rated Value",
+    "Dielectric": "p2 Temperature Characteristics (Public STD code)",
+    "Min Operating Temperature": "p2 Operating Temp. Range",
+    "Max Operating Temperature": "p2 Operating Temp. Range",
+    "Case/Package": "p2 Type & Dimension (size code)",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange: 0 % change up to the rated voltage",
+    "Mounting Technology": "p2 Mounting Method (SMD chip)",
+    "Manufacturer": "p1",
+    "MPN": "p2 part numbering; package code J in the p2 Package table",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0,
+        25
+      ],
+      "y_%": [
+        0,
+        0
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC1Vrms"
+    }
+  },
+  "notes": [
+    "C0G: Murata SimSurfing shows no capacitance change with DC bias (0 % up to the rated voltage).",
+    "SPICE: Murata's own netlist (SimSurfing / murata.com netlist library v79), broadband 100 Hz-6 GHz equivalent circuit at 25 °C, 0 V DC bias.",
+    "Old Datasheet field was empty; now the Murata reference sheet address.",
+    "AEC-Q200 series (Murata GRT/GCM, automotive).",
+    "model.fit: ESR and ESL from Murata SimSurfing |Z| minimum (2536 MHz, 367 mΩ), bias points from SimSurfing."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/GRT1555C1E120JA02J/GRT1555C1E120JA02.mod",
+    "maker_file": "",
+    "url": "https://www.murata.com/en-us/tool/data/spicedata/netlist-mlcc (grt-n-v79 archive)",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b8f38d9a3d550fff263d7f246bf1b8ed9e79059fd1f3f185bd9cce925f528877",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:c920afb528187f786b2d454a7e0769b9db5cd5d7ad0898bb4999b44ddd06b705",
+      "committed": false
+    }
+  ]
+}

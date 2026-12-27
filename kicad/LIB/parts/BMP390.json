@@ -1,0 +1,62 @@
+{
+  "mpn": "BMP390",
+  "symbol": "BMP390",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/BMP390.pdf",
+    "url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp390-ds002.pdf"
+  },
+  "sources": {
+    "Range": "p7, operating pressure range, full accuracy",
+    "Accuracy": "p3 key features / p7-8, typ absolute ±0.50 hPa, relative ±0.03 hPa (700–1100 hPa, 25–40 °C)",
+    "Resolution": "p8, RP in highest resolution mode at lowest bandwidth",
+    "Interface": "p3, key features",
+    "Supply Voltage Range": "p7, VDD 1.65–3.6 V; VDDIO 1.2–3.6 V",
+    "Supply Current": "p3, key features; sleep IDDSL 1.4 µA at 1.8 V (p7); peak 730 µA max during pressure measurement",
+    "Min Operating Temperature": "p7, operational ambient -40 to +85 °C (full accuracy 0–65 °C)",
+    "Max Operating Temperature": "p7",
+    "Case/Package": "p3, 2.0 × 2.0 × 0.75 mm metal lid LGA, 10 pins",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Full accuracy only from 0 to 65 °C; the part works from -40 to 85 °C.",
+    "VDDIO (pin 1) supplies the interface, VDD (pin 10) the sensor; either order of power-up is allowed, but no interface pin may be held high while VDDIO is off (p11).",
+    "Abs max on VDD/VDDIO is 3.6 V, the same as the operating max: no margin for a 5 V rail.",
+    "12-26 (short fields): Supply Current was \"3.2 µA @ 1 Hz pressure and temperature; 1.4 µA @ sleep\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8b5a0aaacf93b2062a60e1187b27d5e0211a9939b9ec95571790900314b95c19",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ddb6bce776a44f31a1b8252552809578114e07a4495f1c6bbad7c2cd79ec8b4b",
+      "committed": false
+    }
+  ]
+}

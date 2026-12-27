@@ -1,0 +1,63 @@
+{
+  "mpn": "ECS-80-8-30Q-VS-TR",
+  "symbol": "ECS-80-8-30Q-VS-TR",
+  "part_type": "Crystal",
+  "datasheet": {
+    "file": "datasheets/ECS-80-8-30Q-VS-TR.pdf",
+    "url": "https://ecsxtal.com/store/pdf/ECX-53Q.pdf"
+  },
+  "sources": {
+    "Frequency": "part number 80 = 8.000 MHz",
+    "Frequency Tolerance": "p1, blank = ±30 ppm at +25 °C",
+    "Frequency Stability": "p1, option V ±150 ppm",
+    "Load Capacitance": "part number -8- = 8 pF",
+    "ESR": "p1, 8.000–11.999 MHz: 100 Ω max",
+    "Drive Level": "p1, 300 µW max",
+    "Min Operating Temperature": "p1, option S: -40 to +125 °C",
+    "Max Operating Temperature": "p1, option S",
+    "Case/Package": "p1, 3.2 x 5 x 1.1 mm ceramic",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Case/Package \"3.2x2.5\" was wrong: ECX-53Q is 5.0 x 3.2 x 1.1 mm (the old description says so too). Check the footprint.",
+    "Old Frequency Tolerance \"0.003%\" equals ±30 ppm; written in ppm now.",
+    "Fitted model: ESR is the max, C0 5 pF the datasheet value, C1 not given (template 10 fF)."
+  ],
+  "unsure": [
+    "ESR, Drive Level: field holds the datasheet max"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/ECS_80_8_30Q_VS_TR.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:663c5b5eb73ebca4a03067578b9a0a4dbf5384d402a6b88bf5c0ed8ec068a59f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:36cd86f38839b98869a4b0cdc2c9a0dd77466d3f866917706576f5f14faa21f9",
+      "committed": false
+    }
+  ]
+}

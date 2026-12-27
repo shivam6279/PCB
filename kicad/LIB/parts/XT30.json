@@ -1,0 +1,62 @@
+{
+  "mpn": "XT30",
+  "symbol": "XT30",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/XT30.pdf",
+    "url": "https://datasheet.lcsc.com/datasheet/pdf/ba32a477f0fac99ad6765808470a63b9.pdf?productCode=C428721"
+  },
+  "sources": {
+    "Current Rating per Contact": "p2 table 5: rated current 15 A (UL1977); instantaneous 30 A for 1 min",
+    "Voltage Rating": "p2 table 5: rated voltage DC 500 V",
+    "Min Operating Temperature": "p2 environmental: -20 to 120 °C",
+    "Pitch": "p3 installation hole diagram: 2 × Ø1.90 holes, 5.00 mm apart",
+    "Gender": "p2: product model XT30UPB30-M.G.* (M = male plug)",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old \"Max Current Rating\" 30 A is the 1-minute instantaneous current; the rated current is 15 A (temperature rise < 60 °C after 4 h at 15 A). Datasheet wins.",
+    "The datasheet is for XT30UPB30-M.G.*: male, gold plated, 3.0 mm solder tail; colour code * (Y yellow / B black). The library MPN \"XT30\" names only the family.",
+    "Contact resistance 1.20 mΩ; durability 100 mating cycles; IP40.",
+    "fixed 12-25: MPN/Value set to the Amass order code XT30UPB-M30.G.Y (catalog p10: male vertical PCB, 3.0 mm legs, gold, yellow; .N.B is the nickel black one). Library name kept so schematics keep their link."
+  ],
+  "unsure": [
+    "MPN: \"XT30\" is not a full Amass order code; the sheet is for XT30UPB30-M.G.* (male). If the board needs the female (XT30UPB-F), Gender is wrong."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "not carried",
+      "mouser": "not carried",
+      "maker": "Amass catalog (file 2026-02-07) p10 lists Item No. XT30UPB-M30.G.Y (UL); XT30UPB-M product page current, no status mark",
+      "maker_url": "https://www.china-amass.com/public/upload/20260207/7fa24f5a6f35ec66c7a115c07a34ab06.pdf"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:dd264680717265616a06a45acbf90260a50bfcfa0c916c5dd7a149258b634bb3",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:c1e5c2b888c301327fa0f4adbfe5d71f4e6020b972251b237c6e115b3b654884",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "mpn": "DRV8245SQRXZRQ1",
+  "symbol": "DRV8245SQRXZRQ1",
+  "part_type": "Motor Driver",
+  "datasheet": {
+    "file": "datasheets/DRV8245SQRXZRQ1.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/drv8245-q1.pdf?ts=1798087465400"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Input Voltage Range": "p12 ROC VVM",
+    "Input Voltage Abs Max": "p11 abs max VM",
+    "On Resistance": "p14 power FET parameters RHS_ON + RLS_ON, VQFN-HR, VVM 13.5 V; p1 32 mΩ",
+    "Current Limit": "p17 6.5.9 IOCP_HS/IOCP_LS",
+    "Quiescent Current": "p12 IVMQ, IVMS, VVM 13.5 V",
+    "Min Operating Temperature": "p12 ROC, ambient (Tj -40 to 150 °C)",
+    "Max Operating Temperature": "p12 ROC, ambient (Tj max 150 °C)",
+    "Case/Package": "p1, p71 addendum",
+    "Motor Type": "p1 Applications (automotive brushed DC motors, solenoids)",
+    "Supply Voltage Range": "p12 Recommended Operating Conditions, VVM",
+    "Output Current (RMS)": "TI DRV8245-Q1 p19 Table 6-1 (VQFN-HR): DC current capability 5.9 A without PWM, 4.8 A with PWM, 85 °C ambient, TJ rise to 150 °C, 40×40 mm 4-layer 2 oz board (simulation); IOUT max 32 A (p1, p4) is the peak",
+    "Peak Current": "p1 Features (IOUT Max = 32 A); p3 Table 4-1",
+    "Interface": "p1 Features and Description (SPI (S) variant)",
+    "Microstepping": "not applicable (DC motor H-bridge)",
+    "Rds(on)": "p14 6.5.5 Power FET Parameters, VQFN-HR: RHS_ON 15.6 + RLS_ON 15.2 mΩ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "This is an integrated H-bridge brushed-DC motor/solenoid driver; Power Switch is the closest Part Type in the list.",
+    "On Resistance is high-side + low-side in series (the current path through the bridge), as the datasheet front page gives it; values are the single (typical) column of the FET table.",
+    "IOUT max 32 A (p1); PWM up to 25 kHz.",
+    "S variant: SPI control (nSCS/SCLK/SDI/SDO), logic supply derived from VM, nSLEEP available.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default); model terminals with no symbol pin, left open: TJ_HSFET1, TJ_HSFET2, TJ_LSFET1, TJ_LSFET2, TJ_AVG, PWM_EXTEND, CLR_FLT.",
+    "12-25: Part Type Power Switch -> Motor Driver; fields filled from the datasheet",
+    "12-25 (fixes33, required fields): Output Current (RMS) = 5.9 A @ TA 85 °C, DC; 4.8 A @ TA 85 °C, 20 kHz PWM (TI thermal simulation, 4-layer board) (TI DRV8245-Q1 p19 Table 6-1 (VQFN-HR): DC current capability 5.9 A without PWM, 4.8 A with PWM, 85 °C ambient, TJ rise to 150 °C, 40×40 mm 4-layer 2 oz board (simulation); IOUT max 32 A (p1, p4) is the peak)",
+    "12-26 (short fields): Output Current (RMS) was \"5.9 A @ TA 85 °C, DC; 4.8 A @ TA 85 °C, 20 kHz PWM (TI thermal simulation, 4-layer board)\"; the field keeps the first rating only.",
+    "12-26 (short fields): Rds(on) was \"30.8 mΩ @ HS + LS, Tj 25 °C, IOUT 6 A; 60.8 mΩ @ Tj 150 °C\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "On Resistance: the extracted FET table has one value per row; taken as typical (front page quotes the 25 °C sum)"
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/DRV8245SQRXZRQ1/DRV8245SPWPQ1_TRANS.LIB",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/SLVMDV4",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5d348cfacf814df4625fbed63b4ddf9c2864c7c917ee8ec78a841518e40087dc",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ce221335da1618a5f127076556d91f814bccc98e26120755bd5138d265380f41",
+      "committed": false
+    }
+  ]
+}

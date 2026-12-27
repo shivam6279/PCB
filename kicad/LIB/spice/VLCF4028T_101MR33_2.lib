@@ -1,0 +1,12 @@
+* VLCF4028T-101MR33-2: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 0.0001 H, DCR 0.87 Ω, SRF 9.5e+06 Hz (Cp 2.80668e-12 F); saturates: L(I) = L0*(0.93708/(1+(|I|/0.3677 A)^4.367)+0.06292), fitted to the 101M L vs DC bias curve, p3 (log axis).
+* Terminals: 1 2. Datasheet: https://product.tdk.com/en/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_vlcf4028-2_en.pdf
+.subckt VLCF4028T_101MR33_2 1 2
+R1 1 a 0.87
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=0.0001*(0.93708/(1+pow(abs(i(VL1s))/0.3677,4.367))+0.06292)*v(L1x)
+C1 1 2 2.80668e-12
+R2 1 2 179071
+.ends

@@ -1,0 +1,16 @@
+* C0402C104K4RACAUTO: maker's network (C0402C104K4RACAUTO/C0402C104K4RACAUTO_KSIM.lib) with DC bias from KEMET K-SIM measured DC-bias data (C0402C104K4RACAUTO/ksim_vbias.json) (Kiluminium 2026-12-25)
+* DC bias: the network capacitors C0 -> C0/(1+(|V(1,6)|/12.5966 V)^2.33), V = DC voltage across the ports; scaled: C1; kept fixed (pad/fringe, under 1 % of the nominal C and under 1 nF): C2 1.5e-12 F.
+* V0/n fitted so the whole network's small-signal C at 1 kHz (ngspice) follows ksim_vbias.json up to 16 V; at 0 V the network is the maker's, unchanged. Everything below is the maker's file, only the C values above changed.
+* KEMET K-SIM netlist (C0402C104K4RACAUTO/C0402C104K4RACAUTO_SPICE_Model_1MHz_0V.CIR), unchanged between the .subckt lines; .subckt wrapper added by Kiluminium. Terminals: 1 and 6 of the K-SIM netlist.
+.subckt C0402C104K4RACAUTO_KSIM 1 6
+*C0402C104K4RACAUTO
+*Temp = 25?C, Bias = 0VDC, Center Frequency = 1000000 Hz
+*KEMET Model RLC Cerm
+R1 3 4 0.05780864134430885
+R2 2 5 2.1600000858306885
+R3 1 6 10000000000
+L1 1 2 2.5900001587864097E-11
+L2 2 3 4.921000301694178E-10
+C1 4 6 C='9.040507365e-08/(1+pow(abs(v(1,6))/12.5966,2.33))'
+C2 5 6 1.5E-12
+.ends C0402C104K4RACAUTO_KSIM

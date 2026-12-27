@@ -1,0 +1,60 @@
+{
+  "mpn": "WR04X7502FTL",
+  "symbol": "WR04X7502FTL",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/Walsin_WR_series.pdf",
+    "url": "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
+  },
+  "sources": {
+    "Power": "p3 quick reference data, WR04 (0402): 1/16 W @ Tamb 70 °C",
+    "Voltage Rating": "p3, WR04 max. operation voltage (RCWV) 50 V; overload 100 V",
+    "Temperature Coefficient": "p3, 10 Ω < R ≤ 10 MΩ: ±100 ppm/°C",
+    "Case/Package": "p4 dimensions, WR04: 1.00 × 0.50 × 0.35 mm",
+    "Min Operating Temperature": "p3 operation temperature -55 to +155 °C",
+    "Max Operating Temperature": "p3",
+    "Resistance": "p4 catalogue number: 7502 = 75 kΩ, F = 1 %",
+    "Tolerance": "p4 catalogue number",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old field AECQ \"Yes\": the Walsin WR approval sheet does not claim AEC-Q200 (consumer, EDP, telecom applications, p2). Check before relying on it.",
+    "Datasheet is the Mouser copy of the Walsin WR approval sheet ASC_WR_V33 (Aug 2025). RCWV is sqrt(P × R) or 50 V, whichever is lower.",
+    "fixed 12-25: AECQ = No (the Walsin WR sheet does not claim AEC-Q200)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:582c3a796469f0296f32e06a3758e6c0792835eb39c49fd8f2bbfb6278baaa4a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:828587c803aaac220d3dccf41c4de88a07032befba55f51aa23d83fa687d761a",
+      "committed": false
+    }
+  ]
+}

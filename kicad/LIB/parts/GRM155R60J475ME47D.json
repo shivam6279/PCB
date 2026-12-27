@@ -1,0 +1,124 @@
+{
+  "mpn": "GRM155R60J475ME47D",
+  "symbol": "GRM155R60J475ME47D",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/GRM155R60J475ME47D.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/490_Chip_Multilayer_CAT2021_MLCC.pdf"
+  },
+  "sources": {
+    "Capacitance": "Murata catalog C02E (Jan. 18 2021, the Digi-Key DatasheetUrl) p106 GRM Series part number list (1.0x0.5mm): 6.3Vdc X5R 4.7µF ±20% GRM155R60J475ME47#",
+    "Tolerance": "p106 part number list (±20%); p9 part numbering, tolerance code M",
+    "Voltage Rating": "p106 part number list (6.3Vdc); p9 part numbering, rated voltage code 0J = DC6.3V",
+    "Dielectric": "p8 part numbering, temperature characteristics code R6 = X5R (EIA)",
+    "Min Operating Temperature": "p8 temperature characteristics R6: operating temperature range -55 to 85°C",
+    "Max Operating Temperature": "p8 temperature characteristics R6: operating temperature range -55 to 85°C",
+    "Case/Package": "p7 part numbering, dimension code 15 = 1.0x0.5mm (EIA 0402)",
+    "Size / Dimension": "p7 dimension code 15 (1.0x0.5mm); text as Digi-Key writes it",
+    "Thickness (Max)": "Digi-Key parameter Thickness (Max); p8 thickness code 5 = 0.5mm nominal",
+    "Capacitance @ Rated Voltage": "Murata SimSurfing c_dcbias_capchange (capchange, 25.0degC, AC0.5Vrms), typical: -85.6% at 6.3V",
+    "Mounting Technology": "SMD chip (GRM series)",
+    "Manufacturer": "p1",
+    "MPN": "p106 (GRM155R60J475ME47#, # = package code); p9 packaging code D = 180mm reel taping",
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Lifecycle": "Digi-Key ProductStatus Active; Mouser carries it, no LifecycleStatus (978342 in stock, 2026-12-26)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        0.315,
+        0.63,
+        0.945,
+        1.26,
+        1.575,
+        1.89,
+        2.205,
+        2.52,
+        2.835,
+        3.15,
+        3.465,
+        3.78,
+        4.095,
+        4.41,
+        4.725,
+        5.04,
+        5.355,
+        5.67,
+        5.985,
+        6.3
+      ],
+      "y_%": [
+        0.0,
+        -1.22,
+        -7.14,
+        -15.65,
+        -25.06,
+        -34.24,
+        -42.59,
+        -49.86,
+        -56.03,
+        -61.2,
+        -65.5,
+        -69.1,
+        -72.13,
+        -74.72,
+        -76.96,
+        -78.91,
+        -80.64,
+        -82.17,
+        -83.51,
+        -84.65,
+        -85.56
+      ],
+      "source": "Murata SimSurfing c_dcbias_capchange, capchange, 25.0degC, AC0.5Vrms (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "Added 2026-12-26 for OpticalSensor C7: PMW3901MB-TXQT (U4) pin 4 VREG, \"Internal voltage output\" (PMW3901MB datasheet p2 pin table); its reference schematic (p15, PDF page 10, Figure 8) puts 4.7uF on VREG (with 100nF, C8), ceramic, as close to the pin as possible.",
+    "VREG voltage: the PMW3901MB datasheet gives none. It is an internal regulator output, below VDD (1.8-2.1V operating, 2.1V absolute max, p3), so 6.3V is 3x the highest VDD.",
+    "Chosen 2026-12-26 by the Digi-Key/Mouser APIs: 4.7µF 0402 X5R/X7R >=6.3V, Active, in stock, a maker already in LIB. The 10V Murata GRM155R61A475MEAAD and Samsung CL05A475MP5NRNC/KP5NRNC are Active but out of stock (Mouser 0); TDK C1005X5R1A475K050BC (10V, Mouser 3216) has only the TDK catalog behind a bot check (LIB index: \"chrome\"). Mouser shows 978342 of this part in stock.",
+    "DC bias (Murata SimSurfing, 25°C, typical): -40.3% at 1.8V, -45.3% at 2.0V (about 2.6µF left), -85.6% at the rated 6.3V (679nF).",
+    "Datasheet: the Mouser DataSheetUrl (GRM155R60J475ME47_01A.pdf) answers with a bot-check page and Murata's pim link with 403; the Digi-Key DatasheetUrl is Murata's full GRM catalog (288 pages, byte-identical to datasheets\\GRM033R61A225ME47D.pdf).",
+    "12-26: Murata's own netlist at DC 0 V, 25 °C (user download); about 3.74 µF at 1 kHz in ngspice. It has NO DC bias: this X5R 6.3 V part keeps about 679 nF at 6.3 V (field Capacitance @ Rated Voltage), so a DC-biased circuit sees far less than the model; a combined _bias.lib needs Murata's SimSurfing DC-bias curve (not downloaded)."
+  ],
+  "unsure": [
+    "Thickness (Max) 0.60mm is Digi-Key's; the catalog gives the thickness code (5 = 0.5mm nominal) only."
+  ],
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-26",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-26 19:30",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5157b622291c3f6a3a03d07576dd161dd8d2ec563561b5149d17cadfbd17eb7f",
+      "committed": false
+    }
+  ],
+  "model": {
+    "origin": "maker",
+    "file": "spice/GRM155R60J475ME47D/GRM155R60J475ME47_DC0V_25degC.mod",
+    "maker_file": "",
+    "url": "",
+    "source": "user download 12-26 (Murata SimSurfing netlist, DC 0 V, 25 °C, generated Nov 14 2025)",
+    "why": "",
+    "subckt": "GRM155R60J475ME47_DC0V_25degC",
+    "terminals": [
+      "port1",
+      "port2"
+    ],
+    "pins": {
+      "1": "port1",
+      "2": "port2"
+    },
+    "fitted_file": ""
+  }
+}

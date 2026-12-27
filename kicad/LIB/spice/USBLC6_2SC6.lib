@@ -1,0 +1,7 @@
+* USBLC6-2SC6: FITTED by Kiluminium from datasheet values, not the maker's model.
+* IS=1e-14 N=1 BV=6 IBV=1e-3 RS=2.2 CJO=2.5e-12.
+* Terminals: A K. Datasheet: https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+.subckt USBLC6_2SC6 A K
+D1 A K USBLC6_2SC6_D
+.model USBLC6_2SC6_D D(IS=1e-14 N=1 BV=6 IBV=1e-3 RS=2.2 CJO=2.5e-12)
+.ends

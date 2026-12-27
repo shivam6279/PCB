@@ -31,7 +31,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "0.01µF"
+			(property "Value" "10nF"
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -65,7 +65,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 0.01UF 250V X7R 0603"
+			(property "Description" "Ceramic capacitor 10 nF ±10 % 250 V X7R 0603, KEMET C1023 X7R automotive (AEC-Q200)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -74,28 +74,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "Voltage Rating" "00V"
-				(at 2.54 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.8288 1.8288)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "C0603C103KARACAUTO"
@@ -120,7 +98,7 @@
 					)
 				)
 			)
-			(property "Capacitance" "0.01µF"
+			(property "Capacitance" "10nF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -131,29 +109,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0603 (1608 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Device Package" "0603 (1608 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "399-17960-1-ND"
+			(property "Case/Package" "0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -208,7 +164,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -252,7 +219,7 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X7R"
+			(property "Dielectric" "X7R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -274,7 +241,95 @@
 					)
 				)
 			)
-			(property "Tolerance" "±10%"
+			(property "Tolerance" "10%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "250V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "1.32nF @ 250V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/C0603C103KARACAUTO_bias.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "C0603C103KARACAUTO_KSIM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -288,8 +343,7 @@
 			(symbol "C0603C103KARACAUTO_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -301,8 +355,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -314,8 +367,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -327,8 +379,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -400,7 +451,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "4.7 kOhms"
+			(property "Value" "4.7k"
 				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -423,7 +474,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.vishay.com/docs/20008/dcrcw.pdf"
+			(property "Datasheet" "https://www.vishay.com/docs/20008/dcrcw.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -434,7 +485,7 @@
 					)
 				)
 			)
-			(property "Description" "RES SMD 4.7K OHM 1% 1/10W 0603"
+			(property "Description" "Thick film chip resistor, 4.7 kΩ ±1 %, 0.1 W, 0603, Pb-bearing termination (not RoHS), power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -443,17 +494,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "CRCW06034K70FKTA"
@@ -467,7 +507,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0603 (1608 Metric)"
+			(property "Case/Package" "0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -479,28 +519,6 @@
 				)
 			)
 			(property "Composition" "Thick Film"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Device Package" "0603 (1608 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "541-3004-1-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -533,7 +551,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Vishay Dale"
+			(property "Manufacturer" "Vishay"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -545,6 +563,17 @@
 				)
 			)
 			(property "Manufacturer Series" "CRCW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "RoHS Compliant" "No"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -599,7 +628,7 @@
 					)
 				)
 			)
-			(property "Power" "0.1W, 1/10W"
+			(property "Power" "0.1W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -621,7 +650,7 @@
 					)
 				)
 			)
-			(property "Resistance" "4.7 kOhms"
+			(property "Resistance" "4.7kΩ"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -643,17 +672,6 @@
 					)
 				)
 			)
-			(property "Supplier Device Package" "0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Temperature Coefficient" "±100ppm/°C"
 				(at 0 0 0)
 				(show_name no)
@@ -665,7 +683,73 @@
 					)
 				)
 			)
-			(property "Tolerance" "±1%"
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "75V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -679,14 +763,8 @@
 			(symbol "CRCW06034K70FKTA_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -752,7 +830,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "DRV5011ADLPG"
+			(property "Value" ""
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -774,7 +852,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv5011.pdf?ts=1798100127310"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -785,7 +863,7 @@
 					)
 				)
 			)
-			(property "Description" "Digital Hall-effect latch, bipolar, 2.5-5.5V, TO-92 (LPG)"
+			(property "Description" "Digital Hall-effect latch, bipolar ±2 mT, 2.5-5.5 V, push-pull output, TO-92 (LPG)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -797,17 +875,17 @@
 				)
 			)
 			(property "MPN" "DRV5011ADLPG"
-				(at 0 0 0)
+				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.8288 1.8288)
 					)
+					(justify left bottom)
 				)
 			)
-			(property "Case/Package" "TO-92 (LPG)"
+			(property "Case/Package" "TO-92"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -829,18 +907,7 @@
 					)
 				)
 			)
-			(property "Max Operating Temperature" "125°C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Max Supply Voltage" "5.5V"
+			(property "Max Operating Temperature" "135°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -862,7 +929,7 @@
 					)
 				)
 			)
-			(property "Min Supply Voltage" "2.5V"
+			(property "Mounting Technology" "Through Hole"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -873,7 +940,7 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "Through Hole"
+			(property "Assembly" "Wave"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -906,7 +973,7 @@
 					)
 				)
 			)
-			(property "Sensor Type" "Hall latch"
+			(property "Sensor Type" "Hall-effect latch (bipolar)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -929,6 +996,105 @@
 				)
 			)
 			(property "ki_fp_filters" "*DRV5011ADLPG*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Sensor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Range" "BOP +2mT / BRP -2mT (typ), hysteresis 4mT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Accuracy" "BOP 0.6 to 3.8mT, BRP -3.8 to -0.6mT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Resolution" "-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Interface" "Push-pull digital output"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Voltage Range" "2.5–5.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supply Current" "2.3mA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1032,7 +1198,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "0.1µF"
+			(property "Value" "100nF"
 				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1055,7 +1221,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCG188R92A104KA03-01.pdf"
+			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188L8EL104KA07-01B-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1066,7 +1232,7 @@
 					)
 				)
 			)
-			(property "Description" "CAP CER 0.1UF 100V 0603 EPOXY"
+			(property "Description" "MLCC 0.1 µF ±10 % 100 V X8L 0603, Murata GCJ soft termination, automotive (AEC-Q200)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1077,18 +1243,7 @@
 					)
 				)
 			)
-			(property "ALTIUM_VALUE" "000uF"
-				(at 2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "MPN" "GCG188R92A104KA03D"
+			(property "MPN" "GCJ188L8EL104KA07D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1110,7 +1265,7 @@
 					)
 				)
 			)
-			(property "Capacitance" "0.1µF"
+			(property "Capacitance" "100nF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1121,7 +1276,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0603 (1608 Metric)"
+			(property "Case/Package" "0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1132,7 +1287,7 @@
 					)
 				)
 			)
-			(property "Device Package" "0603 (1608 Metric)"
+			(property "Features" "Soft Termination"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1143,7 +1298,7 @@
 					)
 				)
 			)
-			(property "DigiKey Part Number" "490-18197-1-ND"
+			(property "Manufacturer" "Murata"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1154,29 +1309,7 @@
 					)
 				)
 			)
-			(property "Features" "Epoxy Mountable"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Murata Electronics"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Series" "GCG"
+			(property "Manufacturer Series" "GCJ"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1209,7 +1342,18 @@
 					)
 				)
 			)
-			(property "Mounting Technology" "SMD"
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1253,17 +1397,6 @@
 					)
 				)
 			)
-			(property "Temperature Coefficient" "X8R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Thickness (Max)" "0.035\" (0.90mm)"
 				(at 0 0 0)
 				(show_name no)
@@ -1275,7 +1408,7 @@
 					)
 				)
 			)
-			(property "Tolerance" "±10%"
+			(property "Tolerance" "10%"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1297,11 +1430,98 @@
 					)
 				)
 			)
+			(property "Dielectric" "X8L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance @ Rated Voltage" "20.32nF @ 100V DC, 25°C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Capacitor Ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Library" "${KILU_LIB}/spice/GCJ188L8EL104KA07D.lib"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Name" "GCJ188L8EL104KA07D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=1 2=2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GCG188R92A104KA03D_1_0"
 				(polyline
 					(pts
-						(xy -2.032 0.508)
-						(xy 2.032 0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1313,8 +1533,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54)
-						(xy 0 0.508)
+						(xy 0 2.54) (xy 0 0.508)
 					)
 					(stroke
 						(width 0)
@@ -1326,8 +1545,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54)
-						(xy 0 -0.508)
+						(xy 0 -2.54) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1339,8 +1557,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -0.508)
-						(xy -2.032 -0.508)
+						(xy 2.032 -0.508) (xy -2.032 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -1412,7 +1629,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "220 Ohms"
+			(property "Value" "220"
 				(at -7.62 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1435,7 +1652,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.rohm.com/datasheet/SDR03EZPJ/sdr-e"
+			(property "Datasheet" "https://fscdn.rohm.com/jp/products/databook/datasheet/passive/resistor/chip_resistor/sdr-j.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1446,7 +1663,7 @@
 					)
 				)
 			)
-			(property "Description" "RES SMD 220 OHM 5% 0.3W 0603"
+			(property "Description" "Anti-surge thick film chip resistor, 220 Ω ±5 %, 0.4 W, 0603, AEC-Q200, power @ 70°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1455,17 +1672,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "ALTIUM_VALUE" "xOhm"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 2.1844 2.1844)
-					)
-					(justify left bottom)
 				)
 			)
 			(property "MPN" "SDR03EZPJ221"
@@ -1479,7 +1685,7 @@
 					)
 				)
 			)
-			(property "Case/Package" "0603 (1608 Metric)"
+			(property "Case/Package" "0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1491,28 +1697,6 @@
 				)
 			)
 			(property "Composition" "Thick Film"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Device Package" "0603 (1608 Metric)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "DigiKey Part Number" "511-1752-1-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1545,7 +1729,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Rohm Semiconductor"
+			(property "Manufacturer" "Rohm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1611,7 +1795,7 @@
 					)
 				)
 			)
-			(property "Power" "0.3W"
+			(property "Power" "0.4W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1622,7 +1806,7 @@
 					)
 				)
 			)
-			(property "Resistance" "220 Ohms"
+			(property "Resistance" "220Ω"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1644,17 +1828,6 @@
 					)
 				)
 			)
-			(property "Supplier Device Package" "0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Temperature Coefficient" "±200ppm/°C"
 				(at 0 0 0)
 				(show_name no)
@@ -1666,7 +1839,73 @@
 					)
 				)
 			)
-			(property "Tolerance" "±5%"
+			(property "Tolerance" "5%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mounting Technology" "Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Assembly" "Reflow"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "9.4V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Type" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Lifecycle" "Active"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Revision" "2"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1680,14 +1919,8 @@
 			(symbol "SDR03EZPJ221_1_0"
 				(polyline
 					(pts
-						(xy 5.08 0)
-						(xy 4.318 0.762)
-						(xy 3.556 0)
-						(xy 2.794 -0.762)
-						(xy 1.27 0.762)
-						(xy -0.254 -0.762)
-						(xy -1.778 0.762)
-						(xy -2.54 0)
+						(xy 5.08 0) (xy 4.318 0.762) (xy 3.556 0) (xy 2.794 -0.762) (xy 1.27 0.762) (xy -0.254 -0.762)
+						(xy -1.778 0.762) (xy -2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -1815,13 +2048,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Arrow_0_1"
 				(polyline
 					(pts
-						(xy -0.635 1.27)
-						(xy 0.635 1.27)
-						(xy 0 2.54)
-						(xy -0.635 1.27)
+						(xy -0.635 1.27) (xy 0.635 1.27) (xy 0 2.54) (xy -0.635 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1833,8 +2074,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 1.27)
+						(xy 0 0) (xy 0 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1947,11 +2187,21 @@
 					)
 				)
 			)
+			(property "Revision" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "Power_Ground_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -2.54)
-						(xy 2.54 -2.54)
+						(xy -2.54 -2.54) (xy 2.54 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -1963,8 +2213,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -3.302)
-						(xy 1.778 -3.302)
+						(xy -1.778 -3.302) (xy 1.778 -3.302)
 					)
 					(stroke
 						(width 0.254)
@@ -1976,8 +2225,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.016 -4.064)
-						(xy 1.016 -4.064)
+						(xy -1.016 -4.064) (xy 1.016 -4.064)
 					)
 					(stroke
 						(width 0.254)
@@ -1989,8 +2237,7 @@
 				)
 				(polyline
 					(pts
-						(xy -0.254 -4.826)
-						(xy 0.254 -4.826)
+						(xy -0.254 -4.826) (xy 0.254 -4.826)
 					)
 					(stroke
 						(width 0.254)
@@ -2002,8 +2249,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -2.54)
+						(xy 0 0) (xy 0 -2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -2646,6 +2892,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 223.52 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57bcbb9c-2a72-4072-8d13-1de4078e80ca")
 		)
@@ -2680,7 +2937,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.01µF"
+		(property "Value" "10nF"
 			(at 243.586 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2713,7 +2970,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.01UF 250V X7R 0603"
+		(property "Description" "Ceramic capacitor 10 nF ±10 % 250 V X7R 0603, KEMET C1023 X7R automotive (AEC-Q200)"
 			(at 241.3 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -2738,7 +2995,7 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
+		(property "Voltage Rating" "250V"
 			(at 241.3 137.16 0)
 			(effects
 				(font
@@ -2747,7 +3004,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "00V"
+		(property "Case/Package" "0603"
 			(at 241.3 137.16 0)
 			(effects
 				(font
@@ -2756,16 +3013,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
-			(at 241.3 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.01µF"
 			(at 241.3 137.16 0)
 			(effects
 				(font
@@ -2792,25 +3040,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.01µF"
-			(at 241.3 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 241.3 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-17960-1-ND"
+		(property "Capacitance" "10nF"
 			(at 241.3 137.16 0)
 			(effects
 				(font
@@ -2855,7 +3085,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 241.3 137.16 0)
 			(effects
 				(font
@@ -2900,13 +3130,112 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 241.3 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.32nF @ 250V DC, 25°C"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0603C103KARACAUTO_bias.lib"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0603C103KARACAUTO_KSIM"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 241.3 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -2972,6 +3301,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 193.04 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "456f53bb-d989-46f8-a6b7-10d3149ea4d8")
 		)
@@ -3006,7 +3346,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "4.7 kOhms"
+		(property "Value" "4.7k"
 			(at 224.536 101.346 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3028,7 +3368,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/20008/dcrcw.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20008/dcrcw.pdf"
 			(at 223.52 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3039,7 +3379,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 4.7K OHM 1% 1/10W 0603"
+		(property "Description" "Thick film chip resistor, 4.7 kΩ ±1 %, 0.1 W, 0603, Pb-bearing termination (not RoHS), power @ 70°C"
 			(at 223.52 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3064,7 +3404,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.1W"
 			(at 223.52 99.06 0)
 			(effects
 				(font
@@ -3073,7 +3413,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 223.52 99.06 0)
 			(effects
 				(font
@@ -3082,7 +3422,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 223.52 99.06 0)
 			(effects
 				(font
@@ -3091,7 +3431,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "4.7 kOhms"
 			(at 223.52 99.06 0)
 			(effects
 				(font
@@ -3118,24 +3458,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 223.52 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "541-3004-1-ND"
-			(at 223.52 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Features" "Automotive AEC-Q200"
 			(at 223.52 99.06 0)
 			(effects
@@ -3154,7 +3476,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Vishay"
 			(at 223.52 99.06 0)
 			(effects
 				(font
@@ -3217,7 +3539,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "4.7 kOhms"
+		(property "Resistance" "4.7kΩ"
 			(at 223.52 99.06 0)
 			(effects
 				(font
@@ -3235,7 +3557,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0603"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 223.52 99.06 0)
 			(effects
 				(font
@@ -3244,13 +3566,81 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "RoHS Compliant" "No"
 			(at 223.52 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 223.52 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 223.52 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 223.52 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 223.52 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 223.52 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 223.52 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3276,7 +3666,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DRV5011ADLPG"
+		(property "Value" ""
 			(at 200.66 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3298,7 +3688,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv5011.pdf?ts=1798100127310"
 			(at 200.66 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3309,7 +3699,7 @@
 				)
 			)
 		)
-		(property "Description" "Digital Hall-effect latch, bipolar, 2.5-5.5V, TO-92 (LPG)"
+		(property "Description" "Digital Hall-effect latch, bipolar ±2 mT, 2.5-5.5 V, push-pull output, TO-92 (LPG)"
 			(at 200.66 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3338,15 +3728,17 @@
 			)
 		)
 		(property "MPN" "DRV5011ADLPG"
-			(at 200.66 109.22 0)
+			(at 200.66 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
-		(property "Case/Package" "TO-92 (LPG)"
+		(property "Case/Package" "TO-92"
 			(at 200.66 109.22 0)
 			(effects
 				(font
@@ -3364,16 +3756,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "125°C"
-			(at 200.66 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Supply Voltage" "5.5V"
+		(property "Max Operating Temperature" "135°C"
 			(at 200.66 109.22 0)
 			(effects
 				(font
@@ -3383,15 +3766,6 @@
 			)
 		)
 		(property "Min Operating Temperature" "-40°C"
-			(at 200.66 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Supply Voltage" "2.5V"
 			(at 200.66 109.22 0)
 			(effects
 				(font
@@ -3427,13 +3801,123 @@
 				(hide yes)
 			)
 		)
-		(property "Sensor Type" "Hall latch"
+		(property "Sensor Type" "Hall-effect latch (bipolar)"
 			(at 200.66 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Wave"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Sensor"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Range" "BOP +2mT / BRP -2mT (typ), hysteresis 4mT"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Accuracy" "BOP 0.6 to 3.8mT, BRP -3.8 to -0.6mT"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resolution" "-"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Interface" "Push-pull digital output"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "2.5–5.5V"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Current" "2.3mA"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 200.66 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3493,6 +3977,17 @@
 			(at 193.04 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 193.04 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3573,6 +4068,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 193.04 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b41ce3ca-851e-4005-b05c-f96d7e94fcbb")
 		)
@@ -3607,7 +4113,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DRV5011ADLPG"
+		(property "Value" ""
 			(at 200.66 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3629,7 +4135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv5011.pdf?ts=1798100127310"
 			(at 200.66 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -3640,7 +4146,7 @@
 				)
 			)
 		)
-		(property "Description" "Digital Hall-effect latch, bipolar, 2.5-5.5V, TO-92 (LPG)"
+		(property "Description" "Digital Hall-effect latch, bipolar ±2 mT, 2.5-5.5 V, push-pull output, TO-92 (LPG)"
 			(at 200.66 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -3669,15 +4175,17 @@
 			)
 		)
 		(property "MPN" "DRV5011ADLPG"
-			(at 200.66 134.62 0)
+			(at 200.66 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
-		(property "Case/Package" "TO-92 (LPG)"
+		(property "Case/Package" "TO-92"
 			(at 200.66 134.62 0)
 			(effects
 				(font
@@ -3695,16 +4203,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "125°C"
-			(at 200.66 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Supply Voltage" "5.5V"
+		(property "Max Operating Temperature" "135°C"
 			(at 200.66 134.62 0)
 			(effects
 				(font
@@ -3714,15 +4213,6 @@
 			)
 		)
 		(property "Min Operating Temperature" "-40°C"
-			(at 200.66 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Supply Voltage" "2.5V"
 			(at 200.66 134.62 0)
 			(effects
 				(font
@@ -3758,13 +4248,123 @@
 				(hide yes)
 			)
 		)
-		(property "Sensor Type" "Hall latch"
+		(property "Sensor Type" "Hall-effect latch (bipolar)"
 			(at 200.66 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Wave"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Sensor"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Range" "BOP +2mT / BRP -2mT (typ), hysteresis 4mT"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Accuracy" "BOP 0.6 to 3.8mT, BRP -3.8 to -0.6mT"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resolution" "-"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Interface" "Push-pull digital output"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "2.5–5.5V"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Current" "2.3mA"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 200.66 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -3824,6 +4424,17 @@
 			(at 241.3 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 241.3 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3904,6 +4515,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 193.04 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4b53ae47-af43-409d-92c3-93672b1d8fc7")
 		)
@@ -3938,7 +4560,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 180.34 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3960,7 +4582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCG188R92A104KA03-01.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188L8EL104KA07-01B-EN_PDF_CERAMICCAPACITORSMD"
 			(at 187.96 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -3971,7 +4593,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 100V 0603 EPOXY"
+		(property "Description" "MLCC 0.1 µF ±10 % 100 V X8L 0603, Murata GCJ soft termination, automotive (AEC-Q200)"
 			(at 187.96 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -3996,15 +4618,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X8R"
-			(at 187.96 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 187.96 154.94 0)
 			(effects
@@ -4014,7 +4627,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 187.96 154.94 0)
 			(effects
 				(font
@@ -4023,7 +4636,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 187.96 154.94 0)
 			(effects
 				(font
@@ -4032,7 +4645,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GCG188R92A104KA03D"
+		(property "MPN" "GCJ188L8EL104KA07D"
 			(at 187.96 154.94 0)
 			(effects
 				(font
@@ -4050,7 +4663,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1µF"
+		(property "Capacitance" "100nF"
 			(at 187.96 154.94 0)
 			(effects
 				(font
@@ -4059,7 +4672,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
+		(property "Features" "Soft Termination"
 			(at 187.96 154.94 0)
 			(effects
 				(font
@@ -4068,7 +4681,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey Part Number" "490-18197-1-ND"
+		(property "Manufacturer" "Murata"
 			(at 187.96 154.94 0)
 			(effects
 				(font
@@ -4077,25 +4690,7 @@
 				(hide yes)
 			)
 		)
-		(property "Features" "Epoxy Mountable"
-			(at 187.96 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 187.96 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Series" "GCG"
+		(property "Manufacturer Series" "GCJ"
 			(at 187.96 154.94 0)
 			(effects
 				(font
@@ -4122,7 +4717,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 187.96 154.94 0)
 			(effects
 				(font
@@ -4167,13 +4762,112 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 187.96 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X8L"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "20.32nF @ 100V DC, 25°C"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCJ188L8EL104KA07D.lib"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCJ188L8EL104KA07D"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 187.96 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4239,6 +4933,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 223.52 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac9bccd7-3706-4d75-9928-666f87dd395b")
 		)
@@ -4273,7 +4978,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "220 Ohms"
+		(property "Value" "220"
 			(at 233.68 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4295,7 +5000,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rohm.com/datasheet/SDR03EZPJ/sdr-e"
+		(property "Datasheet" "https://fscdn.rohm.com/jp/products/databook/datasheet/passive/resistor/chip_resistor/sdr-j.pdf"
 			(at 231.14 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -4306,7 +5011,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 220 OHM 5% 0.3W 0603"
+		(property "Description" "Anti-surge thick film chip resistor, 220 Ω ±5 %, 0.4 W, 0603, AEC-Q200, power @ 70°C"
 			(at 231.14 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -4331,7 +5036,7 @@
 				)
 			)
 		)
-		(property "Power" "0.3W"
+		(property "Power" "0.4W"
 			(at 231.14 154.94 0)
 			(effects
 				(font
@@ -4340,7 +5045,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±5%"
+		(property "Tolerance" "5%"
 			(at 231.14 154.94 0)
 			(effects
 				(font
@@ -4349,7 +5054,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 231.14 154.94 0)
 			(effects
 				(font
@@ -4358,7 +5063,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "220 Ohms"
 			(at 231.14 154.94 0)
 			(effects
 				(font
@@ -4385,24 +5090,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 231.14 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "511-1752-1-ND"
-			(at 231.14 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Features" "Pulse Withstanding"
 			(at 231.14 154.94 0)
 			(effects
@@ -4421,7 +5108,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Rohm Semiconductor"
+		(property "Manufacturer" "Rohm"
 			(at 231.14 154.94 0)
 			(effects
 				(font
@@ -4475,7 +5162,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "220 Ohms"
+		(property "Resistance" "220Ω"
 			(at 231.14 154.94 0)
 			(effects
 				(font
@@ -4493,7 +5180,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0603"
+		(property "Temperature Coefficient" "±200ppm/°C"
 			(at 231.14 154.94 0)
 			(effects
 				(font
@@ -4502,13 +5189,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±200ppm/°C"
+		(property "Mounting Technology" "Surface Mount"
 			(at 231.14 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 231.14 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "9.4V"
+			(at 231.14 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 231.14 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 231.14 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 231.14 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4534,7 +5278,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.01µF"
+		(property "Value" "10nF"
 			(at 243.586 114.046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4567,7 +5311,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.01UF 250V X7R 0603"
+		(property "Description" "Ceramic capacitor 10 nF ±10 % 250 V X7R 0603, KEMET C1023 X7R automotive (AEC-Q200)"
 			(at 241.3 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4592,7 +5336,7 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
+		(property "Voltage Rating" "250V"
 			(at 241.3 111.76 0)
 			(effects
 				(font
@@ -4601,7 +5345,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "00V"
+		(property "Case/Package" "0603"
 			(at 241.3 111.76 0)
 			(effects
 				(font
@@ -4610,16 +5354,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
-			(at 241.3 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.01µF"
 			(at 241.3 111.76 0)
 			(effects
 				(font
@@ -4646,25 +5381,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.01µF"
-			(at 241.3 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 241.3 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-17960-1-ND"
+		(property "Capacitance" "10nF"
 			(at 241.3 111.76 0)
 			(effects
 				(font
@@ -4709,7 +5426,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 241.3 111.76 0)
 			(effects
 				(font
@@ -4754,13 +5471,112 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 241.3 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.32nF @ 250V DC, 25°C"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0603C103KARACAUTO_bias.lib"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0603C103KARACAUTO_KSIM"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 241.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -4820,6 +5636,17 @@
 			(at 223.52 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "1"
+			(at 223.52 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4900,6 +5727,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 241.3 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1de40eb0-d896-4321-97cc-9ca78b31cc8b")
 		)
@@ -4974,6 +5812,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 193.04 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cb3eea25-7f47-45b2-a258-33936aae1b96")
 		)
@@ -5008,7 +5857,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "4.7 kOhms"
+		(property "Value" "4.7k"
 			(at 224.536 126.746 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5030,7 +5879,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/20008/dcrcw.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20008/dcrcw.pdf"
 			(at 223.52 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5041,7 +5890,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 4.7K OHM 1% 1/10W 0603"
+		(property "Description" "Thick film chip resistor, 4.7 kΩ ±1 %, 0.1 W, 0603, Pb-bearing termination (not RoHS), power @ 70°C"
 			(at 223.52 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5066,7 +5915,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.1W"
 			(at 223.52 124.46 0)
 			(effects
 				(font
@@ -5075,7 +5924,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 223.52 124.46 0)
 			(effects
 				(font
@@ -5084,7 +5933,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 223.52 124.46 0)
 			(effects
 				(font
@@ -5093,7 +5942,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "4.7 kOhms"
 			(at 223.52 124.46 0)
 			(effects
 				(font
@@ -5120,24 +5969,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "541-3004-1-ND"
-			(at 223.52 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Features" "Automotive AEC-Q200"
 			(at 223.52 124.46 0)
 			(effects
@@ -5156,7 +5987,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Vishay"
 			(at 223.52 124.46 0)
 			(effects
 				(font
@@ -5219,7 +6050,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "4.7 kOhms"
+		(property "Resistance" "4.7kΩ"
 			(at 223.52 124.46 0)
 			(effects
 				(font
@@ -5237,7 +6068,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0603"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 223.52 124.46 0)
 			(effects
 				(font
@@ -5246,13 +6077,81 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "RoHS Compliant" "No"
 			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 223.52 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -5278,7 +6177,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.01µF"
+		(property "Value" "10nF"
 			(at 243.586 164.846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5311,7 +6210,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.01UF 250V X7R 0603"
+		(property "Description" "Ceramic capacitor 10 nF ±10 % 250 V X7R 0603, KEMET C1023 X7R automotive (AEC-Q200)"
 			(at 241.3 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5336,7 +6235,7 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X7R"
+		(property "Voltage Rating" "250V"
 			(at 241.3 162.56 0)
 			(effects
 				(font
@@ -5345,7 +6244,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage Rating" "00V"
+		(property "Case/Package" "0603"
 			(at 241.3 162.56 0)
 			(effects
 				(font
@@ -5354,16 +6253,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
-			(at 241.3 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.01µF"
 			(at 241.3 162.56 0)
 			(effects
 				(font
@@ -5390,25 +6280,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.01µF"
-			(at 241.3 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 241.3 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "399-17960-1-ND"
+		(property "Capacitance" "10nF"
 			(at 241.3 162.56 0)
 			(effects
 				(font
@@ -5453,7 +6325,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 241.3 162.56 0)
 			(effects
 				(font
@@ -5498,13 +6370,112 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 241.3 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "1.32nF @ 250V DC, 25°C"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/C0603C103KARACAUTO_bias.lib"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "C0603C103KARACAUTO_KSIM"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=6"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 241.3 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -5530,7 +6501,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "220 Ohms"
+		(property "Value" "220"
 			(at 233.68 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5552,7 +6523,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rohm.com/datasheet/SDR03EZPJ/sdr-e"
+		(property "Datasheet" "https://fscdn.rohm.com/jp/products/databook/datasheet/passive/resistor/chip_resistor/sdr-j.pdf"
 			(at 231.14 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5563,7 +6534,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 220 OHM 5% 0.3W 0603"
+		(property "Description" "Anti-surge thick film chip resistor, 220 Ω ±5 %, 0.4 W, 0603, AEC-Q200, power @ 70°C"
 			(at 231.14 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5588,7 +6559,7 @@
 				)
 			)
 		)
-		(property "Power" "0.3W"
+		(property "Power" "0.4W"
 			(at 231.14 104.14 0)
 			(effects
 				(font
@@ -5597,7 +6568,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±5%"
+		(property "Tolerance" "5%"
 			(at 231.14 104.14 0)
 			(effects
 				(font
@@ -5606,7 +6577,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 231.14 104.14 0)
 			(effects
 				(font
@@ -5615,7 +6586,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "220 Ohms"
 			(at 231.14 104.14 0)
 			(effects
 				(font
@@ -5642,24 +6613,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 231.14 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "511-1752-1-ND"
-			(at 231.14 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Features" "Pulse Withstanding"
 			(at 231.14 104.14 0)
 			(effects
@@ -5678,7 +6631,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Rohm Semiconductor"
+		(property "Manufacturer" "Rohm"
 			(at 231.14 104.14 0)
 			(effects
 				(font
@@ -5732,7 +6685,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "220 Ohms"
+		(property "Resistance" "220Ω"
 			(at 231.14 104.14 0)
 			(effects
 				(font
@@ -5750,7 +6703,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0603"
+		(property "Temperature Coefficient" "±200ppm/°C"
 			(at 231.14 104.14 0)
 			(effects
 				(font
@@ -5759,13 +6712,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±200ppm/°C"
+		(property "Mounting Technology" "Surface Mount"
 			(at 231.14 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 231.14 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "9.4V"
+			(at 231.14 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 231.14 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 231.14 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 231.14 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -5791,7 +6801,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "4.7 kOhms"
+		(property "Value" "4.7k"
 			(at 224.536 152.146 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5813,7 +6823,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.vishay.com/docs/20008/dcrcw.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/20008/dcrcw.pdf"
 			(at 223.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5824,7 +6834,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 4.7K OHM 1% 1/10W 0603"
+		(property "Description" "Thick film chip resistor, 4.7 kΩ ±1 %, 0.1 W, 0603, Pb-bearing termination (not RoHS), power @ 70°C"
 			(at 223.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5849,7 +6859,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1W, 1/10W"
+		(property "Power" "0.1W"
 			(at 223.52 149.86 0)
 			(effects
 				(font
@@ -5858,7 +6868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±1%"
+		(property "Tolerance" "1%"
 			(at 223.52 149.86 0)
 			(effects
 				(font
@@ -5867,7 +6877,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 223.52 149.86 0)
 			(effects
 				(font
@@ -5876,7 +6886,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "4.7 kOhms"
 			(at 223.52 149.86 0)
 			(effects
 				(font
@@ -5903,24 +6913,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 223.52 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "541-3004-1-ND"
-			(at 223.52 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Features" "Automotive AEC-Q200"
 			(at 223.52 149.86 0)
 			(effects
@@ -5939,7 +6931,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Vishay"
 			(at 223.52 149.86 0)
 			(effects
 				(font
@@ -6002,7 +6994,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "4.7 kOhms"
+		(property "Resistance" "4.7kΩ"
 			(at 223.52 149.86 0)
 			(effects
 				(font
@@ -6020,7 +7012,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0603"
+		(property "Temperature Coefficient" "±100ppm/°C"
 			(at 223.52 149.86 0)
 			(effects
 				(font
@@ -6029,13 +7021,81 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±100ppm/°C"
+		(property "RoHS Compliant" "No"
 			(at 223.52 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 223.52 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mounting Technology" "Surface Mount"
+			(at 223.52 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 223.52 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "75V"
+			(at 223.52 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 223.52 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 223.52 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6101,6 +7161,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 193.04 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "39ea066a-8766-4087-bee8-9f58cfb586fb")
 		)
@@ -6135,7 +7206,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 180.34 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6157,7 +7228,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCG188R92A104KA03-01.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188L8EL104KA07-01B-EN_PDF_CERAMICCAPACITORSMD"
 			(at 187.96 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6168,7 +7239,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 100V 0603 EPOXY"
+		(property "Description" "MLCC 0.1 µF ±10 % 100 V X8L 0603, Murata GCJ soft termination, automotive (AEC-Q200)"
 			(at 187.96 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6193,15 +7264,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X8R"
-			(at 187.96 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 187.96 104.14 0)
 			(effects
@@ -6211,7 +7273,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 187.96 104.14 0)
 			(effects
 				(font
@@ -6220,7 +7282,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 187.96 104.14 0)
 			(effects
 				(font
@@ -6229,7 +7291,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GCG188R92A104KA03D"
+		(property "MPN" "GCJ188L8EL104KA07D"
 			(at 187.96 104.14 0)
 			(effects
 				(font
@@ -6247,7 +7309,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1µF"
+		(property "Capacitance" "100nF"
 			(at 187.96 104.14 0)
 			(effects
 				(font
@@ -6256,7 +7318,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
+		(property "Features" "Soft Termination"
 			(at 187.96 104.14 0)
 			(effects
 				(font
@@ -6265,7 +7327,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey Part Number" "490-18197-1-ND"
+		(property "Manufacturer" "Murata"
 			(at 187.96 104.14 0)
 			(effects
 				(font
@@ -6274,25 +7336,7 @@
 				(hide yes)
 			)
 		)
-		(property "Features" "Epoxy Mountable"
-			(at 187.96 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 187.96 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Series" "GCG"
+		(property "Manufacturer Series" "GCJ"
 			(at 187.96 104.14 0)
 			(effects
 				(font
@@ -6319,7 +7363,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 187.96 104.14 0)
 			(effects
 				(font
@@ -6364,13 +7408,112 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 187.96 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X8L"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "20.32nF @ 100V DC, 25°C"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCJ188L8EL104KA07D.lib"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCJ188L8EL104KA07D"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 187.96 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6396,7 +7539,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "220 Ohms"
+		(property "Value" "220"
 			(at 233.68 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6418,7 +7561,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rohm.com/datasheet/SDR03EZPJ/sdr-e"
+		(property "Datasheet" "https://fscdn.rohm.com/jp/products/databook/datasheet/passive/resistor/chip_resistor/sdr-j.pdf"
 			(at 231.14 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6429,7 +7572,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 220 OHM 5% 0.3W 0603"
+		(property "Description" "Anti-surge thick film chip resistor, 220 Ω ±5 %, 0.4 W, 0603, AEC-Q200, power @ 70°C"
 			(at 231.14 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6454,7 +7597,7 @@
 				)
 			)
 		)
-		(property "Power" "0.3W"
+		(property "Power" "0.4W"
 			(at 231.14 129.54 0)
 			(effects
 				(font
@@ -6463,7 +7606,7 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±5%"
+		(property "Tolerance" "5%"
 			(at 231.14 129.54 0)
 			(effects
 				(font
@@ -6472,7 +7615,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 231.14 129.54 0)
 			(effects
 				(font
@@ -6481,7 +7624,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "220 Ohms"
 			(at 231.14 129.54 0)
 			(effects
 				(font
@@ -6508,24 +7651,6 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
-			(at 231.14 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey Part Number" "511-1752-1-ND"
-			(at 231.14 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Features" "Pulse Withstanding"
 			(at 231.14 129.54 0)
 			(effects
@@ -6544,7 +7669,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Rohm Semiconductor"
+		(property "Manufacturer" "Rohm"
 			(at 231.14 129.54 0)
 			(effects
 				(font
@@ -6598,7 +7723,7 @@
 				(hide yes)
 			)
 		)
-		(property "Resistance" "220 Ohms"
+		(property "Resistance" "220Ω"
 			(at 231.14 129.54 0)
 			(effects
 				(font
@@ -6616,7 +7741,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Device Package" "0603"
+		(property "Temperature Coefficient" "±200ppm/°C"
 			(at 231.14 129.54 0)
 			(effects
 				(font
@@ -6625,13 +7750,70 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature Coefficient" "±200ppm/°C"
+		(property "Mounting Technology" "Surface Mount"
 			(at 231.14 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 231.14 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "9.4V"
+			(at 231.14 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Resistor"
+			(at 231.14 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 231.14 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 231.14 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6657,7 +7839,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100nF"
 			(at 180.34 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6679,7 +7861,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCG188R92A104KA03-01.pdf"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188L8EL104KA07-01B-EN_PDF_CERAMICCAPACITORSMD"
 			(at 187.96 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6690,7 +7872,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 100V 0603 EPOXY"
+		(property "Description" "MLCC 0.1 µF ±10 % 100 V X8L 0603, Murata GCJ soft termination, automotive (AEC-Q200)"
 			(at 187.96 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6715,15 +7897,6 @@
 				)
 			)
 		)
-		(property "Temperature Coefficient" "X8R"
-			(at 187.96 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Voltage Rating" "100V"
 			(at 187.96 129.54 0)
 			(effects
@@ -6733,7 +7906,7 @@
 				(hide yes)
 			)
 		)
-		(property "Case/Package" "0603 (1608 Metric)"
+		(property "Case/Package" "0603"
 			(at 187.96 129.54 0)
 			(effects
 				(font
@@ -6742,7 +7915,7 @@
 				(hide yes)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1µF"
 			(at 187.96 129.54 0)
 			(effects
 				(font
@@ -6751,7 +7924,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GCG188R92A104KA03D"
+		(property "MPN" "GCJ188L8EL104KA07D"
 			(at 187.96 129.54 0)
 			(effects
 				(font
@@ -6769,7 +7942,7 @@
 				(hide yes)
 			)
 		)
-		(property "Capacitance" "0.1µF"
+		(property "Capacitance" "100nF"
 			(at 187.96 129.54 0)
 			(effects
 				(font
@@ -6778,7 +7951,7 @@
 				(hide yes)
 			)
 		)
-		(property "Device Package" "0603 (1608 Metric)"
+		(property "Features" "Soft Termination"
 			(at 187.96 129.54 0)
 			(effects
 				(font
@@ -6787,7 +7960,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKey Part Number" "490-18197-1-ND"
+		(property "Manufacturer" "Murata"
 			(at 187.96 129.54 0)
 			(effects
 				(font
@@ -6796,25 +7969,7 @@
 				(hide yes)
 			)
 		)
-		(property "Features" "Epoxy Mountable"
-			(at 187.96 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 187.96 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Series" "GCG"
+		(property "Manufacturer Series" "GCJ"
 			(at 187.96 129.54 0)
 			(effects
 				(font
@@ -6841,7 +7996,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mounting Technology" "SMD"
+		(property "Mounting Technology" "Surface Mount"
 			(at 187.96 129.54 0)
 			(effects
 				(font
@@ -6886,13 +8041,112 @@
 				(hide yes)
 			)
 		)
-		(property "Tolerance" "±10%"
+		(property "Tolerance" "10%"
 			(at 187.96 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Reflow"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X8L"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacitance @ Rated Voltage" "20.32nF @ 100V DC, 25°C"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Capacitor Ceramic"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Library" "${KILU_LIB}/spice/GCJ188L8EL104KA07D.lib"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "GCJ188L8EL104KA07D"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=1 2=2"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -6958,6 +8212,17 @@
 				)
 			)
 		)
+		(property "Revision" "1"
+			(at 241.3 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f1162c14-7d76-4a7f-ac3e-97199d126d70")
 		)
@@ -6992,7 +8257,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "DRV5011ADLPG"
+		(property "Value" ""
 			(at 200.66 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7014,7 +8279,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/drv5011.pdf?ts=1798100127310"
 			(at 200.66 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7025,7 +8290,7 @@
 				)
 			)
 		)
-		(property "Description" "Digital Hall-effect latch, bipolar, 2.5-5.5V, TO-92 (LPG)"
+		(property "Description" "Digital Hall-effect latch, bipolar ±2 mT, 2.5-5.5 V, push-pull output, TO-92 (LPG)"
 			(at 200.66 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7054,15 +8319,17 @@
 			)
 		)
 		(property "MPN" "DRV5011ADLPG"
-			(at 200.66 160.02 0)
+			(at 200.66 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left bottom)
 			)
 		)
-		(property "Case/Package" "TO-92 (LPG)"
+		(property "Case/Package" "TO-92"
 			(at 200.66 160.02 0)
 			(effects
 				(font
@@ -7080,16 +8347,7 @@
 				(hide yes)
 			)
 		)
-		(property "Max Operating Temperature" "125°C"
-			(at 200.66 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Max Supply Voltage" "5.5V"
+		(property "Max Operating Temperature" "135°C"
 			(at 200.66 160.02 0)
 			(effects
 				(font
@@ -7099,15 +8357,6 @@
 			)
 		)
 		(property "Min Operating Temperature" "-40°C"
-			(at 200.66 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Min Supply Voltage" "2.5V"
 			(at 200.66 160.02 0)
 			(effects
 				(font
@@ -7143,13 +8392,123 @@
 				(hide yes)
 			)
 		)
-		(property "Sensor Type" "Hall latch"
+		(property "Sensor Type" "Hall-effect latch (bipolar)"
 			(at 200.66 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Assembly" "Wave"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Type" "Sensor"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Range" "BOP +2mT / BRP -2mT (typ), hysteresis 4mT"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Accuracy" "BOP 0.6 to 3.8mT, BRP -3.8 to -0.6mT"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resolution" "-"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Interface" "Push-pull digital output"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Voltage Range" "2.5–5.5V"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supply Current" "2.3mA"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "Active"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revision" "2"
+			(at 200.66 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)

@@ -1,0 +1,12 @@
+* SRP7050WA-4R7M: FITTED by Kiluminium from datasheet values, not the maker's model.
+* L 4.7e-06 H, DCR 0.0178 Ω, SRF 1.8e+07 Hz (Cp 1.6634e-11 F); saturates: L(I) = L0*(0.91873/(1+(|I|/16 A)^4.508)+0.08127), fitted to the L vs I chart, p2.
+* Terminals: 1 2. Datasheet: https://www.bourns.com/docs/Product-Datasheets/SRP7050WA.pdf
+.subckt SRP7050WA_4R7M 1 2
+R1 1 a 0.0178
+VL1s a L1m 0
+FL1s 0 L1x VL1s 1
+LL1x L1x 0 1
+BL1 L1m 2 V=4.7e-06*(0.91873/(1+pow(abs(i(VL1s))/16,4.508))+0.08127)*v(L1x)
+C1 1 2 1.6634e-11
+R2 1 2 15946.7
+.ends

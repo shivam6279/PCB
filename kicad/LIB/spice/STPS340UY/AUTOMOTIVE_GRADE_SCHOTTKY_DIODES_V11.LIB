@@ -1,0 +1,1354 @@
+*
+* File     : AUTOMOTIVE_GRADE_SCHOTTKY_DIODES_V11.LIB
+* Revision : 11.0
+* Date     : APRIL 2026
+**********************************************************************
+*Please Read Carefully:
+*Information in this document is provided solely in connection with ST products.
+*STMicroelectronics NV and its subsidiaries (“ST”) reserve the right to make :
+*changes, corrections, modifications or improvements, to this document,
+*and the products and services described herein at any time, without notice.
+*All ST products are sold pursuant to ST’s terms and conditions of sale.
+*Purchasers are solely responsible for the choice, selection and use of the ST products, and services described herein,
+*and ST assumes no liability whatsoever relating to the choice, selection or use of the ST products and services described herein.
+*No license, express or implied, by estoppel or otherwise, to any intellectual property rights is granted under this document.
+*If any part of this document refers to any third party products or
+*services it shall not be deemed a license grant by ST for the use of such third party products or
+*services, or any intellectual property contained therein or
+*considered as a warranty covering the use in any manner whatsoever of such third party products or
+*services or any intellectual property contained therein.
+*UNLESS OTHERWISE SET FORTH IN ST’S TERMS AND CONDITIONS OF SALE ST DISCLAIMS ANY EXPRESS OR IMPLIED
+*WARRANTY WITH RESPECT TO THE USE AND/OR SALE OF ST PRODUCTS INCLUDING WITHOUT LIMITATION IMPLIED
+*WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE (AND THEIR EQUIVALENTS UNDER THE LAWS
+*OF ANY JURISDICTION), OR INFRINGEMENT OF ANY PATENT, COPYRIGHT OR OTHER INTELLECTUAL PROPERTY RIGHT.
+*UNLESS EXPRESSLY APPROVED IN WRITING BY AN AUTHORIZED ST REPRESENTATIVE, ST PRODUCTS ARE NOT
+*RECOMMENDED, AUTHORIZED OR WARRANTED FOR USE IN MILITARY, AIR CRAFT, SPACE, LIFE SAVING, OR LIFE SUSTAINING
+*APPLICATIONS, NOR IN PRODUCTS OR SYSTEMS WHERE FAILURE OR MALFUNCTION MAY RESULT IN PERSONAL INJURY,
+*DEATH, OR SEVERE PROPERTY OR ENVIRONMENTAL DAMAGE. ST PRODUCTS WHICH ARE NOT SPECIFIED AS "AUTOMOTIVE
+*GRADE" MAY ONLY BE USED IN AUTOMOTIVE APPLICATIONS AT USER’S OWN RISK.
+*Resale of ST products with provisions different from the statements and/or technical features
+*set forth in this document shall immediately void any warranty granted by ST for the ST product or
+*service described herein and shall not create or extend in any manner whatsoever, any liability of ST.
+*ST and the ST logo are trademarks or registered trademarks of ST in various countries.
+*Information in this document supersedes and replaces all information previously supplied.
+*The ST logo is a registered trademark of STMicroelectronics.
+*All other names are the property of their respective owners.
+*
+*© 2006 STMicroelectronics - All rights reserved
+*
+*STMicroelectronics group of companies
+*Australia - Belgium - Brazil - Canada - China - Czech Republic - Finland - France
+*Germany - Hong Kong - India - Israel - Italy - Japan - Malaysia - Malta - Morocco
+*Singapore - Spain - Sweden - Switzerland - United Kingdom - United States of America
+*www.st.com
+*
+
+
+*******************************************************************
+*AUTOMOTIVE SMALL SIGNAL SCHOTTKY DIODES		              L74
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		30V		       	  L181
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		40V               L228
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		45V               L378
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		60V               L589
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		100V              L793
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		150V              L1084
+******************************************************************* 
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		170V              L1107
+*******************************************************************
+ 
+******************************************************************* 
+*AUTOMOTIVE POWER SCHOTTKY TRENCH RECTIFIER 100V              L1195
+*******************************************************************
+                        
+ 
+ 
+ 
+                         
+*******************************************************************
+*AUTOMOTIVE SMALL SIGNAL SCHOTTKY DIODES		               
+*******************************************************************
+*******************************************************************
+* Model name       : BAT54FILMY
+* Description      : Automotive small signal Schottky diodes
+* Package type     : SOT-23
+*******************************************************************
+*model BAT54FILMY 	anode
+*		    		| cathode
+*		    		| |
+.subckt BAT54FILMY	A K
+d1 A K dx
+.model dx	D(IS=45.835E-9 N=1.0629 RS=1.7666 IKF=3.8464E-3 CJO=10.579E-12 M=.32844
++ 		VJ=.3905 ISR=12.053E-9 NR=4.9950 FC=0.5 XTI=2 EG=0.69 TT=0)
+*	STMicroelectronics	case=SOT-23   Delivery= Tape&reel
+.ends
+*$
+
+*******************************************************************
+* Model name       : BAT54SFILMY
+* Description      : Automotive small signal Schottky diodes
+* Package type     : SOT-23
+*******************************************************************
+*model BAT54SFILMY  anode2
+*		    		| cathode1
+*		    		| | anode1-cathode2
+*		    		| | |
+.subckt BAT54SFILMY 1 2 3
+d1 3 2 dx
+d2 1 3 dx
+.model dx	D(IS=45.835E-9 N=1.0629 RS=1.7666 IKF=3.8464E-3 CJO=10.579E-12 M=.32844
++ 		VJ=.3905 ISR=12.053E-9 NR=4.9950 FC=0.5 XTI=2 EG=0.69 TT=0)
+*	STMicroelectronics	case=SOT-23   Delivery= Tape&reel
+.ends
+*$
+
+*******************************************************************
+* Model name       : BAT54WFILMY
+* Description      : Automotive small signal Schottky diodes
+* Package type     : SOT-323
+*******************************************************************
+*model BAT54WFILMY 	anode
+*		    		| cathode
+*		    		| |
+.subckt BAT54WFILMY	A K
+d1 A K dx
+.model dx	D(IS=45.835E-9 N=1.0629 RS=1.7666 IKF=3.8464E-3 CJO=10.579E-12 M=.32844
++ 		VJ=.3905 ISR=12.053E-9 NR=4.9950 FC=0.5 XTI=2 EG=0.69 TT=0)
+*	STMicroelectronics	case=SOT-323   Delivery= Tape&reel
+.ends
+*$
+
+*******************************************************************
+* Model name       : BAT54AWFILMY
+* Description      : Automotive small signal Schottky diodes
+* Package type     : SOT-323
+*******************************************************************
+*model BAT54AWFILMY  cathode1
+*		    		 | cathode2
+*		    		 | | anode
+*		    	     | | |
+.subckt BAT54AWFILMY 1 2 3
+d1 3 1 dx
+d2 3 2 dx
+.model dx	D(IS=45.835E-9 N=1.0629 RS=1.7666 IKF=3.8464E-3 CJO=10.579E-12 M=.32844
++ 		VJ=.3905 ISR=12.053E-9 NR=4.9950 FC=0.5 XTI=2 EG=0.69 TT=0)
+*	STMicroelectronics	case=SOT-323   Delivery= Tape&reel
+.ends
+*$
+
+*******************************************************************
+* Model name       : BAT54CWFILMY
+* Description      : Automotive small signal Schottky diodes
+* Package type     : SOT-323
+*******************************************************************
+*model BAT54CWFILMY  anode2
+*		    	     | anode1
+*		   		     | | cathode
+*		    		 | | |
+.subckt BAT54CWFILMY 1 2 3
+d1 1 3 dx
+d2 2 3 dx
+.model dx	D(IS=45.835E-9 N=1.0629 RS=1.7666 IKF=3.8464E-3 CJO=10.579E-12 M=.32844
++ 		VJ=.3905 ISR=12.053E-9 NR=4.9950 FC=0.5 XTI=2 EG=0.69 TT=0)
+*	STMicroelectronics	case=SOT-323   Delivery= Tape&reel
+.ends
+*$
+
+*******************************************************************
+* Model name       : BAT54SWFILMY
+* Description      : Automotive small signal Schottky diode
+* Package type     : SOT-323
+*******************************************************************
+*model BAT54SWFILMY  anode1
+*		    	     | cathode2
+*		    		 | | anode2-cathode1
+*		    		 | | |
+.subckt BAT54SWFILMY 1 2 3
+d1 1 3 dx
+d2 3 2 dx
+.model dx	D(IS=45.835E-9 N=1.0629 RS=1.7666 IKF=3.8464E-3 CJO=10.579E-12 M=.32844
++ 		VJ=.3905 ISR=12.053E-9 NR=4.9950 FC=0.5 XTI=2 EG=0.69 TT=0)
+*	STMicroelectronics	case=SOT-323   Delivery= Tape&reel
+.ends
+*$
+
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		30V
+*******************************************************************
+*******************************************************************
+* Model name       : STPS630CSFY
+* Description      : Automotive 30 V, dual 3 A power Schottky rectifier
+* Package type     : PSMC (TO-277)
+*******************************************************************
+*model STPS630CSFY      anode1
+*				        | cathode
+*				        | | anode2
+*				        | | |
+.subckt STPS630CSFY     1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=2.2147E-6 N=1.0197 RS=12.790E-3 IKF=246.85 CJO=854.95E-12 M=.52588
++ VJ=.3905 ISR=2.2134E-6 NR=4.9950 TT=0 FC=0.5 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=D²PAK       Delivery = Tape&reel
+.ends
+
+*******************************************************************
+* Model name       : STPS8L30BY-TR
+* Description      : Automotive low drop power Schottky rectifier
+* Package type     : DPAK
+*******************************************************************
+*model STPS8L30BY-TR  anode
+*		    	      | cathode
+*		    	      | |
+.subckt STPS8L30BY-TR 3 4
+d1 3 4 dx
+.model dx	D(IS=10.607E-6 N=.99087 RS=11.587E-3 IKF=1.0000E3 CJO=1.9111E-9 M=.49708
++			EG=.69 XTI=2 FC=0.5 VJ=.41003 ISR=7.5387E-6 NR=4.9950 TT=0)
+
+*	STMicroelectronics	case=DPAK      Delivery = Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS60L30CKY-TR
+* Description      : Automotive power Schottky rectifier
+* Package type     : PowerSO-20
+*******************************************************************
+.MODEL STPS60L30CKY-TR D
++ IS=35.739E-6 N=1.0310 RS=724.53E-6 IKF=7.4405 CJO=7.8549E-9 M=.52764
++ VJ=.44971 ISR=34.448E-6 NR=4.9950 TT=0 XTI=2 EG=0.69 FC=0.5
+*$
+
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		40V
+*******************************************************************
+*******************************************************************
+* Model name       : STPS0540ZY
+* Description      : Automotive Schottky rectifier
+* Package type     : SOD123
+*******************************************************************
+.MODEL STPS0540ZY D
++ IS=687.91E-9 N=1.0122 RS=.10756 IKF=.36806 CJO=266.80E-12 M=.48246
++ VJ=.3905 ISR=602.89E-9 NR=4.9950  FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS1L40AY
+* Description      : Automotive low drop power Schottky rectifier
+* Package type     : SMA
+*******************************************************************
+.MODEL STPS1L40AY D IS=571.16E-9 N=.99391 RS=62.271E-3 IKF=999
++ EG=.69 XTI=2 CJO=231.90E-12 M=.49991 VJ=.40928 ISR=790.52E-9
++ FC=0.5 NR=4.9950 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS1L40UY
+* Description      : Automotive low drop power Schottky rectifier
+* Package type     : SMB
+*******************************************************************
+.MODEL STPS1L40UY D IS=571.16E-9 N=.99391 RS=62.271E-3 IKF=999
++ EG=.69 XTI=2 CJO=231.90E-12 M=.49991 VJ=.40928 ISR=790.52E-9
++ FC=0.5 NR=4.9950 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS1L40ZFY
+* Description      : Power Schottky rectifier
+* Package type     : SOD123-Flat
+*******************************************************************
+.MODEL STPS1L40ZFY D
++ IS=679.26E-9 N=1.0239 RS=75.738E-3 IKF=50.346 CJO=222.20E-12 M=.46441
++ VJ=.40007 ISR=100.00E-12 TT=0 XTI=2 EG=0.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS140AY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMA
+*******************************************************************
+.MODEL STPS140AY D IS=81.239E-9 N=1.0043 RS=80.650E-3 IKF=1.5953
++ EG=.69 XTI=2 CJO=214.97E-12 M=.50086 VJ=.48425 ISR=76.916E-9
++ FC=0.5 NR=1.2922 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS140UY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMB
+*******************************************************************
+.MODEL STPS140UY D IS=81.239E-9 N=1.0043 RS=80.650E-3 IKF=1.5953
++ EG=.69 XTI=2 CJO=214.97E-12 M=.50086 VJ=.48425 ISR=76.916E-9
++ FC=0.5 NR=1.2922 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS140ZY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SOD-123
+*******************************************************************
+.MODEL STPS140ZY D IS=617.63E-9 N=1.0091 RS=.11763 IKF=82.749
++ CJO=222.88E-12 M=.48324 VJ=.3905 ISR=522.35E-9 NR=4.9950
++ FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS2L40ZFY
+* Description      : Low drop power Schottky rectifier
+* Package type     : SOD123-Flat
+*******************************************************************
+.MODEL STPS2L40ZFY D
++ IS=679.26E-9 N=1.0239 RS=75.738E-3 IKF=50.346 CJO=222.20E-12 M=.46441
++ VJ=.40007 ISR=100.00E-12 TT=0 XTI=2 EG=0.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS3L40SY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMC
+*******************************************************************
+.MODEL STPS3L40SY D IS=2.3255E-6 N=1.0123 RS=19.811E-3 IKF=3.0919
+ + EG=.69 XTI=2 CJO=616.02E-12 M=.46743 VJ=.3905 ISR=1.7273E-6
+ + NR=4.9950 FC=0.5 TT=0
+ *$
+ 
+*******************************************************************
+* Model name       : STPS340UY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMB
+*******************************************************************
+.MODEL STPS340UY D IS=100.00E-9 N=.3428 RS=55.321E-3 IKF=866.08E-15
++ EG=.69 XTI=2 CJO=391.95E-12 M=.50237 VJ=.49072 ISR=166.79E-9
++ FC=0.5 NR=2.7461 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS340SY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMC
+*******************************************************************
+.MODEL STPS340SY D IS=100.00E-9 N=.3428 RS=55.321E-3 IKF=866.08E-15
++ EG=.69 XTI=2 CJO=391.95E-12 M=.50237 VJ=.49072 ISR=166.79E-9
++ FC=0.5 NR=2.7461 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS640CBY-TR
+* Description      : Automotive power Schottky rectifier
+* Package type     : DPAK   in tape&reel
+*******************************************************************
+*model STPS640CBY-TR  anode1
+*		    		  | anode2
+*		    		  | | cathode
+*		    		  | | |
+.subckt STPS640CBY-TR 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=100.00E-9 N=.3428 RS=55.321E-3 IKF=866.08E-15 EG=.69 XTI=2 CJO=391.95E-12
++			M=.50237 VJ=.49072 ISR=166.79E-9 FC=0.5 NR=2.7461 TT=0)
+
+*	STMicroelectronics	case=DPAK      Delivery = Tape & reel
+.ends
+
+*******************************************************************
+* Model name       : STPS640CSFY
+* Description      : Automotive 40 V, dual 3 A power Schottky rectifier
+* Package type     : PSMC (TO-277)
+*******************************************************************
+*model STPS640CSFY      anode1
+*				        | cathode
+*				        | | anode2
+*				        | | |
+.subckt STPS640CSFY     1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=2.0582E-6 N=1.0188 RS=20.531E-3 IKF=10.475 CJO=675.44E-12 M=.51826
++ VJ=.3905 ISR=1.7056E-6 NR=4.9950 TT=0 FC=0.5 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=D²PAK       Delivery = Tape&reel
+.ends
+
+
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		45V
+*******************************************************************
+*******************************************************************
+* Model name       : STPS1045BY
+* Description      : Automotive power Schottky rectifier
+* Package type     : DPAK
+*******************************************************************
+*model STPS1045BY  anode
+*				   | anode
+*		      	   | | cathode
+*				   | | |
+.subckt STPS1045BY 1 3 4
+d1 13 4 dx
+r1 13 3 0.1E-3
+r2 13 1 0.1E-3
+.model dx	D(IS=2.9456E-12 N=.51698 RS=11.175E-3 IKF=.28049 EG=.69 XTI=2
++			CJO=1.3276E-9 M=.37816 VJ=1.7529 ISR=1.1088E-6 FC=0.5 NR=4.9950 TT=0)
+
+*	STMicroelectronics	case=DPAK      Delivery = Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS1045SFY
+* Description      : Power Schottky rectifier
+* Package type     : PSMC (TO-277A)
+*******************************************************************
+.MODEL STPS1045SFY D IS=269.06E-9 N=1.0344 RS=8.9608E-3 IKF=9.2240 
++ CJO=1.1946E-9 M=.53703 VJ=.4353 ISR=509.15E-9 NR=4.9950 TT=0
++ TT=0 XTI=2 EG=0.69
+*$
+
+*******************************************************************
+* Model name       : STPS15L45C-Y
+* Description      : Automotive low drop power Schottky rectifier
+* Package type     : DPAK
+*******************************************************************
+*model STPS15L45C-Y  anode1
+*		    	     | anode2
+*		    	     | | cathode
+*		    		 | | |
+.subckt STPS15L45C-Y 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=6.7525E-6 N=1.0166 RS=12.629E-3 IKF=1.0000E3 CJO=2.2580E-9 M=.58805
++		 VJ=.3905 ISR=5.4195E-6 NR=1.3481 FC=0.5 TT=0 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=DPAK      Delivery = Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS1545CGY
+* Description      : Automotive power Schottky rectifier
+* Package type     : D²PAK
+*******************************************************************
+*model STPS1545CGY  anode1
+*		    	    | anode2
+*		    	    | | cathode
+*		    	    | | | 
+*				    | | | 
+.subckt STPS1545CGY 1 3 4 
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=4.9177E-6 N=1.5074 RS=5.9145E-3 IKF=.29334 CJO=567.96E-12 M=.52357
++			 VJ=.59743 ISR=10.010E-21 NR=4.9950 FC=0.5 TT=0 XTI=2 EG=0.69)
+
+*	STMicroelectronics	case=D²PAK      Delivery = Tape & reel
+.ends
+
+*******************************************************************
+* Model name       : STPS1545DY
+* Description      : Automotive power Schottky rectifier
+* Package type     : TO220AC
+*******************************************************************
+.MODEL STPS1545DY D IS=2.4540E-12 N=.50291 RS=7.4556E-3 IKF=.35557
++ EG=.69 XTI=2 CJO=2.0597E-9 M=.50065 VJ=.4854 ISR=804.21E-9
++ FC=0.5 NR=232.48 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS2045CGY
+* Description      : Automotive power Schottky rectifier
+* Package type     : D²PAK
+*******************************************************************
+*model STPS2045CGY  anode1
+*		    	   | anode2
+*		    	   | | cathode
+*				   | | |
+.subckt STPS2045CGY 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=700.14E-9 N=1.0698 RS=7.5302E-3 IKF=1.2297 CJO=1.1605E-9 M=.55026 
++			  VJ=.59436 ISR=937.31E-9 NR=4.9950 FC=0.5 TT=0 XTI=2 EG=.69)
+
+*	STMicroelectronics	case=D²PAK      Delivery = Tape & reel
+.ends
+
+*******************************************************************
+* Model name       : STPS2545CGY
+* Description      : Automotive power Schottky rectifier
+* Package type     : D²PAK
+*******************************************************************
+*model STPS2545CGY  anode1
+*		    	    | anode2
+*		    	    | | cathode
+*				    | | |
+.subckt STPS2545CGY 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=10.719E-9 N=1.1351 RS=5.0918E-3 IKF=1.6971 EG=.69 XTI=2 CJO=2.0624E-9
++			M=.5115 VJ=.3905 ISR=757.73E-9 NR=1.2419 FC=0.5 TT=0)
+
+*	STMicroelectronics	case=D²PAK      Delivery = Tape & reel
+.ends
+
+*******************************************************************
+* Model name       : STPS2545CT-Y
+* Description      : Automotive power Schottky rectifier
+* Package type     : TO-220AB
+*******************************************************************
+*model STPS2545CT-Y  anode1
+*		    	     | cathode
+*		    	     | | anode2
+*		    	     | | |
+.subckt STPS2545CT-Y 1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=10.719E-9 N=1.1351 RS=5.0918E-3 IKF=1.6971 EG=.69 XTI=2 CJO=2.0624E-9
++			M=.5115 VJ=.3905 ISR=757.73E-9 NR=1.2419 FC=0.5 TT=0)
+
+*	STMicroelectronics	case=TO-220AB      Delivery = Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS3045CGY
+* Description      : Automotive power Schottky rectifier
+* Package type     : D²PAK
+*******************************************************************
+*model STPS3045CGY  anode1
+*		    	    | anode2
+*		    	    | | cathode
+*				    | | |
+.subckt STPS3045CGY 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=7.2991E-9 N=1.0730 RS=4.9337E-3 IKF=2.1825 EG=.69 XTI=2 CJO=2.9538E-9
++			M=.54056 VJ=.3905 ISR=698.08E-9 NR=4.9950 FC=0.5 TT=0)
+
+*	STMicroelectronics	case=D²PAK      Delivery = Tape & reel
+.ends
+
+*******************************************************************
+* Model name       : STPS3045DJFY
+* Description      : Field effect rectifier
+* Package type     : PowerFLAT 5x6
+*******************************************************************
+*model STPS3045DJFY      anode1
+*					     | anode2
+*					     | | anode3
+*				         | | | anode4
+*					     | | | | cathode
+*				         | | | | | 
+.subckt STPS3045DJFY     1 2 3 4 5
+d1 12 5 dx
+r1 1 12 0.1E-3
+r2 2 12 0.1E-3
+r3 3 12 0.1E-3
+r4 4 12 0.1E-3
+.model dx	D(IS=0.8E-6 N=0.5 RS=2.4822E-3 IKF=6.1611 CJO=4.4960E-9 M=.55462
++ VJ=.3905 ISR=4e-6 NR=1 TT=0 XTI=2 EG=.69 FC=0.5)
+
+*	STMicroelectronics	case=PowerFLAT 5x6   Delivery= Tape&reel
+.ends
+
+*******************************************************************
+* Model name       : STPS40L45CGY
+* Description      : Low Drop Power Schottky Rectifier
+* Package type     : D²PAK
+*******************************************************************
+*model STPS40L45CGY  anode1
+*		    	     | anode2
+*		    	     | | cathode
+*				     | | |
+.subckt STPS40L45CGY 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=72.439E-6 N=.72044 RS=7.5301E-3 IKF=.11258 EG=.69 XTI=2 CJO=8.3961E-9
++			M=.68544 VJ=.3905 ISR=599.54E-9 NR=4.9950 FC=0.5 TT=0)
+
+*	STMicroelectronics	case=D²PAK   Delivery = Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS4045CWY
+* Description      : Automotive power Schottky rectifiers
+* Package type     : TO-247
+*******************************************************************
+*model STPS4045CWY  anode1
+*		    	    | cathode
+*		    	    | | anode2
+*		    	    | | | 
+*				    | | | 
+.subckt STPS4045CWY 1 2 3 
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=7.2991E-9 N=1.0730 RS=4.9337E-3 IKF=2.1825 EG=.69 XTI=2 CJO=2.9538E-9
++			M=.54056 VJ=.3905 ISR=698.08E-9 NR=4.9950 FC=0.5 TT=0)
+
+*	STMicroelectronics	case=TO-247      Delivery = Tube
+.ends
+
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		60V
+*******************************************************************
+*******************************************************************
+* Model name       : STPS160AY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMA
+*******************************************************************
+.MODEL STPS160AY D
++ IS=839.32E-9 N=1.2835 RS=56.289E-3 IKF=.1096 XTI=2 EG=.69 CJO=305.77E-12
++ M=.49736 VJ=.51887 ISR=10.010E-21 NR=4.9950 FC=0.5 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS160UY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMB
+*******************************************************************
+.MODEL STPS160UY D
++ IS=839.32E-9 N=1.2835 RS=56.289E-3 IKF=.1096 XTI=2 EG=.69 CJO=305.77E-12
++ M=.49736 VJ=.51887 ISR=10.010E-21 NR=4.9950 FC=0.5 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS1L60ZFY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SOD123-Flat
+*******************************************************************
+.MODEL STPS1L60ZFY D
++ IS=618.69E-9 N=1.0259 RS=.14531 IKF=.52234 CJO=182.14E-12 M=.48838
++ VJ=.46896 ISR=548.07E-9 NR=4.9950 TT=0 XTI=2 EG=0.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS2L60AY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMA
+*******************************************************************
+.MODEL STPS2L60AY D
++ IS=1.2327E-6 N=1.0205 RS=71.013E-3 IKF=1.4617 CJO=284.30E-12 M=.66202
++ VJ=1.6683 ISR=1.0214E-6 NR=4.9950 FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS2L60ZFY
+* Description      : Low drop power Schottky rectifier
+* Package type     : SOD123-Flat
+*******************************************************************
+.MODEL STPS2L60ZFY D
++ IS=897.13E-9 N=1.0371 RS=.13371 IKF=.79728 CJO=100.92E-12
++ M=1.2592 VJ=9.9900 ISR=1.1283E-6 NR=4.9950 TT=0 XTI=2 EG=.69
+*$
+
+*******************************************************************
+* Model name       : STPS360AFY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMC
+*******************************************************************
+.MODEL STPS360AFY D
++ IS=1.9696E-6 N=1.0070 RS=50.108E-3 IKF=999.42 CJO=502.71E-12 M=.55584
++ VJ=.62731 ISR=10.010E-21 NR=4.9950 TT=0 XTI=2 EG=0.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS3L60SY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMC
+*******************************************************************
+.MODEL STPS3L60SY D
++ IS=1.7663E-6 N=1.0102 RS=51.218E-3 IKF=2.5758 CJO=519.96E-12 M=.49177
++ VJ=.40267 ISR=1.4928E-6 NR=4.9950 FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS3L60UY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMB
+*******************************************************************
+.MODEL STPS3L60UY D
++ IS=1.7663E-6 N=1.0102 RS=51.218E-3 IKF=2.5758 CJO=519.96E-12 M=.49177
++ VJ=.40267 ISR=1.4928E-6 NR=4.9950 FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS560SFY
+* Description      : Automotive power Schottky rectifier
+* Package type     : PSMC
+*******************************************************************
+.MODEL STPS560SFY D
++ IS=232.15E-9 N=1.0308 RS=9.5275E-3 IKF=4.7765 CJO=1.5817E-9 M=.50814
++ VJ=.3905 ISR=352.87E-9 NR=4.9950 TT=0 EG=.69 XTI=2 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS5L60SY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMC
+*******************************************************************
+.MODEL STPS5L60SY D
++ IS=4.2761E-6 N=1.0074 RS=20.165E-3 IKF=1.0000E3 CJO=1.3449E-9 M=.50194
++ VJ=.3905 ISR=2.6510E-6 NR=4.9950 FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS5L60SFY
+* Description      : Automotive 60 V low VF power Schottky rectifier
+* Package type     : PSMC
+*******************************************************************
+.MODEL STPS5L60SFY D IS=5.1045E-6 N=1.0283 RS=16.305E-3 IKF=8.2330 CJO=1.3961E-9
++ M=.51493 VJ=.3905 ISR=3.1910E-6 NR=4.9950 TT=0 FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS660CSFY
+* Description      : Automotive 60 V, dual 3 A power Schottky rectifier
+* Package type     : PSMC (TO-277)
+*******************************************************************
+*model STPS660CSFY      anode1
+*				        | cathode
+*				        | | anode2
+*				        | | |
+.subckt STPS660CSFY     1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=80.615E-9 N=1.0231 RS=19.719E-3 IKF=.57453 CJO=568.50E-12 M=.48805
++ VJ=.3905 ISR=120.59E-9 NR=4.9950 TT=0 FC=0.5 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=D²PAK       Delivery = Tape&reel
+.ends
+
+*******************************************************************
+* Model name       : STPS660DDJFY
+* Description      : Automotive power Schottky rectifiers
+* Package type     : PowerFLATTM 5x6 dual Island
+*******************************************************************
+*model STPS660DDJFY  anode1
+*			         | cathode1
+*				     | | anode2
+*			         | | | cathode2
+.subckt STPS660DDJFY 1 2 3 4
+d1 1 2 dx
+d2 3 4 dx
+.model dx	D(IS=151.68E-9 N=1.0291 RS=22.798E-3 IKF=1.3245 CJO=804.27E-12 M=.51689
++ VJ=.53803 ISR=111.46E-9 NR=4.9950 TT=0 XTI=2 EG=0.69 FC=0.5)
+
+*	STMicroelectronics	case=PowerFLATTM 5x6 dual Island     Delivery = Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS10H60SFY
+* Description      : Power Schottky Rectifier
+* Package type     : PSMC
+*******************************************************************
+.MODEL STPS10H60SFY D
++ IS=170.53E-9 N=1.0285 RS=16.238E-3 IKF=.72282 CJO=927.33E-12 M=.48365
++ VJ=.3905 ISR=91.657E-9 NR=4.9950 FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS10M60SFY
+* Description      : Power Schottky Rectifier
+* Package type     : PSMC
+*******************************************************************
+.MODEL STPS10M60SFY D
++ IS=233.55E-9 N=1.0315 RS=9.9919E-3 IKF=6.0813 CJO=1.5817E-9 M=.50816
++ VJ=.3905 ISR=352.70E-9 NR=4.9950 FC=0.5 TT=0 EG=.69 XTI=2
+*$
+
+*******************************************************************
+* Model name       : STPS20L60CGY-TR
+* Description      : Automotive power Schottky rectifier
+* Package type     : D²PAK  in tape&reel
+*******************************************************************
+*model STPS20L60CGY-TR  anode1
+*				        | anode2
+*				        | | cathode
+*				        | | |
+.subckt STPS20L60CGY-TR 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=68.698E-9 N=.9085 RS=14.796E-3 IKF=1.0000E3 CJO=2.0464E-9 M=.50532
++		VJ=.3905 ISR=4.9890E-6 NR=1.2015 FC=0.5 TT=0 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=D²PAK       Delivery = Tape&reel
+.ends
+
+*******************************************************************
+* Model name       : STPS30H60CGY-TR
+* Description      : Automotive power Schottky rectifier
+* Package type     : D²PAK   in tape&reel
+*******************************************************************
+*model STPS30H60CGY-TR      anode1
+*				        	| anode2
+*				        	| | cathode
+*				        	| | |
+.subckt STPS30H60CGY-TR 	1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx  D(IS=3.9277E-6 N=1.2337 RS=3.8803E-3 IKF=1.5297 CJO=2.8510E-9 M=.5101
++ 			VJ=.3905 ISR=90.900E-9 NR=4.9950 FC=0.5 TT=0 EG=.69 XTI=2)
+
+* STMicroelectronics	case=D²PAK	Delivery= Tape&Reel
+.ends
+
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		100V
+*******************************************************************
+*******************************************************************
+* Model name       : STPS1H100AY
+* Description      : Automotive high voltage power Schottky rectifier
+* Package type     : SMA
+*******************************************************************
+.MODEL STPS1H100AY D IS=2.0000E-9 N=1.0975 RS=68.636E-3 IKF=62.583E-3
++ EG=.69 XTI=2 CJO=137.01E-12 M=.48614 VJ=.50713 ISR=703.05E-12
++ FC=0.5 NR=6.1950 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS2H100AY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMA
+*******************************************************************
+.MODEL STPS2H100AY D IS=92.033E-9 N=1.3427 RS=17.325E-3 IKF=74.493E-3 
++ CJO=236.97E-12 M=.52503 VJ=.62187 ISR=9.4587E-9 TT=0 EG=.69 XTI=2 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS2H100AFY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SOD128Flat
+*******************************************************************
+.MODEL STPS2H100AFY D IS=92.033E-9 N=1.3427 RS=17.325E-3 IKF=74.493E-3 
++ CJO=236.97E-12 M=.52503 VJ=.62187 ISR=9.4587E-9 TT=0 EG=.69 XTI=2 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS2H100UY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMB
+*******************************************************************
+.MODEL STPS2H100UY D IIS=92.033E-9 N=1.3427 RS=17.325E-3 IKF=74.493E-3 
++ CJO=236.97E-12 M=.52503 VJ=.62187 ISR=9.4587E-9 TT=0 EG=.69 XTI=2 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS2H100ZFY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SOD123-Flat
+*******************************************************************
+.MODEL STPS2H100ZFY D
++ IS=113.78E-9 N=1.3718 RS=24.092E-3 IKF=48.031E-3 CJO=155.52E-12 M=.48246
++ VJ=.3905 ISR=100.00E-12 TT=0 XTI=2 EG=0.69 FC=0.5
+*$
+
+*******************************************************************                                   
+* Model name       : STPS3H100AFY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SOD128
+*******************************************************************
+.MODEL STPS3H100AFY D
++ IS=24.344E-9 N=1.1374 RS=28.411E-3 IKF=70.629E-3 CJO=476.08E-12
++ M=.51824 VJ=.42819 ISR=2.7968E-9 NR=4.9950 TT=0 XTI=2 EG=.69
+*$
+
+*******************************************************************
+* Model name       : STPS3H100UFY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMBFlat
+*******************************************************************
+.MODEL STPS3H100UFY D
++ IS=40.331E-9 N=1.1415 RS=29.251E-3 IKF=64.539E-3 CJO=234.68E-12 M=.51396
++ VJ=.55783 ISR=6.9959E-9 NR=4.9950 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS3H100UFNY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMBFlatNotch
+*******************************************************************
+.MODEL STPS3H100UFNY D
++ IS=40.331E-9 N=1.1415 RS=29.251E-3 IKF=64.539E-3 CJO=234.68E-12 M=.51396
++ VJ=.55783 ISR=6.9959E-9 NR=4.9950 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS5H100AFY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SOD128Flat
+*******************************************************************
+.MODEL STPS5H100AFY D
++ IS=35.350E-9 N=1.0654 RS=17.783E-3 IKF=.15855 CJO=644.10E-12 M=.52258
++ VJ=.61443 ISR=23.625E-9 NR=4.9950 TT=0 XTI=2 EG=0.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS5H100BY
+* Description      : Low drop power Schottky rectifier
+* Package type     : DPAK
+*******************************************************************
+*model STPS5H100BY  anode
+*				    | cathode
+*				    | |
+.subckt STPS5H100BY 3 4
+d1 3 4 dx
+.model dx	D(IS=16.000E-9 N=1.0291 RS=13.854E-3 IKF=.4659 CJO=917.04E-12 M=.48875
++			  VJ=.5189 ISR=7.4626E-9 FC=0.5 NR=4.9950 TT=0 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=DPAK   Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS5H100SFY
+* Description      : Power Schottky Rectifier
+* Package type     : PSMC
+*******************************************************************
+.MODEL STPS5H100SFY D
++ IS=27.447E-9 N=1.0302 RS=15.362E-3 IKF=.23692 CJO=903.44E-12 M=.52605
++ VJ=.60592 ISR=25.631E-9 NR=4.9950 TT=0 EG=.69 XTI=2 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS5S100SFY 
+* Description      : Automotive 100 V, 5 A low Ir power Schottky rectifier
+* Package type     : PSMC
+*******************************************************************
+*model STPS5S100SFY  anode
+*				     | cathode
+*				     | | anode
+*				  	 | | |	 
+.subckt STPS5S100SFY 1 2 3
+r1 1 13 0.1E-3
+r2 3 13 0.1E-3
+d1 13 2 dx
+.model dx	D(IS=75.628E-9 N=1.1731 RS=11.857E-3 IKF=.16298 CJO=662.24E-12 M=.52724
++ VJ=.46874 ISR=28.520E-9 FC=0.5 TT=0 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=TO-220AB	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS10H100SFY
+* Description      : Power Schottky Rectifier
+* Package type     : PSMC
+*******************************************************************
+.MODEL STPS10H100SFY D
++ IS=192.23E-9 N=1.2267 RS=4.2684E-3 IKF=.24641 CJO=903.24E-12 M=.5262
++ VJ=.60667 ISR=10.324E-9 NR=4.9950 TT=0 EG=.69 XTI=2 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPS15H100CBY-TR
+* Description      : Automotive high voltage power Schottky rectifier
+* Package type     : DPAK   in tape&reel
+*******************************************************************
+*model STPS15H100CBY-TR	anode1
+*						 | anode2
+*						 | | cathode
+*					   	 | | |
+.subckt STPS15H100CBY-TR 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=834.02E-9 N=1.4015 RS=5.0764E-3 IKF=.32812 CJO=876.48E-12 M=.50433
++			VJ=.53977 ISR=10.010E-21 FC=0.5 NR=4.9950 TT=0 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=DPAK      Delivery= Tape&reel
+
+.ends
+
+*******************************************************************
+* Model name       : STPS20H100C-Y
+* Description      : Automotive power Schottky rectifier
+* Package type     : D²PAK
+*******************************************************************
+*model STPS20H100C-Y  anode1
+*				      | anode2
+*				      | | cathode
+*					  | | |
+.subckt STPS20H100C-Y 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=312.55E-9 N=1.2955 RS=2.7760E-3 IKF=.44849 EG=.69 XTI=2 CJO=1.3910E-9 M=.50027
++		 VJ=.55197 ISR=10.010E-21 FC=0.5 NR=4.9950 TT=0)
+
+*	STMicroelectronics	case=D²PAK	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS41H100CG-Y
+* Description      : High Voltage Power Schottky rectifier
+* Package type     : D²PAK
+*************************************************************
+*model STPS41H100CG-Y  anode1
+*				      | anode2
+*				      | | cathode
+*				      | | |
+.subckt STPS41H100CG-Y 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=3.4993e-6 N=1.4266 RS=2.6412E-3 IKF=1.3696 EG=.69 XTI=2 CJO=1.6032E-9
++		 M=1.4041 VJ=9.9900 ISR=58.006E-6 NR=4.9950 FC=0.5 TT=0)
+
+*	STMicroelectronics	case=D²PAK	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS41H100CT-Y
+* Description      : Automotive low drop power Schottky rectifier
+* Package type     : TO-220AB
+*************************************************************
+*model STPS41H100CT-Y  anode1
+*				       | cathode
+*				       | | anode2
+*				       | | |
+.subckt STPS41H100CT-Y 1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=3.4993e-6 N=1.4266 RS=2.6412E-3 IKF=1.3696 EG=.69 XTI=2 CJO=1.6032E-9
++		 M=1.4041 VJ=9.9900 ISR=58.006E-6 NR=4.9950 FC=0.5 TT=0)
+
+*	STMicroelectronics	case=TO-220AB	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS61H100CWY
+* Description      : Automotive 100 V low drop power Schottky rectifier
+* Package type     : TO-247
+*******************************************************************
+*model STPS61H100CWY   anode1
+*				       | cathode
+*				       | | anode2
+*				       | | |
+.subckt STPS61H100CWY  1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=310.95E-9 N=1.1201 RS=3.1723E-3 IKF=.93394 CJO=3.7401E-9 M=.53676 VJ=.6107
++ ISR=64.515E-9 NR=4.9950 TT=0 FC=0.5 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=TO-220AB	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS240H100TV1Y
+* Description      : Automotive 100 V, 2 x 120 A, power Schottky rectifier
+* Package type     : ISOTOP
+*******************************************************************
+*model STPS240H100TV1Y  anode1
+*				        |  anode2
+*				        |  |  cathode1
+*				        |  |  |  cathode2
+*				        |  |  |  |
+.subckt STPS240H100TV1Y A1 A2 K1 K2
+d1 A1 K1 dx
+d2 A2 K2 dx
+.model dx	D(IS=2.1746E-6 N=1.1323 RS=1.1437E-3 IKF=8.5698 CJO=18.339E-9 M=.52938
++ VJ=.55283 ISR=1.0405E-6 TT=0 XTI=2 EG=.69 FC=0.5 )
+.ends
+
+*******************************************************************
+* Model name       : FERD60H100CGY
+* Description      : High Voltage Power Schottky rectifier
+* Package type     : D²PAK
+*************************************************************
+*model FERD60H100CGY  anode1
+*				      | anode2
+*				      | | cathode
+*				      | | |
+.subckt FERD60H100CGY 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=5.8255E-6 N=1.0562 RS=7.1976E-3 IKF=1.0117 CJO=8.2035E-9 M=8.1167
++ VJ=10 ISR=20.442E-15 XTI=2 EG=.444 FC=0.5 TT=0)
+
+*	STMicroelectronics	case=D²PAK	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS80H100CWLY
+* Description      : Automotive 100 V, dual 40 A low voltage drop power Schottky rectifier
+* Package type     : TO247
+*******************************************************************
+*model STPS80H100CWLY   anode1
+*				        | cathode
+*				        | | anode2
+*				     	| | |
+.subckt STPS80H100CWLY  1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=261.34E-9 N=1.0618 RS=2.6616E-3 IKF=1.1544 CJO=5.4382E-9 M=.5389
++ VJ=.59105 ISR=107.70E-9 NR=4.9950  TT=0 XTI=2 EG=3.2600 FC=0.5)
+
+*	STMicroelectronics	case=TO247   Delivery= Tube
+.ends
+
+
+                                                            
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		150V
+*******************************************************************
+*******************************************************************
+* Model name       : STPS3150UY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMB
+*******************************************************************
+.MODEL STPS3150UY D
++ IS=1.5063E-6 N=1.6111 RS=6.9175E-3 IKF=98.769E-3 XTI=2 EG=.69 CJO=295.34E-12
++ M=.46994 VJ=.44352 ISR=10.010E-21 NR=4.9950 FC=0.5 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS1150AY
+* Description      : Automotive power Schottky rectifier
+* Package type     : SMA
+*******************************************************************
+.MODEL STPS1150AY D
++ IS=763.32E-9 N=1.6469 RS=23.343E-3 IKF=39.871E-3 XTI=2 EG=.69 CJO=109.75E-12
++ M=.44326 VJ=.39736 ISR=10.010E-21 NR=4.9950 FC=0.5 TT=0
+*$
+
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY RECTIFIER		170V
+*******************************************************************
+
+*******************************************************************
+* Model name       : STPS40170CGY
+* Description      : Automotive high voltage power Schottky rectifier
+* Package type     : D²PAK
+*************************************************************
+*model STPS40170CGY  anode1
+*				      | anode2
+*				      | | cathode
+*				      | | |
+.subckt STPS40170CGY 1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=509.94E-9 N=1.2795 RS=3.9818E-3 IKF=.18795 CJO=1.4582E-9 M=.49926
++ VJ=.53514 ISR=131.15E-9 NR=4.1691 FC=0.5 XTI=2 TT=0)
+
+*	STMicroelectronics	case=D²PAK	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS60170L2Y
+* Description      : Automotive 170 V, 60 A power Shottky rectifier
+* Package type     : HU3PAK
+*******************************************************************
+.MODEL STPS60170L2Y D
++ IS=315.13E-9 N=1.1073 RS=2.6772E-3 IKF=.54366 CJO=4.3271E-9 M=.5144
++ VJ=.57576 ISR=100.00E-12 FC=0.5 XTI=2 TT=0
+*$
+
+*******************************************************************
+* Model name       : STPS61170CWLY
+* Description      : Automotive 170 V, dual 30 A lowdrop power Schottky rectifier
+* Package type     : TO-247
+*******************************************************************
+*model STPS61170CWLY   anode1
+*				       | cathode
+*				       | | anode2
+*				       | | |
+.subckt STPS61170CWLY  1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=1.2075E-6 N=1.2899 RS=2.0998E-3 IKF=.50524 CJO=3.2761E-9
++ M=.53318 VJ=.69613 ISR=675.30E-9 TT=0 FC=0.5 XTI=2 EG=.69)
+
+*	STMicroelectronics	case=TO-247	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS80170CWLY
+* Description      : High Voltage Power Schottky rectifier
+* Package type     : TO-247
+*******************************************************************
+*model STPS80170CWLY   anode1
+*				       | cathode
+*				       | | anode2
+*				       | | |
+.subckt STPS80170CWLY  1 2 3
+d1 1 2 dx
+d2 3 2 dx
+.model dx	D(IS=1.9654E-6 N=1.2996 RS=1.8095E-3 IKF=.6529 CJO=3.8849E-9 M=.52018
++ VJ=.58469 ISR=184.33E-9 NR=2.3509 TT=0 FC=0.5 XTI=2 EG=.69)
+
+*	STMicroelectronics	case=TO-247	Delivery= Tube
+.ends
+
+*******************************************************************
+* Model name       : STPS200170TV1Y
+* Description      : High Voltage Power Schottky rectifier
+* Package type     : ISOTOP
+*******************************************************************
+*model STPS200170TV1Y  anode1
+*				       |  anode2
+*				       |  |  cathode1
+*				       |  |  |  cathode2
+*				       |  |  |  |
+.subckt STPS200170TV1Y A1 A2 K1 K2
+d1 A1 K1 dx
+d2 A2 K2 dx
+.model dx	D(IS=890.63E-9 N=1.1006 RS=1.4535E-3 IKF=1.7012 CJO=11.299E-9 M=.52831
++			  VJ=.66789 ISR=556.22E-9 NR=3.0137 FC=0.5 TT=0 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=ISOTOP         Delivery= Tube
+.ends
+
+
+*******************************************************************
+*AUTOMOTIVE POWER SCHOTTKY TRENCH RECTIFIER		100V
+*******************************************************************
+*******************************************************************
+* Model name       : STPST1H100AFY
+* Description      : Automotive 100 V - 1 A power Schottky trench diode
+* Package type     : SOD128Flat
+*******************************************************************
+.MODEL STPST1H100AFY D
++ IS=46.387E-9 N=1.1108 RS=.13011 IKF=.21366 CJO=144.94E-12 M=.81792
++ VJ=3.5374 ISR=26.688E-9 TT=0 XTI=2 EG=.69 FC=0.5 
+*$
+
+*******************************************************************
+* Model name       : STPST1H100ZFY
+* Description      : Automotive 100 V - 1 A power Schottky trench diode
+* Package type     : SOD123Flat
+*******************************************************************
+.MODEL STPST1H100ZFY D
++ IS=46.387E-9 N=1.1108 RS=.13011 IKF=.21366 CJO=144.94E-12 M=.81792
++ VJ=3.5374 ISR=26.688E-9 TT=0 XTI=2 EG=.69 FC=0.5 
+*$
+
+*******************************************************************
+* Model name       : STPST2H100AFY
+* Description      : 100 V - 2 A power Schottky trench diode
+* Package type     : SOD128Flat
+*******************************************************************
+.MODEL STPST2H100AFY D
++ IS=39.378E-9 N=1.0593 RS=92.639E-3 IKF=.28112 CJO=208.13E-12
++ M=.93821 VJ=4.7530 ISR=24.127E-9 NR=2.9224 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPST2H100ZFY
+* Description      : 100 V - 2 A power Schottky trench diode
+* Package type     : SOD128Flat
+*******************************************************************
+.MODEL STPST2H100ZFY D
++ IS=39.378E-9 N=1.0593 RS=92.639E-3 IKF=.28112 CJO=208.13E-12
++ M=.93821 VJ=4.7530 ISR=24.127E-9 NR=2.9224 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPST3H100AFY
+* Description      : Automotive 100 V - 3 A power Schottky trench diode
+* Package type     : SOD128Flat
+*******************************************************************
+.MODEL STPST3H100AFY D
++ IS=65.246E-9 N=1.0569 RS=60.139E-3 IKF=1.7115 CJO=366.61E-12 M=1.0156
++ VJ=5.5610 ISR=24.264E-9 NR=4.9950 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPST5H100AFY
+* Description      : 100 V - 5 A power Schottky trench diode
+* Package type     : SOD128Flat
+*******************************************************************
+.MODEL STPST5H100AFY D
++ IS=157.33E-9 N=1.0466 RS=25.036E-3 IKF=3.1440 CJO=921.30E-12 M=1.0669
++ VJ=5.6867 ISR=115.45E-9 NR=4.9950 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPST5H100SFY
+* Description      : 100 V - 5 A power Schottky trench diode
+* Package type     : PSMC (TO-277A)
+*******************************************************************
+.MODEL STPST5H100SFY D
++ IS=157.33E-9 N=1.0466 RS=25.036E-3 IKF=3.1440 CJO=921.30E-12 M=1.0669
++ VJ=5.6867 ISR=115.45E-9 NR=4.9950 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPST5H100SBY-TR
+* Description      : Automotive 100 V - 5 A power Schottky trench diode
+* Package type     : DPAK
+*******************************************************************
+.MODEL STPST5H100SBY-TR D
++ IS=154.54E-9 N=1.0445 RS=24.479E-3 IKF=2.5665 CJO=932.90E-12 M=.96171
++ VJ=4.1806 ISR=83.798E-9 NR=2.0135 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPST8H100SFY
+* Description      : 100 V - 8 A power Schottky trench diode
+* Package type     : PSMC (TO-277A)
+*******************************************************************
+.MODEL STPST8H100SFY D
++ IS=266.01E-9 N=1.0503 RS=16.429E-3 IKF=3.5641 CJO=1.3272E-9 M=.91492
++ VJ=3.9703 ISR=231.39E-9 TT=0 XTI=2 EG=.69 FC=0.5
+*$
+
+*******************************************************************
+* Model name       : STPST10H100SFY 
+* Description      : 100 V - 10 A power Schottky trench diode
+* Package type     : DPAK
+*******************************************************************
+*model STPST10H100SFY  anode
+*				       | cathode
+*				       | | anode
+*				       | | |	 
+.subckt STPST10H100SFY 1 2 3
+r1 1 13 0.1E-3
+r2 3 13 0.1E-3
+d1 13 2 dx
+.model dx	D(IS=263.53E-9 N=1.0441 RS=14.034E-3 IKF=5.5610 CJO=1.6296E-9 M=1.1083
++ VJ=6.6153 ISR=195.12E-9 TT=0 EG=.69 XTI=2 FC=0.5)
+.ends
+
+*******************************************************************
+* Model name       : STPST10H100SBY 
+* Description      : 100 V - 10 A power Schottky trench diode
+* Package type     : DPAK
+*******************************************************************
+*model STPST10H100SBY  anode
+*				       | cathode
+*				       | | anode
+*				       | | |	 
+.subckt STPST10H100SBY 1 2 3
+r1 1 13 0.1E-3
+r2 3 13 0.1E-3
+d1 13 2 dx
+.model dx	D(IS=237.28E-9 N=1.0382 RS=11.364E-3 IKF=1.2175 CJO=1.4700E-9 M=1.0360
++ VJ=5.7821 ISR=210.50E-9 TT=0 EG=.69 XTI=2 FC=0.5)
+.ends
+
+*******************************************************************
+* Model name       : STPST15H100SBY 
+* Description      : 100 V - 15 A power Schottky trench diode
+* Package type     : DPAK
+*******************************************************************
+*model STPST15H100SBY  anode
+*				       | cathode
+*				       | | anode
+*				       | | |	 
+.subckt STPST15H100SBY 1 2 3
+r1 1 13 0.1E-3
+r2 3 13 0.1E-3
+d1 13 2 dx
+.model dx	D(IS=383.61E-9 N=1.0502 RS=10.043E-3 IKF=3.9178 CJO=2.0881E-9 M=1.0083
++ VJ=5.1229 ISR=262.18E-9 TT=0 EG=.69 XTI=2 FC=0.5)
+.ends
+
+*******************************************************************
+* Model name       : STPST80H100L2Y
+* Description      : Power Schottky Trench rectifier
+* Package type     : HU3PAK
+*******************************************************************
+.MODEL STPST80H100L2Y D
++ IS=1.2166E-6 N=1.0337 RS=2.6516E-3 IKF=17.491 CJO=14.758E-9 M=.81024
++ VJ=2.0529 ISR=835.15E-9 TT=0 XTI=2 EG=0.69 FC=0.5
+*$
+
+*-------------------------------------
+*THANKS TO USE THE ST'S PRODUCTS
+*-------------------------------------
+
+* End of library.
+*$
+

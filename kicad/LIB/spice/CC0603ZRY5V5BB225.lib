@@ -1,0 +1,8 @@
+* CC0603ZRY5V5BB225: FITTED by Kiluminium from datasheet values, not the maker's model.
+* C 2.2e-06 F, ESR 0.0074 Ω, ESL 1.76e-09 H, DC bias C/(1+(V/8.03526 V)^1.95).
+* Terminals: 1 2. Datasheet: https://yageogroup.com/download/specsheet/CC0603ZRY5V5BB225
+.subckt CC0603ZRY5V5BB225 1 2
+R1 1 a 0.0074
+L1 a b 1.76e-09
+C1 b 2 C='2.2e-06/(1+pow(abs(v(b,2))/8.03526,1.95))'
+.ends

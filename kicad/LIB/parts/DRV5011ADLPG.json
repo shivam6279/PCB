@@ -1,0 +1,61 @@
+{
+  "mpn": "DRV5011ADLPG",
+  "symbol": "DRV5011ADLPG",
+  "part_type": "Sensor",
+  "datasheet": {
+    "file": "datasheets/DRV5011ADLPG.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/drv5011.pdf?ts=1798100127310"
+  },
+  "sources": {
+    "Range": "p5 Magnetic Characteristics BOP 0.6/2/3.8 mT, BRP -3.8/-2/-0.6 mT, BHYS 2/4/6 mT",
+    "Accuracy": "p5 BOP/BRP min-max over VCC 2.5-5.5 V and temperature",
+    "Supply Voltage Range": "p4 Recommended Operating Conditions VCC 2.5-5.5 V (abs max also 5.5 V)",
+    "Supply Current": "p5 ICC 2.3 mA typ, 3 mA max",
+    "Min Operating Temperature": "p4 Recommended Operating Conditions, ambient TA, TO-92 (LPG)",
+    "Max Operating Temperature": "p4 Recommended Operating Conditions, ambient TA 135 °C for SOT-23/X2SON/TO-92; p17 orderable DRV5011ADLPG -40 to 135",
+    "Interface": "p3 Pin Functions OUT push-pull CMOS; p5 fBW sensing bandwidth 30 kHz",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old field Max Operating Temperature 125°C disagrees with the datasheet: TO-92 (LPG) is rated -40 to 135 °C ambient (125 °C applies only to the DSBGA package); the datasheet wins.",
+    "Abs max VCC is 5.5 V, the same as the top of the operating range: no headroom for supply transients.",
+    "Pinout checked against p3 TO-92 column: 1 VCC, 2 GND, 3 OUT (matches the symbol)."
+  ],
+  "unsure": [
+    "Resolution: digital latch, the datasheet gives none"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:b4dc16a6527df19b6dfd7cf6ba93685b44d4aed509c811370d48ad6c2567ce4f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:13ca1813891a2082179a63dac424f06ffb2d15c28fc577c996462b533b162139",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "mpn": "3-2172068-2",
+  "symbol": "3-2172068-2",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/3-2172068-2.pdf",
+    "url": "https://docs.rs-online.com/b236/A700000013681598.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p1 Contact Current Rating (Max) 3 A",
+    "Min Operating Temperature": "p3",
+    "Gender": "p2 contact type socket, reverse gender",
+    "Positions": "p1",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Max Current Rating 4 A disagrees: TE gives 3 A max per contact. Datasheet wins.",
+    "TE lists it as reverse gender with socket contacts; Gender set to Female (socket contacts).",
+    "TE says termination to wire & cable by solder, with PCB mount retention; the footprint is through hole. Check which version you use.",
+    "Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [
+    "Voltage Rating: not in the TE sheet.",
+    "Mounting Technology: Through Hole from the footprint; TE lists wire solder termination."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d8dd0d5583c5178acfce1870fdc335c9ae70104d2ea1abf86fd61b8b6c2ba49c",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:fd36fd652fbb6ac27c745f802ce9f7fd8b221535a76223623d0d6aab7c78c9e4",
+      "committed": false
+    }
+  ]
+}

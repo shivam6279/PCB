@@ -1,0 +1,56 @@
+{
+  "mpn": "T2M-107-01-L-D-TH-DS",
+  "symbol": "T2M-107-01-L-D-TH-DS",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/Samtec_T2M.pdf",
+    "url": "https://suddendocs.samtec.com/catalog_english/t2m.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p1 key specifications (S2M/T2M)",
+    "Voltage Rating": "p1 key specifications",
+    "Min Operating Temperature": "p1, -55 to +125 °C",
+    "Mating Part": "p2, T2M board mates S2M, cable mates S2SD/S2SDT; -DS mates S2M-DS",
+    "Assembly": "through hole (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Max Current Rating 3.8 A disagrees with the datasheet: 2.6 A per pin with 2 pins powered (p1).",
+    "-DS = screw down (mates with S2M-...-DS); MH1-MH6 in the symbol are the screw-down/mounting pads.",
+    "12-26 (short fields): Voltage Rating was \"350 V AC; 495 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:fedc6db0368912b80cba9b84b8f3bb31831d377887b75d1fb8ac20de931730de",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Wave (card 39)",
+      "what": "Assembly added \"Wave\"",
+      "fingerprint": "v1:d06dd12108496f7fa90167f593daf764cdd77064dd21fbedd7c6f05799eab94e",
+      "committed": false
+    }
+  ]
+}

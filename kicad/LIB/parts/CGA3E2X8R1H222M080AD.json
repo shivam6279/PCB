@@ -1,0 +1,80 @@
+{
+  "mpn": "CGA3E2X8R1H222K080AA",
+  "symbol": "CGA3E2X8R1H222M080AD",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "",
+    "url": "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_hightemp_en.pdf"
+  },
+  "sources": {
+    "Capacitance": "Digi-Key / Mouser product data (TDK catalog refused)",
+    "Tolerance": "MPN K = ±10 %; Digi-Key",
+    "Voltage Rating": "MPN 1H = 50 V; Digi-Key",
+    "Dielectric": "MPN X8R; Digi-Key",
+    "Case/Package": "MPN 3E = 1608, 080 = 0.80 mm thick; Digi-Key thickness max 0.90 mm",
+    "Min Operating Temperature": "Digi-Key -55 to 150 °C (X8R)",
+    "Max Operating Temperature": "Digi-Key -55 to 150 °C (X8R)",
+    "Mounting Technology": "solder mount (AA termination)",
+    "Manufacturer": "Digi-Key",
+    "Capacitance @ Rated Voltage": "TDK measured DC-bias data of CGA3E2X8R1H222M080AD (same chip), product page, read 12-25",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "12-25 replaced (card 32): was CGA3E2X8R1H222M080AD, conductive-epoxy mounting only (AD, AgPdCu termination). TDK's solder-mount (AA, Ni-Sn termination) version of the same chip, CGA3E2X8R1H222K080AA: Active, 2.2 nF 50 V X8R 0603 AEC-Q200. The ±20 % CGA3E2X8R1H222M080AA is also Active but neither Digi-Key nor Mouser stocks it (12-25); the ±10 % K grade is stocked (Digi-Key 49 907) and is tighter.",
+    "Datasheet: TDK MLCC automotive high-temperature (X8R) catalog: the Digi-Key datasheet link; product.tdk.com refuses curl and the headless browser (HTTP 403 bot check, 12-25), so not downloaded.",
+    "Placed copies keep their saved fields (MPN, and the old Sim.Library, whose model file stays in spice/): ERC part_field_differs lists them.",
+    "12-26: TDK's own precision model (cga3e2x8r1h222m080ad_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 2.2 nF, worst bias error -4.8 % at 10 V, C at rated voltage 83.2 % of C0; X8R's small rise near 6-10 V is not followed (the bias law only falls). The old fitted model stays in spice/ unreferenced."
+  ],
+  "unsure": [
+    "Datasheet: TDK's high-temperature catalog was refused (HTTP 403, also the headless browser); fields from the MPN code, Digi-Key and Mouser, and the epoxy catalog's figures for the same chip. Check against the catalog by hand."
+  ],
+  "model": {
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/CGA3E2X8R1H222M080AD_bias.lib",
+    "maker_file": "spice/CGA3E2X8R1H222M080AD/cga3e2x8r1h222m080ad_p.mod",
+    "url": "",
+    "source": "user download 12-26 (TDK product page, cga3e2x8r1h222m080ad_p.mod, precision netlist, 0 V, 25 °C)",
+    "why": "",
+    "subckt": "CGA3E2X8R1H222M080AD_p",
+    "terminals": [
+      "n1",
+      "n2"
+    ],
+    "pins": {
+      "1": "n1",
+      "2": "n2"
+    },
+    "fitted_file": "spice/CGA3E2X8R1H222K080AA.lib",
+    "fit": {
+      "V0": "73.53 V",
+      "n": 4.0
+    }
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:91555bd155a2a6ac6e0a9d672e8424e31ba90daed186051fc632919a344637c0",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Replaced CGA3E2X8R1H222M080AD (conductive-epoxy mounting only (AD, AgPdCu termination)) by CGA3E2X8R1H222K080AA; fields, datasheet, ordering data and model refreshed (card 32); symbol name CGA3E2X8R1H222M080AD kept: placed in projects; Assembly field: Reflow (card 39)",
+      "what": "Description \"Ceramic capacitor 2.2 nF ±20 % 50 V X8R 0603, TDK CGA automotive, conductive epoxy mounting (AEC-Q200)\" → \"Ceramic capacitor 2.2 nF ±10 % 50 V X8R 0603, TDK CGA automotive high temperature (AEC-Q200)\"; MPN \"CGA3E2X8R1H222M080AD\" → \"CGA3E2X8R1H222K080AA\"; Tolerance \"±20 %\" → \"±10 %\"; Case/Package \"0603 (1608 Metric), T 0.80 ±0.15 mm\" → \"0603 (1608 Metric), T 0.80 mm\"; Thickness (Max) \"0.031\" (0.80mm)\" → \"0.035\" (0.90mm)\"; Features \"Epoxy Mountable\" → \"High Temperature\"; Capacitance @ Rated Voltage \"-\" → \"1.747 nF @ 50 V DC, 25 °C\"; Datasheet \"https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_epoxy_en.pdf\" → \"https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_hightemp_en.pdf\"; Sim.Library \"${KILU_LIB}/spice/CGA3E2X8R1H222M080AD.lib\" → \"${KILU_LIB}/spice/CGA3E2X8R1H222K080AA.lib\"; Sim.Name \"CGA3E2X8R1H222M080AD\" → \"CGA3E2X8R1H222K080AA\"; Assembly added \"Reflow\"",
+      "fingerprint": "v1:40f6ab20edd4c9a736db4a33c8fd6e590f0cadc0b4094d64d5f69a35a4cdd5ec",
+      "committed": false
+    }
+  ]
+}

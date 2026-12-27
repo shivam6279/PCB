@@ -1,0 +1,90 @@
+{
+  "mpn": "TYA201610100M-10",
+  "symbol": "TYA201610100M-10",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/TYA201610100M-10.pdf",
+    "url": "https://www.laird.com/sites/default/files/2020-05/TYA201610%20series%20%28Rev%20A%29.pdf"
+  },
+  "sources": {
+    "Inductance": "p3, table, row TYA201610100M-10, 1.0 MHz 1 Vrms",
+    "Tolerance": "p1, M: ±20 %",
+    "Saturation Current": "p3 table, Isat typ 0.80 A (L0 drops about 30 %); rated",
+    "Rated Current": "p3, Irms typ 0.60 A (about 40 °C rise)",
+    "DC Resistance": "p3, DCR max 875.0 mΩ",
+    "Shielded": "p2/p3, \"Shielded Power Inductor\"",
+    "Min Operating Temperature": "p3, -40 °C (incl. self-heating)",
+    "Max Operating Temperature": "p3, +125 °C (incl. self-heating)",
+    "Self-Resonant Frequency": "not given",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "y_µH": [
+        9.95,
+        9.67,
+        9.35,
+        8.94,
+        8.49,
+        8.21,
+        7.7
+      ],
+      "page": 6,
+      "of": "curve titled TYA2016106100M-10 (typo for TYA201610100M-10)"
+    }
+  },
+  "notes": [
+    "DCR 875 mΩ is the max (no typical given); the fitted model uses it.",
+    "Isat and Irms are typical values.",
+    "The L vs I curve on p6 (labelled TYA2016106100M-10) shows only about -15 % at 0.8 A, milder than the table's \"about -30 % at Isat\"; read off the graph by eye.",
+    "No SRF in the datasheet, so the fitted model has none (pure L + DCR).",
+    "12-25: Saturation Current 800 mA typ @ ΔL -30 % from p3 table, Isat typ 0.80 A (L0 drops about 30 %); model saturates (fitted to the inductance vs DC current curve, p6).",
+    "12-25: the curve (p6) drops only 15 % at 0.8 A and 23 % at 1.0 A, against the table's Isat 0.80 A \"approximately 30 %\" (p3); the model follows the curve (-30 % near 1.28 A).",
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+  ],
+  "unsure": [
+    "Self-Resonant Frequency: the datasheet gives none"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/TYA201610100M_10.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5310dba2e0a4a760d14bca00bc413e8aaa0dd9baa806833b30217bb023b6239b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:6053dfcfa3443fe46876f8346f517f085bbb48513adb7e5f709087fd42901108",
+      "committed": false
+    }
+  ]
+}

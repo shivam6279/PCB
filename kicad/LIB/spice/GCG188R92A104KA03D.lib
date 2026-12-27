@@ -1,0 +1,8 @@
+* GCG188R92A104KA03D: FITTED by Kiluminium from datasheet values (2026-12-25; DC bias ESTIMATED from Taiyo Yuden HMK107B7104MA (no maker data); ESR 5 mΩ and ESL by case are defaults), not the maker's model.
+* C 1e-07 F, ESR 0.005 Ω, ESL 6e-10 H, DC bias C/(1+(V/31.989 V)^1.65).
+* Terminals: 1 2. Datasheet: https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCG188R92A104KA03-01.pdf
+.subckt GCG188R92A104KA03D 1 2
+R1 1 a 0.005
+L1 a b 6e-10
+C1 b 2 C='1e-07/(1+pow(abs(v(b,2))/31.989,1.65))'
+.ends

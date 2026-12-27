@@ -1,0 +1,65 @@
+{
+  "mpn": "EEE-FN1V471UL",
+  "symbol": "EEE-FN1V471UL",
+  "part_type": "Capacitor Electrolytic",
+  "datasheet": {
+    "file": "datasheets/EEE-FN1V471UL.pdf",
+    "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1266.pdf"
+  },
+  "sources": {
+    "Capacitance": "datasheet characteristics list, EEEFN1V471UL",
+    "ESR": "datasheet ESR (100 kHz / +20 °C)",
+    "Ripple Current": "datasheet ripple current (100 kHz / +105 °C)",
+    "Leakage Current": "datasheet specifications 0.01 CV",
+    "Lifetime @ Temperature": "datasheet Endurance 105 °C 2000 h",
+    "Min Operating Temperature": "datasheet category temperature range -55 to +105 °C",
+    "Max Operating Temperature": "datasheet category temperature range -55 to +105 °C",
+    "Tolerance": "datasheet capacitance tolerance ±20 % (120 Hz, 20 °C)",
+    "Voltage Rating": "datasheet characteristics list, EEEFN1V471UL",
+    "Case/Package": "datasheet characteristics list, EEEFN1V471UL",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Endurance for suffix U: capacitance within ±40 % after 2000 h at 105 °C (datasheet).",
+    "Leakage is the limit I ≤ 0.01 CV (datasheet), here 164.5 µA.",
+    "Old Case/Package \"10.3x10.3\" is the plastic platform; the can is ø10.0 × 10.2 mm (p3 size G).",
+    "No maker SPICE model (Panasonic publishes none for the FN series). Fitted with the 100 kHz ESR.",
+    "Symbol pin 1 is + (base symbol \"Polarized Capacitor Pin1+\"); the fitted model is not polarised.",
+    "Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/EEE_FN1V471UL.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:7296f86226f218945f1fd2c8cd0d1e72fb5afb9fceaebce4bf87629af44ac5eb",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d97aab8e75e6f073f226c23696e98e3152af105181bc397b1fb9a7b3de47d2fd",
+      "committed": false
+    }
+  ]
+}

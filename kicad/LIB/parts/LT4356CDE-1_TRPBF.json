@@ -1,0 +1,67 @@
+{
+  "mpn": "LT4356CDE-1#TRPBF",
+  "symbol": "LT4356CDE-1#TRPBF",
+  "part_type": "Protection Controller",
+  "datasheet": {
+    "file": "datasheets/LT4356CDE-1_TRPBF.pdf",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/LT4356-1-4356-2.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4, VCC operating range 4–80 V",
+    "Input Voltage Abs Max": "p2 absolute maximum ratings, VCC and SHDN -60 to 100 V",
+    "On Resistance": "external MOSFET (none inside)",
+    "Current Limit": "p5 ΔVSNS overcurrent fault threshold, LT4356C 45 / 50 / 55 mV at VCC 12 V",
+    "Quiescent Current": "p4 ICC, SHDN float 1 / 1.5 mA; SHDN 0 V LT4356C-1 7 / 30 µA",
+    "Min Operating Temperature": "p2/p3, LT4356C 0 to 70 °C",
+    "Max Operating Temperature": "p2/p3",
+    "Case/Package": "p2 DE package",
+    "Function": "p1 Features and Description",
+    "Gate Drive": "p1 Features; p4 Electrical Characteristics, ΔVGATE",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Controller only: the pass element is an external N-channel MOSFET (gate drive 10–16 V above OUT for VCC 8–80 V). Current limit = 50 mV / Rsense; output clamp set by the FB divider (FB servo 1.25 V).",
+    "C grade is 0 to 70 °C (old fields agree); I is -40 to 85 °C, H -40 to 125 °C if needed.",
+    "-1 version: aux amplifier is off in shutdown (7 µA); -2 keeps it alive (60 µA).",
+    "DFN pinout TMR, FB, OUT, GATE, SNS, VCC, SHDN, FLT, EN, GND, AOUT, IN+ and exposed pad 13 (GND connection optional) matches the symbol (p2).",
+    "Old Description \"Power Supply Support Circuit ... PDSO12\" is a generic distributor text; replaced. Old Min/Max Supply Voltage repeat Input Voltage Range and are dropped.",
+    "12-25: Part Type Power Switch -> Protection Controller; fields filled from the datasheet",
+    "12-26 (short fields): Input Voltage Abs Max was \"100 V (VCC, SHDN); -60 V reverse\"; the field keeps the first rating only.",
+    "12-26 (short fields): Quiescent Current was \"1 mA (1.5 mA max) on; 7 µA (30 µA max) shutdown\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "ADI publishes this part only as an LTspice model (built into LTspice, encrypted), not plain SPICE"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": "not carried"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f2d0b46a6776652c2413b89de4b98a82e50613047cea01d289bda1b86439037f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ddf65a1d2d65030c01f9e26cc20302cf792b12b8e41b129fa0193fa741be3a7d",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "mpn": "STM32H745ZIT3",
+  "symbol": "STM32H745ZIT3",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/stm32h745xi.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/stm32h745zi.pdf"
+  },
+  "sources": {
+    "Core": "p1 features",
+    "Max Clock": "p103-104; VOS0 only with LDO, TJ ≤ 105 °C",
+    "Flash": "p240, I = 2 MB",
+    "RAM": "p1 features",
+    "Supply Voltage Range": "p14",
+    "Max Operating Temperature": "p240, 3 = -40–125 °C (140 °C junction, p101)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "At the 3 suffix's higher temperatures the M7 cannot run 480 MHz: VOS0 needs TJ ≤ 105 °C (p104); plan for 400 MHz (VOS1).",
+    "12-26 (short fields): Max Clock was \"480 MHz @ M7; 240 MHz @ M4\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:151ddde8e3bd3bda8cd432a8cbfb23c7a76caba08ae306ab5da7fe5acf723b25",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:80014bce9d5c436e345c43b2e35bf15a4c2a212dcc9e19ef0d2d3f208c9d12bf",
+      "committed": false
+    }
+  ]
+}

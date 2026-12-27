@@ -1,0 +1,62 @@
+{
+  "mpn": "LDH40PURY",
+  "symbol": "LDH40PURY",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/LDH40PURY.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/ldh40.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p1 features; p6 VIN operating VOUT+VDROP to 40 V",
+    "Input Voltage Abs Max": "p5 table 4",
+    "Output Voltage": "p4, ADJ 1.2 V to 25 V; p6 VREF",
+    "Dropout": "p6 typ (max 1000 mV), Vout 97 %",
+    "Quiescent Current": "p6 typ",
+    "PSRR": "p6, Iout 10 mA, Vout 1.2 V",
+    "Output Capacitor Required": "p4 table 3",
+    "Min Operating Temperature": "p5, operating junction -40 to +150 °C",
+    "MPN": "p25 table 11, LDH40PURY = DFN6 2x2 wettable flanks, ADJ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Description says 1.2-22 V (ST flyer figure); the datasheet (DS14147 Rev 7) says ADJ 1.2-25 V. Old \"Dropout Voltage\" 1 V is the maximum (typ 700 mV).",
+    "Temperatures are junction (TJ -40 to 150 °C). UVLO 3.0 V rising max; current limit 350-1000 mA; PG open drain, max 26.5 V.",
+    "12-26 (short fields): Quiescent Current was \"2 µA @ no load; 200 µA @ 200 mA\"; the field keeps the first rating only.",
+    "12-26 (short fields): PSRR was \"65 dB @ 1 kHz, Vin 5 V; 70 dB @ 1 kHz, Vin 15 V\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "no SPICE model found for the LDH40 on ST's product page or elsewhere"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8905e2d79bae9f0484bed9ec67467148d8791b288161c7f353dbb49706483cb0",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a7886f2ed638348a9e86010b46b523326b1fe812473e7ce72acb678ca73a2ba5",
+      "committed": false
+    }
+  ]
+}

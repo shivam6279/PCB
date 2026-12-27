@@ -1,0 +1,92 @@
+{
+  "mpn": "SI2325DS-T1-E3",
+  "symbol": "SI2325DS-T1-E3",
+  "part_type": "MOSFET",
+  "datasheet": {
+    "file": "datasheets/SI2325DS-T1-E3.pdf",
+    "url": "https://www.vishay.com/docs/73238/73238.pdf"
+  },
+  "sources": {
+    "Rds(on) Max": "p2, Id -0.5 A",
+    "Vgs(th) Min": "p2, Vds = Vgs",
+    "Id Max @ 25 °C": "p1, 1\" FR4, Tj 150 °C",
+    "Qg": "p2 typ (max 12 nC)",
+    "Ciss": "p2 typ (max 510 pF)",
+    "Coss": "p2 typ",
+    "Crss": "p2 typ",
+    "Body Diode Vsd": "p2 max (min 0.7 V)",
+    "Qrr": "p2 typ (max 135 nC)",
+    "Power Dissipation": "p1, 1\" FR4",
+    "Thermal Resistance J-C": "not given; junction-to-foot (drain) 50 °C/W max, p1",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Rds(on) vs Tj (normalised to 25 °C, Vgs -10 V, Id -0.5 A)": {
+      "x_°C": [
+        -50,
+        -25,
+        0,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150
+      ],
+      "y_ratio": [
+        0.48,
+        0.64,
+        0.81,
+        1.0,
+        1.19,
+        1.41,
+        1.65,
+        1.9,
+        2.17
+      ],
+      "page": 3
+    }
+  },
+  "notes": [
+    "Old field AECQ = Yes: the Si2325DS datasheet does not claim AEC-Q101 (the automotive part is the SQ2325ES). Check before relying on it.",
+    "Maker model: Vishay Si2325DS PSpice Rev B (2014), plain SPICE level-3 subckt, terminals 4 1 2 = D G S; loads in ngspice.",
+    "Datasheet is Rev B 2009; RthJA 120 °C/W typ steady state (166 max), junction-to-foot 40 typ / 50 max °C/W.",
+    "12-26 (short fields): Rds(on) Max was \"1.2 Ω @ Vgs -10 V; 1.3 Ω @ Vgs -6 V\"; the field keeps the first rating only.",
+    "12-26 (short fields): Id Max @ 25 °C was \"-0.69 A @ Ta 25 °C, t ≤ 5 s; -0.53 A @ Ta 25 °C, steady state\"; the field keeps the first rating only.",
+    "12-26 (short fields): Power Dissipation was \"1.25 W @ Ta 25 °C, t ≤ 5 s; 0.75 W @ Ta 25 °C, steady state\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/SI2325DS_T1_E3/si2325ds_ps Rev B.lib",
+    "maker_file": "",
+    "url": "https://www.vishay.com/docs/76273/si2325ds_ps_revb.zip",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:90e38587f2beb606ae58cfa0a93a74845dc6c80615551d0d6d56dfd8aff256c0",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:8665b253e99864c656e0d5bccef538d62cf1c9ea1c8c37b8514820dbf5eeaed4",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "mpn": "TLV75512PDBVR",
+  "symbol": "TLV75512PDBVR",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/tlv755p.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf"
+  },
+  "sources": {
+    "Datasheet": "corrected: TLV755P datasheet SBVS320D (downloaded to maker\\TLV75512PDBVR\\tlv755p.pdf)",
+    "Input Voltage Range": "tlv755p p4 Recommended Operating Conditions VIN 1.45-5.5 V",
+    "Input Voltage Abs Max": "tlv755p p4 Absolute Maximum Ratings VIN -0.3 to 6.0 V",
+    "Output Voltage": "tlv755p p26 orderable TLV75512PDBVR",
+    "Output Current Max": "tlv755p p4 Recommended Operating Conditions IOUT 0-500 mA",
+    "Dropout": "tlv755p p6 VDO 1.2 V <= VOUT < 1.5 V, IOUT 500 mA: 500 mV typ, 630 mV max (TJ -40 to 85 °C), 665 mV max (TJ -40 to 125 °C)",
+    "Quiescent Current": "tlv755p p5 IGND 25 µA typ, 31 µA max at TJ 25 °C, IOUT 0",
+    "PSRR": "tlv755p p6 VIN = VOUT + 1 V, IOUT 50 mA",
+    "Output Capacitor Required": "tlv755p p4 Recommended Operating Conditions COUT 1-200 µF",
+    "Min Operating Temperature": "tlv755p p4 Recommended Operating Conditions, junction TJ",
+    "Max Operating Temperature": "tlv755p p4 Recommended Operating Conditions, junction TJ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Datasheet corrected: the library pointed at the TLV1851-Q1 comparator datasheet; the right one is https://www.ti.com/lit/ds/symlink/tlv755p.pdf.",
+    "Old Dropout Voltage 238mV disagrees with the datasheet: 238 mV is the max for 3.3-5 V outputs; for 1.2 V out it is 500 mV typ, 630/665 mV max. The datasheet wins.",
+    "Old Frequency 1.7MHz is junk (an LDO has no switching frequency); dropped.",
+    "Pinout checked against tlv755p p3 DBV: 1 IN, 2 GND, 3 EN, 4 NC, 5 OUT (matches the symbol).",
+    "With 1.2 V out, VIN must be at least VOUT + dropout, and the 1.45 V minimum applies.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default).",
+    "12-25 (libfix2): Footprint: TI SOT-23-5, TI's DBV0005A example board layout (pads 1.1 x 0.6 mm, rows 2.6 mm apart, datasheet tlv755p.pdf p45); was SOT23-3_3x5x1.1mm_P0.95mm (rows 2.3 mm apart, a 3x5 name). SOT23-3_3x5x1.1mm_P0.95mm is kept: it is placed in PnP Camera, Gantry_ZR, PnP and Solder_Tool (card 7)",
+    "12-26 (short fields): PSRR was \"52 dB @ 1 kHz; 46 dB @ 100 kHz; 52 dB @ 1 MHz\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/TLV75512PDBVR/TLV75512P_TRANS.lib",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/sbvm832",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f54c0786125fbf7fd575f63b2342aafb9c557f2d92267e2630be14da49d461f6",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:a8ae68d291cd0d749ce4157d523c6c4098ec490373fd292e61d0a6936a610daa",
+      "committed": false
+    },
+    {
+      "rev": 3,
+      "date": "2026-12-25 23:40",
+      "message": "Footprint: TI SOT-23-5, TI's DBV0005A example board layout (pads 1.1 x 0.6 mm, rows 2.6 mm apart, datasheet tlv755p.pdf p45); was SOT23-3_3x5x1.1mm_P0.95mm (rows 2.3 mm apart, a 3x5 name). SOT23-3_3x5x1.1mm_P0.95mm is kept: it is placed in PnP Camera, Gantry_ZR, PnP and Solder_Tool (card 7)",
+      "what": "Footprint \"LIB:SOT23-3_3x5x1.1mm_P0.95mm\" → \"LIB:TI SOT-23-5\"",
+      "fingerprint": "v1:066a0ad9f2ab81fe048e7bb851fb5bd547d5a38fa9ea6fa879007a5f6e37b18b",
+      "committed": false
+    }
+  ]
+}

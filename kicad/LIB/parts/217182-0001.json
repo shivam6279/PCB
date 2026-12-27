@@ -1,0 +1,64 @@
+{
+  "mpn": "217182-0001",
+  "symbol": "217182-0001",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/217182-0001.pdf",
+    "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/217/217182/2171820001_sd.pdf"
+  },
+  "sources": {
+    "Positions": "drawing 2171820001 rev B p1 (16 pin)",
+    "Pitch": "drawing p2 recommended layout (0.25/0.75/1.25/2.75 mm offsets)",
+    "Mounting Technology": "drawing p2: SMT pads, 4 plated shell slots",
+    "Max Operating Temperature": "Molex 217182-0001 product sheet (LIB\\datasheets\\217182-0001_product.pdf, Waldom copy of the Molex part page) p3 \"Temperature Range - Operating -40° to +85°C\"",
+    "Min Operating Temperature": "Molex 217182-0001 product sheet (LIB\\datasheets\\217182-0001_product.pdf, Waldom copy of the Molex part page) p3 \"Temperature Range - Operating -40° to +85°C\"",
+    "Current Rating per Contact": "Molex 217182-0001 product sheet (LIB\\datasheets\\217182-0001_product.pdf, Waldom copy of the Molex part page) p2 \"Current - Maximum per Contact 1.25A\"",
+    "Voltage Rating": "Molex 217182-0001 product sheet (LIB\\datasheets\\217182-0001_product.pdf, Waldom copy of the Molex part page) p2 \"Voltage - Maximum 30V AC/DC\"",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Drawing 2171820001 rev B: USB 2.0 Type-C, 16 pins, vertical, SMT contacts with four through-hole shell legs (the footprint has both); recommended PCB 0.8 mm thick. Product spec 2169900001 (not obtained).",
+    "No current, voltage or temperature in the drawing; molex.com refused every download. Old Max Current Rating \"5A\" is likely the Type-C VBUS total (4 VBUS pins), not per contact: left \"-\" until checked.",
+    "Old Gender \"RCPT\" set to Female.",
+    "Pins M1–M4 are the shell; tie to shield/ground.",
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-25 (fixes33, required fields): Max Operating Temperature = 85 °C (Molex 217182-0001 product sheet (LIB\\datasheets\\217182-0001_product.pdf, Waldom copy of the Molex part page) p3 \"Temperature Range - Operating -40° to +85°C\"); Min Operating Temperature = -40 °C (Molex 217182-0001 product sheet (LIB\\datasheets\\217182-0001_product.pdf, Waldom copy of the Molex part page) p3 \"Temperature Range - Operating -40° to +85°C\"); Current Rating per Contact = 1.25 A (Molex 217182-0001 product sheet (LIB\\datasheets\\217182-0001_product.pdf, Waldom copy of the Molex part page) p2 \"Current - Maximum per Contact 1.25A\"); Voltage Rating = 30 V AC/DC (Molex 217182-0001 product sheet (LIB\\datasheets\\217182-0001_product.pdf, Waldom copy of the Molex part page) p2 \"Voltage - Maximum 30V AC/DC\")"
+  ],
+  "unsure": [
+    "Current Rating per Contact, Voltage Rating, Min/Max Operating Temperature: none in the drawing; product spec 2169900001 not obtained (a family datasheet says -30/-40 to +85 °C)"
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:5b720c51dfc3e2f9cf56f8192c395db9e719b3ee4d0db400b022a04ceeecae67",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:30668152732c5b58678ba3c353147351f99a4f308ab0bc8a2257c7b729a8b360",
+      "committed": false
+    }
+  ]
+}

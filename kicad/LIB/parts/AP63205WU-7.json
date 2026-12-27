@@ -1,0 +1,65 @@
+{
+  "mpn": "AP63205WU-7",
+  "symbol": "AP63205WU-7",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/AP63205WU-7.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4, recommended operating conditions",
+    "Input Voltage Abs Max": "p4, absolute maximum ratings",
+    "Min Operating Temperature": "p4, operating AMBIENT temperature range -40 to +85 °C",
+    "Max Operating Temperature": "p4, operating AMBIENT temperature range; TJ abs max 160 °C",
+    "Current Limit": "p5, IPEAK_LIMIT min/typ/max; LS valley limit 3.2 A typ",
+    "Switching Frequency": "p5, fSW AP63203/AP63205 1100 kHz typ, ±6 % spread spectrum",
+    "Feedback Voltage": "p5, VFB CCM AP63205 4.95/5.00/5.05 V (0.8 V internal reference, p1)",
+    "Quiescent Current": "p5, IQ AP63205 VEN open, VFB 1.0 V, 25 °C typ",
+    "Output Current Max": "p1, 2 A continuous",
+    "Output Voltage Range": "p16 ordering information, 5 V fixed",
+    "Datasheet": "maker's copy, checked with curl -I (200, application/pdf)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Max Operating Temperature 125 °C disagreed with the datasheet: it is -40 to +85 °C ambient (p4); the datasheet wins.",
+    "Datasheet changed from the SparkFun mirror (cdn.sparkfun.com) to the maker's own copy at diodes.com.",
+    "Fixed 5 V version: FB connects straight to VOUT, no divider.",
+    "Mounting Technology was \"SMD\"; now \"Surface Mount\".",
+    "12-26 (short fields): Input Voltage Abs Max was \"35 V; 40 V @ 400 ms\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Diodes Incorporated publishes SPICE models only for discretes (its SPICE model library lists bipolar, MOSFET and diode models); no regulator model is listed, and the product page is behind a Cloudflare check that refuses automated access"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:38f8344c953e0eebcb4dbe7e07fdb0500ae7cceae951fc4de8e7751d5732381f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:d68e823bc61daf87c9219ed2e6819c363542decfcb5b093fc46d3e3598c4fc1e",
+      "committed": false
+    }
+  ]
+}

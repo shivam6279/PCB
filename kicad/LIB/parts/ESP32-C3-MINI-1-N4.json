@@ -1,0 +1,61 @@
+{
+  "mpn": "ESP32-C3-MINI-1-N4",
+  "symbol": "ESP32-C3-MINI-1-N4",
+  "part_type": "MCU",
+  "datasheet": {
+    "file": "datasheets/ESP32-C3-MINI-1-N4.pdf",
+    "url": "https://documentation.espressif.com/esp32-c3-mini-1_datasheet_en.pdf"
+  },
+  "sources": {
+    "Core": "p2 features: 32-bit RISC-V single-core, up to 160 MHz",
+    "Max Clock": "p2",
+    "Flash": "p3 Table 1-1: ESP32-C3-MINI-1-N4 = 4 MB (Quad SPI), in-package",
+    "RAM": "p2: 400 KB SRAM (16 KB for cache), plus 8 KB RTC SRAM, 384 KB ROM",
+    "Supply Voltage Range": "p3 Operating Conditions: 3.0 ~ 3.6 V",
+    "Min Operating Temperature": "p3 Table 1-1: N4 = -40 ~ 85 °C ambient",
+    "Max Operating Temperature": "p3 Table 1-1, ambient",
+    "Case/Package": "p3 Table 1-1 size 13.2 × 16.6 × 2.4 mm; p10 'The module has 53 pins'",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "ESP32-C3-MINI-1-N4 is marked NRND (chip revision v0.4) in datasheet v2.3 Table 1-1; Espressif recommends ESP32-C3-MINI-1-N4X (chip v1.1) instead.",
+    "The old Description said '4MB FLASH/PSRAM': the N4 has no PSRAM; corrected.",
+    "Old fields had no Manufacturer or Mounting Technology; added.",
+    "Embedded SPI flash runs at max 80 MHz by default (p4 note 7)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "NRND",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Not For New Designs",
+      "mouser": "NRND"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:db59ae111f6b051a5ad876daa7945414af16d92d9ade60eb8214c1539e9e0137",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:06ee47954a08b0c0d11188de80760a30e38efad5d2c26fee9dbd2f8e1f46ddbb",
+      "committed": false
+    }
+  ]
+}

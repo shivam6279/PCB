@@ -1,0 +1,68 @@
+{
+  "mpn": "AP63357QZV-7",
+  "symbol": "AP63357QZV-7",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/AP63357QZV-7.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/AP63356Q_AP63357Q.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4, recommended operating conditions",
+    "Input Voltage Abs Max": "p4, absolute maximum ratings",
+    "Output Voltage Range": "p4, recommended VOUT 0.8 V to VIN",
+    "Min Operating Temperature": "p4, operating AMBIENT temperature -40 to +125 °C (TJ -40 to +150 °C)",
+    "Max Operating Temperature": "p4, operating AMBIENT temperature; AEC-Q100 Grade 1 (p1)",
+    "Current Limit": "p5, IPEAK_LIMIT 4.0/5.0/6.0 A; LS valley 4.2 A typ",
+    "Switching Frequency": "p5, fSW CCM 400/450/500 kHz",
+    "Feedback Voltage": "p5, VFB 0.792/0.800/0.808 V",
+    "Quiescent Current": "p5, IQ AP63357Q, TJ 25 °C typ",
+    "Output Current Max": "p1, 3.5 A continuous",
+    "Case/Package": "p26 ordering information, package code ZV",
+    "Datasheet": "maker's copy, checked with curl (200, application/pdf)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Output Voltage \"3.5V\" was wrong: the AP63357Q is adjustable, 0.8 V to VIN (3.5 A is its output current). Dropped; the datasheet wins.",
+    "Old Frequency 450 kHz is right (400–500 kHz); dropped because Switching Frequency replaces it.",
+    "Old Pins \"6\" is wrong: the package has 9 numbered pins (VIN EN FB COMP PG BST NC GND SW, p3) on 13 pads (V-DFN3020-13). Pins is not a list field, so it is kept as it was: correct it to 9 by hand.",
+    "Manufacturer was missing; added Diodes Incorporated.",
+    "Datasheet changed from the LCSC mirror to the maker's own copy at diodes.com.",
+    "COMP to GND uses the internal compensation; PG is open drain with a 5 MΩ internal pull-up.",
+    "12-26 (short fields): Input Voltage Abs Max was \"35 V; 40 V @ 400 ms\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Diodes Incorporated publishes SPICE models only for discretes (its SPICE model library lists bipolar, MOSFET and diode models); no regulator model is listed, and the product page is behind a Cloudflare check that refuses automated access"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:3e4c3dedd99e1abb162f12da7e83e50d6a36f5a7c755371b09e2e361b1498002",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ef03abcd40c3e1ff7d32ad710978f967d4b4cd314d8faf63afdd05f703f206d1",
+      "committed": false
+    }
+  ]
+}

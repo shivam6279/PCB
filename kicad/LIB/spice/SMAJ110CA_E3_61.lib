@@ -1,0 +1,9 @@
+* SMAJ110CA-E3/61: FITTED by Kiluminium from datasheet values, not the maker's model.
+* bidirectional IS=1e-14 N=1 BV=127.8 IBV=1e-3 CJO=4e-11 RS=28.5294.
+* Terminals: A K. Datasheet: https://www.vishay.com/docs/88390/smaj50a.pdf
+.subckt SMAJ110CA_E3_61 A K
+R1 A n1 28.5294
+D1 n1 n2 SMAJ110CA_E3_61_D
+D2 K n2 SMAJ110CA_E3_61_D
+.model SMAJ110CA_E3_61_D D(IS=1e-14 N=1 BV=127.8 IBV=1e-3 CJO=4e-11)
+.ends

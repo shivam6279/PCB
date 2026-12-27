@@ -1,0 +1,59 @@
+{
+  "mpn": "TPS2116DRLR",
+  "symbol": "TPS2116DRLR",
+  "part_type": "Power Switch",
+  "datasheet": {
+    "file": "datasheets/TPS2116DRLR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2116.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4 ROC",
+    "Input Voltage Abs Max": "p4",
+    "On Resistance": "p6 typ, IOUT 200 mA, 25 °C (max 46/48 mΩ)",
+    "Current Limit": "p1",
+    "Quiescent Current": "p1",
+    "Max Operating Temperature": "p4 ROC TA",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "OLD FIELDS WRONG: Max Supply Voltage 40V (datasheet 5.5 V, 6 V abs max), Max Operating Temperature 125°C (TA -40–105 °C). Fixed/dropped.",
+    "Reverse current blocking when VOUT > VINx; thermal shutdown only, no current limit.",
+    "12-26 (short fields): On Resistance was \"37 mΩ @ VIN 5 V; 40 mΩ @ VIN 3.3 V\"; the field keeps the first rating only.",
+    "12-26 (short fields): Quiescent Current was \"1.32 µA @ VIN1 powering VOUT; 50 nA @ VIN2 standby\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "TI publishes an unencrypted PSpice model (https://www.ti.com/lit/zip/slvmdi4a, subckt TPS2116_TRANS), but plain ngspice refuses it: PSpice syntax, ngspice: no such function 'if'. Not used."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:516ca87f3f545aefe6c1c0d746ea43fe8d67407a935a65fbead8d1f37bb8643d",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:b81b3b89d7ff5fc66f2e20e9e8d3bbeed29be4fcd5b2c8384f37a7edefb52ccb",
+      "committed": false
+    }
+  ]
+}

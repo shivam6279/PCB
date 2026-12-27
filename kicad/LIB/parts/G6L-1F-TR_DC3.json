@@ -1,0 +1,60 @@
+{
+  "mpn": "G6L-1F-TR DC3",
+  "symbol": "G6L-1F-TR DC3",
+  "part_type": "Relay",
+  "datasheet": {
+    "file": "datasheets/G6L-1F-TR_DC3.pdf",
+    "url": "https://docs.rs-online.com/bc91/0900766b81406fba.pdf"
+  },
+  "sources": {
+    "Coil Resistance": "p2 coil ratings, 3 VDC, ±10 % at 23 °C",
+    "Contact Current": "p2, max switching / carry current 1 A",
+    "Contact Voltage": "p2, max switching voltage",
+    "Operate Time": "p2, 5 ms max (approx. 1.1 ms)",
+    "Min Operating Temperature": "p2, ambient -40 to 70 °C",
+    "Case/Package": "p1, p5 dimensions",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Rated load is 0.3 A at 125 V AC or 1 A at 24 V DC (resistive); 60 V DC is the max switching voltage at lower current (see p3 capacity curve).",
+    "Pins (p5, top view): coil 8-5 (not polarised), contact 2-4.",
+    "Old fields disagree: \"Coil Voltage (DC)\" 2.25 V is the must-operate voltage (75 % of 3 V), \"Height\" 4.5 mm is 4.2 mm in the datasheet, \"Max Voltage Rating (DC)\" 24 V is the rated-load voltage (max switching 60 V DC).",
+    "Coil current 60 mA, 180 mW; must release ≥ 10 % of rated; max coil voltage 150 % of rated.",
+    "12-26 (short fields): Contact Voltage was \"125 V AC; 60 V DC\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:26ad20fd9d32f453dcd77caef0e39b910a5351787df65cc2f41f32722706872f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:2a0f7dbfb921e1dabb812e4a16839da3911dbc0521bf2c9d293c172933696e9e",
+      "committed": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "mpn": "ZLDO1117QG33TA",
+  "symbol": "ZLDO1117QG33TA",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/ZLDO1117QG33TA.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/ZLDO1117Q.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p3 VIN 2.7–18 V; p4 regulation spec for -33: VIN 4.7–12 V; note 5 VIN ≥ VOUT + 1.5 V",
+    "Input Voltage Abs Max": "p2 abs max VIN -0.03 to +18 V",
+    "Output Voltage": "p4 -33: 3.267/3.300/3.333 V at 25 °C (3.235–3.365 V over temp)",
+    "Dropout": "p4 typ at 1 A, ΔVOUT 1 % (1.2 V max)",
+    "Quiescent Current": "p4 typ (10 mA max)",
+    "PSRR": "p4 ripple rejection VIN = VOUT + 3 V, 120 Hz, typ (60 dB min)",
+    "Output Capacitor Required": "p2 pin description, p7 stability",
+    "Min Operating Temperature": "p3 TA -40 to +105 °C (TJ to 125 °C)",
+    "Case/Package": "p1 pin assignment SOT223: 1 ADJ/GND, 2 VOUT, 3 VIN, tab VOUT; p10 ordering G = SOT223",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Input Voltage Range low end is VOUT + 1.5 V = 4.8 V for full regulation (note 5); the device runs down to 2.7 V in dropout. Old Min Input Voltage 4.8 V agrees.",
+    "Max Operating Temperature is ambient 105 °C (AEC-Q100 Grade 2); junction 125 °C. Old fields agree.",
+    "Tab (symbol pin 4) is VOUT, not GND.",
+    "Current limit ≥ 1.1 A over temperature; GND current 4 mA typ - not a low-Iq LDO.",
+    "Output cap: 4.7 µF X7R MLCC or 4.7 µF tantalum or 47 µF aluminium, ESR < 0.5 Ω; avoid Y5V."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Diodes Incorporated SPICE library covers discretes; no ZLDO1117Q model found"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d02aeafe4579fc8a4754c37076b75ce99b3cbb582421bc4b93cc78aea1b7144e",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:731852e8bac664a1b10fe8759984c0a924c9d7797018a6dad058e88db702e611",
+      "committed": false
+    }
+  ]
+}

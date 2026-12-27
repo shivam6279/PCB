@@ -1,0 +1,70 @@
+{
+  "mpn": "PESD3V3V1BLYL",
+  "symbol": "PESD3V3V1BLYL",
+  "part_type": "TVS",
+  "datasheet": {
+    "file": "datasheets/PESD3V3V1BLYL.pdf",
+    "url": "https://assets.nexperia.com/documents/data-sheet/PESD3V3V1BL.pdf"
+  },
+  "sources": {
+    "Standoff Voltage": "p4 table 6, VRWM max",
+    "Breakdown Voltage Min": "p4 table 6, VBR min (no typ given)",
+    "Clamping Voltage": "p4 table 6, VCL typ 8.5 V / max 10 V at 5 A 8/20 µs; p1 VCL 9.8 V at 16 A TLP",
+    "Peak Pulse Current": "p3 table 5, IPPM",
+    "Peak Pulse Power": "not given in the datasheet",
+    "Capacitance": "p4 table 6, Cd typ 11 pF / max 13 pF, f 1 MHz, VR 0 V",
+    "Direction": "p1, bidirectional",
+    "Case/Package": "p2 table 3",
+    "Min Operating Temperature": "p3 table 5, Tamb",
+    "Max Operating Temperature": "p3 table 5, Tamb",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Case/Package \"10-UFDFN\" is wrong: the part is DFN1006-2 (SOD882), 1 × 0.6 × 0.48 mm, 2 terminals (the footprint DFN1006-2 is right).",
+    "Old field Diode Type only repeats the Part Type and is dropped.",
+    "Symbol pin 2 is named CC; the datasheet calls the pins K1 and K2 (bidirectional, no polarity). Rename pin 2 to K2.",
+    "YL is the orderable packing suffix (datasheet has no packing table to confirm). The old Datasheet field was empty; set to the Nexperia PDF.",
+    "Leakage 1 nA typ / 10 nA max at 3.3 V; ESD 30 kV contact; dynamic resistance 0.2 Ω (TLP).",
+    "Nexperia's SPICE download (assets.nexperia.com) refused automated access (HTTP 403); fitted. Only VBR min is given (4.5 V), so the model breaks at 4.5 V and uses VCL typ 8.5 V at 5 A for the slope.",
+    "fixed 12-25: pin 2 CC -> K2 (datasheet p2 table 2 pinning: K1/K2).",
+    "12-26 (short fields): Clamping Voltage was \"10 V @ Ipp 5 A (8/20 µs); 9.8 V @ Ipp 16 A (TLP)\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Peak Pulse Power: not in the datasheet",
+    "model V_br: datasheet gives only the minimum 4.5 V"
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/PESD3V3V1BLYL.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:59a2689860bac3e878731b74e02bbac9e66ca945c78dd38eff368d553ea2ab93",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:1e7308bfff572820d9dc7cc622b464b3bcc7034021a99379213d639573a886cc",
+      "committed": false
+    }
+  ]
+}

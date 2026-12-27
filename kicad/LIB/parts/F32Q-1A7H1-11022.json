@@ -1,0 +1,59 @@
+{
+  "mpn": "F32Q-1A7H1-11022",
+  "symbol": "F32Q-1A7H1-11022",
+  "part_type": "Connector",
+  "datasheet": {
+    "file": "datasheets/F32Q-1A7H1-11022.pdf",
+    "url": "https://www.mouser.com/datasheet/2/18/1/ffc_fpc_050mm_f32r_f32q-2577785.pdf"
+  },
+  "sources": {
+    "Current Rating per Contact": "p2 Current Rating 0.5 A",
+    "Voltage Rating": "p2 Voltage Rating 50 V AC/DC",
+    "Min Operating Temperature": "p2 -40 °C to +105 °C",
+    "Description": "p2 part number selector: 2Q = top contact, 7H = 0.05 µm min Au, 1 = LCP, A = natural, 022 positions",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Top contact: the selector says 2Q = top contact (2R = bottom), although the series summary on p1 says \"bottom contact\".",
+    "Series datasheet only; the full part number is decoded from the selector. 30 mating cycles; contact resistance 30 mΩ max.",
+    "Old Height 2.9 mm disagrees with the series text (height 2.00 mm); old Length/Width (20.8 / 5.5 mm) not checked (no drawing).",
+    "Old Datasheet field was empty; set to datasheet_url."
+  ],
+  "unsure": [
+    "Case/Package: no part drawing; height from the series text."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:420e6123fb7b04215a36a47789b39a79d64542b1d1f6fd3df1159bca286a7864",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:73b337c4f74184c796d4ad16e59abde016ea9d448aa1c9c757ccb19a296be853",
+      "committed": false
+    }
+  ]
+}

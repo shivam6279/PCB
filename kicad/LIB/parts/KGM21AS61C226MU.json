@@ -1,0 +1,103 @@
+{
+  "mpn": "KGM21AS61C226MU",
+  "symbol": "KGM21AS61C226MU",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/KGM21AS61C226MU.pdf",
+    "url": "https://media.digikey.com/pdf/Data%20Sheets/AVX%20PDFs/CM03_CM05_CM105_CM21_CM316_Spec.pdf"
+  },
+  "sources": {
+    "Capacitance": "Kyocera characteristic data KGM21AS61C226M-DATA.pdf p1; spec EQM08-1KC-E20YK18 p4 (0805YW226MAT2A = CM21X6S226M16AT)",
+    "Tolerance": "data sheet p1",
+    "Voltage Rating": "data sheet p1 (16 Vdc)",
+    "Dielectric": "data sheet p1",
+    "Min Operating Temperature": "data sheet p1 Temp. Range -55 to 105 °C",
+    "Max Operating Temperature": "data sheet p1",
+    "Case/Package": "data sheet p1 2012(JIS)/0805(EIA)",
+    "Capacitance @ Rated Voltage": "Kyocera KGM21AS61C226M-DATA.pdf p1 DC Bias graph, read at 16 V (-87 %)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "y_%": [
+        -0.4,
+        -1.1,
+        -3.4,
+        -7.0,
+        -11.8,
+        -22.7,
+        -33.8,
+        -44.3,
+        -53.4,
+        -60.7,
+        -66.4,
+        -75.4,
+        -80.7,
+        -84.6,
+        -87.3
+      ],
+      "page": 1,
+      "source": "Kyocera KGM21AS61C226M-DATA.pdf p1 \"DC Bias\", read off the graph"
+    }
+  },
+  "notes": [
+    "DC bias (Kyocera characteristic data, read off the graph): about -44 % at 5 V, -66 % at 8 V, -87 % at the rated 16 V: 2.8 µF left at 16 V.",
+    "Kyocera's data sheet (maker\\KGM21AS61C226MU\\KGM21AS61C226M-DATA.pdf, from ele.kyocera.com) is the source of the curves; the group's datasheet is the Kyocera CM spec that lists the part as CM21X6S226M16AT / AVX 0805YW226MAT2A.",
+    "No maker SPICE model found (Kyocera publishes graphs and S-parameters on its site, no netlist for this part). Fitted model with the read-off bias points.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest)."
+  ],
+  "unsure": [
+    "Capacitance @ Rated Voltage and the bias points: read off a graph (pixel positions of the plotted line), about ±1 % of full scale.",
+    "model.fit ESR/ESL: read off the Impedance/ESR graph (ESR about 6.8 mΩ near 1 MHz, |Z| minimum flat between 1.1 and 2.8 MHz, taken as 1.8 MHz for ESL)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/KGM21AS61C226MU.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:ea42c9d0a6ad277433ed16d441e9dd733d8e8b5bdf67ab44b61ba96763b9b61b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:ce8e722fb28b4a4bba66e3049ddf33be1d49615ddc9f52b4a4e26640c1acca24",
+      "committed": false
+    }
+  ]
+}

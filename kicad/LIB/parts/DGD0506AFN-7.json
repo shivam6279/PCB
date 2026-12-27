@@ -1,0 +1,67 @@
+{
+  "mpn": "DGD0506AFN-7",
+  "symbol": "DGD0506AFN-7",
+  "part_type": "Gate Driver",
+  "datasheet": {
+    "file": "datasheets/DGD0506AFN-7.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/DGD0506A.pdf"
+  },
+  "sources": {
+    "Case/Package": "p2, Ordering Information: DGD0506AFN-7 = W-DFN3030-10 (Type TH), 7\" reel",
+    "Min Operating Temperature": "p4, Recommended Operating Conditions, ambient TA -40..125 °C",
+    "Max Operating Temperature": "p4, Recommended Operating Conditions, ambient TA",
+    "Supply Voltage Range": "p4, Recommended Operating Conditions, VCC 8..14 V",
+    "Supply Voltage Abs Max": "p4, Absolute Maximum Ratings, VCC -0.3..+14 V",
+    "High-Side Voltage Max": "p4, Recommended VS max 50 V (note 8: VB ≤ 60 V); abs max VB -0.3..+60 V",
+    "Peak Source Current": "p5, DC table, IO+ typ 1.5 A (min 0.9 A), VO 0 V, PW ≤ 10 µs, TA 25 °C",
+    "Peak Sink Current": "p5, DC table, IO- typ 2.0 A (min 1.5 A), VO 15 V, PW ≤ 10 µs, TA 25 °C",
+    "Propagation Delay": "p5, AC table, typ values, VCC = VBS = 12 V, CL 1000 pF, TA 25 °C",
+    "UVLO": "p5, DC table, VCCUV+/VBSUV+ typ 7.0 V, VCCUV-/VBSUV- typ 6.6 V",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "The datasheet (DS40295 Rev. 6-4, July 2026) is stamped OBSOLETE – PART DISCONTINUED: do not use in new designs.",
+    "Turn-on delay includes the programmed deadtime (RDT on pin DT): 96 ns typ with 10 kΩ, 463 ns typ with 100 kΩ.",
+    "The maker's model with tol=1 removed from five resistors (PSpice-only, ngspice refuses it); nothing else changed.",
+    "Model: Diodes Inc. DGD0506A.spice.txt (https://www.diodes.com/spice/download/4215/DGD0506A.spice.txt), saved as maker\\DGD0506AFN-7\\DGD0506A_notol.lib with ' tol=1' removed from R6, R7, R9, R10, R12. Its NC terminal has no symbol pin (left open); EP (pin 11) is not in the model.",
+    "Old Mounting Technology 'SMD' becomes 'Surface Mount'; the old Datasheet field was empty.",
+    "12-26 (short fields): High-Side Voltage Max was \"50 V @ VS offset; 60 V @ VB abs max\"; the field keeps the first rating only.",
+    "12-26 (short fields): Propagation Delay was \"96 ns @ turn-on, RDT 10 kΩ; 463 ns @ turn-on, RDT 100 kΩ; 22 ns @ turn-off\"; the field keeps the first rating only.",
+    "12-26 (short fields): UVLO was \"7.0 V @ VCC/VBS rising; 6.6 V @ falling\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/DGD0506AFN_7/DGD0506A_notol.lib",
+    "maker_file": "",
+    "url": "https://www.diodes.com/spice/download/4215/DGD0506A.spice.txt",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Obsolete",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Obsolete",
+      "mouser": "End of Life"
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:f3ef66f519edad4725228f28b3a29bff9d2b620c305c861053e1a3c636e3de7b",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:859b1d032e0f7c23ebee25984f061bd21bf0acdbf0be6d4203fb3b03ed0ba556",
+      "committed": false
+    }
+  ]
+}

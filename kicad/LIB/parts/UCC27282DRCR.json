@@ -1,0 +1,65 @@
+{
+  "mpn": "UCC27282DRCR",
+  "symbol": "UCC27282DRCR",
+  "part_type": "Gate Driver",
+  "datasheet": {
+    "file": "datasheets/UCC27282DRCR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ucc27282.pdf?ts=1798087396436&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FUCC27282"
+  },
+  "sources": {
+    "Datasheet": "datasheet_url as given",
+    "Supply Voltage Range": "p4 6.3 VDD",
+    "Supply Voltage Abs Max": "p4 6.1 VDD",
+    "High-Side Voltage Max": "p4 6.1 VHB, VHS DC",
+    "Peak Source Current": "p6 6.5 peak pullup, not tested in production",
+    "Peak Sink Current": "p6 6.5 peak pulldown",
+    "Propagation Delay": "p6 6.6 tDLFF/tDHFF/tDLRR/tDHRR",
+    "UVLO": "p5 6.5 typ",
+    "Min Operating Temperature": "p4 6.3, junction",
+    "Max Operating Temperature": "p4 6.3, junction",
+    "Case/Package": "p3, p29 addendum",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "Old Max Operating Temperature 125 °C: the datasheet specifies Tj -40 to 140 °C (ROC); the TI orderable addendum shows -40 to 125 °C. Datasheet ROC used.",
+    "HS may go to -10 V DC / -14 V for <100 ns (abs max); HB-HS max 20 V abs, 16 V recommended.",
+    "The maker's PSpice model, run with ngspice's PSpice compatibility and code models (KiCad's default).",
+    "12-26 (short fields): High-Side Voltage Max was \"120 V @ HB; 100 V @ HS\"; the field keeps the first rating only.",
+    "12-26 (short fields): UVLO was \"5 V rising, 4.5 V falling (VDD); 3.7 V rising, 3.3 V falling (HB-HS)\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "maker",
+    "file": "spice/UCC27282DRCR/UCC27282_Unencypted_PSpice_Model.lib",
+    "maker_file": "",
+    "url": "https://www.ti.com/lit/zip/SLUM720",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:a5a3e36a4613b023f1003bb24077c6976c598ce76a5c9e3c67a0b56a3e9da80f",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:51ab820fc81698951670940adf1b99c09a16f935c689862b304c1a003d7087b2",
+      "committed": false
+    }
+  ]
+}

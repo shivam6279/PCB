@@ -1,0 +1,92 @@
+{
+  "mpn": "HTEH20120H2R2MSR",
+  "symbol": "HTEH20120H2R2MSR",
+  "part_type": "Inductor",
+  "datasheet": {
+    "file": "datasheets/HTEH20120H2R2MSR.pdf",
+    "url": "https://mouser.com/datasheet/2/632/HTEH20120H_000__A3_-3570524.pdf"
+  },
+  "sources": {
+    "Inductance": "p2 HTEH20120H-2R2MSR 2.2 µH at 0 A, 1 MHz 1 V, ±20 %",
+    "DC Resistance": "p2 Rdc typ 90 / max 110 mΩ",
+    "Rated Current": "p2 heat rating Idc typ 1.8 / 1.6 A (ΔT ≈ 40 °C)",
+    "Saturation Current": "p2 table, Isat 2.1 A typ, 1.9 A (column \"Maximum\"), L0 drops about 30 %; rated",
+    "Min Operating Temperature": "p2 note 5, -55 to +125 °C (part temperature incl. rise)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {
+    "L vs DC current": {
+      "x_A": [
+        0,
+        0.3,
+        0.6,
+        0.9,
+        1.2,
+        1.5,
+        1.8,
+        2.1,
+        2.4,
+        2.7,
+        3.0
+      ],
+      "y_µH": [
+        2.167,
+        2.17,
+        2.11,
+        2.04,
+        1.95,
+        1.84,
+        1.72,
+        1.58,
+        1.43,
+        1.27,
+        1.146
+      ],
+      "page": 3
+    }
+  },
+  "notes": [
+    "Old fields disagreed with the datasheet: DCR 98 mΩ (datasheet 90 typ / 110 max), Saturation 1.8 A (datasheet 2.1 typ / 1.9 A), Current Rating 2 A (datasheet heating current 1.8 typ / 1.6 A). Datasheet wins.",
+    "Maker part number is written HTEH20120H-2R2MSR (with a dash); the library MPN without the dash is the distributor form.",
+    "No SRF and no shielding statement in the datasheet; model fitted without SRF. Curve points read off the p3 graph by eye (±0.05 µH).",
+    "Datasheet notes \"rated current is the lower of Isat and Idc\" (note 7).",
+    "12-25: Saturation Current 1.9 A @ ΔL -30 %; 2.1 A typ @ ΔL -30 % from p2 table, Isat 2.1 A typ, 1.9 A (column \"Maximum\"), L0 drops about 30 %; model saturates (fitted to the L vs DC bias curve, p3).",
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+  ],
+  "unsure": [
+    "Self-Resonant Frequency, Shielded: not in the datasheet (metal dust core types are usually shielded, not stated)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/HTEH20120H2R2MSR.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:8255af5b305e219b4b2e60283d9f7ce35089049693a039af6054a4027fd61973",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:6ffa9c2e50dadf66d8fdf6e4bfb6ad462f455204f475168dac199a97ba09d2b7",
+      "committed": false
+    }
+  ]
+}

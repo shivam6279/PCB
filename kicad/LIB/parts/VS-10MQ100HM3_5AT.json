@@ -1,0 +1,66 @@
+{
+  "mpn": "VS-10MQ100HM3/5AT",
+  "symbol": "VS-10MQ100HM3_5AT",
+  "part_type": "Diode",
+  "datasheet": {
+    "file": "datasheets/VS-10MQ100HM3_5AT.pdf",
+    "url": "https://www.vishay.com/docs/94836/vs-10mq100hm3.pdf"
+  },
+  "sources": {
+    "Reverse Voltage": "p1 VRRM 100 V",
+    "Forward Current": "p1 IF(AV) 1 A at TL 135 °C (1.5 A at TL 126 °C)",
+    "Forward Voltage": "p2 VFM max at 25 °C",
+    "Reverse Leakage": "p2 IRM max",
+    "Surge Current": "p1 IFSM",
+    "Junction Capacitance": "p2 CT typ VR 10 V",
+    "Min Operating Temperature": "p2 TJ -55 to +150 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Forward Current 1A agrees (1.5 A allowed at lead temperature 126 °C). Old Forward Voltage 780 mV = max at 1 A, 25 °C.",
+    "Schottky: no reverse recovery time given. Avalanche energy EAS 1.0 mJ. Rth(j-a) 80 °C/W.",
+    "Vishay publishes no SPICE model for this part (product page design tools list only the ECAD models link). Fitted from Fig. 1 maximum curve at 25 °C (0.1 A ≈ 0.60 V, 1 A 0.78 V); the datasheet has no typical curve, so the model is a little pessimistic.",
+    "Symbol pin 1 = cathode, pin 2 = anode.",
+    "Fit uses Rs 78.4 mΩ = the datasheet forward slope resistance rt (p2, given at TJ max) so that N stays physical (≈1.8).",
+    "12-26 (short fields): Forward Voltage was \"0.78 V @ 1 A; 0.85 V @ 1.5 A\"; the field keeps the first rating only.",
+    "12-26 (short fields): Reverse Leakage was \"0.1 mA @ 100 V; 1 mA @ 100 V, 125 °C\"; the field keeps the first rating only.",
+    "12-26 (short fields): Surge Current was \"30 A @ 10 ms sine; 120 A @ 5 µs sine\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Reverse Recovery Time: not given (Schottky)."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/VS_10MQ100HM3_5AT.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:82251ef834a44cf3a6f52785070fb43a5617a0fd19ee7e0bf1709d1b50aa5f20",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:0fa3ba0ae5c126eacca5788ba546e0122abe875c3813fa1d13eb093fb0f348b9",
+      "committed": false
+    }
+  ]
+}

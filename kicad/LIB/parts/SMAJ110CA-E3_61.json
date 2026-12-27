@@ -1,0 +1,63 @@
+{
+  "mpn": "SMAJ110CA-E3/61",
+  "symbol": "SMAJ110CA-E3_61",
+  "part_type": "TVS",
+  "datasheet": {
+    "file": "datasheets/Vishay_SMAJ_series.pdf",
+    "url": "https://www.vishay.com/docs/88390/smaj50a.pdf"
+  },
+  "sources": {
+    "Standoff Voltage": "p2, SMAJ110A row (CA = bidirectional), VWM",
+    "Breakdown Voltage Min": "p2, VBR min (max 135 V)",
+    "Clamping Voltage": "p2, VC max at IPPM",
+    "Peak Pulse Current": "p2, IPPM",
+    "Peak Pulse Power": "p1, 300 W above 78 V",
+    "Capacitance": "p4 Fig. 4, bidirectional curve at VWM, read off the graph",
+    "Min Operating Temperature": "p1, TJ",
+    "Max Operating Temperature": "p1, TJ",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Peak pulse power is 300 W for this part (the series is 400 W only up to 78 V).",
+    "Vishay publishes SPICE models for many SMAJ parts but not SMAJ110CA (only SMAJ120CA nearby); fitted. Fit breakdown uses the middle of the VBR range (128.5 V) as no typical is given.",
+    "Leakage 1 µA max at 110 V; VBR temperature coefficient 0.107 %/°C (p2)."
+  ],
+  "unsure": [
+    "Capacitance: read off a log graph (~20 pF at 110 V).",
+    "model: the bidirectional template of models.py puts the RS of the breakdown diode in BOTH diodes (the forward one too), so the clamp at Ipp comes out at 227 V instead of 177 V @ 1.7 A, plus a forward drop (~0.7 V) on top of the breakdown voltage. models.py --verify has no TVS check, so it passes; checked by hand with ngspice. Needs a models.py fix (RS only on the reverse path), then regenerate."
+  ],
+  "model": {
+    "origin": "fitted",
+    "file": "spice/SMAJ110CA_E3_61.lib",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:e881781242c1d0f659e8a164502102a6ea2d0df54a349c66c953173737e4027a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:f03a9439f6c8ec14c8f7424c58915c733f5fe92212793c1c0e152a47d095d332",
+      "committed": false
+    }
+  ]
+}

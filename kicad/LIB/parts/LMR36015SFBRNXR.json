@@ -1,0 +1,64 @@
+{
+  "mpn": "LMR36015SFBRNXR",
+  "symbol": "LMR36015SFBRNXR",
+  "part_type": "Switching Regulator",
+  "datasheet": {
+    "file": "datasheets/LMR36015SFBRNXR.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/lmr36015s.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p5 ROC",
+    "Input Voltage Abs Max": "p5",
+    "Output Current Max": "p5 ROC",
+    "Current Limit": "p6 ISC, ILS-LIMIT typ",
+    "Switching Frequency": "p3 device comparison (SFB = adjustable, FPWM, 1 MHz); p7 FOSC 0.85–1.15 MHz",
+    "Feedback Voltage": "p6 VFB 0.985–1.015 V",
+    "Quiescent Current": "p6 ISD max; the 26 µA non-switching IQ is for PFM variants only",
+    "Min Operating Temperature": "p5, junction -55–150 °C (no ambient range given)",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": null,
+  "notes": [
+    "OLD FIELDS WRONG: Max Supply Voltage 17V (datasheet 60 V), Frequency 1.7MHz (1 MHz), Output Current 1A (1.5 A), Output Voltage 3.3V (adjustable, set by the divider) and Min Supply 3V (4.2 V). Dropped.",
+    "SFB variant is FPWM: no PFM light-load mode, so no low no-load IQ.",
+    "Temperatures are junction (the datasheet gives no ambient range).",
+    "Pin 3 NC: connect SW to NC on the PCB as the datasheet suggests (p4).",
+    "12-26 (short fields): Current Limit was \"2.4 A @ high side, peak; 1.8 A @ low side\"; the field keeps the first rating only."
+  ],
+  "unsure": [
+    "Output Voltage Range: the datasheet gives 1 V reference; the maximum depends on dropout/minimum off-time, no number in the ROC table."
+  ],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "No PSpice or TINA-TI model found on the TI product page."
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:d54519318f81725ea9ce6c8dc41b7f5013e0e232126472d4e7570a423ffd7003",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:18a18f1e84df69ea725b5e1cfd5a3e0e48d1fa758eb55b6ea3e33cbae82a721d",
+      "committed": false
+    }
+  ]
+}

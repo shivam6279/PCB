@@ -1,0 +1,60 @@
+{
+  "mpn": "ASD3-27.000MHZ-EC-T",
+  "symbol": "ASD3-27.000MHZ-EC-T",
+  "part_type": "Oscillator",
+  "datasheet": {
+    "file": "datasheets/ASD3-27.000MHZ-EC-T.pdf",
+    "url": "https://abracon.com/Oscillators/ASDseries.pdf"
+  },
+  "sources": {
+    "Frequency": "part number",
+    "Frequency Stability": "p3, option C: ±50 ppm overall stability",
+    "Supply Voltage": "p1, ASD3: 1.71 / 1.8 / 1.89 V",
+    "Supply Current": "p1, ASD3 16.000–39.999 MHz: 2 mA typ, 4 mA max",
+    "Min Operating Temperature": "p3, option E: -20 °C to +70 °C",
+    "Max Operating Temperature": "p3, option E",
+    "Output Type": "p1, HCMOS, 15 pF load",
+    "Case/Package": "p1, 2.5 x 2.0 x 1.0 mm",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Supply Current is the max (4 mA); typical 2 mA.",
+    "Pin 1 tri-state (high or open = running), 2 GND/case, 3 output, 4 Vdd; 0.01 µF between pins 2 and 4.",
+    "Operating range is only -20 to +70 °C (option E)."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:be374f6bcd371e05482abc4ddd42e6fb70554a6438d2fcae58eb5d1d0cd4fb4a",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:dcea8c01d1ef0b23de0148911a43d6ffb183d6b0d4500f596488fb6ae2048ed4",
+      "committed": false
+    }
+  ]
+}

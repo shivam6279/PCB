@@ -1,0 +1,59 @@
+{
+  "mpn": "WR04X472JTL",
+  "symbol": "WR04X472JTL",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/Walsin_WR_series.pdf",
+    "url": "https://www.mouser.com/datasheet/2/210/ASC_WR-3314721.pdf"
+  },
+  "sources": {
+    "Power": "p3 quick reference data, WR04 (0402): 1/16 W @ Tamb 70 °C",
+    "Voltage Rating": "p3, WR04 max. operation voltage (RCWV) 50 V; overload 100 V",
+    "Temperature Coefficient": "p3, 10 Ω < R ≤ 10 MΩ: ±100 ppm/°C",
+    "Case/Package": "p4 dimensions, WR04: 1.00 × 0.50 × 0.35 mm",
+    "Min Operating Temperature": "p3 operation temperature -55 to +155 °C",
+    "Max Operating Temperature": "p3",
+    "Resistance": "p4 catalogue number: 472_ = 4.7 kΩ, J = 5 %",
+    "Tolerance": "p4 catalogue number",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old field Temperature Coefficient (ppm/Cel) \"200\" disagrees with the datasheet: ±100 ppm/°C (p3). Datasheet wins. (The old description said 100 ppm.)",
+    "Datasheet is the Mouser copy of the Walsin WR approval sheet ASC_WR_V33 (Aug 2025). RCWV is sqrt(P × R) or 50 V, whichever is lower."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:95fa509e2fa710e5083f1e4f3862c28e76df0683bab67c31d93922a37e418568",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:6c8f7a253fe791737e9b0502274e879be8bccf4532e4b675019d2f6d700bda0f",
+      "committed": false
+    }
+  ]
+}

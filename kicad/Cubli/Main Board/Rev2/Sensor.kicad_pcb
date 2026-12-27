@@ -43,12 +43,14 @@
 		(stackup
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
+				(color "White")
 			)
 			(layer "F.Paste"
 				(type "Top Solder Paste")
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
+				(color "Green")
 				(thickness 0.0102)
 				(material "Solder Resist")
 				(epsilon_r 3.5)
@@ -91,6 +93,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
+				(color "Green")
 				(thickness 0.0102)
 				(material "Solder Resist")
 				(epsilon_r 3.5)
@@ -100,6 +103,7 @@
 			)
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
+				(color "White")
 			)
 			(copper_finish "None")
 			(dielectric_constraints no)
@@ -262,7 +266,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1486,7 +1490,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1990,7 +1994,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.01 µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3466,14 +3470,14 @@
 				(justify left bottom)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -0.75 0 270)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D3-Pad1)")
+			(net "Net-(D3-Pad2)")
 			(uuid "ac6d4f7f-53a8-41d4-af0e-8b025381a33a")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 0.75 0 270)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -3602,7 +3606,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5266,14 +5270,14 @@
 				(justify left bottom)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D6-Pad1)")
+			(net "Net-(D6-Pad2)")
 			(uuid "4319b503-e69d-483d-a353-c8434bb49ab4")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -5402,7 +5406,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -5986,7 +5990,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6499,7 +6503,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6938,7 +6942,7 @@
 			(at -0.5 0 90)
 			(size 0.5 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D6-Pad1)")
+			(net "Net-(D6-Pad2)")
 			(uuid "ebad534a-9324-429a-b986-a0b2d7ee615a")
 		)
 		(pad "2" smd rect
@@ -7046,7 +7050,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7557,7 +7561,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8112,7 +8116,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "10k"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8644,7 +8648,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -9065,7 +9069,7 @@
 			(at 0.5 0 180)
 			(size 0.5 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-Pad1)")
+			(net "Net-(D1-Pad2)")
 			(uuid "21437c35-ec1d-49c1-a9b0-f82eb2957ab1")
 		)
 		(embedded_fonts no)
@@ -9652,7 +9656,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10076,7 +10080,7 @@
 			(at -0.5 0 90)
 			(size 0.5 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D7-Pad1)")
+			(net "Net-(D7-Pad2)")
 			(uuid "6323c71e-0ada-439b-b4a7-c651c1177789")
 		)
 		(pad "2" smd rect
@@ -10184,7 +10188,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12570,7 +12574,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -13099,7 +13103,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14159,7 +14163,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -14729,7 +14733,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15902,7 +15906,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -16611,7 +16615,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17154,7 +17158,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -17594,7 +17598,7 @@
 			(at -0.5 0 180)
 			(size 0.5 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D3-Pad1)")
+			(net "Net-(D3-Pad2)")
 			(uuid "a18c4316-9928-477f-8519-ca47a3dae073")
 		)
 		(pad "2" smd rect
@@ -17702,7 +17706,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18222,7 +18226,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18770,7 +18774,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -19192,7 +19196,7 @@
 			(at -0.5 0 180)
 			(size 0.5 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D4-Pad1)")
+			(net "Net-(D4-Pad2)")
 			(uuid "fe086be0-b1fb-4310-b47a-07a7c7afc2d4")
 		)
 		(pad "2" smd rect
@@ -20406,7 +20410,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1 µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20919,7 +20923,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25110,14 +25114,14 @@
 				(justify left bottom)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -0.75 0 270)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D4-Pad1)")
+			(net "Net-(D4-Pad2)")
 			(uuid "a32a3b32-4569-450f-84bd-d1f05380d832")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 0.75 0 270)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -25246,7 +25250,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25765,7 +25769,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1 µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -26805,14 +26809,14 @@
 				(justify left bottom)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D5-Pad1)")
+			(net "Net-(D5-Pad2)")
 			(uuid "734edc31-f44f-4cd2-a1ed-63fa81762ddf")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -28038,14 +28042,14 @@
 				(justify left bottom)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -0.75 0 270)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D1-Pad1)")
+			(net "Net-(D1-Pad2)")
 			(uuid "07bdb563-1cb3-4918-a627-cd387a4da2a3")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 0.75 0 270)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -28174,7 +28178,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -28702,7 +28706,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "2200 pF"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -31666,7 +31670,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -32097,7 +32101,7 @@
 			(at -0.5 0 90)
 			(size 0.5 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D5-Pad1)")
+			(net "Net-(D5-Pad2)")
 			(uuid "3ebfa079-e50c-497a-9469-d52e590897c2")
 		)
 		(pad "2" smd rect
@@ -32744,14 +32748,14 @@
 				(justify left bottom)
 			)
 		)
-		(pad "1" smd rect
+		(pad "2" smd rect
 			(at -0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(D7-Pad1)")
+			(net "Net-(D7-Pad2)")
 			(uuid "010b64d2-2d16-41a1-be8d-730601fa20ba")
 		)
-		(pad "2" smd rect
+		(pad "1" smd rect
 			(at 0.75 0 90)
 			(size 0.8 0.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
@@ -34748,7 +34752,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -37024,7 +37028,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -37594,7 +37598,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1 µF"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -38717,7 +38721,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -39692,7 +39696,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "1 µF"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -40210,7 +40214,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -40762,7 +40766,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -41288,7 +41292,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -41841,7 +41845,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -43036,7 +43040,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -43626,7 +43630,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -44193,7 +44197,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -45029,7 +45033,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -45573,7 +45577,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -46147,7 +46151,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -47127,7 +47131,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "0.1 Ohms"
+		(property "Value" "0 Ohms"
 			(at 2.767502 -5.976205 0)
 			(unlocked yes)
 			(layer "B.SilkS")
@@ -47201,7 +47205,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "0 Ohms"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -47752,7 +47756,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "0R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -48314,7 +48318,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -48877,7 +48881,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -49429,7 +49433,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "0R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -50001,7 +50005,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "22 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -51423,7 +51427,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -52016,7 +52020,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -53739,7 +53743,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -54918,7 +54922,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -55478,7 +55482,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -56034,7 +56038,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -56593,7 +56597,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -59210,7 +59214,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "xxuH"
+		(property "ALTIUM_VALUE" "4.7µH"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -60759,7 +60763,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "22 µF"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -61277,7 +61281,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "22 Ohms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -61827,7 +61831,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "000uF"
+		(property "ALTIUM_VALUE" "0.1 µF"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -62413,7 +62417,7 @@
 				(justify mirror)
 			)
 		)
-		(property "ALTIUM_VALUE" "xOhm"
+		(property "ALTIUM_VALUE" "1 kOhms"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -72735,7 +72739,7 @@
 		(end 140.7511 95.9536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D3-Pad1)")
+		(net "Net-(D3-Pad2)")
 		(uuid "b608c7d0-c20c-4d57-97b5-542ef56e677c")
 	)
 	(segment
@@ -72743,7 +72747,7 @@
 		(end 140.8011 97.1536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D3-Pad1)")
+		(net "Net-(D3-Pad2)")
 		(uuid "cb286f89-e629-44db-baa3-b6179a6e0fb0")
 	)
 	(segment
@@ -72863,7 +72867,7 @@
 		(end 131.08071 111.52399)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D6-Pad1)")
+		(net "Net-(D6-Pad2)")
 		(uuid "0e23334e-b32c-4d0f-8c0a-20890ffb582f")
 	)
 	(segment
@@ -72871,7 +72875,7 @@
 		(end 133.5011 109.0036)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D6-Pad1)")
+		(net "Net-(D6-Pad2)")
 		(uuid "3bc076eb-14cd-45f6-a5ef-c5df3c1d1deb")
 	)
 	(segment
@@ -72879,7 +72883,7 @@
 		(end 133.5011 106.3536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D6-Pad1)")
+		(net "Net-(D6-Pad2)")
 		(uuid "9abe89d1-0cec-4352-a910-14256fec3189")
 	)
 	(segment
@@ -72887,7 +72891,7 @@
 		(end 131.08071 111.42399)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D6-Pad1)")
+		(net "Net-(D6-Pad2)")
 		(uuid "ad1f6e9a-4e3f-4da2-95a5-5fa39f7502d7")
 	)
 	(segment
@@ -74107,7 +74111,7 @@
 		(end 149.4511 118.1536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D1-Pad1)")
+		(net "Net-(D1-Pad2)")
 		(uuid "6c3e6f24-20ef-4d6b-af29-810ffaa44c4a")
 	)
 	(segment
@@ -74115,7 +74119,7 @@
 		(end 154.2146 118.1536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D1-Pad1)")
+		(net "Net-(D1-Pad2)")
 		(uuid "701f3847-0aad-4024-9920-4799c1759879")
 	)
 	(segment
@@ -74123,7 +74127,7 @@
 		(end 154.4011 117.9536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D1-Pad1)")
+		(net "Net-(D1-Pad2)")
 		(uuid "9ffed142-9b21-462b-baa4-602496655799")
 	)
 	(segment
@@ -74131,7 +74135,7 @@
 		(end 154.4011 117.9671)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D1-Pad1)")
+		(net "Net-(D1-Pad2)")
 		(uuid "eee4dff7-a50f-4714-abe8-dcd7b3eefc32")
 	)
 	(segment
@@ -78363,7 +78367,7 @@
 		(end 132.5011 106.7536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D7-Pad1)")
+		(net "Net-(D7-Pad2)")
 		(uuid "9360c299-e381-49db-85c0-cd3b42c114a6")
 	)
 	(segment
@@ -78371,7 +78375,7 @@
 		(end 125.5511 110.6536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D7-Pad1)")
+		(net "Net-(D7-Pad2)")
 		(uuid "9a6b67b1-2664-49f0-ad32-22024cdfb002")
 	)
 	(segment
@@ -78379,7 +78383,7 @@
 		(end 132.5011 106.3536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D7-Pad1)")
+		(net "Net-(D7-Pad2)")
 		(uuid "9c77aeb3-a3c6-461b-9652-5e02f4ecad04")
 	)
 	(segment
@@ -78387,7 +78391,7 @@
 		(end 128.6011 110.6536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D7-Pad1)")
+		(net "Net-(D7-Pad2)")
 		(uuid "bd8acc16-9d84-49ee-bf85-f62319336d46")
 	)
 	(segment
@@ -78395,7 +78399,7 @@
 		(end 124.78071 111.52399)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D7-Pad1)")
+		(net "Net-(D7-Pad2)")
 		(uuid "c839a73a-1ff3-4234-9406-0c07bf4f04c1")
 	)
 	(segment
@@ -78403,7 +78407,7 @@
 		(end 124.78071 111.42399)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D7-Pad1)")
+		(net "Net-(D7-Pad2)")
 		(uuid "f02e0740-4963-46e3-bd24-23d2d624e36b")
 	)
 	(segment
@@ -78411,7 +78415,7 @@
 		(end 152.6146 104.5562)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D4-Pad1)")
+		(net "Net-(D4-Pad2)")
 		(uuid "762abaea-1889-4823-beaa-fa767fcf1e84")
 	)
 	(segment
@@ -78419,7 +78423,7 @@
 		(end 152.9511 104.9536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D4-Pad1)")
+		(net "Net-(D4-Pad2)")
 		(uuid "b3d38f51-ca64-425c-bdbf-c29de1c66a8a")
 	)
 	(segment
@@ -78427,7 +78431,7 @@
 		(end 152.6011 103.7536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D4-Pad1)")
+		(net "Net-(D4-Pad2)")
 		(uuid "b58b093e-48b7-4db6-805a-87e1e1afc47f")
 	)
 	(segment
@@ -78435,7 +78439,7 @@
 		(end 152.6146 104.5562)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D4-Pad1)")
+		(net "Net-(D4-Pad2)")
 		(uuid "dbbd68cd-d74e-40db-9083-1d7332dc15e0")
 	)
 	(segment
@@ -78827,7 +78831,7 @@
 		(end 136.32149 111.42399)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D5-Pad1)")
+		(net "Net-(D5-Pad2)")
 		(uuid "22d10be3-42fe-4a2e-8147-a4f38c809f8d")
 	)
 	(segment
@@ -78835,7 +78839,7 @@
 		(end 134.5011 106.3536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D5-Pad1)")
+		(net "Net-(D5-Pad2)")
 		(uuid "d34ae89c-0ed7-4375-87ff-38b2b6266b4b")
 	)
 	(segment
@@ -78843,7 +78847,7 @@
 		(end 136.32149 111.42399)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D5-Pad1)")
+		(net "Net-(D5-Pad2)")
 		(uuid "ef69d7d1-a5be-4372-8780-b510f167e2a8")
 	)
 	(segment
@@ -78851,7 +78855,7 @@
 		(end 136.8511 112.0536)
 		(width 0.127)
 		(layer "F.Cu")
-		(net "Net-(D5-Pad1)")
+		(net "Net-(D5-Pad2)")
 		(uuid "fad783ac-016c-488f-b6dd-856f216d0fbf")
 	)
 	(via
@@ -105469,7 +105473,7 @@
 				RVNFTlRBVElPTignJywoIzE3NiksIzE0KTsKRU5EU0VDOwpFTkQtSVNPLTEwMzAzLTIxOwo=|
 			)
 			(checksum "8A29F69A449FFBA29DB32EB5122BCC2B")
-		)
+		)
 		(file
 			(name "consola.ttf")
 			(type font)

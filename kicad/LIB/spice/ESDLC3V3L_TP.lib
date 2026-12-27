@@ -1,0 +1,7 @@
+* ESDLC3V3L-TP: FITTED by Kiluminium from datasheet values, not the maker's model.
+* IS=1e-14 N=1 BV=3.5 IBV=1e-3 RS=1.15 CJO=2.2e-11.
+* Terminals: A K. Datasheet: https://www.mccsemi.com/pdf/Products/ESDLC3V3L(DFN1006-2).pdf
+.subckt ESDLC3V3L_TP A K
+D1 A K ESDLC3V3L_TP_D
+.model ESDLC3V3L_TP_D D(IS=1e-14 N=1 BV=3.5 IBV=1e-3 RS=1.15 CJO=2.2e-11)
+.ends

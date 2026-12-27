@@ -1,0 +1,55 @@
+{
+  "mpn": "WSKW06122L000FEA",
+  "symbol": "WSKW06122L000FEA",
+  "part_type": "Resistor",
+  "datasheet": {
+    "file": "datasheets/WSKW06122L000FEA.pdf",
+    "url": "https://www.vishay.com/docs/30332/wskw0612.pdf"
+  },
+  "sources": {
+    "Power": "p1 standard electrical spec P70 °C 1.0 W",
+    "Temperature Coefficient": "p2 component TCR ±150 ppm/°C for 1 and 2 mΩ (element < 20 ppm/°C)",
+    "Voltage Rating": "p2 max working voltage (P × R)^½ = √(1 × 0.002) = 44.7 mV",
+    "Min Operating Temperature": "p2 -65 to +170 °C",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Kelvin part: pins 1/2 are the current terminals (I1/I2), S1/S2 the sense terminals (E1/E2). Route the sense lines from S1/S2 only.",
+    "Code: 2L000 = 2 mΩ, F = ±1 %, EA = lead-free tape and reel."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "builtin",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": ""
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:81037f02a70e8816de2f57cb18651fed1893d54e54c256ac155c0a16c7ddced4",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:2f8fbe07f21894c7322d285a636a802a43d670f6eb7858a572bfb23db143ad52",
+      "committed": false
+    }
+  ]
+}

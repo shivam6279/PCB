@@ -1,0 +1,101 @@
+{
+  "mpn": "EMK325ABJ107MM-P",
+  "symbol": "EMK325ABJ107MM-P",
+  "part_type": "Capacitor Ceramic",
+  "datasheet": {
+    "file": "datasheets/EMK325ABJ107MM-P.pdf",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=EMK325ABJ107MM-P&u=M"
+  },
+  "sources": {
+    "Capacitance": "p1 Products characteristics table",
+    "Tolerance": "p1",
+    "Voltage Rating": "p1",
+    "Dielectric": "p1 Temperature Characteristic (EIA)",
+    "Min Operating Temperature": "p1 Operating Temp. Range",
+    "Max Operating Temperature": "p1 Operating Temp. Range",
+    "Case/Package": "p1 Case Size (EIA/JIS)",
+    "Capacitance @ Rated Voltage": "TY-COMPAS characteristic data \"DC Bias(C)\" csv, MSASE32MAB5107MPNA01, typical"
+  },
+  "curves": {
+    "Capacitance change vs DC bias": {
+      "x_V": [
+        0.0,
+        0.6,
+        1.2,
+        1.8,
+        2.4,
+        3.0,
+        3.6,
+        4.2,
+        4.8,
+        5.4,
+        6.0,
+        6.6,
+        7.2,
+        7.8,
+        8.4,
+        9.0,
+        9.6,
+        10.2,
+        10.8,
+        11.4,
+        12.0,
+        12.6,
+        13.2,
+        13.8,
+        14.4,
+        15.0,
+        15.6,
+        16.0
+      ],
+      "y_%": [
+        -8.25,
+        -6.72,
+        -9.44,
+        -15.82,
+        -23.52,
+        -31.22,
+        -38.34,
+        -44.66,
+        -50.19,
+        -54.98,
+        -59.17,
+        -62.84,
+        -66.07,
+        -68.94,
+        -71.49,
+        -73.77,
+        -75.8,
+        -77.62,
+        -79.24,
+        -80.7,
+        -82.0,
+        -83.17,
+        -84.22,
+        -85.17,
+        -86.02,
+        -86.79,
+        -87.48,
+        -87.91
+      ],
+      "source": "Taiyo Yuden TY-COMPAS DC Bias(C), MSASE32MAB5107MPNA01 (change from the nominal capacitance)"
+    }
+  },
+  "notes": [
+    "Taiyo Yuden renamed the part: EMK325ABJ107MM-P is now MSASE32MAB5107MPNA01 (datasheet p1 \"Previous PN\"; TY-COMPAS also lists MLASE32MAB5107MPNA01 for another lifecycle code). MPN kept as the library has it.",
+    "DC bias (TY-COMPAS, typical): 91.7 µF at 0 V (measured), 30.2 µF at 8 V, 12.1 µF at 16 V (-88 % from nominal).",
+    "SPICE: Taiyo Yuden \"Standard Model\" netlist from TY-COMPAS (25 °C, 0 V DC bias, 100 Hz-3 GHz). It does not follow DC bias: for that use out\\spice\\EMK325ABJ107MM_P_bias_fit.lib.",
+    "tan δ max 10 %; thickness 2.5 ±0.3 mm (p1).",
+    "Datasheet field: the old address had a stray space (\"...MM-P &u=M\"); removed.",
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "Sim.Library links the DC-bias fit (spice\\EMK325ABJ107MM_P.lib, fitted to the maker bias points); the maker's 0 V netlist (MSASE32MAB5107MPNA01.cir) is staged beside it, unlinked, in spice\\EMK325ABJ107MM_P\\."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "fitted (DC bias)",
+    "file": "spice/EMK325ABJ107MM_P.lib",
+    "maker_file": "spice/EMK325ABJ107MM_P/MSASE32MAB5107MPNA01.cir",
+    "url": "https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=MSASE32MAB5107MPNA01&fileType=cir_file",
+    "why": ""
+  }
+}

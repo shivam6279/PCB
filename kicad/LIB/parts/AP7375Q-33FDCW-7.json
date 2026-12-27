@@ -1,0 +1,66 @@
+{
+  "mpn": "AP7375Q-33FDCW-7",
+  "symbol": "AP7375Q-33FDCW-7",
+  "part_type": "Linear Regulator",
+  "datasheet": {
+    "file": "datasheets/AP7375Q.pdf",
+    "url": "https://www.diodes.com/datasheet/download/AP7375Q.pdf"
+  },
+  "sources": {
+    "Input Voltage Range": "p4, recommended operating conditions VIN 3.0–45 V",
+    "Input Voltage Abs Max": "p3, absolute maximum ratings VIN -0.3 to 55 V",
+    "Min Operating Temperature": "p3, operating AMBIENT temperature -40 to +125 °C (recommended TJ -40 to +125 °C, p4)",
+    "Max Operating Temperature": "p3, operating AMBIENT temperature",
+    "Output Voltage": "p4, VOUT ×98 %–×102 % at VIN 12 V, 10 mA",
+    "Output Current Max": "p4, IOUT_MAX 300 mA min, 350 mA typ",
+    "Dropout": "p4, VDROP typ (max 580 mV @ 100 mA, 1.4 V @ 300 mA at 25 °C)",
+    "Quiescent Current": "p4, IGND VIN 12 V no load, typ (8 µA max)",
+    "PSRR": "p4, VIN 12 V, 10 mA, measured on the 3.3 V version",
+    "Output Capacitor Required": "p4, recommended COUT 1 µF min, 10 µF typ",
+    "Case/Package": "p13, orderable part number, package code FDCW",
+    "Assembly": "SMD (Mounting Technology / footprint)"
+  },
+  "curves": {},
+  "notes": [
+    "Old Min Supply Voltage \"3.3V\" disagreed with the datasheet: VIN min is 3.0 V (p4); it is dropped because Input Voltage Range replaces it. The datasheet wins.",
+    "In use VIN must be at least the greater of 3 V and VOUT + dropout (p4 note 6): about 4.5 V at 300 mA for this 3.3 V version.",
+    "Abs max VIN is 55 V; the EN pin also takes up to 55 V abs max (45 V operating).",
+    "Current limit 500 mA typ; thermal shutdown 150 °C.",
+    "Symbol pins match the U-DFN2020-6 pinout (VIN 1, EN 2, GND 3 4, NC 5, VOUT 6, EP).",
+    "12-26 (short fields): Dropout was \"350 mV @ 100 mA; 1.2 V @ 300 mA\"; the field keeps the first rating only."
+  ],
+  "unsure": [],
+  "model": {
+    "origin": "none",
+    "file": "",
+    "maker_file": "",
+    "url": "",
+    "why": "Diodes Incorporated publishes SPICE models only for discretes (its SPICE model library lists bipolar, MOSFET and diode models); no regulator model is listed, and the product page is behind a Cloudflare check that refuses automated access"
+  },
+  "lifecycle": {
+    "value": "Active",
+    "checked": "2026-12-25",
+    "sources": {
+      "digikey": "Active",
+      "mouser": null
+    }
+  },
+  "revisions": [
+    {
+      "rev": 1,
+      "date": "2026-12-25 20:52",
+      "message": "Initial revision",
+      "what": "",
+      "fingerprint": "v1:59e8e23c7bc3ad9cd0798598597b260b0908dee6fff759fa3af09e8f59f88920",
+      "committed": false
+    },
+    {
+      "rev": 2,
+      "date": "2026-12-25 22:58",
+      "message": "Assembly field: Reflow (card 39)",
+      "what": "Assembly added \"Reflow\"",
+      "fingerprint": "v1:895a22973376a88a2227dbccfcb05fcdcb5997a7b370a4e87e9095df64b653b9",
+      "committed": false
+    }
+  ]
+}
