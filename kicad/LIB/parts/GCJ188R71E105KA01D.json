@@ -89,7 +89,9 @@
     "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
     "Old Datasheet field (https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GCJ188R71E105KA01-01.pdf) replaced by the datasheet read here (https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCJ188R71E105KA01-02B-EN_PDF_CERAMICCAPACITORSMD).",
     "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
-    "12-25: combined model: maker network + DC bias from Murata SimSurfing (measured, simsurfing_c_dcbias_capchange.json): Sim.Library links spice/GCJ188R71E105KA01D_bias.lib (subckt GCJ188R71E105KA01, pins Port1 Port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/9.274 V)^1.76) (pad/fringe C13 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 8.4 % of the 200 maker points, 9.4 % of nominal at the rated 25 V. The simple fit spice/GCJ188R71E105KA01D.lib stays, unlinked."
+    "12-25: combined model: maker network + DC bias from Murata SimSurfing (measured, simsurfing_c_dcbias_capchange.json): Sim.Library links spice/GCJ188R71E105KA01D_bias.lib (subckt GCJ188R71E105KA01, pins Port1 Port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/9.274 V)^1.76) (pad/fringe C13 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 8.4 % of the 200 maker points, 9.4 % of nominal at the rated 25 V. The simple fit spice/GCJ188R71E105KA01D.lib stays, unlinked.",
+    "12-27 (ESR required): ESR 16mΩ at the self-resonant frequency 8.77 MHz (minimum |Z| of the maker SPICE model spice/GCJ188R71E105KA01D/GCJ188R71E105KA01.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

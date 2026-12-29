@@ -12,7 +12,8 @@
     "Contact Current": "T92 sheet: 50 A NO for T92H",
     "Operate Time": "T92 sheet: 25 ms max incl. bounce",
     "Min Operating Temperature": "T92 sheet DC coil",
-    "Assembly": "through hole (Mounting Technology / footprint)"
+    "Assembly": "through hole (Mounting Technology / footprint)",
+    "Contact Voltage": "p2 max switching voltage 600VAC (rated 277VAC); T92H has no DC rating"
   },
   "curves": {},
   "notes": [
@@ -20,7 +21,13 @@
     "Operate Time is the maximum incl. bounce (25 ms); release also 25 ms max. Coil power 1.7 W.",
     "Old Datasheet field was empty; set to datasheet_url (wrong part, see above).",
     "fixed 12-25: datasheet link and file now TE T92 series sheet (was an electronshik.ru mirror of the -6 variant)",
-    "12-26: TE T92 series sheet; p5 PCB layout, terminal assignment and part list: 6-1423008-9 is T92HP7D1X-48 (2 form A, 48 VDC)"
+    "12-26: TE T92 series sheet; p5 PCB layout, terminal assignment and part list: 6-1423008-9 is T92HP7D1X-48 (2 form A, 48 VDC)",
+    "12-27 (plain params): Coil Voltage was \"48V DC\".",
+    "12-27 (plain params): Contact Voltage was \"277V AC\".",
+    "12-27 (pin count): Pins added: 12, from its footprint's pads.",
+    "12-28 relay audit: Coil Voltage was 48V",
+    "12-28 relay audit: Coil Resistance was 1.39kΩ",
+    "12-28 relay audit: Contact Voltage was 277VAC"
   ],
   "unsure": [
     "Contact Current/Operate Time: from the T92 series sheet read through a distributor copy, not from the linked PDF."

@@ -18,7 +18,12 @@
     "MPN CHECK: Amass lists MR30PB-F30.G.Y (series MR30PB-F), not \"MR30PB-FB\"; \"-FB\" looks like a distributor name. Kept as given; order by the Amass code.",
     "OLD Max Current Rating 30 A disagrees with the catalog: MR30 PCB parts are rated 20 A max (temperature rise below 85 °C).",
     "Plug life 100 cycles, IP40, UL94 V-0. Old Datasheet field was empty; set to datasheet_url.",
-    "fixed 12-25: MPN/Value set to the Amass order code MR30PB-F30.G.Y (catalog p12; F30 = 3.0 mm solder legs, .G.Y = gold, yellow). Library name kept so schematics keep their link."
+    "fixed 12-25: MPN/Value set to the Amass order code MR30PB-F30.G.Y (catalog p12; F30 = 3.0 mm solder legs, .G.Y = gold, yellow). Library name kept so schematics keep their link.",
+    "12-27 footprint check: Amass publishes no PCB layout (catalog p12, LCSC C19268033 spec sheet: outline only); pitch 3.5 as KiCad AMASS_MR30PW-FB (same contacts), drill 1.7 kept (pins scale to about 1.5 mm on the drawings).",
+    "12-27 (pin count): Pins added: 3, from its footprint's pads.",
+    "Connector Connector fields standardized: Connector Type was \"Power MR30\"; Pitch was \"n/a: not published in the Amass catalog\"; Case/Package was \"MR30\"",
+    "Connector Case/Package: family name only (positions are in Positions); was \"MR30\"",
+    "12-28 relay audit: Voltage Rating was 500V DC"
   ],
   "unsure": [
     "Pitch: not given as a number in the catalog text."

@@ -51,7 +51,10 @@
     "tan δ max 10 %, insulation resistance 100 MΩ·µF min. Old \"packaging\" field kept.",
     "12-25: DC bias fitted from Taiyo Yuden TY-COMPAS data (ty_CDCBB.txt, 0.6 V and 1-16 V; ESR at the |Z| minimum 709 kHz, ESL from it, ty_CIMP.txt). Sim.Library now links this fit, spice/MSASE32MAB5107MPNA01.lib (subckt MSASE32MAB5107MPNA01); the maker's 0 V model stays in spice/MSASE32MAB5107MPNA01/, unlinked.",
     "12-25: combined model: maker network + DC bias from Taiyo Yuden TY-COMPAS (measured, ty_CDCBB.txt): Sim.Library links spice/MSASE32MAB5107MPNA01_bias.lib (subckt MSASE32MAB5107_PNA01, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/5.529 V)^1.83) (pad/fringe CL kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 4.5 % of the 80 maker points, 9.5 % of nominal at the rated 16 V. The simple fit spice/MSASE32MAB5107MPNA01.lib stays, unlinked.",
-    "12-25 (libfix2): Footprint: CAP 1210_3225 - 2.8MM, whose 3D model is 2.8 mm high (the part: T 2.5 mm, 2.8 mm max); was CAP 1210_3225 - 1MM with a 1.0 mm model. The pads of the two footprints are the same (sweep, like card 5)"
+    "12-25 (libfix2): Footprint: CAP 1210_3225 - 2.8MM, whose 3D model is 2.8 mm high (the part: T 2.5 mm, 2.8 mm max); was CAP 1210_3225 - 1MM with a 1.0 mm model. The pads of the two footprints are the same (sweep, like card 5)",
+    "12-27 footprint check: footprint LIB:C_1210_3225Metric_Pad1.00x2.50mm = the maker's reflow land (see .work/fpopen/changes.jsonl for the document and page).",
+    "12-27 (ESR required): ESR 1.7mΩ at the self-resonant frequency 0.705 MHz (minimum |Z| of the maker SPICE model spice/MSASE32MAB5107MPNA01/MSASE32MAB5107MPNA01.cir, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

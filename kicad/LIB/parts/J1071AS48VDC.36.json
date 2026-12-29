@@ -12,7 +12,8 @@
     "Contact Current": "p1 UL contact ratings",
     "Operate Time": "p1 coil data, operate 10 ms (release 10 ms)",
     "Min Operating Temperature": "p1 -40 °C to +125 °C",
-    "Assembly": "through hole (Mounting Technology / footprint)"
+    "Assembly": "through hole (Mounting Technology / footprint)",
+    "Contact Voltage": "p1 UL contact ratings, highest AC 277VAC, DC 30VDC"
   },
   "curves": {},
   "notes": [
@@ -20,7 +21,13 @@
     "Pick-up 36 V DC max (75 %), release 4.8 V DC min (10 %); coil 0.36 W. AgSnO2 contacts, < 30 mΩ initial. Coil to contact 1500 V rms.",
     "Old Datasheet field was empty; set to datasheet_url. Manufacturer was empty; set from the datasheet.",
     "12-26 (short fields): Contact Current was \"15 A @ 125 V AC general purpose; 10 A @ 277 V AC; 7 A @ 30 V DC\"; the field keeps the first rating only.",
-    "12-26 (short fields): Contact Voltage was \"277 V AC; 30 V DC\"; the field keeps the first rating only."
+    "12-26 (short fields): Contact Voltage was \"277 V AC; 30 V DC\"; the field keeps the first rating only.",
+    "12-27 (plain params): Coil Voltage was \"48V DC\".",
+    "12-27 (plain params): Contact Current was \"15A @ 125V AC general purpose\".",
+    "12-27 (plain params): Contact Voltage was \"277V AC\".",
+    "12-27 (pin count): Pins added: 4, from its footprint's pads.",
+    "12-28 relay audit: Coil Voltage was 48V",
+    "12-28 relay audit: Contact Voltage was 277VAC"
   ],
   "unsure": [
     "Operate Time: the coil table gives 10 ms without saying max or typ."

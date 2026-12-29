@@ -22,7 +22,9 @@
     "Old Case/Package '14-TSSOP' and old 'Pins' = 14 are wrong: the ZD suffix is the 24-contact TQFN 4 x 4 mm (ZD24) with exposed pad (the other variant, PI4IOE5V6416LEX, is TSSOP-24). The old dimension fields (4 x 4 mm, 0.5 mm pitch, 0.9 mm max height) agree with the TQFN. The symbol's TQFN pin numbers match p3 Figure 3.",
     "Interface is the closest Part Type: this is an I2C GPIO expander. Bus Fault Voltage is given as the I/O-pin absolute maximum; the datasheet has no separate bus-fault rating.",
     "Two supplies: VDD(I2C-bus) sets the SCL/SDA levels, VDD(P) the port levels (both 1.65–5.5 V).",
-    "Old fields had no Manufacturer or Mounting Technology; added."
+    "Old fields had no Manufacturer or Mounting Technology; added.",
+    "12-27 (RTC audit): Pins was \"14\": TQFN-24 (footprint 1–24 + EP).",
+    "Interface type Interface fields standardized (Standard, Data Rate, Supply Voltage Range, Bus Fault Voltage, ESD Rating), values from the datasheet tables."
   ],
   "unsure": [],
   "model": {

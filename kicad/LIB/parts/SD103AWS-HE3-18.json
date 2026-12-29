@@ -26,7 +26,11 @@
     "Forward fit uses the two MAX points of the table (20 mA @ 0.37 V, 200 mA @ 0.60 V).",
     "Symbol (extends \"Generic 2 pin Diode\"): pin 1 = C, pin 2 = A; footprint SOD-323 has its cathode bar at pad 1. Consistent.",
     "Old field \"Forward Voltage = 600mV\" is overwritten by the list field with both points.",
-    "12-26 (short fields): Forward Voltage was \"370 mV @ If 20 mA; 600 mV @ If 200 mA\"; the field keeps the first rating only."
+    "12-26 (short fields): Forward Voltage was \"370 mV @ If 20 mA; 600 mV @ If 200 mA\"; the field keeps the first rating only.",
+    "12-27 (plain params): Forward Voltage was \"370mV @ If 20mA\".",
+    "12-27 (diode audit): Reverse Leakage was \"5µA @ Vr 30V\"; Junction Capacitance was \"50pF @ Vr 0V\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Reverse Leakage was 5µA @ 30V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Junction Capacitance was 50pF @ 0V (condition symbol put back)"
   ],
   "unsure": [
     "Reverse Recovery Time / Junction Capacitance: the table column (typ or max) did not survive the text extraction; values are as printed."

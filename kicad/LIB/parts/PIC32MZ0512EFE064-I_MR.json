@@ -24,7 +24,8 @@
     "Old fields Price, ALTIUM_VALUE, MF, MP, SnapEDA_Link, Availability (Altium/SnapEDA leftovers; MP and SnapEDA_Link pointed to the PIC32MZ2048EFG064T-I/PT) are dropped, as are Clock Frequency, Frequency, RAM Size and Min/Max Supply Voltage that repeat list fields.",
     "VUSB3V3 must be powered (3.3 V) even when USB is unused; VCAP-less core (internal regulator). Check the 'Guidelines for Getting Started' (p44 onward) for decoupling and MCLR.",
     "Old field Package \"TQFP-64 Microchip\" was wrong for this part: /MR is the 64-lead QFN 9 x 9 mm (Case/Package \"64-QFN (9x9)\" was right). The exposed pad (symbol pin 65) should go to VSS.",
-    "Symbol pin names agree with the 64-pin table for the QFN."
+    "Symbol pin names agree with the 64-pin table for the QFN.",
+    "MCU MCU fields standardized: Core = core name, features in brackets (FPU, DSP, MMU, TrustZone); Flash/RAM in KB below 1MB, MB from 1MB, total only; values checked on datasheet page 1."
   ],
   "unsure": [],
   "model": {

@@ -56,7 +56,11 @@
     "SRF is not in the table; 9.5 MHz is read off the p2 L-vs-frequency graph (the 101M curve rises to about 6× its value at 8.7 MHz and the trace ends there). Treat it as approximate.",
     "Old field Mounting Technology \"SMD\" replaced with Surface Mount. Other old values agree with the datasheet.",
     "12-25: Saturation Current 330 mA @ ΔL -30 % from p1 table, Isat max 0.33 A (30 % below the initial L); model saturates (fitted to the 101M L vs DC bias curve, p3 (log axis)).",
-    "12-26: TDK's own precision netlist (user download) with the 12-25 saturation fit added; all 8 ladder inductors scale by L(I)/L0 of the total terminal current (the ladder's DC goes through L1-L3 while the 100 µH is mostly L5-L8, so per-inductor saturation would not saturate). The maker's original is beside it (_original.mod). Checked: L 100 µH, DCR 0.87 Ω, SRF 9.1 MHz (sheet 9.5), every curve point within 15 %. The old fitted model stays in spice/ unreferenced."
+    "12-26: TDK's own precision netlist (user download) with the 12-25 saturation fit added; all 8 ladder inductors scale by L(I)/L0 of the total terminal current (the ladder's DC goes through L1-L3 while the 100 µH is mostly L5-L8, so per-inductor saturation would not saturate). The maker's original is beside it (_original.mod). Checked: L 100 µH, DCR 0.87 Ω, SRF 9.1 MHz (sheet 9.5), every curve point within 15 %. The old fitted model stays in spice/ unreferenced.",
+    "12-27 (plain params): Saturation Current was \"330mA @ ΔL -30%\".",
+    "12-27 (plain params): Inductance was \"100µH @ 100kHz\".",
+    "12-27 (plain params): Rated Current was \"550mA @ ΔT 40°C\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Self-Resonant Frequency: read off a graph, not tabulated (±1 MHz)"

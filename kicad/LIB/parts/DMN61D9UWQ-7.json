@@ -60,7 +60,16 @@
     "Maker model Diodes Inc. DMN61D9UWQ.spice.txt (2017): subckt DMN61D9UWQ, terminals 10 20 30 = D G S, includes the gate ESD diodes. Checked: loads in ngspice.",
     "Symbol pins: 1 = gate, 2 = source, 3 = drain.",
     "12-26 (short fields): Rds(on) Max was \"2 Ω @ Vgs 5 V; 2.5 Ω @ Vgs 2.5 V; 3.5 Ω @ Vgs 1.8 V\"; the field keeps the first rating only.",
-    "12-26 (short fields): Power Dissipation was \"440 mW @ 1 in² Cu; 320 mW @ minimum pad\"; the field keeps the first rating only."
+    "12-26 (short fields): Power Dissipation was \"440 mW @ 1 in² Cu; 320 mW @ minimum pad\"; the field keeps the first rating only.",
+    "12-27 (plain params): Rds(on) Max was \"2Ω @ Vgs 5V\".",
+    "12-27 (plain params): Id Max @ 25 °C was \"340mA @ Ta 25°C\".",
+    "12-27 (pin count): Pins added: 3, from its footprint's pads.",
+    "12-27 (MOSFET audit): Ciss was \"28.5pF @ Vds 30V\"; Coss was \"3.9pF @ Vds 30V\"; Crss was \"2.5pF @ Vds 30V\"; Body Diode Vsd was \"750mV @ Is 115mA\"; Qg was \"0.4nC @ Vgs 4.5V\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Ciss was 28.5pF @ 30V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 3.9pF @ 30V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 2.5pF @ 30V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was 1.4V @ 115mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 0.4nC @ 4.5V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

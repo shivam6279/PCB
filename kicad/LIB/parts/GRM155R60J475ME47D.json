@@ -80,7 +80,10 @@
     "Chosen 2026-12-26 by the Digi-Key/Mouser APIs: 4.7µF 0402 X5R/X7R >=6.3V, Active, in stock, a maker already in LIB. The 10V Murata GRM155R61A475MEAAD and Samsung CL05A475MP5NRNC/KP5NRNC are Active but out of stock (Mouser 0); TDK C1005X5R1A475K050BC (10V, Mouser 3216) has only the TDK catalog behind a bot check (LIB index: \"chrome\"). Mouser shows 978342 of this part in stock.",
     "DC bias (Murata SimSurfing, 25°C, typical): -40.3% at 1.8V, -45.3% at 2.0V (about 2.6µF left), -85.6% at the rated 6.3V (679nF).",
     "Datasheet: the Mouser DataSheetUrl (GRM155R60J475ME47_01A.pdf) answers with a bot-check page and Murata's pim link with 403; the Digi-Key DatasheetUrl is Murata's full GRM catalog (288 pages, byte-identical to datasheets\\GRM033R61A225ME47D.pdf).",
-    "12-26: Murata's own netlist at DC 0 V, 25 °C (user download); about 3.74 µF at 1 kHz in ngspice. It has NO DC bias: this X5R 6.3 V part keeps about 679 nF at 6.3 V (field Capacitance @ Rated Voltage), so a DC-biased circuit sees far less than the model; a combined _bias.lib needs Murata's SimSurfing DC-bias curve (not downloaded)."
+    "12-26: Murata's own netlist at DC 0 V, 25 °C (user download); about 3.74 µF at 1 kHz in ngspice. It has NO DC bias: this X5R 6.3 V part keeps about 679 nF at 6.3 V (field Capacitance @ Rated Voltage), so a DC-biased circuit sees far less than the model; a combined _bias.lib needs Murata's SimSurfing DC-bias curve (not downloaded).",
+    "12-26: combined model: maker network + DC bias from Murata SimSurfing (measured, GRM155R60J475ME47D/simsurfing_c_dcbias_capchange.json, 25 °C, AC 0.5 Vrms; the catalog C02E has no DC-bias chart for this part): Sim.Library links spice/GRM155R60J475ME47D_bias.lib (subckt GRM155R60J475ME47_DC0V_25degC, pins port1 port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/2.239 V)^1.77) (pad/fringe C16 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 3.1 % of the 200 maker points, 11.1 % of nominal at the rated 6.3 V (the network's own 0 V C at 1 kHz is 3.74 µF). The 0 V file stays in spice/GRM155R60J475ME47D/.",
+    "12-27 (ESR required): ESR 5.9mΩ at the self-resonant frequency 3.72 MHz (minimum |Z| of the maker SPICE model spice/GRM155R60J475ME47D/GRM155R60J475ME47_DC0V_25degC.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Thickness (Max) 0.60mm is Digi-Key's; the catalog gives the thickness code (5 = 0.5mm nominal) only."
@@ -104,9 +107,9 @@
     }
   ],
   "model": {
-    "origin": "maker",
-    "file": "spice/GRM155R60J475ME47D/GRM155R60J475ME47_DC0V_25degC.mod",
-    "maker_file": "",
+    "origin": "maker + DC bias (combined)",
+    "file": "spice/GRM155R60J475ME47D_bias.lib",
+    "maker_file": "spice/GRM155R60J475ME47D/GRM155R60J475ME47_DC0V_25degC.mod",
     "url": "",
     "source": "user download 12-26 (Murata SimSurfing netlist, DC 0 V, 25 °C, generated Nov 14 2025)",
     "why": "",
@@ -119,6 +122,10 @@
       "1": "port1",
       "2": "port2"
     },
-    "fitted_file": ""
+    "fitted_file": "",
+    "fit": {
+      "V0": "2.239 V",
+      "n": 1.77
+    }
   }
 }

@@ -1,0 +1,127 @@
+(footprint "MountingHole_2.2mm_M2_Pad4.2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "n/a (board feature) PTH-M2-4.2, n/a")
+	(tags "Mounting")
+	(property "Reference" "REF**"
+		(at 0 -3.6 0)
+		(layer "F.SilkS")
+		(uuid "34bfe483-8425-9944-13ee-5e040b75b7ae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole_2.2mm_M2_Pad4.2mm"
+		(at 0 3.6 0)
+		(layer "F.Fab")
+		(uuid "815311bb-cf49-c561-d6e6-5d371db3d0b9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a5c510be-8e7f-44d5-9f01-c2883a2296b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19872bbd-5de7-4d00-8565-9e466ef05de3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 2.6 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "62ca8755-b5f1-b073-d100-66a62a61582a")
+	)
+	(fp_line
+		(start -0.25 0)
+		(end 0.25 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6d41990c-e214-5c9c-f8a2-7df5253543d6")
+	)
+	(fp_line
+		(start 0 -0.25)
+		(end 0 0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b1d4dde3-ace9-5bb4-06c5-44fceba03016")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "68843b91-6122-b88d-925f-510e1620d192")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.9 0)
+		(layer "F.Fab")
+		(uuid "a8f1f62a-50a1-80c0-e172-c5333c786158")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 4.2 4.2)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e9160e0f-7390-096f-eb63-ca3a265b5d18")
+		(padstack
+			(mode front_inner_back)
+			(layer "Inner"
+				(shape circle)
+				(size 2.7 2.7)
+			)
+			(layer "B.Cu"
+				(shape circle)
+				(size 4.2 4.2)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

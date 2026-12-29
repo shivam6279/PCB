@@ -27,7 +27,11 @@
     "Old field \"Pins = 2\" is wrong (4 pads); old Forward Voltage \"2.1V\" replaced by the per-colour values. Old Description said \"Red/blue\" only.",
     "Correction 12-24 (checked on the datasheet p7 polarity drawing): the symbol is RIGHT (pin 1 = cathode Die1, pin 2 = anode Die1, pin 3 = anode Die2, pin 4 = cathode Die2); an earlier note here said the LEDs were reversed, which was wrong. The model pin map was the error: Sim.Pins is now 1=K 2=A.",
     "fixed 12-25: Pins field 2 -> 4 (4 pads); Sim.Pins 1=K 2=A unchanged.",
-    "12-25: both dice modelled (template \"dice\", models.py: separate-die LED, subckt terminals A1 K1 A2 K2, one fitted diode per die to its own colour's p7 table typ and forward curve); Sim.Pins 1=K1 2=A1 3=A2 4=K2."
+    "12-25: both dice modelled (template \"dice\", models.py: separate-die LED, subckt terminals A1 K1 A2 K2, one fitted diode per die to its own colour's p7 table typ and forward curve); Sim.Pins 1=K1 2=A1 3=A2 4=K2.",
+    "12-27 (plain params): Forward Voltage was \"2V @ If 5mA, red; 2.8V @ If 5mA, blue\".",
+    "12-27 (plain params): Forward Current Max was \"20mA, red; 5mA, blue\".",
+    "12-27 (LED audit): Colour was \"Red, Blue\"; Luminous Intensity was \"28.5mcd @ If 5mA, red; 18mcd @ If 5mA, blue\"; Wavelength was \"624nm, red; 472nm, blue\" (LED audit: colours joined by / as in Value; one value per colour, a shared one once; condition after @).",
+    "12-28 (condition symbols back, you: ok): Luminous Intensity was 28.5mcd red; 18mcd blue @ 5mA (condition symbol put back)"
   ],
   "unsure": [
     "Forward Voltage (red): table 2.0 V @ 5 mA disagrees with the p8 curve, see notes.",

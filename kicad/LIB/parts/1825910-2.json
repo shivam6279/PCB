@@ -7,16 +7,23 @@
     "url": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8-1773450-9_SECTION_C_TACTILE_SWITCHES&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=1825910-2"
   },
   "sources": {
-    "Current Rating": "distributors (Farnell, RS) and TE FSM family: 50 mA @ 24 V DC",
-    "Operating Force": "old description 160 gf; distributors 1.57-1.6 N",
-    "Assembly": "through hole (Mounting Technology / footprint)"
+    "Current Rating": "p10 FSMJ series: contact rating max 50 mA @ 24 VDC",
+    "Operating Force": "p13 PN list: 1825910-2 = FSM2JH, 1.6 ± 0.5 N (160 ± 50 gf)",
+    "Assembly": "through hole (Mounting Technology / footprint)",
+    "Voltage Rating": "p10 FSMJ series: 50 mA @ 24 VDC",
+    "Function": "p10 contact configuration SPST, momentary tactile"
   },
   "curves": {},
   "notes": [
     "WRONG DATASHEET: the linked RS sheet is for 3-1825910-2 (260 gf, red round actuator, -40 to 105 °C), not 1825910-2. TE's own sheet could not be downloaded (te.com refuses scripts). Get the TE drawing for 1825910-2 and recheck force and temperature.",
     "4 pins are two pairs connected inside (1-2 and 3-4 typical for 6 x 6 tactile switches); check against the TE drawing.",
     "fixed 12-25: datasheet link and file now TE tactile switches section C, lists 1825910-2 as FSM2JAH (was an RS Components copy)",
-    "12-26: TE tactile switches catalog, FSMJ 6x6 THT drawing p12; PN list p13: 1825910-2 is FSM2JH (4.3 mm actuator, 1.6 N); the 12-25 note said FSM2JAH (that is 1825910-3)"
+    "12-26: TE tactile switches catalog, FSMJ 6x6 THT drawing p12; PN list p13: 1825910-2 is FSM2JH (4.3 mm actuator, 1.6 N); the 12-25 note said FSM2JAH (that is 1825910-3)",
+    "12-27 (plain params): Voltage Rating was \"24V DC\".",
+    "12-28 switch audit: Function was SPST-NO",
+    "12-28 switch audit: Voltage Rating was 24V",
+    "12-28 switch audit: Operating Force was 1.57N (160gf converted; datasheet p13 gives 1.6 ±0.5N for 1825910-2 = FSM2JH)",
+    "12-28 switch audit: Case/Package was FSM tactile 6x6"
   ],
   "unsure": [
     "Operating Force: 1.57 N (160 gf) from the old description and distributors, not from a TE sheet.",

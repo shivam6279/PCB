@@ -61,7 +61,8 @@
     "DC bias (Kyocera characteristic data, read off the graph): about -44 % at 5 V, -66 % at 8 V, -87 % at the rated 16 V: 2.8 µF left at 16 V.",
     "Kyocera's data sheet (maker\\KGM21AS61C226MU\\KGM21AS61C226M-DATA.pdf, from ele.kyocera.com) is the source of the curves; the group's datasheet is the Kyocera CM spec that lists the part as CM21X6S226M16AT / AVX 0805YW226MAT2A.",
     "No maker SPICE model found (Kyocera publishes graphs and S-parameters on its site, no netlist for this part). Fitted model with the read-off bias points.",
-    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest)."
+    "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Capacitance @ Rated Voltage and the bias points: read off a graph (pixel positions of the plotted line), about ±1 % of full scale.",

@@ -22,7 +22,9 @@
   "notes": [
     "This is a CONTROLLER: it drives an external P-channel MOSFET and needs an external diode, so Output Current Max depends on the external FET, diode and inductor.",
     "Current limit is set externally: RADJ from VIN to ADJ (IADJ 40 µA typ) against the sense resistor or the PFET's Rds(on).",
-    "Gate driver: 1.75 A source / 1.5 A sink peak (p5); VIN-VCC regulator about 7.7 V."
+    "Gate driver: 1.75 A source / 1.5 A sink peak (p5); VIN-VCC regulator about 7.7 V.",
+    "12-27 (switching regulators standardised):  Topology was \"Buck controller (constant on-time, external PFET)\"",
+    "12-27 (switching regulators standardised):  Output Current Max was \"n/a: set by the external PFET\""
   ],
   "unsure": [
     "Output Current Max: controller, depends on the external PFET",

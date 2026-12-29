@@ -87,7 +87,9 @@
     "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
     "Old Datasheet field (http://www.samsungsem.com/kr/support/product-search/mlcc/CL21A226MOQNNNE.jsp) replaced by the datasheet read here (https://product.samsungsem.com/mlcc/CL21A226MOQNNN.do).",
     "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
-    "12-25: combined model: maker network + DC bias from Samsung EM (measured, sem_dcbias.json): Sim.Library links spice/CL21A226MOQNNNE_bias.lib (subckt CL21A226MOQNNN_Precise_DC0V_25degC, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/3.737 V)^1.68) (pad/fringe C8, C26, C27 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 6.1 % of the 100 maker points, 6.2 % of nominal at the rated 16 V. The simple fit spice/CL21A226MOQNNNE.lib stays, unlinked."
+    "12-25: combined model: maker network + DC bias from Samsung EM (measured, sem_dcbias.json): Sim.Library links spice/CL21A226MOQNNNE_bias.lib (subckt CL21A226MOQNNN_Precise_DC0V_25degC, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/3.737 V)^1.68) (pad/fringe C8, C26, C27 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 6.1 % of the 100 maker points, 6.2 % of nominal at the rated 16 V. The simple fit spice/CL21A226MOQNNNE.lib stays, unlinked.",
+    "12-27 (ESR required): ESR 3.8mΩ at the self-resonant frequency 1.41 MHz (minimum |Z| of the maker SPICE model spice/CL21A226MOQNNNE/CL21A226MOQNNN_Precise_DC0V_25degC_H.lib, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

@@ -24,7 +24,9 @@
     "12-25 replaced (card 33): was GCG188R92A104KA03D, conductive-glue mounting only (\"Limited to Conductive Glue Mounting\"). No solder-mount 0.1 µF 100 V X8R 0603 exists at Murata, TDK, KEMET, KYOCERA AVX or Samsung (Digi-Key and Mouser searches 12-25: Murata's GCM188R92A stops at 6.8 nF). The closest is Murata GCJ188L8EL104KA07D: same 0.1 µF ±10 % 100 V 0603, AEC-Q200, -55 to 150 °C, soft termination for reflow; X8L(Murata) -40/+15 % over -55 to 150 °C (X8R is ±15 %), and the rated voltage is derated above 125 °C. Active, Digi-Key 51 744 / Mouser 173 822 in stock.",
     "Datasheet: Murata reference sheet GCJ188L8EL104KA07-01B (Apr 4 2026).",
     "Fitted model from Murata SimSurfing data (read 12-25): DC bias at 10 points to 100 V (-79.7 % at 100 V), ESR 41.15 mΩ at the |Z| minimum 22.26 MHz, ESL from it. Murata's netlist for this part was not fetched.",
-    "Placed copies keep their saved fields (MPN, and the old Sim.Library, whose model file stays in spice/): ERC part_field_differs lists them."
+    "Placed copies keep their saved fields (MPN, and the old Sim.Library, whose model file stays in spice/): ERC part_field_differs lists them.",
+    "12-27 (ESR required): ESR 41mΩ at SRF, from Murata SimSurfing data.",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Dielectric X8L, not X8R: no solder-mount X8R 0.1 µF 100 V 0603 found (see the replacement note)."

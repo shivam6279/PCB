@@ -54,7 +54,9 @@
     "12-25 replaced (card 38): was CC0603ZRY5V5BB225, Y5V (loses most of its capacitance with bias and temperature). YAGEO CC0603KRX7R6BB225: same 2.2 µF and 0603, X7R, 10 V (above the old 6.3 V, so less DC-bias loss), -55 to 125 °C. Active, Digi-Key 40 884 / Mouser 9 681. (The 6.3 V CC0603KRX7R5BB225 is Active too.)",
     "Datasheet: YAGEO spec sheet of the exact part (2.2 uF 10 V X7R 0603), generated 12/25/2026.",
     "Fitted model: DC bias points read off the spec sheet p2 graph (+3.5 % at 1 V, -36 % at 5 V, -68 % at the rated 10 V), ESR about 7.5 mΩ (|Z| minimum near 2.7 MHz) and ESL about 1.66 nH read off the impedance and inductance graphs. No maker SPICE netlist (YAGEO points to Y-SIM).",
-    "Symbol renamed from CC0603ZRY5V5BB225 (placed in no project, 12-25)."
+    "Symbol renamed from CC0603ZRY5V5BB225 (placed in no project, 12-25).",
+    "12-27 (ESR required): ESR 7.5mΩ at SRF, read off the YAGEO spec sheet impedance/ESR graph (p2).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Capacitance @ Rated Voltage and the model's bias points: read off a graph (±1 %)."

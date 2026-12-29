@@ -52,7 +52,17 @@
     "Rds(on) vs Ta curve read off Fig. 8.6 (ID 2 A, VGS 4.5 V), normalised to 25 °C.",
     "Vth for the fit (0.63 V) is read off Fig. 8.2 (ID 1 mA at 25 °C); the datasheet tabulates only 0.4–1.0 V.",
     "12-26 (short fields): Rds(on) Max was \"56 mΩ @ Vgs 4.5 V; 72 mΩ @ Vgs 2.5 V; 109 mΩ @ Vgs 1.8 V\"; the field keeps the first rating only.",
-    "12-26: Toshiba's own model (user download, written for PSpice; loads and runs in ngspice, one harmless BSIM3 warning Pscbe2 = 0). Its terminals are 1 drain, 2 gate, 3 source, so Sim.Pins 1=2 (G), 2=3 (S), 3=1 (D). In ngspice: 45 mΩ at Vgs 4.5 V, 2 A. The old fitted model stays in spice/ unreferenced."
+    "12-26: Toshiba's own model (user download, written for PSpice; loads and runs in ngspice, one harmless BSIM3 warning Pscbe2 = 0). Its terminals are 1 drain, 2 gate, 3 source, so Sim.Pins 1=2 (G), 2=3 (S), 3=1 (D). In ngspice: 45 mΩ at Vgs 4.5 V, 2 A. The old fitted model stays in spice/ unreferenced.",
+    "12-27 (plain params): Vgs Max was \"+12V / -8V\".",
+    "12-27 (plain params): Rds(on) Max was \"56mΩ @ Vgs 4.5V\".",
+    "12-27 (MOSFET audit): Vgs(th) Min was \"400mV @ Id 1mA\"; Vgs(th) Max was \"1V @ Id 1mA\"; Ciss was \"200pF @ Vds 10V\"; Coss was \"40pF @ Vds 10V\"; Crss was \"13pF @ Vds 10V\"; Body Diode Vsd was \"1.2V @ Is 4A\"; Qg was \"2.2nC @ Vgs 4.5V\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Min was 400mV @ 1mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Max was 1V @ 1mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Ciss was 200pF @ 10V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 40pF @ 10V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 13pF @ 10V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was 1.2V @ 4A (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 2.2nC @ 4.5V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

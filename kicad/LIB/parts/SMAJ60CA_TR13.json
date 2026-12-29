@@ -24,7 +24,11 @@
     "Model: fitted, because the Vishay maker model (_p_smaj60ca.txt, downloaded and checked: loads in ngspice) is for the Vishay part, not this maker's. It is in maker\\SMAJ60CA_TR13\\ if you prefer it (subckt smaj60ca, terminals 1 2).",
     "Old field \"Forward Voltage = 780mV\" and \"Forward Current = 1A\" mean nothing for a bidirectional TVS; kept (not list fields) but worth deleting.",
     "Symbol pins K1 (1) / CC (2); bidirectional, so the A/K mapping is arbitrary.",
-    "fixed 12-25: maker YAGEO (Brightking); datasheet now Yageo SMAJ series V.4 (SMAJ60CA 60 V standoff, 66.7-73.7 V breakdown, 96.8 V clamp, 4.1 A; same as the Vishay stand-in)."
+    "fixed 12-25: maker YAGEO (Brightking); datasheet now Yageo SMAJ series V.4 (SMAJ60CA 60 V standoff, 66.7-73.7 V breakdown, 96.8 V clamp, 4.1 A; same as the Vishay stand-in).",
+    "12-27 (plain params): Clamping Voltage was \"96.8V @ Ipp 4.1A\".",
+    "12-27 (TVS audit): Breakdown Voltage Min was \"66.7V @ It 1mA\"; Peak Pulse Current was \"4.1A (10/1000µs)\"; Peak Pulse Power was \"400W (10/1000µs)\"; Capacitance was \"45pF @ Vr 60V\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Breakdown Voltage Min was 66.7V @ 1mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Capacitance was 45pF @ 60V (condition symbol put back)"
   ],
   "unsure": [
     "Manufacturer: Brightking from distributor listings, no Brightking datasheet read.",

@@ -21,7 +21,12 @@
   "notes": [
     "WRONG DATASHEET IN THE LIBRARY: the stored PDF (stps340.pdf, DS0792) does not list STPS340UY; the automotive part is in STPS340-Y (Doc ID 17390), downloaded to out\\_datasheets\\stps340-y.pdf. Datasheet field changed to https://www.st.com/resource/en/datasheet/stps340-y.pdf. The ratings are the same as the STPS340U except avalanche power (1300 W, 1 µs).",
     "Symbol pin 1 = anode, pin 2 = cathode (footprint DO214AA SMB).",
-    "12-26: ST's own model (user download; a plain .MODEL D in ST's automotive Schottky library, which goes over whole). In ngspice: Vf 0.35 V at 0.1 A, 0.44 V at 1 A, 0.57 V at 3 A (typical, where the old fit used the max curve). The old fitted model stays in spice/ unreferenced."
+    "12-26: ST's own model (user download; a plain .MODEL D in ST's automotive Schottky library, which goes over whole). In ngspice: Vf 0.35 V at 0.1 A, 0.44 V at 1 A, 0.57 V at 3 A (typical, where the old fit used the max curve). The old fitted model stays in spice/ unreferenced.",
+    "12-27 (plain params): Forward Voltage was \"630mV @ If 3A\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (diode audit): Reverse Leakage was \"20µA @ Vr 40V\"; Junction Capacitance was \"250pF @ Vr 1V\"; Surge Current was \"75A\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Reverse Leakage was 20µA @ 40V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Junction Capacitance was 250pF @ 1V (condition symbol put back)"
   ],
   "unsure": [
     "Junction Capacitance: read off a log graph (~250 pF at 1 V), not a table value."

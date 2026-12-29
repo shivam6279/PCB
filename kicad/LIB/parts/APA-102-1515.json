@@ -24,7 +24,8 @@
     "Manufacturer was missing; the datasheet names the maker only as \"APA\".",
     "Supply VDD 4.5–5.5 V (abs 2.5–7.5 V); LED supply VLED 3–7.5 V; data clock up to 5 MHz recommended (15 MHz max), PWM about 20 kHz.",
     "Luminous Intensity and Wavelength are written as \"value @ colour\" so they start with a number, as the field check requires.",
-    "Part Type is now Smart LED (approved 2026-12-24): Forward Voltage and Forward Current Max are not on its list; the LEDs run at 18 mA per channel from the built-in driver."
+    "Part Type is now Smart LED (approved 2026-12-24): Forward Voltage and Forward Current Max are not on its list; the LEDs run at 18 mA per channel from the built-in driver.",
+    "12-27 (Smart LED audit): Protocol was \"APA102 (SPI clock + data)\"; Data Rate was \"5MHz @ clock, recommended; 15MHz @ clock, abs max\"; Supply Current was \"18mA @ each LED channel on\"; Forward Current Max added; Luminous Intensity was \"100–210mcd @ R; 210–320mcd @ G; 58–75mcd @ B\"; Wavelength was \"620–625nm @ R; 520–535nm @ G; 460–472nm @ B\" (Smart LED audit: Protocol the name alone (clock + data, SPI-like); Data Rate the maximum clock; Supply Current the idle current, the per-channel LED current moved to Forward Current Max; colours as LEDs)."
   ],
   "unsure": [
     "Manufacturer: the datasheet (hosted by ledyi.com) only says \"APA\"; no full company name or maker URL",

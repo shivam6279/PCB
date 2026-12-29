@@ -16,10 +16,10 @@
     "Max Operating Temperature": "p2, TB",
     "Case/Package": "p1 dimensions; p2 terminations SON-10",
     "Mounting Technology": "p2",
-    "Interface": "p1 Features",
-    "Accuracy": "p1 Features; p2",
-    "Supply Voltage Range": "p2 Electrical specs, VDD",
-    "Backup Current": "not in this short datasheet (only IDD 800 nA @ 3 V time keeping, p2)",
+    "Interface": "p1 features: I2C-bus 400 kHz",
+    "Accuracy": "p2 time accuracy option A: ±6 ppm, -40 to +85 °C",
+    "Supply Voltage Range": "p2 VDD time keeping 1.3 to 5.5 V",
+    "Backup Current": "p2 IDDO time keeping mode, I2C inactive, VDD = 3 V: 800 nA typ, 1000 nA max (the short datasheet gives no separate VBACKUP current)",
     "Assembly": "SMD (Mounting Technology / footprint)"
   },
   "curves": {},
@@ -30,7 +30,14 @@
     "Old field Pins \"8\" is wrong: SON-10, 10 pads (pins 8 and 10 NC). Old Case/Package \"10-VCDFN\" replaced by the maker's SON-10. Metal lid is connected to VSS (pin 6).",
     "The datasheet is the short one (v5.0, 2018); I2C address, register map, trickle charger resistor values and backup switchover thresholds are in the RV-3129-C3 Application Manual.",
     "12-25: Part Type Oscillator -> RTC; fields filled from the datasheet",
-    "12-26 (short fields): Supply Voltage Range was \"1.3–5.5 V @ time keeping; 2.1–5.5 V @ thermometer active\"; the field keeps the first rating only."
+    "12-26 (short fields): Supply Voltage Range was \"1.3–5.5 V @ time keeping; 2.1–5.5 V @ thermometer active\"; the field keeps the first rating only.",
+    "12-27 (plain params): Supply Voltage Range was \"1.3–5.5V @ time keeping\".",
+    "12-27 (RTC audit): Pins was \"8\": the SON-10 has 10 pads (symbol and footprint 1–10).",
+    "12-27 (RTC audit): Interface was \"I2C, 400 kHz\".",
+    "12-27 (RTC audit): Accuracy was \"±6ppm @ -40–85°C (Option A, temperature compensated)\": the option is in the MPN.",
+    "12-27 (RTC audit): Backup Current was \"800nA typ, 2µA max @ VBACK 3.3V, -40 to +85°C\": the datasheet gives IDDO 800nA typ, 1000nA max at 3V (Digi-Key: 1µA @ 3V); no 2µA figure in either.",
+    "Interface Interface: bus speed removed (speeds do not go in Interface).",
+    "12-28 RTC audit: Backup Current was 1µA @ 3V (the max of IDDO; typical 800nA now, as Supply Current everywhere)"
   ],
   "unsure": [
     "Part Type: no RTC type in the list; Oscillator is the nearest"

@@ -53,7 +53,15 @@
     "Pins 1, 2, 3 are all source: the model maps only pin 1 to SOURCE. Pin 5 = drain (mounting base).",
     "Old field \"Pins = 4\" (4 leads + mounting base) left as is.",
     "12-26 (short fields): Rds(on) Max was \"22 mΩ @ Vgs 5 V; 21.5 mΩ @ Vgs 10 V\"; the field keeps the first rating only.",
-    "12-26: Nexperia's own model (user download). In ngspice: Rds(on) 17.4 mΩ at Vgs 5 V and 16.8 mΩ at 10 V, 10 A (sheet typ 17.4 / 16.8), body diode 0.79 V at 10 A. The old fitted model stays in spice/ unreferenced."
+    "12-26: Nexperia's own model (user download). In ngspice: Rds(on) 17.4 mΩ at Vgs 5 V and 16.8 mΩ at 10 V, 10 A (sheet typ 17.4 / 16.8), body diode 0.79 V at 10 A. The old fitted model stays in spice/ unreferenced.",
+    "12-27 (plain params): Rds(on) Max was \"22mΩ @ Vgs 5V\".",
+    "12-27 (plain params): Id Max @ 25 °C was \"49A @ Tmb 25°C\".",
+    "12-27 (MOSFET audit): Ciss was \"3.48nF @ Vds 25V\"; Coss was \"212pF @ Vds 25V\"; Crss was \"130pF @ Vds 25V\"; Body Diode Vsd was \"820mV @ Is 15A\"; Qg was \"35.8nC @ Vgs 5V\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Ciss was 3.48nF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 212pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 130pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was 1.2V @ 15A (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 35.8nC @ 5V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

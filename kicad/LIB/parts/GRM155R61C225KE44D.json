@@ -87,7 +87,9 @@
   "notes": [
     "DC bias (Murata SimSurfing, 25 °C, typical): -48.3 % at 3.3 V, -66.5 % at 5 V, -80.3 % at 8 V, -90.8 % at 16 V. Size the part for the capacitance at the working voltage, not the nominal value.",
     "SPICE: combined model, Murata's own netlist (GRM155R61C225KE44.mod, murata.com netlist library v79, 0 V, 25 °C) with every network capacitor times 1/(1+(|V|/3.342 V)^1.53) (pad/fringe C14 kept fixed), fitted to the 200 SimSurfing DC-bias points: 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 8.4 % of the maker points, 6.5 % of nominal at the rated 16 V. Sim.Library links spice/GRM155R61C225KE44D_bias.lib (subckt GRM155R61C225KE44, pins Port1 Port2); the maker's file is in spice/GRM155R61C225KE44D/.",
-    "2026-12-25: new part for placed stand-ins whose typed value is the intent: FlightController C9 C10 (both 3V3_LDO copies)."
+    "2026-12-25: new part for placed stand-ins whose typed value is the intent: FlightController C9 C10 (both 3V3_LDO copies).",
+    "12-27 (ESR required): ESR 8.2mΩ at the self-resonant frequency 6.17 MHz (minimum |Z| of the maker SPICE model spice/GRM155R61C225KE44D/GRM155R61C225KE44.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

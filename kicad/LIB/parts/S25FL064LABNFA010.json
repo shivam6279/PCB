@@ -18,11 +18,14 @@
   },
   "curves": null,
   "notes": [
-    "Package from the ordering code: ...N(package) F A(temp) 01(model) 0(tray) = WSON 5 x 6 mm (WND008) with exposed pad, AEC-Q100 grade 3. The old Description says '8-Pin SOIC' (wrong), and the old dimension fields (Length 4 mm, Width 4 mm, Terminal Pitch 800 µm, Height 600 µm) describe the USON 4 x 4 mm (UNF008), which is model 04 (S25FL064LABNFA040), not this part. Check the footprint 'LIB:S25FL064LABNFA010': WSON 5x6 has 1.27 mm pitch.",
+    "Package from the ordering code: ...N(package) F A(temp) 01(model) 0(tray) = WSON 5 x 6 mm (WND008) with exposed pad, AEC-Q100 grade 3. The old Description says '8-Pin SOIC' (wrong), and the old dimension fields (Length 4 mm, Width 4 mm, Terminal Pitch 800 µm, Height 600 µm) describe the USON 4 x 4 mm (UNF008), which is model 04 (S25FL064LABNFA040), not this part. Check the footprint 'LIB:WSON-8-1EP_6x5mm_P1.27mm_EP3.5x4.1mm': WSON 5x6 has 1.27 mm pitch.",
     "This is an automotive AEC-Q100 grade 3 part (temperature code A); the old fields have no AECQ field.",
     "Old Memory Size '8MB' = 64 Mbit (kept as Density), old Memory Format 'FLASH' becomes Type 'NOR Flash', old Interface 'Serial' becomes 'SPI / Dual / Quad / QPI'.",
     "fixed 12-25: Length 6 mm, Width 5 mm, Terminal Pitch 1.27 mm, Height max 0.8 mm (WND008 drawing p166; were the USON 4x4 values). Footprint confirmed right by the user.",
-    "12-26 (short fields): Max Clock was \"108 MHz @ SDR; 54 MHz @ DDR\"; the field keeps the first rating only."
+    "12-26 (short fields): Max Clock was \"108 MHz @ SDR; 54 MHz @ DDR\"; the field keeps the first rating only.",
+    "12-27 (pin count): Pins added: 8, from its Case/Package.",
+    "Interface Interface standardized: comma-separated interface names, variant in brackets, no speeds or electrical values (those stay in Description/other fields).",
+    "Memory Max Clock standardized: condition only when it limits the clock (datasheet AC table)."
   ],
   "unsure": [
     "Case/Package: model code 01 with package N is read as WSON 5x6 (Table 58/59 allow 01 and 04 for N; 04 = USON 4x4). The old dimension fields say 4 x 4 mm; the user should confirm which package was actually bought."

@@ -24,12 +24,14 @@
     "Exposed pad (symbol pin 177 \"EXP\") is tied inside to VSS1V8 and must go to the 1.8 V ground (p6 note 4). DDRVREF (pin 66) is 0.49–0.51 x VDDR1V8.",
     "Pins 20, 44, 88 and 176 are No Connect (p6-8); they are not in the symbol, which is fine.",
     "SYMBOL PIN NAME TYPOS (OCR-like; numbers and functions are right, checked against p6-8 table 6): 7 C21NA→C2INA; 10 RPBB→RPB8; 28 TDL→TDI; 30 C1LND→C1IND; 31 C1LNC→C1INC; 40 EBIDO/PMDO→EBID0/PMD0; 42 LNTO→INT0; 53 \"!SDCD!\"→SDCD; 64 TRDO/SDDATAO/SQIDO→TRD0/SDDATA0/SQID0; 66 DDRVREFW→DDRVREF; 70 SQICSO→SQICS0; 74 GD1O→GD10; 75 PMC82→PMCS2; 79 RPDO→RPD0; 90 PMA1O→PMA10; 113 ETXDO→ETXD0; 114 EMDLO→EMDIO; 131 EBIA2O→EBIA20; 135 EBIAS→EBIA3; 142 EBIAO/PMAO→EBIA0/PMA0; 145 EBIBSO→EBIBS0; 148 EBICSZ→EBICS2; 150 EBICSO→EBICS0; 164 CLKL→CLKI; 172 C2LNB→C2INB; 174 EBIAS→EBIA5; 175 C1LNB→C1INB. Fix in the symbol.",
-    "The p828 product identification line says \"2J = 176-Lead (22x22x1.4 mm)\": that is the size over the leads; the body is 20 x 20 mm (drawing C04-367A). The footprint LIB:QFP40P2200X2200X160-177N_LCD_Controller (0.40 mm pitch, 22 x 22, pad 177) agrees.",
+    "The p828 product identification line says \"2J = 176-Lead (22x22x1.4 mm)\": that is the size over the leads; the body is 20 x 20 mm (drawing C04-367A). The footprint LIB:LQFP-176-1EP_20x20mm_P0.4mm_EP7x7mm (0.40 mm pitch, 22 x 22, pad 177) agrees.",
     "Old fields Price, ALTIUM_VALUE, MF, MP, SnapEDA_Link, Availability (Altium/SnapEDA leftovers) are dropped, as are Clock Frequency, Frequency, RAM Size and Min/Max Supply Voltage that repeat list fields. The old 2.2–3.6 V range is VDDIO only.",
     "IBIS: not fetched (only \"if needed\").",
     "fixed 12-25: the 27 misread pin names corrected to datasheet table 6 (p6-8): 7 C2INA, 10 RPB8, 28 TDI, 30 C1IND, 31 C1INC, 40 EBID0/PMD0, 42 INT0, 53 TMS/~{SDCD}/RA0 (overbar as in the datasheet), 64 TRD0/SDDATA0/SQID0, 66 DDRVREF, 70 SQICS0, 74 GD10, 75 PMCS2, 79 RPD0, 90 PMA10, 113 ETXD0, 114 EMDIO, 131 EBIA20, 135 EBIA3, 142 EBIA0/PMA0, 145 EBIBS0, 148 EBICS2, 150 EBICS0, 164 CLKI, 172 C2INB, 174 EBIA5, 175 C1INB. Exposed pad pin 177 EXP renamed VSS1V8 (note 4: tied inside to VSS1V8, to the 1.8 V ground); no wire added.",
     "12-26 (short fields): RAM was \"640 KB; 32 MB DDR2 SDRAM in package\"; the field keeps the first rating only.",
-    "12-26 (short fields): Supply Voltage Range was \"2.2–3.6 V (VDDIO); 1.7–1.9 V (VDDCORE); 1.7–1.9 V (VDDR1V8)\"; the field keeps the first rating only."
+    "12-26 (short fields): Supply Voltage Range was \"2.2–3.6 V (VDDIO); 1.7–1.9 V (VDDCORE); 1.7–1.9 V (VDDR1V8)\"; the field keeps the first rating only.",
+    "12-27 (plain params): Supply Voltage Range was \"2.2–3.6V (VDDIO)\".",
+    "MCU MCU fields standardized: Core = core name, features in brackets (FPU, DSP, MMU, TrustZone); Flash/RAM in KB below 1MB, MB from 1MB, total only; values checked on datasheet page 1."
   ],
   "unsure": [],
   "model": {

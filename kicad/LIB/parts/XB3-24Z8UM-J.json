@@ -24,11 +24,14 @@
     "No Part Type fits an RF module; MCU is the closest (it is a programmable EFR32 SoC with MicroPython). Radio data: +8 dBm TX, -103 dBm sensitivity, 250 kbit/s RF, UART/SPI/I2C host interface.",
     "Supply current: TX 40 mA @ +8 dBm, RX 17 mA, power-down 2 µA.",
     "-J = the non-PRO (+8 dBm) version; XB3-24Z8UM without -J is the PRO (+19 dBm, 135 mA TX).",
-    "Old Case/Package \"37-SMD Module\" is the SMT (22 × 34 mm) footprint size; this MPN is the Micro (13 × 19 mm) form factor, as is the symbol (pads up to 34). Footprint LIB:XCVR_XB3-24Z8UM-J should be checked against the Micro pad layout (Digi XBee 3 hardware reference manual, not this brochure).",
+    "Old Case/Package \"37-SMD Module\" is the SMT (22 × 34 mm) footprint size; this MPN is the Micro (13 × 19 mm) form factor, as is the symbol (pads up to 34). Footprint LIB:Digi_XB3-24Z8UM-J should be checked against the Micro pad layout (Digi XBee 3 hardware reference manual, not this brochure).",
     "Ki_keywords \"Processors\" kept.",
     "12-25: Part Type MCU -> RF Module; fields filled from the datasheet",
     "checked 12-25 against the Digi XBee 3 HRM (Micro recommended footprint, Micro pin signals): all 34 pads within 0.015 mm, 1.448 x 0.838 mm, pin numbering and the 29 pin names right. Fixed 12-25: courtyard now covers the module top end (y -9.90 mm), fab outline 13.54 x 19.30 mm (was 14.55 x 18.94 off-centre), pin names ~{DTR} (9), ~{BOOTMODE} (11), AD1/DIO1/I2C_SCL (30)",
-    "12-26: Digi XBee 3 RF Module hardware reference manual 90001543 (micro pins p42-44, micro footprint p98); was a 3-page brochure"
+    "12-26: Digi XBee 3 RF Module hardware reference manual 90001543 (micro pins p42-44, micro footprint p98); was a 3-page brochure",
+    "12-27 (RTC audit): Pins was \"37\": the micro module has 34 pads (Digi's micro footprint, 12 + 8 + 14); 37 is the surface-mount module.",
+    "Interface Interface standardized: peripheral list from the datasheet's communication interfaces, fixed order I2C, SPI, I2S, USART, LPUART, CAN/FDCAN, USB, UCPD, SAI, QSPI, CEC; LIN/IrDA are USART modes.",
+    "RF Module RF Module fields standardized; Transmit Power / Sensitivity from the datasheet RF tables."
   ],
   "unsure": [
     "Core: the brochure says only \"EFR32MG SoC\" (no core or clock given); Max Clock unknown from this datasheet."

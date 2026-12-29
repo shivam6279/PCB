@@ -20,7 +20,9 @@
   "notes": [
     "ACS37042 has no isolation rating (the 100 Vrms functional isolation applies to the ACS37041 only, p1): do not use it as an isolation barrier.",
     "Primary conductor 1.6 mΩ, 2 nH (p3). For currents above 15 A see the IP power dissipation output drift section (p7 note 1).",
-    "Output noise ±4 mVrms at 125 kHz bandwidth (about 0.09 A rms); VOUT load max 1 nF, min 10 kΩ."
+    "Output noise ±4 mVrms at 125 kHz bandwidth (about 0.09 A rms); VOUT load max 1 nF, min 10 kΩ.",
+    "Interface Interface standardized: comma-separated interface names, variant in brackets, no speeds or electrical values (those stay in Description/other fields).",
+    "Sensor Sensor fields standardized (items separated by ', ', condition after '@', typical supply current, one Range per quantity); supply/range values checked against the datasheet tables."
   ],
   "unsure": [
     "Resolution: analog output, the datasheet gives none (noise ±4 mVrms, p7)"

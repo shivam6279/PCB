@@ -60,7 +60,16 @@
     "Symbol pins: 1 = gate, 2 = source, 3 = drain.",
     "The Diodes file carries stray double-quoted lines (a CSV export artefact, e.g. \"**Pin order...\") ; ngspice skips them and the model loads, other simulators may complain.",
     "12-26 (short fields): Rds(on) Max was \"1.8 Ω @ Vgs 5 V; 2.4 Ω @ Vgs 3 V\"; the field keeps the first rating only.",
-    "12-26 (short fields): Power Dissipation was \"610 mW @ 1 in² Cu; 390 mW @ minimum pad\"; the field keeps the first rating only."
+    "12-26 (short fields): Power Dissipation was \"610 mW @ 1 in² Cu; 390 mW @ minimum pad\"; the field keeps the first rating only.",
+    "12-27 (plain params): Rds(on) Max was \"1.8Ω @ Vgs 5V\".",
+    "12-27 (plain params): Id Max @ 25 °C was \"470mA @ Ta 25°C\".",
+    "12-27 (pin count): Pins added: 3, from its footprint's pads.",
+    "12-27 (MOSFET audit): Ciss was \"12.9pF @ Vds 12V\"; Coss was \"17pF @ Vds 12V\"; Crss was \"0.84pF @ Vds 12V\"; Body Diode Vsd was \"1.2V @ Is 0.15A\"; Qg was \"0.74nC @ Vgs 5V\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Ciss was 12.9pF @ 12V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 17pF @ 12V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 0.84pF @ 12V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was 1.2V @ 0.15A (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 0.74nC @ 5V (condition symbol put back)"
   ],
   "unsure": [
     "model: DMN61D8LQ model used for DMN61D8L (same die per Diodes naming; not stated in the DMN61D8L sheet)."

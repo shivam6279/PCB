@@ -1,9 +1,13 @@
-* PESD2CANFD54VT-QR: FITTED by Kiluminium from datasheet values, not the maker's model.
-* bidirectional IS=1e-14 N=1 BV=63.3 IBV=1e-3 CJO=6.2e-12 RS=3.57143.
-* Terminals: A K. Datasheet: https://assets.nexperia.com/documents/data-sheet/PESD2CANFD54VT-Q.pdf
-.subckt PESD2CANFD54VT_QR A K
-R1 A n1 3.57143
+* PESD2CANFD54VT-QR: FITTED by Kiluminium from datasheet values, not the maker's model (Nexperia publishes none).
+* Two bidirectional channels, pin 1 to 3 and pin 2 to 3 (datasheet: "Measured from pin 1 to 3 or 2 to 3").
+* Each: VBR 64V typ @ 10mA, Cd 3.1pF typ (two 6.2pF junctions in series), VCL 74V @ IPP 2.8A 8/20us -> RS 3.57 ohm.
+* Terminals: K1 K2 CC (pins 1 2 3). Datasheet: https://assets.nexperia.com/documents/data-sheet/PESD2CANFD54VT-Q.pdf
+.subckt PESD2CANFD54VT_QR K1 K2 CC
+R1 K1 n1 3.57143
 D1 n1 n2 PESD2CANFD54VT_QR_D
-D2 K n2 PESD2CANFD54VT_QR_D
+D2 CC n2 PESD2CANFD54VT_QR_D
+R2 K2 n3 3.57143
+D3 n3 n4 PESD2CANFD54VT_QR_D
+D4 CC n4 PESD2CANFD54VT_QR_D
 .model PESD2CANFD54VT_QR_D D(IS=1e-14 N=1 BV=63.3 IBV=1e-3 CJO=6.2e-12)
 .ends

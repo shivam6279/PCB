@@ -24,7 +24,10 @@
     "The datasheet gives no ESR at 100 kHz, only impedance 0.70 Ω max (old \"Impedance\" field 700 mΩ agrees). ESR field is the 120 Hz value from tan δ; the fit uses 0.70 Ω (at 100 kHz the impedance is almost all ESR: Xc = 0.07 Ω).",
     "Ripple at 120 Hz is 0.40 x 160 mA = 64 mA (p2 multipliers), as the old low-frequency field says.",
     "Datasheet address kept as the old field (Chemi-Con catalog CGI, pdfname=mza); the group file's PDF came from farnell 1793200 (the same MZA series pages).",
-    "No maker SPICE model (Chemi-Con publishes none). Fitted."
+    "No maker SPICE model (Chemi-Con publishes none). Fitted.",
+    "12-27 (plain params): Ripple Current was \"160mA @ 100kHz, 105°C\".",
+    "12-27 (plain params): ESR was \"7.2Ω @ 120Hz, 20°C (tan δ 0.12 max)\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "ESR: derived from the maximum tan δ, not stated directly."

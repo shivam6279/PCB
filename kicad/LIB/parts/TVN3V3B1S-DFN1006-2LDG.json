@@ -23,7 +23,12 @@
     "Datasheet text says \"Protects Four Data Lines\": a copy error in the INPAQ sheet, the part is one 2-pin channel.",
     "No minimum operating temperature in the datasheet (Min Operating Temperature = -); storage is -55 to 150 °C.",
     "Snapback part: it triggers at the breakdown (6.8 V typ, 4 V min), then holds about 5.2 V and rises 0.087 Ω (TLP, 100 ns): the model does the same.",
-    "12-26 (short fields): Clamping Voltage was \"5.3 V @ Itlp 1 A; 6.6 V @ Itlp 16 A\"; the field keeps the first rating only."
+    "12-26 (short fields): Clamping Voltage was \"5.3 V @ Itlp 1 A; 6.6 V @ Itlp 16 A\"; the field keeps the first rating only.",
+    "12-27 (plain params): Clamping Voltage was \"5.3V @ Itlp 1A\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (TVS audit): Breakdown Voltage Min was \"4V @ It 1mA\"; Peak Pulse Current was \"8A (8/20µs)\"; Capacitance was \"11.5pF @ Vr 0V\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Breakdown Voltage Min was 4V @ 1mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Capacitance was 11.5pF @ 0V (condition symbol put back)"
   ],
   "unsure": [
     "Breakdown Voltage Min: 4 V min is far below the 6.8 V typ; check the sheet before relying on 3.3 V rails with margin."

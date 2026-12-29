@@ -24,7 +24,9 @@
     "12-25 replaced (card 32): was CGA3E2X8R1H222M080AD, conductive-epoxy mounting only (AD, AgPdCu termination). TDK's solder-mount (AA, Ni-Sn termination) version of the same chip, CGA3E2X8R1H222K080AA: Active, 2.2 nF 50 V X8R 0603 AEC-Q200. The ±20 % CGA3E2X8R1H222M080AA is also Active but neither Digi-Key nor Mouser stocks it (12-25); the ±10 % K grade is stocked (Digi-Key 49 907) and is tighter.",
     "Datasheet: TDK MLCC automotive high-temperature (X8R) catalog: the Digi-Key datasheet link; product.tdk.com refuses curl and the headless browser (HTTP 403 bot check, 12-25), so not downloaded.",
     "Placed copies keep their saved fields (MPN, and the old Sim.Library, whose model file stays in spice/): ERC part_field_differs lists them.",
-    "12-26: TDK's own precision model (cga3e2x8r1h222m080ad_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 2.2 nF, worst bias error -4.8 % at 10 V, C at rated voltage 83.2 % of C0; X8R's small rise near 6-10 V is not followed (the bias law only falls). The old fitted model stays in spice/ unreferenced."
+    "12-26: TDK's own precision model (cga3e2x8r1h222m080ad_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 2.2 nF, worst bias error -4.8 % at 10 V, C at rated voltage 83.2 % of C0; X8R's small rise near 6-10 V is not followed (the bias law only falls). The old fitted model stays in spice/ unreferenced.",
+    "12-27 (ESR required): ESR 140mΩ at the self-resonant frequency 169 MHz (minimum |Z| of the maker SPICE model spice/CGA3E2X8R1H222M080AD/cga3e2x8r1h222m080ad_p.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Datasheet: TDK's high-temperature catalog was refused (HTTP 403, also the headless browser); fields from the MPN code, Digi-Key and Mouser, and the epoxy catalog's figures for the same chip. Check against the catalog by hand."

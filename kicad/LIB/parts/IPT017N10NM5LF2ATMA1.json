@@ -54,7 +54,19 @@
     "Maker model: Infineon OptiMOS5 100 V library v240725 (plain SPICE). The level-1 subckt IPT017N10NM5LF2_L1 does not load in ngspice (error in the library at line 3302); the level-0 subckt IPT017N10NM5LF2_L0 loads and is used (no thermal nodes).",
     "Linear FET: rated for linear-mode SOA (hot-swap); Ipulse 6.7 A at Vds 56 V, tp 10 ms (p1). Rds(on) roughly doubles at 175 °C (curve).",
     "RthJA 40 °C/W on 6 cm² copper, 62 °C/W minimal footprint.",
-    "12-26 (short fields): Rds(on) Max was \"1.6 mΩ @ Vgs 15 V; 1.7 mΩ @ Vgs 10 V\"; the field keeps the first rating only."
+    "12-26 (short fields): Rds(on) Max was \"1.6 mΩ @ Vgs 15 V; 1.7 mΩ @ Vgs 10 V\"; the field keeps the first rating only.",
+    "12-27 (plain params): Rds(on) Max was \"1.6mΩ @ Vgs 15V\".",
+    "12-27 (plain params): Id Max @ 25 °C was \"321A @ Tc 25°C\".",
+    "12-27 (pin count): Pins was \"9\": 8, from its Case/Package.",
+    "12-27 (MOSFET audit): Vgs(th) Min was \"2.3V @ Id 280µA\"; Vgs(th) Max was \"3.9V @ Id 280µA\"; Ciss was \"13nF @ Vds 50V\"; Coss was \"1.8nF @ Vds 50V\"; Crss was \"35pF @ Vds 50V\"; Body Diode Vsd was \"1.2V @ If 100A\"; Qg was \"165nC @ Vgs 0–10V, Vdd 50V\"; Qrr was \"103nC @ If 100A, di/dt 100A/µs\"; Rds(on) Max was \"1.6mΩ\" (the maker's figure at 10V (1.6mΩ was the 15V one); the 017 in the name) (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Min was 2.3V @ 280µA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Max was 3.9V @ 280µA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Ciss was 13nF @ 50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 1.8nF @ 50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 35pF @ 50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was 1.2V @ 100A (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 165nC @ 10V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qrr was 103nC @ 100A (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

@@ -20,7 +20,11 @@
     "Datasheet is Dialight drawing C-18369 rev B (597-3XX5-50XF family); the old Datasheet field pointed to rev A on dialightsignalsandcomponents.com, the read copy (datasheet_url, LCSC) is used.",
     "Old field \"Lens Color\" holds \"0.68mm\" (a height, not a colour): wrong, worth deleting by hand.",
     "Absolute ratings (p1): 84 mW, 100 mA peak, 5 V reverse; reverse current 10 µA max @ 5 V; viewing angle 160°.",
-    "Symbol pin 1 = anode, pin 2 = cathode (footprint cathode mark at pad 2); the drawing numbers the cathode 1, the library is consistent with itself."
+    "Symbol pin 1 = anode, pin 2 = cathode (footprint cathode mark at pad 2); the drawing numbers the cathode 1, the library is consistent with itself.",
+    "12-27 (plain params): Forward Voltage was \"2V @ If 20mA\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (LED audit): Luminous Intensity was \"90mcd @ If 20mA\" (LED audit: colours joined by / as in Value; one value per colour, a shared one once; condition after @).",
+    "12-28 (condition symbols back, you: ok): Luminous Intensity was 90mcd @ 20mA (condition symbol put back)"
   ],
   "unsure": [
     "Forward Current Max: the drawing table came out of the PDF as one run of numbers (84 / 35 / 100 / 5); 35 mA is read as the forward current column, check against the drawing."

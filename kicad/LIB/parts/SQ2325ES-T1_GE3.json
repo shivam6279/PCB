@@ -53,7 +53,17 @@
     "Model: Vishay's own SQ2325ES_PS.lib (Rev B 2013, from https://www.vishay.com/docs/64293/sq2325es.zip), used unchanged; it loads in ngspice.",
     "Maker model checked in ngspice at Vgs -10 V, Id -0.5 A: Rds(on) 0.94 Ω at 25 °C (datasheet typ 1.3 Ω, max 1.77 Ω: the model is about 27 % below typical), 1.78 Ω at 125 °C (max 3.4 Ω), 2.29 Ω at 175 °C (max 4.4 Ω); 1.04 Ω at Vgs -6 V, 1.31 Ω at Vgs -4.5 V. Its rise with temperature (×1.89 at 125 °C) follows the p4 curve (×1.84).",
     "No Qrr / trr given.",
-    "12-25 (card 52): Sim.Library links spice/SQ2325ES_T1_GE3.lib, Vishay's model with R1 (drain resistance) raised 0.8829 → 1.2579 Ω (subckt SQ2325ES_ADJ) so Rds(on) is the datasheet typical: ngspice 1.30 Ω at Vgs -10 V, -0.5 A, 25 °C (max 1.77), 1.40 Ω at -6 V, 1.66 Ω at -4.5 V, 2.48 Ω at 125 °C (max 3.4), 3.18 Ω at 175 °C (max 4.4). The maker's file stays unchanged in spice/SQ2325ES_T1_GE3/."
+    "12-25 (card 52): Sim.Library links spice/SQ2325ES_T1_GE3.lib, Vishay's model with R1 (drain resistance) raised 0.8829 → 1.2579 Ω (subckt SQ2325ES_ADJ) so Rds(on) is the datasheet typical: ngspice 1.30 Ω at Vgs -10 V, -0.5 A, 25 °C (max 1.77), 1.40 Ω at -6 V, 1.66 Ω at -4.5 V, 2.48 Ω at 125 °C (max 3.4), 3.18 Ω at 175 °C (max 4.4). The maker's file stays unchanged in spice/SQ2325ES_T1_GE3/.",
+    "12-27 (plain params): Rds(on) Max was \"1.77Ω @ Vgs -10V\".",
+    "12-27 (plain params): Id Max @ 25 °C was \"-840mA @ Tc 25°C\".",
+    "12-27 (MOSFET audit): Vgs(th) Min was \"-2.5V @ Id -250µA\"; Vgs(th) Max was \"-3.5V @ Id -250µA\"; Ciss was \"200pF @ Vds -50V\"; Coss was \"20pF @ Vds -50V\"; Crss was \"17pF @ Vds -50V\"; Body Diode Vsd was \"-1.2V @ If -0.5A\"; Qg was \"7.4nC @ Vgs -10V, Vds -75V\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Min was -2.5V @ -250µA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Max was -3.5V @ -250µA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Ciss was 200pF @ -50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 20pF @ -50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 17pF @ -50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was -1.2V @ -0.5A (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 7.4nC @ -10V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

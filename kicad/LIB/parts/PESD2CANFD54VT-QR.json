@@ -26,7 +26,11 @@
     "Peak Pulse Power is not given; 74 V × 2.8 A ≈ 207 W is only an estimate (not entered).",
     "Leakage 1 nA typ / 50 nA max at 54 V; ISO 7637-2 pulse 3a/3b ±300 V, pulse 2a +80 V; ESD 17 kV contact (p1, p3).",
     "Nexperia's SPICE download (assets.nexperia.com) refused automated access (HTTP 403); fitted. The model is one line (pin 1 to pin 3); pin 2 to pin 3 is the same and is not mapped: place the model twice for both lines.",
-    "12-26 (short fields): Clamping Voltage was \"74 V @ Ipp 2.8 A (8/20 µs); 63 V @ Ipp 1 A (8/20 µs); 89 V @ Ipp 16 A (TLP 100 ns)\"; the field keeps the first rating only."
+    "12-26 (short fields): Clamping Voltage was \"74 V @ Ipp 2.8 A (8/20 µs); 63 V @ Ipp 1 A (8/20 µs); 89 V @ Ipp 16 A (TLP 100 ns)\"; the field keeps the first rating only.",
+    "12-27 (plain params): Clamping Voltage was \"74V @ Ipp 2.8A (8/20µs)\".",
+    "12-27 (TVS audit): Breakdown Voltage Min was \"56V @ IR 10mA\"; Peak Pulse Current was \"2.8A (8/20µs)\"; Capacitance was \"3.1pF @ Vr 0V\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Breakdown Voltage Min was 56V @ 10mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Capacitance was 3.1pF @ 0V (condition symbol put back)"
   ],
   "unsure": [
     "Peak Pulse Power: not in the datasheet"

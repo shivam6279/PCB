@@ -24,7 +24,13 @@
     "Pinout (p8): 1 = blue cathode, 2 = green cathode, 3 = red cathode, 4 = common anode; the symbol (B, G, R, A) agrees.",
     "Old fields had no Manufacturer, Case/Package, temperatures or Mounting Technology; added from the datasheet.",
     "SPICE: no maker model (Cree LED publishes none). Fitted per colour from two points of the p5 forward curves (read off the graphs); out\\spice\\UHD111A_FKA_C3K23E1L3VG5ZB3Z3.lib holds the three diodes in one subckt (terminals A KR KG KB). Each channel was verified on its own.",
-    "Old Datasheet field was empty; set to datasheet_url."
+    "Old Datasheet field was empty; set to datasheet_url.",
+    "12-27 (plain params): Forward Voltage was \"1.7–2.3V @ If 5mA, red; 2.3–3.1V @ If 3mA, green; 2.3–3.1V @ If 3mA, blue\".",
+    "12-27 (plain params): Forward Current Max was \"10mA, red; 10mA, green; 10mA, blue\".",
+    "12-27 (pin count): Pins added: 4, from its Case/Package.",
+    "12-27 (LED audit): Forward Current Max was \"10mA red; 10mA green; 10mA blue\"; Luminous Intensity was \"35mcd @ If 5mA, red; 60mcd @ If 3mA, green; 12mcd @ If 3mA, blue\" (LED audit: colours joined by / as in Value; one value per colour, a shared one once; condition after @).",
+    "12-27 (LED audit): Wavelength was \"617–622nm, red; 524–528nm, green; 465–469nm, blue\" (LED audit: one form).",
+    "12-28 (condition symbols back, you: ok): Luminous Intensity was 35mcd red @ 5mA; 60mcd green @ 3mA; 12mcd blue @ 3mA (condition symbol put back)"
   ],
   "unsure": [
     "model.fit vf points: read off small graphs (±0.03 V).",

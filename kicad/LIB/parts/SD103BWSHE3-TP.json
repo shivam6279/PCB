@@ -22,7 +22,10 @@
     "Old Forward Voltage 370 mV is the max at 20 mA only; 0.60 V max at 200 mA. Power dissipation 200 mW, Rth(j-a) 500 °C/W.",
     "Symbol pin 1 = cathode, pin 2 = anode.",
     "No MCC SPICE model found. Diodes Inc. publishes an SD103BWS model (another maker's part); not used. Fitted from Fig. 1 typical 25 °C points read by eye (10 mA ≈ 0.33 V, 100 mA ≈ 0.44 V) and Fig. 3 Cj 25 pF.",
-    "12-26 (short fields): Forward Voltage was \"0.37 V @ 20 mA; 0.60 V @ 200 mA\"; the field keeps the first rating only."
+    "12-26 (short fields): Forward Voltage was \"0.37 V @ 20 mA; 0.60 V @ 200 mA\"; the field keeps the first rating only.",
+    "12-27 (plain params): Forward Voltage was \"370mV @ 20mA\".",
+    "12-27 (diode audit): Surge Current was \"1.5A @ t <1s\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Surge Current was 1.5A @ 1s (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

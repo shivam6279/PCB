@@ -53,7 +53,15 @@
     "At this Rds(on) the board copper and the package (not modelled) matter as much as the die.",
     "12-26 (short fields): Id Max @ 25 °C was \"120 A @ Tc 25 °C; 40 A @ Tpcb 25 °C\"; the field keeps the first rating only.",
     "12-26 (short fields): Power Dissipation was \"188 W @ Tc 25 °C; 4.8 W @ Tpcb 25 °C\"; the field keeps the first rating only.",
-    "12-26: ST's own model (user download): STL220N6F7_V2 (3 terminals, junction at the simulation temperature). The zip's v3 adds thermal nodes Tj/Tcase and TN is its thermal network; both sit beside it unreferenced. In ngspice: Rds(on) 1.21 mΩ at Vgs 10 V, 40 A (sheet 1.2 typ), body diode 0.82 V at 40 A. No package inductance in the model (ST suggests Ld 1 nH, Ls 2 nH, Lg 2.5 nH). The old fitted model stays in spice/ unreferenced."
+    "12-26: ST's own model (user download): STL220N6F7_V2 (3 terminals, junction at the simulation temperature). The zip's v3 adds thermal nodes Tj/Tcase and TN is its thermal network; both sit beside it unreferenced. In ngspice: Rds(on) 1.21 mΩ at Vgs 10 V, 40 A (sheet 1.2 typ), body diode 0.82 V at 40 A. No package inductance in the model (ST suggests Ld 1 nH, Ls 2 nH, Lg 2.5 nH). The old fitted model stays in spice/ unreferenced.",
+    "12-27 (plain params): Rds(on) Max was \"1.4mΩ @ Vgs 10V\".",
+    "12-27 (plain params): Id Max @ 25 °C was \"120A @ Tc 25°C\".",
+    "12-27 (MOSFET audit): Ciss was \"6.5nF @ Vds 25V\"; Coss was \"3.2nF @ Vds 25V\"; Crss was \"230pF @ Vds 25V\"; Body Diode Vsd was \"1.2V @ Is 40A\"; Qg was \"98nC @ Vgs 10V\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Ciss was 6.5nF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 3.2nF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 230pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was 1.2V @ 40A (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 98nC @ 10V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

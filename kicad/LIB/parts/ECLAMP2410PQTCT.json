@@ -40,7 +40,11 @@
     "Series resistors 38 / 45 / 52 Ω; pull-ups 12 / 15 / 17 kΩ (Rup1, Rup3) and 42 / 50 / 58 kΩ (Rup2) (p3). Leakage 0.5 µA max at 3 V.",
     "Maker model: Semtech prints the full SPICE netlist and D1 parameters in the datasheet (p8 \"Spice Model\"); it was typed into maker\\ECLAMP2410PQTCT\\EClamp2410PQ.lib unchanged. All 16 pins plus the GND tab (17) are modelled.",
     "The Datasheet address from the group list is a chipsmall.com copy; Semtech's own page is https://www.semtech.com/products/circuit-protection/automotive/eclamp2410pq.",
-    "12-25 (fixes33, required fields): Clamping Voltage = 15 V @ 16 A TLP (from TLP curve, maker gives typ only) (Semtech EClamp2410PQ PDF p6 (printed p5) positive TLP plot (tp 100 ns, 25 °C): 7.4 V at 0 A rising to 20.5 V at 28 A, read 15 V at 16 A; 8 kV contact ESD waveform settles at about 15-17 V; no clamping voltage in the p3 table)"
+    "12-25 (fixes33, required fields): Clamping Voltage = 15 V @ 16 A TLP (from TLP curve, maker gives typ only) (Semtech EClamp2410PQ PDF p6 (printed p5) positive TLP plot (tp 100 ns, 25 °C): 7.4 V at 0 A rising to 20.5 V at 28 A, read 15 V at 16 A; 8 kV contact ESD waveform settles at about 15-17 V; no clamping voltage in the p3 table)",
+    "12-27 (plain params): Clamping Voltage was \"15V @ 16A TLP (from TLP curve, maker gives typ only)\".",
+    "12-27 (pin count): Pins added: 16, from its footprint's pads.",
+    "12-27 (TVS audit): Capacitance was \"12pF @ 2.5V, 1MHz\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Capacitance was 12pF @ 2.5V (condition symbol put back)"
   ],
   "unsure": [
     "Clamping Voltage, Peak Pulse Current, Peak Pulse Power: not rated in the datasheet"

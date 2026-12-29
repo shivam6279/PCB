@@ -24,7 +24,9 @@
     "Old ESR \"80k\" had no unit; datasheet: 80 kΩ max for T3 without the 70K option. Old Case/Package \"3.2.x1.5\" corrected.",
     "Frequency stability is a parabola: Δf = TC·(T - 25 °C)², so it is 0 ppm near 25 °C and down to -400 ppm at the ends of -40–125 °C (T3 is only \"available\", not standard).",
     "HMR = high mechanical reliability, 3000 g half sine 0.3 ms. Drive level max 0.5 µW: check the RTC/MCU oscillator does not overdrive it.",
-    "Fitted model: ESR is the max, C0 1.15 pF typical from the datasheet; C1 is not given so the template's 10 fF is used, far larger than a real tuning fork (a few fF): the motional values are not reliable, only F, ESR and C0."
+    "Fitted model: ESR is the max, C0 1.15 pF typical from the datasheet; C1 is not given so the template's 10 fF is used, far larger than a real tuning fork (a few fF): the motional values are not reliable, only F, ESR and C0.",
+    "12-27 (crystal audit): Frequency Stability was \"-400ppm @ -40–125°C (parabolic, TC -0.04ppm/°C² max)\": a tuning fork's parabola, Δf = Tc·(T − 25°C)², Tc -0.04ppm/°C² max (-0.034 typ); option T3 (p1).",
+    "12-27 (crystal required fields): Frequency Tolerance was \"±10ppm @ 25°C\"."
   ],
   "unsure": [
     "ESR, Drive Level: field holds the datasheet max",

@@ -45,7 +45,10 @@
     "Old DCR \"0.145\" had no unit: it is the 145 mΩ maximum (126 mΩ typ).",
     "Carbonyl powder core. Curve points read off the p2 L vs I chart by eye (±0.2 µH). Model uses typical DCR and the SRF minimum.",
     "12-25: Saturation Current 3.3 A typ @ ΔL -30 % from p1 table, Isat typ (inductance drops 30 %); model saturates (fitted to the L vs I chart, p2).",
-    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value.",
+    "12-27 (plain params): Saturation Current was \"3.3A @ ΔL -30% (maker gives typ only)\".",
+    "12-27 (plain params): DC Resistance was \"145mΩ max (126mΩ typ)\".",
+    "12-27 (inductor audit): DC Resistance, Saturation Current and Rated Current were SRP7050WA-4R7M's (20.5mΩ, 13.3A, 10.5A); now the SRP4021HMCT-100M row of its datasheet: DCR 126 typ / 145 max mΩ, Irms 3.1A (40°C rise), Isat 3.3A (L -30%), SRF 17MHz min. Self-Resonant Frequency was \"17MHz min\"."
   ],
   "unsure": [],
   "model": {

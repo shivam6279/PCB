@@ -88,7 +88,9 @@
     "GRM188R71H104KA93D (the GRM general-purpose 0603 100 nF 50 V) is Obsolete at Digi-Key and Mouser; the GCM automotive part is the same size and rating.",
     "DC bias (Murata SimSurfing, 25 °C, typical): +0.2 % at 3.3 V, -0.1 % at 5 V, -16.3 % at 25 V, -50.6 % at 50 V. Size the part for the capacitance at the working voltage, not the nominal value.",
     "SPICE: combined model, Murata's own netlist (GCM188R71H104KA57.mod, murata.com netlist library v79, 0 V, 25 °C) with every network capacitor times 1/(1+(|V|/49.16 V)^2.38) (pad/fringe C15, C16 kept fixed), fitted to the 200 SimSurfing DC-bias points: 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 0.5 % of the maker points, 47.5 % of nominal at the rated 50 V. Sim.Library links spice/GCM188R71H104KA57D_bias.lib (subckt GCM188R71H104KA57, pins Port1 Port2); the maker's file is in spice/GCM188R71H104KA57D/.",
-    "2026-12-25: new part for placed stand-ins whose typed value is the intent: Cubli Encoder C1 C3."
+    "2026-12-25: new part for placed stand-ins whose typed value is the intent: Cubli Encoder C1 C3.",
+    "12-27 (ESR required): ESR 19mΩ at the self-resonant frequency 23.1 MHz (minimum |Z| of the maker SPICE model spice/GCM188R71H104KA57D/GCM188R71H104KA57.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

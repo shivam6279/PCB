@@ -23,7 +23,8 @@
   "notes": [
     "Old Datasheet field was empty; set to datasheet_url.",
     "12-25: DC bias fitted from TDK measured data (product page characteristics, read 12-25): 17 bias points; ESR 5.547 mΩ = measured at the self-resonance 6.302 MHz, ESL 0.638 nH from that SRF (|Z|/2πf at the top of the sweep gives 0.564 nH). Supersedes the no-DC-bias note above.",
-    "12-26: TDK's own precision model (cga3e3x7r1h105k080ab_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 1000 nF, worst bias error -4.5 % at 8 V, C at rated voltage 15.0 % of C0. The old fitted model stays in spice/ unreferenced."
+    "12-26: TDK's own precision model (cga3e3x7r1h105k080ab_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 1000 nF, worst bias error -4.5 % at 8 V, C at rated voltage 15.0 % of C0. The old fitted model stays in spice/ unreferenced.",
+    "12-27 (ESR required): ESR 5.6mΩ at the self-resonant frequency 7.95 MHz (minimum |Z| of the maker SPICE model spice/CGA3E3X7R1H105K080AB/cga3e3x7r1h105k080ab_p.mod, 0 V, 25°C)."
   ],
   "unsure": [
     "Capacitance @ Rated Voltage: TDK gives DC-bias curves only on its product page, which refused the download."

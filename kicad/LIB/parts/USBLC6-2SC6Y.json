@@ -23,7 +23,11 @@
     "Old field \"Forward Voltage = 1.1V\" is the VF max at 10 mA (p2), kept.",
     "fixed 12-25: now USBLC6-2SC6Y, the AEC-Q101 part (AECQ Yes); its sheet is Doc ID 023201.",
     "12-26 (short fields): Clamping Voltage was \"17 V @ Ipp 5 A; 12 V @ Ipp 1 A\"; the field keeps the first rating only.",
-    "12-26: ST's own model of USBLC6-2SC6 (user download; ST gives the same model for the -Y automotive grade). All six pins modelled, terminals = package pins: 1/6 I/O1 and 3/4 I/O2 pass through (750 pH each), steering diodes to 5 VBUS and 2 GND, the TVS VBUS-GND. In ngspice: I/O1 to GND clamps at 8.1 V at 1 mA, 9.5 V at 1 A; GND to I/O 0.96 V at 10 mA. The old fitted model (VBUS clamp only) stays in spice/ unreferenced."
+    "12-26: ST's own model of USBLC6-2SC6 (user download; ST gives the same model for the -Y automotive grade). All six pins modelled, terminals = package pins: 1/6 I/O1 and 3/4 I/O2 pass through (750 pH each), steering diodes to 5 VBUS and 2 GND, the TVS VBUS-GND. In ngspice: I/O1 to GND clamps at 8.1 V at 1 mA, 9.5 V at 1 A; GND to I/O 0.96 V at 10 mA. The old fitted model (VBUS clamp only) stays in spice/ unreferenced.",
+    "12-27 (plain params): Clamping Voltage was \"17V @ Ipp 5A\".",
+    "12-27 (TVS audit): Breakdown Voltage Min was \"6V @ Ir 1mA\"; Peak Pulse Current was \"5A (8/20µs)\"; Capacitance was \"2.5pF @ Vr 1.65V\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Breakdown Voltage Min was 6V @ 1mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Capacitance was 2.5pF @ 1.65V (condition symbol put back)"
   ],
   "unsure": [
     "Peak Pulse Current: the datasheet gives no IPP rating; 5 A is the highest clamping test current."

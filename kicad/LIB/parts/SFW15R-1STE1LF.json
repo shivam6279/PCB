@@ -16,7 +16,8 @@
     "Pitch": "drawing sheet 2",
     "Manufacturer": "drawing title block, Amphenol FCI",
     "Total Current Rating": "LIB/datasheets/SFW15R-1STE1LF_spec.pdf (Amphenol FCI SC-SFW10 rev F), p4 sec 8 Rating, note: \"Allowable maximum current for one contact is 1A. Total allowable current for a whole connector is the value which is shown in the following figure.\" Graph Total Current (A) vs number of contacts: straight line 1 A at 1 contact to 3 A at 15 contacts (the knee falls exactly on the 15/3 A grid point), then to 6 A at 30.",
-    "Assembly": "SMD (Mounting Technology / footprint)"
+    "Assembly": "SMD (Mounting Technology / footprint)",
+    "Height": "drawing 10172241 sheet 2 side view: 2.7 mm"
   },
   "curves": {},
   "notes": [
@@ -26,7 +27,10 @@
     "Symbol pins S1/S2 (SHLD) are the two mounting plates (solder tabs), not a shield.",
     "E1 = embossed tape, 2000 per Ø380 reel (sheet 1). Ratings come from product spec SC-SFW10 (LIB\\datasheets\\SFW15R-1STE1LF_spec.pdf); the drawing 10172241 is the datasheet PDF.",
     "Old \"Manufacturer Series\" SFW-R dropped (in the Description and Case/Package now), Max Current Rating repeats Current Rating per Contact, Pins replaced by Positions. Old temperature fields read \"105Â°C\" / \"-55Â°C\" (a UTF-8 °C read as Latin-1); the list fields replace them.",
-    "12-25 (card 45): Total Current Rating 3 A @ 15 contacts (maker's total-current graph): LIB/datasheets/SFW15R-1STE1LF_spec.pdf (Amphenol FCI SC-SFW10 rev F), p4 sec 8 Rating, note: \"Allowable maximum current for one contact is 1A. Total allowable current for a whole connector is the value which is shown in the following figure.\" Graph Total Current (A) vs number of contacts: straight line 1 A at 1 contact to 3 A at 15 contacts (the knee falls exactly on the 15/3 A grid point), then to 6 A at 30."
+    "12-25 (card 45): Total Current Rating 3 A @ 15 contacts (maker's total-current graph): LIB/datasheets/SFW15R-1STE1LF_spec.pdf (Amphenol FCI SC-SFW10 rev F), p4 sec 8 Rating, note: \"Allowable maximum current for one contact is 1A. Total allowable current for a whole connector is the value which is shown in the following figure.\" Graph Total Current (A) vs number of contacts: straight line 1 A at 1 contact to 3 A at 15 contacts (the knee falls exactly on the 15/3 A grid point), then to 6 A at 30.",
+    "fixed 12-27: Height 2.9 mm -> 2.7 mm (drawing 10172241 sheet 2, side view; the 12-24 note had it but the field was never changed).",
+    "12-27 (pin count): Pins added: 15, from its Case/Package.",
+    "Connector Connector fields standardized: Total Current Rating was \"3A @ all 15 contacts total (1A max each)\"; Case/Package was \"FPC SFW 15p\""
   ],
   "unsure": [],
   "model": {

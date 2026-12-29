@@ -21,7 +21,12 @@
   "curves": {},
   "notes": [
     "Vishay maker model _p_se10fg.txt is a plain .MODEL (diode D, no .subckt): use it as Sim.Device D with Sim.Name se10fg; terminals A K are the diode's own.",
-    "Symbol pin 1 = anode, pin 2 = cathode (cathode bar of footprint SMF DO-219AB at pad 2)."
+    "Symbol pin 1 = anode, pin 2 = cathode (cathode bar of footprint SMF DO-219AB at pad 2).",
+    "12-27 (plain params): Forward Voltage was \"1.05V @ If 1A\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (diode audit): Reverse Leakage was \"5µA @ Vr 400V\"; Junction Capacitance was \"7.5pF @ Vr 4V\"; Surge Current was \"25A\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Reverse Leakage was 5µA @ 400V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Junction Capacitance was 7.5pF @ 4V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

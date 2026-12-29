@@ -24,7 +24,10 @@
     "Solid tantalum (MnO2): voltage derating needed above 85 °C (13 V max at 125 °C); Vishay recommends further derating in low-impedance circuits (see doc 40192). Not short-circuit safe: limit inrush.",
     "Part Type \"Capacitor Electrolytic\" is the list's nearest type for a solid tantalum.",
     "Max DF 8 % at 120 Hz. ESR and DCL are maximum values; the fit uses them.",
-    "No plain SPICE file from Vishay: their 293D page points at the VITA_SPICE simulation program, not a netlist. Fitted."
+    "No plain SPICE file from Vishay: their 293D page points at the VITA_SPICE simulation program, not a netlist. Fitted.",
+    "12-27 (plain params): ESR was \"500mΩ @ 100kHz, 25°C\".",
+    "12-27 (plain params): Ripple Current was \"570mA @ 100kHz, 25°C\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Lifetime @ Temperature: no rating in the datasheet, \"-\".",

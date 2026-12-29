@@ -24,7 +24,9 @@
     "Accuracy class: the span is 200 kPa (-100 to 100), at the boundary of the ±2 % (≤200 kPa) and ±2.5 % rows; entered ±2.5 % to be safe. Accuracy is only specified over 0–60 °C.",
     "Output: Pressure (kPa) = (Vout - 1.45) / 0.0125 at 3.3 V. Ratiometric to VDD. Put 100 nF at VDD (p3). Do not connect the N/C pins 1, 4, 5 to anything, not even GND (p3).",
     "Over pressure 2.5x FSS; keep the atmosphere hole open; light shifts the output (p2, p7).",
-    "Datasheet field is the V2.7 address; the copy read is V2.8 (2026-09-04). Old Nominal Supply Voltage repeats Supply Voltage Range and is dropped."
+    "Datasheet field is the V2.7 address; the copy read is V2.8 (2026-09-04). Old Nominal Supply Voltage repeats Supply Voltage Range and is dropped.",
+    "Interface Interface standardized: comma-separated interface names, variant in brackets, no speeds or electrical values (those stay in Description/other fields).",
+    "Sensor Sensor fields standardized (items separated by ', ', condition after '@', typical supply current, one Range per quantity); supply/range values checked against the datasheet tables."
   ],
   "unsure": [
     "Accuracy: ±2 % or ±2.5 % FSS, the -100–100 kPa part sits at the boundary of the datasheet's rows"

@@ -21,7 +21,9 @@
   "notes": [
     "Old ESR field was \"50\" (no unit, wrong): the datasheet gives 150 Ω max at 12 MHz, as the other old field said; that duplicate is dropped.",
     "Pads 1 and 3 are the crystal (interchangeable), 2 and 4 GND (lid); the model uses pins 1 and 3 only.",
-    "Fitted model: ESR is the max (no typical given), C0 5 pF is the datasheet value, C1 not given so the template uses 10 fF; check oscillator margin with the real ESR."
+    "Fitted model: ESR is the max (no typical given), C0 5 pF is the datasheet value, C1 not given so the template uses 10 fF; check oscillator margin with the real ESR.",
+    "12-27 (crystal required fields): Frequency Tolerance was \"±30ppm @ 25°C\".",
+    "12-27 (frequency stability): Frequency Stability was \"±50ppm @ -40–125°C\"."
   ],
   "unsure": [
     "ESR, Drive Level: field holds the datasheet max"

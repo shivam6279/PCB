@@ -18,7 +18,9 @@
   "notes": [
     "Typical impedance 75 Ω at 50 MHz, 100 Ω at 100 MHz, 134 Ω at 500 MHz (p2): the peak is above 500 MHz.",
     "Fair-Rite publishes no SPICE models (their forum: on request only). Fitted model: template R||L||C shape with f_peak set to 165 MHz so that |Z| at 100 MHz comes out at 100 Ω (checked in ngspice: 50 MHz 50 Ω, 100 MHz 100 Ω, 500 MHz about 50 Ω). The real part keeps rising to 134 Ω at 500 MHz, so the model underestimates suppression above about 200 MHz.",
-    "DCR 200 mΩ is the max; no typical given."
+    "DCR 200 mΩ is the max; no typical given.",
+    "12-27 (ferrite audit): Tolerance 25%: the impedance at 100MHz is nominal ±25% (Fair-Rite part data sheet).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

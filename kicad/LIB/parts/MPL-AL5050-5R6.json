@@ -50,7 +50,10 @@
     "Old SnapEDA fields (MGV05021R0M-10, Laird) belong to a different part: dropped.",
     "12-25: Saturation Current 8 A @ ΔL -30 %, 25 °C; 8 A @ ΔL -30 %, 100 °C from p5 table, ISAT 25 °C / 100 °C typ (L drops 30 %); model saturates (fitted to the MPL-AL5050-100 (10 µH) L vs current curve, p2, currents scaled by 8 A / 5.5 A (the two ISAT, p5) (ESTIMATED from Isat (no curve of this part): the 10 µH sibling's curve shape (p2) anchored at ISAT 8 A, L0 5.6 µH)).",
     "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value.",
-    "12-26: MPS's own model (PSpice library V1.4, plain SPICE: L 5.6 µH, Rdc 20 mΩ, Rp 2.73 kΩ, Cp 13.3 pF) with the 12-25 saturation estimate added to its inductor; the part's subckt is copied into MPL-AL5050-5R6.lib, the whole series library sits beside it unreferenced. Checked: L, DCR and the (estimated) curve within 15 %. The old fitted model stays in spice/ unreferenced."
+    "12-26: MPS's own model (PSpice library V1.4, plain SPICE: L 5.6 µH, Rdc 20 mΩ, Rp 2.73 kΩ, Cp 13.3 pF) with the 12-25 saturation estimate added to its inductor; the part's subckt is copied into MPL-AL5050-5R6.lib, the whole series library sits beside it unreferenced. Checked: L, DCR and the (estimated) curve within 15 %. The old fitted model stays in spice/ unreferenced.",
+    "12-27 (plain params): Saturation Current was \"8A @ ΔL -30%\".",
+    "12-27 (plain params): Rated Current was \"6.8A @ ΔT 40K\".",
+    "12-27 (plain params): Inductance was \"5.6µH @ 100kHz\"."
   ],
   "unsure": [
     "Shielded: the datasheet does not say; molded construction, but DigiKey lists it as unshielded and element14 as shielded",

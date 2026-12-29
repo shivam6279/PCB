@@ -22,7 +22,9 @@
     "Symbol pin names disagree with the datasheet pin table (p11–12), symbol not changed: pin 9 is named 'GPIO32' (duplicate of pin 8) but is IO33; pin 31 is 'GPIO3519' but is IO19; pins 17–22 are named SWP/SD2, SHD/SD3, SCS/CMD, SCK/CLK, SDO/SD0, SDI/SD1 (old WROOM-32 names) but are NC on the WROOM-32E (flash pins not led out); pin 3 'CHP_PU' is EN in the datasheet.",
     "Old Case/Package '39-SMD Module': the datasheet says 38 pins plus the exposed GND pad.",
     "Old Manufacturer 'Espressif' becomes 'Espressif Systems'; Mounting Technology 'SMD' becomes 'Surface Mount'.",
-    "fixed 12-25: pin 3 CHP_PU -> EN, pin 9 GPIO32 -> GPIO33, pin 31 GPIO3519 -> GPIO19 (GPIO naming kept like the other pins; datasheet IO33/IO19), pins 17-22 (old flash names) -> NC, type no_connect (datasheet p11-12 table 3)."
+    "fixed 12-25: pin 3 CHP_PU -> EN, pin 9 GPIO32 -> GPIO33, pin 31 GPIO3519 -> GPIO19 (GPIO naming kept like the other pins; datasheet IO33/IO19), pins 17-22 (old flash names) -> NC, type no_connect (datasheet p11-12 table 3).",
+    "12-27 (pin count): Pins was \"39\": 38, from its Case/Package.",
+    "MCU MCU fields standardized: Core = core name, features in brackets (FPU, DSP, MMU, TrustZone); Flash/RAM in KB below 1MB, MB from 1MB, total only; values checked on datasheet page 1."
   ],
   "unsure": [],
   "model": {

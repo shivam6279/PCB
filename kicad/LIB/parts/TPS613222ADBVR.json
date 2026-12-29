@@ -27,7 +27,9 @@
     "Output Current Max is not specified: the datasheet says >500 mA at VIN 3 V to VOUT 5 V only with an external Schottky diode in parallel with the high-side FET (p9); the example on p12 computes 114 mA.",
     "Fixed output, no FB pin: the internal reference ramps to 0.8 V (p9), so Feedback Voltage is '-'.",
     "Symbol has pins 1 SW, 2 GND, 4 VOUT only; DBV pins 3 and 5 are NC (p3).",
-    "12-25 (fixes33, required fields): Output Current Max = 500 mA @ VIN 3 V, VOUT 5 V, external Schottky SW–VOUT (TI TPS61322 p9 overview: \"The TPS613222A can support as high as 500-mA output current from 3-V input voltage to 5-V output voltage conversion with an external schottky diode\"; p10 section 7.3.3; lower VIN gives less (p12 Eq 1; ILIM min 1.10 A p5))"
+    "12-25 (fixes33, required fields): Output Current Max = 500 mA @ VIN 3 V, VOUT 5 V, external Schottky SW–VOUT (TI TPS61322 p9 overview: \"The TPS613222A can support as high as 500-mA output current from 3-V input voltage to 5-V output voltage conversion with an external schottky diode\"; p10 section 7.3.3; lower VIN gives less (p12 Eq 1; ILIM min 1.10 A p5))",
+    "12-27 (plain params): Output Current Max was \"500mA @ VIN 3V, VOUT 5V, external Schottky SW–VOUT\".",
+    "12-27 (switching regulators standardised):  Topology was \"Boost (synchronous, hysteretic current control)\""
   ],
   "unsure": [
     "Output Current Max: not specified in the datasheet (depends on VIN/VOUT and current limit, see p12 8.2.1.2.2)",

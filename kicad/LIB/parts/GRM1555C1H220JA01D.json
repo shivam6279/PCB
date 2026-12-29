@@ -87,7 +87,9 @@
   "notes": [
     "C0G (Murata 5C, 0 ±30 ppm/°C): no DC-bias change, so Sim.Library links the maker's 0 V network as it is.",
     "SPICE: Murata's own netlist (GRM1555C1H220JA01.mod, murata.com netlist library v79, 0 V, 25 °C), linked as it is; C at 1 MHz in ngspice 22 pF.",
-    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: ESC\\STM32\\Rev2 C39."
+    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: ESC\\STM32\\Rev2 C39.",
+    "12-27 (ESR required): ESR 300mΩ at the self-resonant frequency 1.75e+03 MHz (minimum |Z| of the maker SPICE model spice/GRM1555C1H220JA01D/GRM1555C1H220JA01.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

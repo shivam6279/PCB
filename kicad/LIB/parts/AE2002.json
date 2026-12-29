@@ -54,7 +54,9 @@
     "The datasheet is now YAGEO/Pulse branded (A100.C 2026-01-21); Datasheet set to the yageogroup.com address from the group list.",
     "Model: FITTED common-mode choke (two coupled windings, DCR 5 mΩ each). L 143 µH per winding from the p2 common-mode |Z| at 1 MHz (0.9 kΩ); the 160 µH of the Inductance field is not printed in the datasheet. k 0.99944 from the differential |Z| (100 Ω at 100 MHz, the leakage). Cp across each winding puts the self-resonance at 33 MHz with the 19 kΩ peak of the graph.",
     "Checked in ngspice: common-mode |Z| 0.90 kΩ at 1 MHz (graph 0.9 kΩ), 9.6 kΩ at 10 MHz (graph 7.5 kΩ, +27 %), 16.2 kΩ at 33 MHz (graph 19.3 kΩ), 5.0 kΩ at 100 MHz (graph 3.7 kΩ, +35 %: one resonance cannot follow the measured roll-off); differential 100 Ω at 100 MHz (graph 100 Ω).",
-    "Model terminals 1 2 3 4 = winding A in, A out, winding B in, B out: symbol pin 1 → 1, 4 → 2, 2 → 3, 3 → 4 (the dots on pins 1 and 2 are the windings' in ends)."
+    "Model terminals 1 2 3 4 = winding A in, A out, winding B in, B out: symbol pin 1 → 1, 4 → 2, 2 → 3, 3 → 4 (the dots on pins 1 and 2 are the windings' in ends).",
+    "12-27 (CMC audit): Case/Package was \"1812\": a 4-pad choke on a 4.5 x 3.2 mm body (p1 mechanicals), not an EIA 2-terminal chip; written as the body size, like other non-standard bodies.",
+    "12-27 (pin count): Pins added: 4, from its footprint's pads."
   ],
   "unsure": [
     "Inductance: 160 µH (old field) is not in the datasheet; the impedance plot gives about 143 µH, used for the model",

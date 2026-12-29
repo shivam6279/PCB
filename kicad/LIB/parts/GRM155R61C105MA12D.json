@@ -87,7 +87,9 @@
     "model.fit: ESR and ESL from Murata SimSurfing |Z| minimum (11.9 MHz, 15.1 mΩ), bias points from SimSurfing.",
     "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
     "Sim.Library links the DC-bias fit (spice\\GRM155R61C105MA12D.lib, fitted to the maker bias points); the maker's 0 V netlist (GRM155R61C105MA12.mod) is staged beside it, unlinked, in spice\\GRM155R61C105MA12D\\.",
-    "12-25: combined model: maker network + DC bias from Murata SimSurfing (measured, simsurfing_c_dcbias_capchange.json): Sim.Library links spice/GRM155R61C105MA12D_bias.lib (subckt GRM155R61C105MA12, pins Port1 Port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/3.185 V)^1.52) (pad/fringe C13 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 12.4 % of the 200 maker points, 4.2 % of nominal at the rated 16 V. The simple fit spice/GRM155R61C105MA12D.lib stays, unlinked."
+    "12-25: combined model: maker network + DC bias from Murata SimSurfing (measured, simsurfing_c_dcbias_capchange.json): Sim.Library links spice/GRM155R61C105MA12D_bias.lib (subckt GRM155R61C105MA12, pins Port1 Port2), the maker's 0 V network with every capacitor times 1/(1+(|V|/3.185 V)^1.52) (pad/fringe C13 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 12.4 % of the 200 maker points, 4.2 % of nominal at the rated 16 V. The simple fit spice/GRM155R61C105MA12D.lib stays, unlinked.",
+    "12-27 (ESR required): ESR 15mΩ at the self-resonant frequency 11.8 MHz (minimum |Z| of the maker SPICE model spice/GRM155R61C105MA12D/GRM155R61C105MA12.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

@@ -23,7 +23,9 @@
     "Rated power is at 85 °C ambient (derated linearly to 0 at 155 °C). RCWV is sqrt(P × R) or 50 V, whichever is lower: about 18.8 V at 5.62 kΩ.",
     "The Altium original (Cubli Main Board Rev2 3V3_LDO.SchDoc, R16) names TE RP73PF1E5K62BTD (\"RES 5.62K OHM 0.1% 1/10W 0402\"); TE refuses the datasheet download (403, also headless), so the same value and tolerance from Panasonic ERA (already in LIB, shared datasheet). The Altium Value parameter said 10k; the part number and description say 5.62k.",
     "Symbol drawn as the placed Altium import (vertical, pins at 0,±5.08) so the six placed copies keep their wires; fields as ERA-2AEB222X.",
-    "2026-12-26: new part for Cubli\\Main Board\\Rev2 R16 (6 copies of 3V3_LDO)."
+    "2026-12-26: new part for Cubli\\Main Board\\Rev2 R16 (6 copies of 3V3_LDO).",
+    "12-29: now on the one 0402 resistor footprint LIB:R_0402_1005Metric (user's decision), not the maker's own land below.",
+    "12-27 footprint check: footprint LIB:R_0402_1005Metric_Pad0.50x0.60mm = the maker's reflow land (see .work/fpopen/changes.jsonl for the document and page)."
   ],
   "unsure": [],
   "model": {

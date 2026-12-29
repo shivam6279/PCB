@@ -9,11 +9,12 @@
   "sources": {
     "Coil Resistance": "p3 coil table code 012: 12 V, operate 9 V, release 1.2 V, 206 Ω ±10 %, 699 mW",
     "Contact Current": "p3 contact data, rated current 6 A (limiting continuous 8 A, p1 TE page)",
-    "Contact Voltage": "p3 rated voltage 250 V AC, max switching 400 V AC",
+    "Contact Voltage": "p1 max switching voltage 400VAC; 250VDC read from the Max. DC load breaking capacity curve (resistive, 0.1-0.5A)",
     "Min Operating Temperature": "p4 other data, ambient -25 to 70 °C",
     "Contact Form": "p5 code: A1 standard, 012 coil, A single contact, 5 AgNi, 01 = 2 form C",
     "Case/Package": "p2 TE product page dimensions",
-    "Assembly": "through hole (Mounting Technology / footprint)"
+    "Assembly": "through hole (Mounting Technology / footprint)",
+    "Operate Time": "not in the datasheet (p1-p3)"
   },
   "curves": {},
   "notes": [
@@ -22,7 +23,13 @@
     "The TE web page (p1) lists \"Coil rated voltage 230 VAC\" and max ambient 50 °C: these contradict the datasheet table (12 V DC coil, -25..70 °C); the datasheet values are used.",
     "Operate time is not given in this datasheet.",
     "Symbol pin 22 is named \"2\" (pin name typo, pin number is right).",
-    "12-26: TE SR2M catalog sheet (PCB layout and terminal assignment p2, part list p3: 1393258-4); was a TE product web page"
+    "12-26: TE SR2M catalog sheet (PCB layout and terminal assignment p2, part list p3: 1393258-4); was a TE product web page",
+    "12-27 (plain params): Coil Voltage was \"12V DC\".",
+    "12-27 (plain params): Contact Voltage was \"250V AC (400V AC max switching)\".",
+    "12-28 relay audit: Coil Voltage was 12V",
+    "12-28 relay audit: Contact Form was 2 Form C (DPDT), force guided",
+    "12-28 relay audit: Contact Voltage was 250VAC",
+    "12-28 relay audit: Operate Time was -"
   ],
   "unsure": [
     "Operate Time: not in the datasheet."

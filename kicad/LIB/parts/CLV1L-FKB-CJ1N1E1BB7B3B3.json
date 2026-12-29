@@ -26,7 +26,11 @@
     "SPICE: no maker model (Cree LED publishes none). Fitted per colour from two points of the p5 forward curves (read off the graphs); out\\spice\\CLV1L_FKB_CJ1N1E1BB7B3B3.lib holds the three diodes in one subckt (terminals A KR KG KB). model.fit has one vf set per channel; each channel was verified on its own (out\\spice\\..._R/_G/_B.lib).",
     "Old Datasheet field was empty; set to datasheet_url.",
     "fixed 12-25: pin 2 BLUE(C) -> RED(C), pin 3 BLUE(C) -> GREEN(C); pin 4 stays BLUE(C) (datasheet p7 pin drawing).",
-    "fixed 12-25: distributor order-number fields removed (order by MPN; numbers come live from Digi-Key/Mouser)."
+    "fixed 12-25: distributor order-number fields removed (order by MPN; numbers come live from Digi-Key/Mouser).",
+    "12-27 (plain params): Forward Voltage was \"2V @ If 20mA, red; 3.1V @ If 15mA, green; 3.1V @ If 15mA, blue\".",
+    "12-27 (plain params): Forward Current Max was \"35mA, red; 20mA, green; 20mA, blue\".",
+    "12-27 (LED audit): Luminous Intensity was \"680mcd @ If 20mA, red; 1250mcd @ If 15mA, green; 235mcd @ If 15mA, blue\"; Wavelength was \"619–624nm, red; 520–535nm, green; 460–475nm, blue\" (LED audit: colours joined by / as in Value; one value per colour, a shared one once; condition after @).",
+    "12-28 (condition symbols back, you: ok): Luminous Intensity was 680mcd red @ 20mA; 1250mcd green @ 15mA; 235mcd blue @ 15mA (condition symbol put back)"
   ],
   "unsure": [
     "model.fit vf points: read off small graphs (±0.03 V).",

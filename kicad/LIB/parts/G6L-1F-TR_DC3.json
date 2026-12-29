@@ -9,7 +9,7 @@
   "sources": {
     "Coil Resistance": "p2 coil ratings, 3 VDC, ±10 % at 23 °C",
     "Contact Current": "p2, max switching / carry current 1 A",
-    "Contact Voltage": "p2, max switching voltage",
+    "Contact Voltage": "p2 max switching voltage 125 VAC, 60 VDC",
     "Operate Time": "p2, 5 ms max (approx. 1.1 ms)",
     "Min Operating Temperature": "p2, ambient -40 to 70 °C",
     "Case/Package": "p1, p5 dimensions",
@@ -21,7 +21,12 @@
     "Pins (p5, top view): coil 8-5 (not polarised), contact 2-4.",
     "Old fields disagree: \"Coil Voltage (DC)\" 2.25 V is the must-operate voltage (75 % of 3 V), \"Height\" 4.5 mm is 4.2 mm in the datasheet, \"Max Voltage Rating (DC)\" 24 V is the rated-load voltage (max switching 60 V DC).",
     "Coil current 60 mA, 180 mW; must release ≥ 10 % of rated; max coil voltage 150 % of rated.",
-    "12-26 (short fields): Contact Voltage was \"125 V AC; 60 V DC\"; the field keeps the first rating only."
+    "12-26 (short fields): Contact Voltage was \"125 V AC; 60 V DC\"; the field keeps the first rating only.",
+    "12-27 (plain params): Coil Voltage was \"3V DC\".",
+    "12-27 (plain params): Contact Voltage was \"125V AC\".",
+    "12-28 relay audit: Coil Voltage was 3V",
+    "12-28 relay audit: Coil Resistance was 50Ω",
+    "12-28 relay audit: Contact Voltage was 125VAC"
   ],
   "unsure": [],
   "model": {

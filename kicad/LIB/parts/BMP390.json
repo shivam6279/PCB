@@ -23,7 +23,10 @@
     "Full accuracy only from 0 to 65 °C; the part works from -40 to 85 °C.",
     "VDDIO (pin 1) supplies the interface, VDD (pin 10) the sensor; either order of power-up is allowed, but no interface pin may be held high while VDDIO is off (p11).",
     "Abs max on VDD/VDDIO is 3.6 V, the same as the operating max: no margin for a 5 V rail.",
-    "12-26 (short fields): Supply Current was \"3.2 µA @ 1 Hz pressure and temperature; 1.4 µA @ sleep\"; the field keeps the first rating only."
+    "12-26 (short fields): Supply Current was \"3.2 µA @ 1 Hz pressure and temperature; 1.4 µA @ sleep\"; the field keeps the first rating only.",
+    "Interface Interface: bus speed removed (speeds do not go in Interface).",
+    "Interface Interface standardized: comma-separated interface names, variant in brackets, no speeds or electrical values (those stay in Description/other fields).",
+    "Sensor Sensor fields standardized (items separated by ', ', condition after '@', typical supply current, one Range per quantity); supply/range values checked against the datasheet tables."
   ],
   "unsure": [],
   "model": {

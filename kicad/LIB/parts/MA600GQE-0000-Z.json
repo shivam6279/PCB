@@ -22,8 +22,10 @@
     "NOT RECOMMENDED FOR NEW DESIGNS: MPS refers to the MA600A (every datasheet page). -0000 = factory default register configuration, -Z = tape and reel (p3).",
     "Magnet field 20–80 mT for best linearity (10–150 mT functional, 200 mT abs max) (p7).",
     "Symbol pins 4 MOSI and 7 MISO are the datasheet's COPI and CIPO. Pin 17 (exposed pad) is No connection: float it, do not tie it to GND (p4). TEST (pin 10) must go to GND.",
-    "Footprint is LIB:IC_MA702GQ-Z (MA702 also QFN-16 3 x 3 mm); check that the pad layout matches the MA600 drawing.",
-    "Old Min Supply Voltage \"3.0V\" / Max \"3.6V\" agree and are dropped in favour of Supply Voltage Range."
+    "Footprint is LIB:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm (MA702 also QFN-16 3 x 3 mm); check that the pad layout matches the MA600 drawing.",
+    "Old Min Supply Voltage \"3.0V\" / Max \"3.6V\" agree and are dropped in favour of Supply Voltage Range.",
+    "Interface Interface: bus speed removed (speeds do not go in Interface).",
+    "Sensor Sensor fields standardized (items separated by ', ', condition after '@', typical supply current, one Range per quantity); supply/range values checked against the datasheet tables."
   ],
   "unsure": [],
   "model": {

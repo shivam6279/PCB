@@ -23,7 +23,7 @@
   "curves": {},
   "notes": [
     "MPN is incomplete: MAX4073 is not orderable. Pick the gain and package, e.g. MAX4073TAUT+T (20 V/V, SOT23-6), MAX4073FAUT+T (50 V/V) or MAX4073HAUT+T (100 V/V); the SC70 versions are 5-pin (…AXK+T).",
-    "Package mismatch: the symbol's pins (1 GND, 2 GND, 3 VCC, 4 RS+, 5 RS-, 6 OUT) are the SOT23-6 pinout, but the footprint is LIB:TI SC70-6 DCK. There is no 6-pin SC70 MAX4073; the 5-pin SC70 has a different pinout (1 OUT, 2 GND, 3 VCC, 4 RS+, 5 RS-). Use a SOT23-6 footprint (p9).",
+    "Package mismatch: the symbol's pins (1 GND, 2 GND, 3 VCC, 4 RS+, 5 RS-, 6 OUT) are the SOT23-6 pinout, but the footprint is LIB:SOT-363_SC-70-6. There is no 6-pin SC70 MAX4073; the 5-pin SC70 has a different pinout (1 OUT, 2 GND, 3 VCC, 4 RS+, 5 RS-). Use a SOT23-6 footprint (p9).",
     "Full-scale sense voltage 150 mV; output resistance 12 kΩ (buffer it for an ADC with a sampling input); supply current 0.5 mA typ, 1.2 mA max; input bias RS+ 20 µA, RS- 40 µA typ (p2, p3).",
     "Old Min/Max Supply Voltage repeat Supply Voltage Range and are dropped. Old Manufacturer \"Analog Devices (Maxim)\" becomes \"Analog Devices\".",
     "No SPICE model published for the MAX4073.",

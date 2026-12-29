@@ -26,7 +26,8 @@
     "T = tape and reel.",
     "Symbol pin name typos: pin 24 \"AN6TDO//PMA12/RB11\" should be TDO/AN6/PMA12/RB11; pins 52 and 53 \"~{SQICS0!/RPD4/PMWR/RD4}\" put the overbar over the whole name, it should cover SQICS0 / SQICS1 only (\"~{SQICS0}/RPD4/PMWR/RD4\"). Fix in the symbol.",
     "fixed 12-25: pin 24 AN6TDO//PMA12/RB11 -> TDO/AN6/PMA12/RB11; overbar on 52/53 now on SQICS0 / SQICS1 only: ~{SQICS0}/RPD4/PMWR/RD4, ~{SQICS1}/RPD5/PMRD/RD5 (datasheet p4 table 2).",
-    "fixed 12-25: pin 23 name order -> TMS/CVREFOUT/AN5/RPB10/PMA13/RB10 (datasheet p4, 64-pin table)."
+    "fixed 12-25: pin 23 name order -> TMS/CVREFOUT/AN5/RPB10/PMA13/RB10 (datasheet p4, 64-pin table).",
+    "MCU MCU fields standardized: Core = core name, features in brackets (FPU, DSP, MMU, TrustZone); Flash/RAM in KB below 1MB, MB from 1MB, total only; values checked on datasheet page 1."
   ],
   "unsure": [],
   "model": {

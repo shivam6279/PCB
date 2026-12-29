@@ -87,7 +87,9 @@
   "notes": [
     "DC bias (Murata SimSurfing, 25 °C, typical): -3.4 % at 3.3 V, -7.9 % at 5 V, -18.8 % at 8 V, -51.5 % at 16 V. Size the part for the capacitance at the working voltage, not the nominal value.",
     "SPICE: combined model, Murata's own netlist (GRM155R71C104KA88.mod, murata.com netlist library v79, 0 V, 25 °C) with every network capacitor times 1/(1+(|V|/15.51 V)^2.23) (pad/fringe C15 kept fixed), fitted to the 200 SimSurfing DC-bias points: 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 0.5 % of the maker points, 46.3 % of nominal at the rated 16 V. Sim.Library links spice/GRM155R71C104KA88D_bias.lib (subckt GRM155R71C104KA88, pins Port1 Port2); the maker's file is in spice/GRM155R71C104KA88D/.",
-    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: ESC\\STM32\\Rev2 C1 C3 C6 C9 C16 C17 C18 C19 C20 C21 C22 C23 C24 C25 C32 C33 C34 C35 C37 C41 C45 C49 C50 C53 C56 C58 C63 C64 C73."
+    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: ESC\\STM32\\Rev2 C1 C3 C6 C9 C16 C17 C18 C19 C20 C21 C22 C23 C24 C25 C32 C33 C34 C35 C37 C41 C45 C49 C50 C53 C56 C58 C63 C64 C73.",
+    "12-27 (ESR required): ESR 21mΩ at the self-resonant frequency 26.8 MHz (minimum |Z| of the maker SPICE model spice/GRM155R71C104KA88D/GRM155R71C104KA88.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

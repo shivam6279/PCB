@@ -21,7 +21,12 @@
   "notes": [
     "Peak pulse power is 300 W for this part (the series is 400 W only up to 78 V).",
     "Vishay publishes SPICE models for many SMAJ parts but not SMAJ110CA (only SMAJ120CA nearby); fitted. Fit breakdown uses the middle of the VBR range (128.5 V) as no typical is given.",
-    "Leakage 1 µA max at 110 V; VBR temperature coefficient 0.107 %/°C (p2)."
+    "Leakage 1 µA max at 110 V; VBR temperature coefficient 0.107 %/°C (p2).",
+    "12-27 (plain params): Clamping Voltage was \"177V @ Ipp 1.7A\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (TVS audit): Breakdown Voltage Min was \"122V @ It 1mA\"; Peak Pulse Current was \"1.7A (10/1000µs)\"; Peak Pulse Power was \"300W (10/1000µs)\" (Vishay rates the whole SMAJ series PPPM 400W at 10/1000µs); Capacitance was \"20pF @ Vr 110V\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Breakdown Voltage Min was 122V @ 1mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Capacitance was 20pF @ 110V (condition symbol put back)"
   ],
   "unsure": [
     "Capacitance: read off a log graph (~20 pF at 110 V).",

@@ -28,7 +28,11 @@
     "Leakage 1 nA typ / 10 nA max at 3.3 V; ESD 30 kV contact; dynamic resistance 0.2 Ω (TLP).",
     "Nexperia's SPICE download (assets.nexperia.com) refused automated access (HTTP 403); fitted. Only VBR min is given (4.5 V), so the model breaks at 4.5 V and uses VCL typ 8.5 V at 5 A for the slope.",
     "fixed 12-25: pin 2 CC -> K2 (datasheet p2 table 2 pinning: K1/K2).",
-    "12-26 (short fields): Clamping Voltage was \"10 V @ Ipp 5 A (8/20 µs); 9.8 V @ Ipp 16 A (TLP)\"; the field keeps the first rating only."
+    "12-26 (short fields): Clamping Voltage was \"10 V @ Ipp 5 A (8/20 µs); 9.8 V @ Ipp 16 A (TLP)\"; the field keeps the first rating only.",
+    "12-27 (plain params): Clamping Voltage was \"10V @ Ipp 5A (8/20µs)\".",
+    "12-27 (TVS audit): Breakdown Voltage Min was \"4.5V @ IR 5mA\"; Peak Pulse Current was \"5A (8/20µs)\"; Capacitance was \"13pF @ Vr 0V\" (typical, like the other TVS parts (Cd 11pF typ, 13pF max)) (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Breakdown Voltage Min was 4.5V @ 5mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Capacitance was 11pF @ 0V (condition symbol put back)"
   ],
   "unsure": [
     "Peak Pulse Power: not in the datasheet",

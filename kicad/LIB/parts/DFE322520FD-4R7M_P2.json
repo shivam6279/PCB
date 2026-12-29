@@ -22,7 +22,11 @@
     "Old Datasheet field was empty; set to datasheet_url.",
     "12-25: Voltage Rating 20 V DC (absolute max, across the part), Murata reference spec p2 note (4) \"Withstand voltage 20 V DC\"",
     "12-25: Saturation Current 3.4 A @ ΔL -30 %; 4.3 A typ @ ΔL -30 % from p2 table, rated current based on inductance change (-30 %): 3.4 A max, 4.3 A typ; model saturates (fitted to Isat 4.3 A typ (L -30 %, p2) with the metal-composite curve shape of Cyntec HTEH20120H-2R2MSR (ESTIMATED from Isat (no curve): metal-composite shape (HTEH20120H-2R2MSR fit: n 2.411, floor 0.066) anchored at L -30 % at 4.3 A typ)).",
-    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value."
+    "12-25: Saturation Current keeps the rated (guaranteed) value; a typical-only rating says \"maker gives typ only\" instead of \"typ\" in the value.",
+    "12-27 (plain params): Inductance was \"4.7µH @ 1MHz\".",
+    "12-27 (plain params): Saturation Current was \"3.4A @ ΔL -30%\".",
+    "12-27 (inductor audit): Shielded from Digi-Key (Shielded); Voltage Rating was \"20V DC (absolute max, across the part)\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Shielded: the spec does not say.",

@@ -24,7 +24,16 @@
     "Datasheet gives no Qg, Qrr or junction-to-case resistance; only RθJA 417 °C/W (p2).",
     "Ciss/Coss/Crss are typical values; the old DigiKey field gave the 60 pF maximum.",
     "Maker model is the Zetex BSS123 v1.0 (2006) level-1 NMOS; its subckt is named BSS123/ZTX (the .ENDS line says BSS123, ngspice accepts it).",
-    "12-26 (short fields): Rds(on) Max was \"6 Ω @ Vgs 10 V; 10 Ω @ Vgs 4.5 V\"; the field keeps the first rating only."
+    "12-26 (short fields): Rds(on) Max was \"6 Ω @ Vgs 10 V; 10 Ω @ Vgs 4.5 V\"; the field keeps the first rating only.",
+    "12-27 (plain params): Rds(on) Max was \"6Ω @ Vgs 10V\".",
+    "12-27 (pin count): Pins added: 3, from its Case/Package.",
+    "12-27 (MOSFET audit): Vgs(th) Min was \"800mV @ Id 1mA\"; Vgs(th) Max was \"2V @ Id 1mA\"; Ciss was \"22pF @ Vds 25V\"; Coss was \"3.5pF @ Vds 25V\"; Crss was \"2pF @ Vds 25V\"; Body Diode Vsd was \"1.3V @ Is 0.34A\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Min was 800mV @ 1mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Max was 2V @ 1mA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Ciss was 22pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 3.5pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 2pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was 1.3V @ 0.34A (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

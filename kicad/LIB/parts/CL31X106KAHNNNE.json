@@ -89,7 +89,9 @@
     "Old Datasheet field (http://www.samsungsem.com/kr/support/product-search/mlcc/CL31X106KAHNNNE.jsp) replaced by the datasheet read here (https://product.samsungsem.com/mlcc/CL31X106KAHNNN.do).",
     "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
     "12-25: combined model: maker network + DC bias from Samsung EM (measured, sem_dcbias.json): Sim.Library links spice/CL31X106KAHNNNE_bias.lib (subckt CL31X106KAHNNN_Precise_DC0V_25degC, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/8.257 V)^1.78) (pad/fringe C8, C26, C27 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 4.2 % of the 120 maker points, 9.9 % of nominal at the rated 25 V. The simple fit spice/CL31X106KAHNNNE.lib stays, unlinked.",
-    "12-25: Footprint: Generic 1206 Capacitor, whose 3D model is 1.6 mm high like the part (T 1.60 mm); was CAP 1206_3216 - 0.8MM (card 5)"
+    "12-25: Footprint: Generic 1206 Capacitor, whose 3D model is 1.6 mm high like the part (T 1.60 mm); was CAP 1206_3216 - 0.8MM (card 5)",
+    "12-27 (ESR required): ESR 5mΩ at the self-resonant frequency 1.76 MHz (minimum |Z| of the maker SPICE model spice/CL31X106KAHNNNE/CL31X106KAHNNN_Precise_DC0V_25degC_H.lib, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

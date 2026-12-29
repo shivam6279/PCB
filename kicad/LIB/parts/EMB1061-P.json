@@ -29,7 +29,11 @@
     "Peak current of the module is about 10 mA (AN0092EN p5); keep 15 mm clear of the PCB antenna (p6).",
     "Old Mounting Technology 'SMD' becomes 'Surface Mount'.",
     "12-25: Part Type MCU -> RF Module; fields filled from the datasheet",
-    "12-26: MXCHIP DS0080EN EMB1061 V1.3 (pins p7-8, size p6/p15); was a Seeed product page"
+    "12-26: MXCHIP DS0080EN EMB1061 V1.3 (pins p7-8, size p6/p15); was a Seeed product page",
+    "12-27 footprint check: footprint origin moved to the module centre (pads and model unchanged relative to each other).",
+    "Interface Interface standardized: comma-separated interface names, variant in brackets, no speeds or electrical values (those stay in Description/other fields).",
+    "Interface Interface standardized: peripheral list from the datasheet's communication interfaces, fixed order I2C, SPI, I2S, USART, LPUART, CAN/FDCAN, USB, UCPD, SAI, QSPI, CEC; LIN/IrDA are USART modes.",
+    "RF Module RF Module fields standardized; Transmit Power / Sensitivity from the datasheet RF tables."
   ],
   "unsure": [
     "Min Operating Temperature / Max Operating Temperature: -40/105 °C kept from the old fields; neither the Seeed sheet nor AN0092EN gives a temperature range, and MXCHIP's DS0080EN could not be downloaded.",

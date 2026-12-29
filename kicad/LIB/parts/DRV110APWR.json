@@ -22,7 +22,11 @@
     "Old fields said 20 V / 0.33 A relay driver, Max Supply 330 V, Output Current 8 mA: 330 V is the supply before the series resistor (VS), 0.33 A the default peak current with RSENSE 1 Ω; the old Description is replaced.",
     "Defaults: peak current 300 mA and hold 50 mA with RSENSE 1 Ω, PWM 20 kHz (p6). Supply current 1–3 mA recommended for the Zener (p5).",
     "14-pin version with the STATUS output.",
-    "12-26 (short fields): Supply Voltage Range was \"6–15 V @ VIN (clamped by internal Zener 14.5–15.5 V); 6–330 V @ VS through series resistor\"; the field keeps the first rating only."
+    "12-26 (short fields): Supply Voltage Range was \"6–15 V @ VIN (clamped by internal Zener 14.5–15.5 V); 6–330 V @ VS through series resistor\"; the field keeps the first rating only.",
+    "12-27 (plain params): Supply Voltage Abs Max was \"20V @ VIN\".",
+    "12-27 (plain params): Peak Source Current was \"10mA @ VIN 15V\".",
+    "12-27 (plain params): Peak Sink Current was \"15mA @ VIN 15V\".",
+    "12-27 (gate drivers):  Peak Source Current was \"10mA\" (the -10mA limit column); the typical is 15mA (TI DRV110 p6, IDRV_SOURCE, VOUT = GND, VIN = 15V)"
   ],
   "unsure": [
     "Peak Source Current / Peak Sink Current: the table has two numbers per row (source -15/-10 mA, sink 8/15 mA) without a clear min/typ split; I took 10 mA source and 15 mA sink."

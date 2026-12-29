@@ -27,7 +27,11 @@
     "Old Min/Max Supply Voltage (2.375 / 3.46 V) agree and are now in Supply Voltage Range: dropped. Old Mounting Technology \"SMD\" set to \"Surface Mount\". Old Sensor Type \"IMU\" extended. Old temperature fields read \"85Â°C\" / \"-40Â°C\" (a UTF-8 °C read as Latin-1); replaced.",
     "fixed 12-25: pin 22 CLKOUT added, right side under INT (datasheet p21).",
     "12-25 (libfix2): Footprint IC_MPU6050: solder paste removed from the exposed die pad (pad 25 keeps its copper and mask opening): InvenSense PS-MPU-6000A p47, 11.4.2 \"The exposed die pad is not required for heat sinking, and should not be soldered to the PCB ... There is no electrical connection between the pad and the CMOS\". Pin 25 EP kept: both placed MPU-6050s wire it",
-    "12-26 (short fields): Supply Voltage Range was \"2.375–3.46 V (VDD); 1.71 V–VDD (VLOGIC)\"; the field keeps the first rating only."
+    "12-26 (short fields): Supply Voltage Range was \"2.375–3.46 V (VDD); 1.71 V–VDD (VLOGIC)\"; the field keeps the first rating only.",
+    "12-27 (plain params): Supply Voltage Range was \"2.375–3.46V (VDD)\".",
+    "Interface Interface: bus speed removed (speeds do not go in Interface).",
+    "Interface Interface standardized: comma-separated interface names, variant in brackets, no speeds or electrical values (those stay in Description/other fields).",
+    "Sensor Sensor fields standardized (items separated by ', ', condition after '@', typical supply current, one Range per quantity); supply/range values checked against the datasheet tables."
   ],
   "unsure": [],
   "model": {

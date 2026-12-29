@@ -88,7 +88,9 @@
     "C0G (Murata 5C, 0 ±30 ppm/°C): no DC-bias change, so Sim.Library links the maker's 0 V network as it is.",
     "LM25085 CADJ (ADJ to VIN, 1000 pF recommended): 100 V so the part is rated for the whole VBAT range of the board.",
     "SPICE: Murata's own netlist (GRM1555C2A102JE01.mod, murata.com netlist library v79, 0 V, 25 °C), linked as it is; C at 1 MHz in ngspice 992 pF.",
-    "2026-12-25: new part for placed stand-ins whose typed value is the intent: ESC PIC32MK C40."
+    "2026-12-25: new part for placed stand-ins whose typed value is the intent: ESC PIC32MK C40.",
+    "12-27 (ESR required): ESR 58mΩ at the self-resonant frequency 279 MHz (minimum |Z| of the maker SPICE model spice/GRM1555C2A102JE01D/GRM1555C2A102JE01.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

@@ -20,11 +20,14 @@
   "curves": {},
   "notes": [
     "Other ratings (p3, row read off the rendered table: the text layer shifts the VR column by one row): IR max 0.5 µA @ VR 42.6 V; maximum DC Zener current IZM 86 mA; Vf max 1.2 V @ 1 A (p1). Marking 370B; cathode band.",
-    "Pinout: symbol pin 1 = C, pin 2 = A. The footprint LIB:ACZRC5370B-G draws a band line at x = -2.1 mm beside pad 1 (x = -3.24 mm), so pad 1 is the cathode side: agrees.",
+    "Pinout: symbol pin 1 = C, pin 2 = A. The footprint LIB:D_SMC draws a band line at x = -2.1 mm beside pad 1 (x = -3.24 mm), so pad 1 is the cathode side: agrees.",
     "Datasheet field set to the maker PDF linked from comchiptech.com/en/product/Zener/ACZRC5370B-G, which is Rev E (2026-04-29); the datasheet in LIB\\datasheets is Rev D. Values for this part are the same in both.",
     "Old \"Reverse Voltage 56V\" was the Zener voltage (the reverse standoff for leakage is 42.6 V); old Max Power Dissipation, Diode Type and Diode Element Material repeat list fields or the Part Type: dropped. Old Polarity \"Unidirectional\" kept. Old temperature fields read \"150Â°C\" / \"-55Â°C\" (a UTF-8 °C read as Latin-1); the list fields replace them.",
     "SPICE: no maker model (the Comchip product page has the datasheet only). Fitted: breakdown 56 V at 20 mA, forward 1.2 V at 1 A. The Zener impedance is not in the model: a SPICE diode RS acts in both directions, and 35 Ω would make the forward drop 36 V at 1 A, so the breakdown is sharp (see unsure). Checked in ngspice: reverse 55.9 V at 1 mA, 56.1 V at 20 mA, 56.1 V at 40 mA.",
-    "12-26 (short fields): Zener Impedance was \"35 Ω @ Izt 20 mA; 280 Ω @ Izk 1 mA\"; the field keeps the first rating only."
+    "12-26 (short fields): Zener Impedance was \"35 Ω @ Izt 20 mA; 280 Ω @ Izk 1 mA\"; the field keeps the first rating only.",
+    "12-27 (plain params): Zener Voltage was \"56V @ Izt 20mA\".",
+    "12-27 (zener audit): Zener Impedance was \"35Ω @ Izt 20mA\" (one form: value @ condition; datasheet ZZT 35Ω at IZT 20mA).",
+    "12-28 (condition symbols back, you: ok): Zener Impedance was 35Ω @ 20mA (condition symbol put back)"
   ],
   "unsure": [
     "model.fit vf 1.2 V @ 1 A is the datasheet maximum: no typical forward curve is given.",

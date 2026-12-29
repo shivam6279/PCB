@@ -21,7 +21,9 @@
     "No DC-bias data from Holy Stone (the HCC datasheet has none, no characteristic data or SPICE model found online). A 10 µF 50 V X7R 1210 loses a large part of its capacitance toward 50 V: measure or ask Holy Stone. The fitted model has no DC bias (C constant).",
     "Part number decoded from the HCC \"How To Order\" table: 1210 size, X = X7R, 106, K = ±10 %, 050 = 50 V, T = 7\" reel.",
     "12-25: DC bias fitted from Samsung CL31A106MBHNNN (10 µF 50 V X5R 1206, Samsung EM): DC bias ESTIMATED from a similar part (no maker data: none in the datasheet, none found online), its relative curve times 10 µF at 10 points to 50 V. ESR (5 mΩ) and ESL (by case) are still defaults. Supersedes the no-DC-bias note above.",
-    "12-25 (libfix2): Footprint: CAP 1210_3225 - 2.8MM, whose 3D model is 2.8 mm high (the part: 2.2 mm max); was CAP 1210_3225 - 1MM with a 1.0 mm model. The pads of the two footprints are the same (sweep, like card 5)"
+    "12-25 (libfix2): Footprint: CAP 1210_3225 - 2.8MM, whose 3D model is 2.8 mm high (the part: 2.2 mm max); was CAP 1210_3225 - 1MM with a 1.0 mm model. The pads of the two footprints are the same (sweep, like card 5)",
+    "12-27 footprint check: footprint LIB:C_1210_3225Metric_Pad1.10x2.05mm = the maker's reflow land (see .work/fpopen/changes.jsonl for the document and page).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Capacitance @ Rated Voltage: no maker data, left \"-\".",

@@ -23,7 +23,11 @@
     "Old \"Voltage - Forward (Vf) (Typ)\" 2.05 V is not in the datasheet: it gives only 1.75–2.35 V at 5 mA (no typical); the typical curve reads about 1.78 V at 5 mA, 1.92 V at 20 mA. Correct or remove that field by hand.",
     "Dominant wavelength 617.5–633.5 nm; Wavelength field is the peak (632 nm).",
     "Pin 1 = anode, pin 2 = cathode (datasheet polarity); the symbol (base \"LED\") has pin 1 at the triangle's flat side: consistent.",
-    "No maker SPICE model (Everlight publishes none). Fitted from two points of the forward curve (read off the graph)."
+    "No maker SPICE model (Everlight publishes none). Fitted from two points of the forward curve (read off the graph).",
+    "12-27 (plain params): Forward Voltage was \"1.75–2.35V @ If 5mA\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (LED audit): Luminous Intensity was \"18–45mcd @ If 5mA\" (LED audit: colours joined by / as in Value; one value per colour, a shared one once; condition after @).",
+    "12-28 (condition symbols back, you: ok): Luminous Intensity was 18–45mcd @ 5mA (condition symbol put back)"
   ],
   "unsure": [
     "model.fit vf points: read off a small graph (±0.03 V)."

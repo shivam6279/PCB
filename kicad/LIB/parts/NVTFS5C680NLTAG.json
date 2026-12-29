@@ -59,10 +59,18 @@
     "onsemi publishes no plain-text model for NVTFS5C680NL at the usual /download/models/txt/ address (only the older 5116PL has one); fitted.",
     "Fit uses Vgs(th) 1.7 V (middle of 1.2–2.2 V; no typical), Rds(on) 22 mΩ @ 10 V and 34 mΩ @ 4.5 V typ, body diode 0.9 V @ 10 A, trr 17 ns.",
     "Pins 1, 2, 3 are source (only pin 1 mapped); pins 5–8 are drain (only pin 5 mapped).",
-    "Footprint name is LIB:NVTFS015N04CTAG (a sibling part in the same WDFN-8 package); fine if the pads match, but the name is misleading.",
+    "Footprint name is LIB:onsemi_WDFN-8_3.3x3.3mm_P0.65mm (a sibling part in the same WDFN-8 package); fine if the pads match, but the name is misleading.",
     "12-26 (short fields): Rds(on) Max was \"26.5 mΩ @ Vgs 10 V; 42.5 mΩ @ Vgs 4.5 V\"; the field keeps the first rating only.",
     "12-26 (short fields): Id Max @ 25 °C was \"20 A @ Tc 25 °C; 7.82 A @ Ta 25 °C\"; the field keeps the first rating only.",
-    "12-26 (short fields): Power Dissipation was \"20 W @ Tc 25 °C; 3 W @ Ta 25 °C\"; the field keeps the first rating only."
+    "12-26 (short fields): Power Dissipation was \"20 W @ Tc 25 °C; 3 W @ Ta 25 °C\"; the field keeps the first rating only.",
+    "12-27 (plain params): Rds(on) Max was \"26.5mΩ @ Vgs 10V\".",
+    "12-27 (plain params): Id Max @ 25 °C was \"20A @ Tc 25°C\".",
+    "12-27 (MOSFET audit): Ciss was \"327pF @ Vds 25V\"; Coss was \"161pF @ Vds 25V\"; Crss was \"6pF @ Vds 25V\"; Body Diode Vsd was \"900mV @ Is 10A\"; Qg was \"6nC @ Vgs 10V\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Ciss was 327pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 161pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 6pF @ 25V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was 1.2V @ 10A (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 6nC @ 10V (condition symbol put back)"
   ],
   "unsure": [
     "Vgs(th) test current: the PDF text reads \"ID = 13 A\"; the µ is lost in extraction (as with \"250 A\" elsewhere), so 13 µA.",

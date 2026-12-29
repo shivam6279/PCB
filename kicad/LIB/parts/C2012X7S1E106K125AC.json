@@ -24,7 +24,9 @@
     "Old Mounting Technology \"SMD\" replaced with \"Surface Mount\".",
     "Old Datasheet field (https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X7S1E106K125AC?ref_disty=digikey) replaced by the datasheet read here (https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_commercial_general_en.pdf).",
     "12-25: DC bias fitted from TDK measured data (product page characteristics, read 12-25): 5 bias points; ESR 2.016 mΩ = measured at the self-resonance 1.845 MHz, ESL 0.744 nH from that SRF (|Z|/2πf at the top of the sweep gives 0.733 nH). Supersedes the no-DC-bias note above.",
-    "12-26: TDK's own precision model (c2012x7s1e106k125ac_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 9844 nF, worst bias error +2.4 % at 16 V, C at rated voltage 15.4 % of C0. The old fitted model stays in spice/ unreferenced."
+    "12-26: TDK's own precision model (c2012x7s1e106k125ac_p.mod, user download 12-26) with DC bias from TDK's measured curve (the same data the old fit used): network C at 0 V 9844 nF, worst bias error +2.4 % at 16 V, C at rated voltage 15.4 % of C0. The old fitted model stays in spice/ unreferenced.",
+    "12-27 (ESR required): ESR 2mΩ at the self-resonant frequency 2.37 MHz (minimum |Z| of the maker SPICE model spice/C2012X7S1E106K125AC/c2012x7s1e106k125ac_p.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Capacitance @ Rated Voltage: TDK gives DC-bias curves only on its product page, which refused the download."

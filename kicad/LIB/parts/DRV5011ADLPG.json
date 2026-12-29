@@ -20,7 +20,9 @@
   "notes": [
     "Old field Max Operating Temperature 125°C disagrees with the datasheet: TO-92 (LPG) is rated -40 to 135 °C ambient (125 °C applies only to the DSBGA package); the datasheet wins.",
     "Abs max VCC is 5.5 V, the same as the top of the operating range: no headroom for supply transients.",
-    "Pinout checked against p3 TO-92 column: 1 VCC, 2 GND, 3 OUT (matches the symbol)."
+    "Pinout checked against p3 TO-92 column: 1 VCC, 2 GND, 3 OUT (matches the symbol).",
+    "Interface Interface standardized: comma-separated interface names, variant in brackets, no speeds or electrical values (those stay in Description/other fields).",
+    "Sensor Sensor fields standardized (items separated by ', ', condition after '@', typical supply current, one Range per quantity); supply/range values checked against the datasheet tables."
   ],
   "unsure": [
     "Resolution: digital latch, the datasheet gives none"

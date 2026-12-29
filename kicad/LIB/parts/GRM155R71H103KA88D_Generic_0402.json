@@ -87,7 +87,9 @@
   "notes": [
     "The same Murata part as LIB GRM155R71H103KA88D (which is on the CAP 0402_1005 land): this symbol carries it on the Generic 0402 capacitor land that PnP Solder_Tool C42-C45 are placed on, so the board keeps its footprints. Model, datasheet and data are shared with it.",
     "SPICE: the LIB model of GRM155R71H103KA88D (spice/GRM155R71H103KA88D_bias.lib) as it is; ngspice check passes, C at 1 MHz 9.45 nF.",
-    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: PnP\\Solder_Tool C42 C43 C44 C45."
+    "2026-12-26: new part for placed Generic blanks / stand-ins whose typed value (or MPN) is the intent: PnP\\Solder_Tool C42 C43 C44 C45.",
+    "12-27 (ESR required): ESR 60mΩ at SRF 89.3 MHz, as GRM155R71H103KA88D (same model).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

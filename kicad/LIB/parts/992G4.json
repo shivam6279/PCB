@@ -20,7 +20,13 @@
     "Recommended PCB voltage per IEC 60950-1 with the standard Powerclaw contact: 950 V; creepage 9.5 mm. Max PCB thickness 0.15 in for the standard contact.",
     "Symbol pins 1_1..1_3 (+) and 2_1..2_3 (-) are the legs of the two PCB contacts.",
     "Old Mounting Technology \"Cable\" replaced by Through Hole (the footprint mounts it with PCB contacts). Old Datasheet field was empty; set to datasheet_url.",
-    "12-26 (short fields): Current Rating per Contact was \"50 A @ wire to PCB; 120 A @ wire to wire\"; the field keeps the first rating only."
+    "12-26 (short fields): Current Rating per Contact was \"50 A @ wire to PCB; 120 A @ wire to wire\"; the field keeps the first rating only.",
+    "12-27 footprint check: hole layout from Anderson drawing 114197S1 rev 3 (legs 6.10/12.96 from the centreline, two 3.66 housing holes 12.19 and 31.24 in front of the front legs).",
+    "12-27 (plain params): Current Rating per Contact was \"50A @ wire to PCB\".",
+    "12-27 (pin count): Pins added: 6, from its footprint's pads.",
+    "Connector Connector fields standardized: Connector Type was \"Power SB50\"; Pitch was \"n/a: not published (maker refers to the PCB contact drawing)\"; Total Current Rating was \"100A @ both circuits powered (50A each, 6 AWG wire)\"; Voltage Rating was \"600V\"; Case/Package was \"SB50 housing\"",
+    "Connector Case/Package: family name only (positions are in Positions); was \"SB50 housing\"",
+    "12-28 relay audit: Voltage Rating was 600V AC/DC"
   ],
   "unsure": [
     "Mounting Technology: a housing alone is a cable part; Through Hole assumes the PC5930 PCB contacts the footprint is for."

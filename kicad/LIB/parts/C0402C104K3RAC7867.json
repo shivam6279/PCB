@@ -85,7 +85,9 @@
     "model.fit: ESR/ESL from the K-SIM |Z| minimum (33.1 MHz, 17 mΩ), bias points from K-SIM.",
     "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
     "Sim.Library links the DC-bias fit (spice\\C0402C104K3RAC7867.lib, fitted to the maker bias points); the maker's 0 V netlist (C0402C104K3RAC7867_KSIM.lib) is staged beside it, unlinked, in spice\\C0402C104K3RAC7867\\.",
-    "12-25: combined model: maker network + DC bias from KEMET K-SIM (measured, ksim_vbias.json): Sim.Library links spice/C0402C104K3RAC7867_bias.lib (subckt C0402C104K3RAC7867_KSIM, pins 1 6), the maker's 0 V network with every capacitor times 1/(1+(|V|/14.51 V)^2) (pad/fringe C2 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 6.9 % of the 99 maker points, 22.8 % of nominal at the rated 25 V. The simple fit spice/C0402C104K3RAC7867.lib stays, unlinked."
+    "12-25: combined model: maker network + DC bias from KEMET K-SIM (measured, ksim_vbias.json): Sim.Library links spice/C0402C104K3RAC7867_bias.lib (subckt C0402C104K3RAC7867_KSIM, pins 1 6), the maker's 0 V network with every capacitor times 1/(1+(|V|/14.51 V)^2) (pad/fringe C2 kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 6.9 % of the 99 maker points, 22.8 % of nominal at the rated 25 V. The simple fit spice/C0402C104K3RAC7867.lib stays, unlinked.",
+    "12-27 (ESR required): ESR 53mΩ at the self-resonant frequency 33.4 MHz (minimum |Z| of the maker SPICE model spice/C0402C104K3RAC7867/C0402C104K3RAC7867_KSIM.lib, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Capacitance @ Rated Voltage: K-SIM data stops at 24.8 V; the value at 25 V is continued from the last two points."

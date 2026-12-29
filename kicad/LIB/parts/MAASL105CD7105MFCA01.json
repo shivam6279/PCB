@@ -88,7 +88,8 @@
     "SPICE: Taiyo Yuden's \"Standard Model\" netlist from TY-COMPAS, 25 °C and 0 V DC bias; it does not follow DC bias. Sim.Library links the DC-bias fit instead (spice\\MAASL105CD7105MFCA01.lib, fitted to the maker bias points, same pins); the maker's netlist is staged beside it, unlinked, in spice\\MAASL105CD7105MFCA01\\ for 0 V work.",
     "Old Datasheet field was empty; set to datasheet_url.",
     "Fitted DC-bias model: every maker curve point up to the rated voltage is in model.fit.bias; models.py fits the knee voltage and the exponent of C/(1+(V/V0)^n) to them (worst point closest).",
-    "12-25: combined model: maker network + DC bias from Taiyo Yuden TY-COMPAS (measured, ty_CDCBA.json): Sim.Library links spice/MAASL105CD7105MFCA01_bias.lib (subckt MAASL105CD7105_FCA01, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/8.749 V)^2.09) (pad/fringe CL kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 1.7 % of the 50 maker points, 41.1 % of nominal at the rated 10 V. The simple fit spice/MAASL105CD7105MFCA01.lib stays, unlinked."
+    "12-25: combined model: maker network + DC bias from Taiyo Yuden TY-COMPAS (measured, ty_CDCBA.json): Sim.Library links spice/MAASL105CD7105MFCA01_bias.lib (subckt MAASL105CD7105_FCA01, pins 1 2), the maker's 0 V network with every capacitor times 1/(1+(|V|/8.749 V)^2.09) (pad/fringe CL kept fixed); 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 1.7 % of the 50 maker points, 41.1 % of nominal at the rated 10 V. The simple fit spice/MAASL105CD7105MFCA01.lib stays, unlinked.",
+    "12-27 (ESR required): ESR 9mΩ at the self-resonant frequency 8.82 MHz (minimum |Z| of the maker SPICE model spice/MAASL105CD7105MFCA01/MAASL105CD7105MFCA01.cir, 0 V, 25°C)."
   ],
   "unsure": [],
   "model": {

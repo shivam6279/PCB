@@ -50,7 +50,13 @@
     "No SRF in the datasheet; the L vs frequency curve (p9) stays inductive to at least ~35 MHz. Fitted model has no self-resonance.",
     "Old Datasheet link had a DigiKey referral; datasheet_url used.",
     "12-25: Saturation Current 290 mA @ ΔL -30 % (from L vs DC bias curve) from no rated Isat in the sheet (p2 gives only the 1000 mA 40 °C rise current); model saturates (fitted to the 4.7 µH L vs DC bias curve, p9).",
-    "12-26: TDK's own simple netlist (no precision model offered; user download) with the 12-25 saturation fit added (models.maker_saturated); maker's original beside it (_original.mod). It has 2.47 pF across the coil (self-resonance about 46 MHz). Checked: L 4.7 µH, DCR 0.11 Ω, curve points within 15 %. The old fitted model stays in spice/ unreferenced."
+    "12-26: TDK's own simple netlist (no precision model offered; user download) with the 12-25 saturation fit added (models.maker_saturated); maker's original beside it (_original.mod). It has 2.47 pF across the coil (self-resonance about 46 MHz). Checked: L 4.7 µH, DCR 0.11 Ω, curve points within 15 %. The old fitted model stays in spice/ unreferenced.",
+    "12-27 (plain params): DC Resistance was \"110mΩ ±30%\".",
+    "12-27 (plain params): Inductance was \"4.7µH @ 2MHz\".",
+    "12-27 (plain params): Rated Current was \"1A @ ΔT 40°C\".",
+    "12-27 (plain params): Saturation Current was \"290mA @ ΔL -30% (from L vs DC bias curve)\".",
+    "12-27 (inductor audit): DC Resistance is the max: 110mΩ ±30% (TDK MLP2520 table p2).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Shielded: multilayer parts are closed-magnetic; \"Yes\" is the old field, the datasheet does not say.",

@@ -22,7 +22,8 @@
     "VDD 5 V (abs max 5.5 V); clock up to 32 MHz; 17 mA per channel; MSL 5 (bake before reflow); quiescent current 1 µA typ.",
     "Old fields MP/MF/SnapEDA are for APA-102-2020-256-8 (iPixel), a different part: dropped.",
     "Part Type is now Smart LED (approved 2026-12-24): Forward Voltage and Forward Current Max are not on its list; the LEDs run at 17 mA per channel from the built-in driver.",
-    "12-26: Newstar HD107S-2020 spec (pin definition p3), the maker in the Manufacturer field; its numbering matches the symbol. Rose Lighting copy (rose-lighting.com, same pads, left column numbered 4 GND/5 CI/6 DI top-down) kept in .work/ds10. Was the 5050 HD107S spec"
+    "12-26: Newstar HD107S-2020 spec (pin definition p3), the maker in the Manufacturer field; its numbering matches the symbol. Rose Lighting copy (rose-lighting.com, same pads, left column numbered 4 GND/5 CI/6 DI top-down) kept in .work/ds10. Was the 5050 HD107S spec",
+    "12-27 (Smart LED audit): Protocol was \"APA102 (SPI clock + data)\"; Data Rate was \"32Mbps @ clock 32MHz max\"; Supply Current was \"1µA @ quiescent; 17mA @ each LED channel on\"; Forward Current Max added; Luminous Intensity was \"400–800mcd @ R; 800–1500mcd @ G; 300–700mcd @ B\"; Wavelength was \"620–625nm @ R; 518–525nm @ G; 465–470nm @ B\" (Smart LED audit: Protocol the name alone (clock + data, SPI-like); Data Rate the maximum clock; Supply Current the idle current, the per-channel LED current moved to Forward Current Max; colours as LEDs)."
   ],
   "unsure": [
     "Manufacturer: spec by NEW STAR LED CO., LIMITED (newstarleds.com); other HD107S-2020 sellers exist",

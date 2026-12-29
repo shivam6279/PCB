@@ -29,7 +29,14 @@
     "Symbol drawn as the placed Altium import (vertical; pin 1 at 0,2.54 on top, the bar side; pin 2 at 0,-7.62) so the placed copies keep their wires. Pin names by the datasheet: pin 1 = K (cathode, pad 1), pin 2 = A (anode, pad 2); the import named them \"A\" and \"BLUE(C)\" although its drawing put the bar at pin 1. Netlist and pad numbers unchanged.",
     "No SPICE model yet (Nexperia publishes one; not fetched).",
     "Datasheet: assets.nexperia.com answers automated downloads with a bot check (403); the PDF is the user's download (PMEG4010EPK-Q, 23 June 2023, v.1).",
-    "2026-12-26: new part for ESC_4in1\\Rev2 D1, D2, D3 (4 copies of Half_Bridge_Driver) and LCD_Controller D2."
+    "2026-12-26: new part for ESC_4in1\\Rev2 D1, D2, D3 (4 copies of Half_Bridge_Driver) and LCD_Controller D2.",
+    "12-27 (plain params): Forward Voltage was \"600mV @ If 1A\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (diode audit): Reverse Leakage was \"20µA @ Vr 40V\"; Junction Capacitance was \"60pF @ Vr 1V\"; Surge Current was \"5A @ tp 8ms\"; Reverse Recovery Time was \"3ns (maker gives typ only)\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Reverse Leakage was 20µA @ 40V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Junction Capacitance was 60pF @ 1V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Surge Current was 5A @ 8ms (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Reverse Recovery Time was 3ns (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

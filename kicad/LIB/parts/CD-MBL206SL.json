@@ -28,7 +28,13 @@
     "Manufacturer and Case/Package were missing; added.",
     "Symbol pins match the datasheet: 1 +, 2 ~, 3 ~, 4 −.",
     "Thermal resistance junction to air 95 °C/W (5 × 5 mm pads).",
-    "12-26: Bourns' own model, published as a Word file (user download): the four diodes' parameters (CD-MBL206SL column) and a picture of the bridge, written out as a netlist with the values unchanged (TT, EG, L blank in the table: SPICE defaults). Bridge: D1 ~1→+, D2 ~2→+, D3 −→~1, D4 −→~2; all four pins mapped (+ PLUS, ~1 AC1, ~2 AC2, − MINUS). The text taken from the .doc is beside it. In ngspice: 0.78 V at 0.1 A, 0.89 V at 1 A per diode. The old one-leg fitted model stays in spice/ unreferenced."
+    "12-26: Bourns' own model, published as a Word file (user download): the four diodes' parameters (CD-MBL206SL column) and a picture of the bridge, written out as a netlist with the values unchanged (TT, EG, L blank in the table: SPICE defaults). Bridge: D1 ~1→+, D2 ~2→+, D3 −→~1, D4 −→~2; all four pins mapped (+ PLUS, ~1 AC1, ~2 AC2, − MINUS). The text taken from the .doc is beside it. In ngspice: 0.78 V at 0.1 A, 0.89 V at 1 A per diode. The old one-leg fitted model stays in spice/ unreferenced.",
+    "12-27 (plain params): Forward Current was \"2A @ TA 55°C\".",
+    "12-27 (plain params): Forward Voltage was \"960mV @ 2A\".",
+    "12-27 (pin count): Pins added: 4, from its footprint's pads.",
+    "12-27 (diode audit): Surge Current was \"60A @ 8.3ms half sine\"; Junction Capacitance was \"35pF @ 4V, 1MHz\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Surge Current was 60A @ 8.3ms (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Junction Capacitance was 35pF @ 4V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

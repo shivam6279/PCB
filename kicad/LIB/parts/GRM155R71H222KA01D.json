@@ -88,7 +88,9 @@
     "MPU-6050 CPOUT charge-pump capacitor: the datasheet asks 2.2 nF X7R 50 V (BOM §7.3).",
     "DC bias (Murata SimSurfing, 25 °C, typical): +1.3 % at 3.3 V, +0.7 % at 5 V, -14.9 % at 25 V, -45.9 % at 50 V. Size the part for the capacitance at the working voltage, not the nominal value.",
     "SPICE: combined model, Murata's own netlist (GRM155R71H222KA01.mod, murata.com netlist library v79, 0 V, 25 °C) with every network capacitor times 1/(1+(|V|/53.19 V)^2.3) (pad/fringe C14 kept fixed), fitted to the 200 SimSurfing DC-bias points: 0 V |Z| equals the maker's (1 kHz-1 GHz, within 0.001 %), bias C within 1.5 % of the maker points, 53.0 % of nominal at the rated 50 V. Sim.Library links spice/GRM155R71H222KA01D_bias.lib (subckt GRM155R71H222KA01, pins Port1 Port2); the maker's file is in spice/GRM155R71H222KA01D/.",
-    "2026-12-25: new part for placed stand-ins whose typed value is the intent: Cubli Main C15."
+    "2026-12-25: new part for placed stand-ins whose typed value is the intent: Cubli Main C15.",
+    "12-27 (ESR required): ESR 180mΩ at the self-resonant frequency 188 MHz (minimum |Z| of the maker SPICE model spice/GRM155R71H222KA01D/GRM155R71H222KA01.mod, 0 V, 25°C).",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [],
   "model": {

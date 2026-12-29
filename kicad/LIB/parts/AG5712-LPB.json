@@ -27,7 +27,9 @@
     "24 W continuous to 70 °C, derating above (p10); 42.5 V minimum input for full power at 25 °C (p18). If the PSE is Type 1 only 15.4 W is supplied.",
     "TYP2-DET pulls low from VIN+ on a two-event classification (drive an optocoupler, it is on the PoE side of the isolation) (p7). Symbol pin 5 is named TYPE2_DET; the datasheet says TYP2-DET.",
     "Pin 2 (-VDC) is internally connected to pin 10 per the datasheet text, though the package shows 6 pins (p4); check the footprint.",
-    "Efficiency 88.4 % peak, ripple 124 mVp-p with filter A, isolation 1500 V peak impulse (p18). Switching frequency, current limit and no-load input current are not given."
+    "Efficiency 88.4 % peak, ripple 124 mVp-p with filter A, isolation 1500 V peak impulse (p18). Switching frequency, current limit and no-load input current are not given.",
+    "12-27 (pin count): Pins added: 6, from its footprint's pads.",
+    "12-27 (switching regulators standardised):  Topology was \"Isolated DC/DC with PoE PD interface (Type 2, Class 4)\""
   ],
   "unsure": [
     "Pin 2 'internally connected to pin 10' in the pin table: probably a datasheet copy error (6-pin package)"

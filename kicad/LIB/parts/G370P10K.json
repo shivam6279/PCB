@@ -57,7 +57,17 @@
     "Old fields \"Transistor Type\", \"Vgs (Max)\" and \"Vgs(th) (Max) @ Id\" (no unit, \"2.5\") repeat list fields: dropped.",
     "SPICE: no maker model. gofordsemi.com product pages list datasheets only, no SPICE files (checked 2026-12-24). Fitted VDMOS from the p2 typical Rds(on) at -10 V and -4.5 V, Vgs(th) typ, Ciss/Coss/Crss, body diode 0.82 V at 15 A (p4 figure 6, 25 °C) and trr 32 ns. Rds(on) temperature rise (p5 figure 7) is in curves, not in the model.",
     "12-26 (short fields): Rds(on) Max was \"37 mΩ @ Vgs -10 V; 43 mΩ @ Vgs -4.5 V\"; the field keeps the first rating only.",
-    "12-26 (short fields): Id Max @ 25 °C was \"-34 A @ Tc 25 °C; -21 A @ Tc 100 °C\"; the field keeps the first rating only."
+    "12-26 (short fields): Id Max @ 25 °C was \"-34 A @ Tc 25 °C; -21 A @ Tc 100 °C\"; the field keeps the first rating only.",
+    "12-27 (plain params): Rds(on) Max was \"37mΩ @ Vgs -10V\".",
+    "12-27 (plain params): Id Max @ 25 °C was \"-34A @ Tc 25°C\".",
+    "12-27 (MOSFET audit): Vgs(th) Min was \"-1.8V @ Id -250µA\"; Vgs(th) Max was \"-2.5V @ Id -250µA\"; Ciss was \"5.4nF @ Vds -50V\"; Coss was \"170pF @ Vds -50V\"; Crss was \"155pF @ Vds -50V\"; Body Diode Vsd was \"-1.2V @ Is -15A\"; Qg was \"98nC @ Vgs -10V\" (MOSFET audit: checked against the datasheet; condition after @ without its symbol; Vsd the maximum).",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Min was -1.8V @ -250µA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Vgs(th) Max was -2.5V @ -250µA (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Ciss was 5.4nF @ -50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Coss was 170pF @ -50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Crss was 155pF @ -50V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Body Diode Vsd was -1.2V @ -15A (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Qg was 98nC @ -10V (condition symbol put back)"
   ],
   "unsure": [
     "model.fit Vsd 0.82 V @ 15 A: read off the p4 figure 6 log graph (±0.03 V); the p2 table gives only the -1.2 V maximum."

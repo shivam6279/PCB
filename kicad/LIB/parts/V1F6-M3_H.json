@@ -21,7 +21,12 @@
   "notes": [
     "Vishay maker model p_v1f6.txt (2025) is a plain .MODEL V1F6 D (no .subckt): use as Sim.Device D, Sim.Name V1F6.",
     "High leakage for a 60 V part (270 µA max at 25 °C, 5 mA at 125 °C): mind it in battery or high-impedance circuits.",
-    "Symbol pin 1 = anode, pin 2 = cathode."
+    "Symbol pin 1 = anode, pin 2 = cathode.",
+    "12-27 (plain params): Forward Voltage was \"600mV @ If 1A\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (diode audit): Reverse Leakage was \"270µA @ Vr 60V\"; Junction Capacitance was \"135pF @ Vr 4V\"; Surge Current was \"30A\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Reverse Leakage was 270µA @ 60V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Junction Capacitance was 135pF @ 4V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

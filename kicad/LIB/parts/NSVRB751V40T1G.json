@@ -23,7 +23,12 @@
     "Old field \"Voltage - DC Reverse (Vr) (Max) = 40V\" disagrees: the datasheet rates DC reverse voltage VR = 30 V; 40 V is the peak VRM. Reverse Voltage = 30 V here (matches the old Description \"30V\").",
     "Forward fit from Fig. 2 (25 °C curve): 0.1 mA @ 0.25 V, 10 mA @ 0.40 V. That curve passes ~0.32 V at 1 mA while the table says 0.28 V typ: the datasheet is not self-consistent; the model follows the curve.",
     "Old Datasheet field used the /pub/Collateral address; datasheet_url (/pdf/datasheet/) is used.",
-    "Symbol pin 1 = anode, pin 2 = cathode; the onsemi pinout numbers the cathode 1. The footprint SOD323 has its cathode bar at pad 2, so the library is consistent with itself."
+    "Symbol pin 1 = anode, pin 2 = cathode; the onsemi pinout numbers the cathode 1. The footprint SOD323 has its cathode bar at pad 2, so the library is consistent with itself.",
+    "12-27 (plain params): Forward Voltage was \"370mV @ If 1mA\".",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads.",
+    "12-27 (diode audit): Reverse Leakage was \"500nA @ Vr 30V\"; Junction Capacitance was \"2pF @ Vr 1V\" (one form: value @ condition, checked against the datasheet).",
+    "12-28 (condition symbols back, you: ok): Reverse Leakage was 500nA @ 30V (condition symbol put back)",
+    "12-28 (condition symbols back, you: ok): Junction Capacitance was 2pF @ 1V (condition symbol put back)"
   ],
   "unsure": [],
   "model": {

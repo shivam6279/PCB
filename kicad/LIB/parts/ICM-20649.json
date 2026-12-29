@@ -22,7 +22,11 @@
     "Abs max VDD and VDDIO -0.5 to 4 V; ESD 2 kV HBM (p19). The gyro FSR list on p1 says ±100 dps: a typo for ±1000 dps (p12).",
     "fixed 12-25: pin 22 nCS added, right side under SCL (datasheet p20 table 9).",
     "12-26 (short fields): Supply Voltage Range was \"1.71–3.6 V @ VDD; 1.71–3.6 V @ VDDIO\"; the field keeps the first rating only.",
-    "12-26 (short fields): Supply Current was \"3.21 mA @ gyro + accel low-noise; 1.27 mA @ low-power 102 Hz; 8 µA @ sleep\"; the field keeps the first rating only."
+    "12-26 (short fields): Supply Current was \"3.21 mA @ gyro + accel low-noise; 1.27 mA @ low-power 102 Hz; 8 µA @ sleep\"; the field keeps the first rating only.",
+    "12-27 (plain params): Supply Voltage Range was \"1.71–3.6V @ VDD\".",
+    "Interface Interface: bus speed removed (speeds do not go in Interface).",
+    "Interface Interface standardized: comma-separated interface names, variant in brackets, no speeds or electrical values (those stay in Description/other fields).",
+    "Sensor Sensor fields standardized (items separated by ', ', condition after '@', typical supply current, one Range per quantity); supply/range values checked against the datasheet tables."
   ],
   "unsure": [],
   "model": {

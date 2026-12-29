@@ -20,7 +20,8 @@
   "notes": [
     "No DC-bias data from Holy Stone (the HCC datasheet has none, no characteristic data or SPICE model found online). A 47 µF 6.3 V X5R in 0603 typically keeps only a small part of its capacitance at several volts: measure or ask Holy Stone before relying on it. The fitted model has no DC bias (C constant).",
     "Part number decoded from the HCC \"How To Order\" table: 0603 size, B = X5R, 476, M = ±20 %, 007 = 6.3 V, T = 7\" reel.",
-    "12-25: DC bias fitted from Murata GRT155C80J106ME13 (10 µF 6.3 V X6S 0402, SimSurfing): DC bias ESTIMATED from a similar part (no maker data: none in the datasheet, none found online), its relative curve times 47 µF at 10 points to 6.3 V. ESR (5 mΩ) and ESL (by case) are still defaults. Supersedes the no-DC-bias note above."
+    "12-25: DC bias fitted from Murata GRT155C80J106ME13 (10 µF 6.3 V X6S 0402, SimSurfing): DC bias ESTIMATED from a similar part (no maker data: none in the datasheet, none found online), its relative curve times 47 µF at 10 points to 6.3 V. ESR (5 mΩ) and ESL (by case) are still defaults. Supersedes the no-DC-bias note above.",
+    "12-27 (pin count): Pins added: 2, from its footprint's pads."
   ],
   "unsure": [
     "Capacitance @ Rated Voltage: no maker data, left \"-\".",
